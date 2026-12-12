@@ -1,0 +1,307 @@
+{
+  "examId": "selecon-ufrj-1188-2025-analista-ti-sistemas",
+  "roleCode": "E-005",
+  "notice": "1.188/2025",
+  "syllabus": [
+    {
+      "id": "administracao-publica",
+      "discipline": "Conhecimentos de Administração Pública",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), pp. 7–8",
+      "groups": [
+        {
+          "id": "adm-pub-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "1. Lei nº 8.112/1990: Regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais",
+              "subtopics": [
+                "Cargo: Provimento, Nomeação, Posse, Estágio Probatório, Vacância, Readaptação, Reversão, Reintegração, Recondução, Remoção, Redistribuição.",
+                "Vantagens: Vencimento, Remuneração, Adicional de Insalubridade, Adicional de Periculosidade, Adicional por Serviço Extraordinário, Adicional Noturno, Adicional de Férias, Gratificação Natalina, Férias.",
+                "Licenças: Por Motivo de Doença em Pessoa da Família, Por Motivo de Afastamento do Cônjuge, Para o Serviço Militar, Para a Atividade Política, Para Capacitação, Para Tratar de Interesses Particulares, Para Desempenho de Mandato Classista.",
+                "Afastamentos: Para servir a outro Órgão ou Entidade, Para Exercício de Mandato Eletivo, Para Estudo ou Missão no Exterior.",
+                "Tempo de Serviço e Direito de Petição.",
+                "Regime disciplinar: Deveres, Proibições, Acumulação, Responsabilidades e Penalidades.",
+                "Seguridade Social do Servidor: Benefícios: Auxílio Natalidade, Licença Para Tratamento de Saúde, Licença à Gestante, Licença à Adotante, Licença Paternidade, Licença por Acidente em Serviço, Pensão, Auxílio Funeral, Auxílio Reclusão, Aposentadoria."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "2. Princípios Constitucionais Explícitos e Implícitos"
+            },
+            {
+              "id": "adm-3",
+              "title": "3. Decreto nº 1.171/1994: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal"
+            },
+            {
+              "id": "adm-4",
+              "title": "4. Lei nº 11.091/2005: Plano de Carreira dos Cargos Técnico-Administrativos em Educação (PCCTAE)"
+            },
+            {
+              "id": "adm-5",
+              "title": "5. Decreto nº 9.758/2019: Forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal"
+            },
+            {
+              "id": "adm-6",
+              "title": "6. Lei nº 9.784/1999: Regula o processo administrativo no âmbito da Administração Pública Federal"
+            },
+            {
+              "id": "adm-7",
+              "title": "7. Administração Pública Direta e Indireta"
+            },
+            {
+              "id": "adm-8",
+              "title": "8. Lei nº 8.429/1992: Sanções aplicáveis em virtude da prática de atos de improbidade administrativa (§ 4º do art. 37 da Constituição Federal)"
+            },
+            {
+              "id": "adm-9",
+              "title": "9. Lei de Diretrizes Orçamentárias e Gestão Financeira no Setor Público",
+              "subtopics": [
+                "Princípios da gestão fiscal responsável.",
+                "Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000).",
+                "Princípios orçamentários (PPA, LDO e LOA)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-gerais",
+      "discipline": "Conhecimentos Gerais",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), p. 8",
+      "groups": [
+        {
+          "id": "gerais-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "ger-1",
+              "title": "1. Lei nº 12.527/2011: Lei de Acesso à Informação"
+            },
+            {
+              "id": "ger-2",
+              "title": "2. Decreto nº 7.724/2012: Regulamenta a Lei de Acesso à Informação"
+            },
+            {
+              "id": "ger-3",
+              "title": "3. Lei nº 13.709/2018: Lei Geral de Proteção de Dados Pessoais (LGPD)"
+            },
+            {
+              "id": "ger-4",
+              "title": "4. Lei nº 14.133/2021: Lei de Licitações e Contratos Administrativos"
+            },
+            {
+              "id": "ger-5",
+              "title": "5. Constituição Federal de 1988",
+              "subtopics": [
+                "Título I: Dos Princípios Fundamentais.",
+                "Título II: Dos Direitos e Garantias Fundamentais.",
+                "Título III: Da Organização do Estado (Capítulo VII: Da Administração Pública).",
+                "Título VIII: Da Ordem Social, Capítulo III (Da Educação, da Cultura e do Desporto) e Capítulo IV (Da Ciência, Tecnologia e Inovação)."
+              ]
+            },
+            {
+              "id": "ger-6",
+              "title": "6. Noções gerais sobre igualdade racial",
+              "subtopics": [
+                "Constituição da República Federativa do Brasil (art. 1º, 3º, 4º e 5º).",
+                "Lei nº 7.716/1989: Define os crimes resultantes de preconceito de raça ou de cor.",
+                "Lei nº 12.288/2010: Estatuto da Igualdade Racial.",
+                "Lei nº 14.532/2023: Tipifica como crime de racismo a injúria racial.",
+                "Guia Lilás: Orientações para prevenção e enfrentamento ao assédio moral e sexual e à discriminação no Governo Federal (CGU 2024)."
+              ]
+            },
+            {
+              "id": "ger-7",
+              "title": "7. Lei nº 13.146/2015: Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência)"
+            },
+            {
+              "id": "ger-8",
+              "title": "8. Manual de Redação da Presidência da República"
+            },
+            {
+              "id": "ger-9",
+              "title": "9. Lei nº 14.540/2023: Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual"
+            },
+            {
+              "id": "ger-10",
+              "title": "10. Decreto nº 9.758/2019: Forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Conhecimentos de Informática",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), p. 8",
+      "groups": [
+        {
+          "id": "info-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "Sistemas operacionais",
+              "subtopics": [
+                "Conceitos e principais comandos e funções de sistemas operacionais Windows e Linux."
+              ]
+            },
+            {
+              "id": "inf-2",
+              "title": "Aplicativos de escritório",
+              "subtopics": [
+                "Noções de aplicativos de edição de textos e planilhas Microsoft Office e LibreOffice."
+              ]
+            },
+            {
+              "id": "inf-3",
+              "title": "Redes, Internet e colaboração",
+              "subtopics": [
+                "Conceitos de Internet, Intranet e Extranet.",
+                "Noções básicas de tecnologias, ferramentas, aplicativos e procedimentos associados à Internet e Intranet.",
+                "Conceitos básicos e utilização de ferramentas e aplicativos de navegação, correio eletrônico e de gestão de processos e documentos eletrônicos."
+              ]
+            },
+            {
+              "id": "inf-4",
+              "title": "Segurança da Informação e Nuvem",
+              "subtopics": [
+                "Noções de segurança e proteção.",
+                "Segurança da Informação: Proteção e segurança, Malware, vírus, phishing e outras pragas virtuais.",
+                "Armazenamento e computação na nuvem."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos: Analista de TI (Sistemas)",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), p. 9",
+      "groups": [
+        {
+          "id": "esp-temas-gerais-ati",
+          "title": "Temas gerais para Analista de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "ati-1",
+              "title": "1. Conceitos e fundamentos básicos"
+            },
+            {
+              "id": "ati-2",
+              "title": "2. Conhecimento e utilização dos principais softwares utilitários",
+              "subtopics": [
+                "Compactadores de arquivos, chat, clientes de e-mails, reprodutores de vídeo, visualizadores de imagem, antivírus."
+              ]
+            },
+            {
+              "id": "ati-3",
+              "title": "3. Utilização de ferramentas de inteligência artificial: aspectos legais, éticos e técnicos"
+            },
+            {
+              "id": "ati-4",
+              "title": "4. Ambientes operacionais: utilização básica dos sistemas operacionais Windows 10, 11 e Linux"
+            },
+            {
+              "id": "ati-5",
+              "title": "5. Conceitos de tecnologias relacionadas à Internet, busca e pesquisa na Web"
+            },
+            {
+              "id": "ati-6",
+              "title": "6. Navegadores de internet: Microsoft Edge, Mozilla Firefox, Google Chrome"
+            },
+            {
+              "id": "ati-7",
+              "title": "7. Conceitos básicos de segurança da informação e vírus de computadores"
+            }
+          ]
+        },
+        {
+          "id": "esp-temas-sistemas",
+          "title": "Temas específicos para Analista de Tecnologia da Informação (Sistemas)",
+          "items": [
+            {
+              "id": "sis-bd",
+              "title": "Banco de Dados e Modelagem",
+              "subtopics": [
+                "Características dos bancos relacionais e a linguagem SQL.",
+                "Abordagem relacional.",
+                "Modelagem de dados (Diagramas Entidade-Relacionamento; Mapeamento para Modelo Relacional).",
+                "PostgreSQL e MySQL."
+              ]
+            },
+            {
+              "id": "sis-prog",
+              "title": "Programação, Linguagens e Orientação a Objetos",
+              "subtopics": [
+                "Conceitos básicos de Linguagens de programação, compiladores e interpretadores.",
+                "Conceitos e fundamentos de Orientação a Objetos, linguagem PHP, ShellScript.",
+                "Conhecimentos sobre Linguagens de programação WEB: PHP 7, JAVA 8 e 11.",
+                "Lógica de programação: algoritmos, fluxogramas, depuração, estrutura de dados.",
+                "Desenvolvimento e manutenção de sistemas e aplicações.",
+                "Paradigma de orientação a objetos: conceitos e aplicações."
+              ]
+            },
+            {
+              "id": "sis-web-frameworks",
+              "title": "Tecnologias Web, Mobile e Frameworks",
+              "subtopics": [
+                "Tecnologias WEB (SOAP e REST, Webservices, HTML5, CSS, Javascript).",
+                "Ferramentas de Desenvolvimento Mobile.",
+                "Frameworks: Angular 18, Laravel, Bootstrap, Spring, JPA.",
+                "JavaScript e toolkits, CSS3, HTML5, JSON.",
+                "Especificação de metadados e web services."
+              ]
+            },
+            {
+              "id": "sis-arq",
+              "title": "Arquitetura e Infraestrutura de Sistemas",
+              "subtopics": [
+                "Arquitetura de grande porte.",
+                "Arquitetura cliente-servidor multicamadas e arquitetura cliente-servidor.",
+                "Arquitetura orientada a serviço e arquitetura distribuída.",
+                "Arquitetura e tecnologias de sistemas de informação.",
+                "Computação em GRID, conceitos de computação em cluster, conceitos de computação em nuvem."
+              ]
+            },
+            {
+              "id": "sis-eng",
+              "title": "Engenharia de Software e Ferramentas de Desenvolvimento",
+              "subtopics": [
+                "Ferramentas de desenvolvimento: Git.",
+                "Metodologias ágeis: Scrum, TDD, Kanban.",
+                "Conceitos básicos de: Análise de negócios; Análise de processos; Análise de Requisitos.",
+                "Qualidade de software; Padrão de projeto; Projeto de software; Prototipação; Testes de software; Integração contínua."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-legislacao-ati",
+          "title": "Legislação para Analista de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "leg-1",
+              "title": "Lei Federal nº 14.129, de 29 de março de 2021 (Lei do Governo Digital)"
+            },
+            {
+              "id": "leg-2",
+              "title": "Decreto nº 12.069, de 21 de junho de 2024: Estratégia Nacional de Governo Digital (2024–2027) e Rede Gov.br"
+            },
+            {
+              "id": "leg-3",
+              "title": "Decreto nº 9.756, de 11 de abril de 2019: Portal único \"gov.br\" e unificação dos canais digitais do Governo Federal"
+            },
+            {
+              "id": "leg-4",
+              "title": "Decreto nº 12.572, de 4 de agosto de 2025: Política Nacional de Segurança da Informação e governança na administração pública federal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

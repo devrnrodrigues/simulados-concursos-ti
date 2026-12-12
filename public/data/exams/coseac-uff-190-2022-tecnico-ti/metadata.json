@@ -1,0 +1,76 @@
+{
+  "id": "coseac-uff-190-2022-tecnico-ti",
+  "title": "UFF - Técnico em Tecnologia da Informação (D-209)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": "D-209",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "roleDutiesSource": "Edital UFF nº 190/2022 — Atividades típicas do cargo (Técnico de Tecnologia da Informação)",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; gerar aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para médias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos e metas de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: identificar demanda de mercado; coletar dados; desenvolver leiaute de telas e relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas em CNC; projetar dispositivos, ferramentas e posicionamento de peças em máquinas; dimensionar vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "190/2022",
+  "noticeYear": 2022,
+  "examYear": 2023,
+  "durationMinutes": 270,
+  "objectiveCount": 65,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções de Administração Pública",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 65,
+      "questionCount": 35
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto 1 — Devemos ser poliglotas na nossa língua, afirma Bechara, 94, gramático da ABL (Thaís Nicoleti de Camargo)",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "text": "Devemos ser poliglotas na nossa língua, afirma Bechara, 94, gramático da ABL\nPara o professor, educação deve capacitar alunos a compreender o português em todas as variantes e valorizar norma-padrão\nThaís Nicoleti de Camargo\n\nÉ comum ouvir que gramáticos e linguistas têm visões diferentes da língua, e, em alguns casos, testemunhamos contendas entre uns e outros. Bechara, no entanto, não se alinha aos \"puristas\", aqueles gramáticos que condenam os estrangeirismos ou as mudanças linguísticas em geral.\nA propósito, ele dá o veredito sobre a expressão \"testar positivo\", que se incorporou rapidamente ao português em razão da pandemia de Covid-19: \"se traduz bem, se expressa bem, é capaz de dizer o que realmente quer dizer\" — em suma, se funciona bem, fica. Observa-se, então, a introdução de uma nova expressão na língua. A lição parece simples, mas é de suma importância para entender a dinâmica das línguas.\nLinguistas e gramáticos, finalmente, têm cada qual o seu espaço: \"O linguista é o teórico, aquele que estabelece os princípios de uso, e o gramático seleciona esses usos, faz uma seleção deles para falar e escrever correntemente a língua\", afirma o professor.\nEquivoca-se, porém, quem imagina que o conhecimento da teoria garanta todas as condições para escrever bem. Segundo Bechara, \"o fato de você sistematizar teoricamente a língua não significa que você seja um leitor, um bom escritor etc.; são coisas diferentes: uma é a teoria, outra é a prática; uma coisa é conhecer a língua, como seu usuário, outra coisa é sistematizar cientificamente a língua\".\nCabe aos professores de português, portanto, a tarefa de \"transformar o aluno em um poliglota dentro da sua própria língua\", ou seja, capacitá-lo a compreender a língua em todas as suas variantes, que podem ser regionais e sociais.\nBechara, no entanto, reforça que o trabalho na escola deve tomar por base a língua-padrão. \"No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia. A pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante\". Aproveita para dizer que \"elegância\", no caso, é saber \"aproveitar todos os recursos que a língua põe à sua disposição\".\n\nDisponível em https://www1.folha.uol.com.br/ilustrissima/2022/07/devemos-ser-poliglotas-na-nossa-lingua-afirma-bechara-94-gramatico-da-abl.shtml. Acesso em 06 fev. 2023. Adaptado."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto 2 — A casa das palavras (Eduardo Galeano)",
+      "questionNumbers": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "text": "Na casa das palavras, sonhou Helena Villagra, chegavam os poetas. As palavras, guardadas em velhos frascos de cristal, esperavam pelos poetas e se ofereciam, loucas de vontade de ser escolhidas: elas rogavam aos poetas que as olhassem, as cheirassem, as tocassem, as provassem. Os poetas abriam os frascos, provavam palavras com o dedo e então lambiam os lábios ou fechavam a cara. Os poetas andavam em busca de palavras que não conheciam, e também buscavam palavras que conheciam e tinham perdido.\nNa casa das palavras havia uma mesa das cores. Em grandes travessas as cores eram oferecidas e cada poeta se servia da cor que estava precisando: amarelo-limão ou amarelo-sol, azul do mar ou de fumaça, vermelho-lacre, vermelho-sangue, vermelho-vinho...\n\nGALEANO, Eduardo. O livro dos abraços. Trad. Eric Nepomuceno. 15. ed. Porto Alegre: L&PM, 2021. p. 19."
+    }
+  ],
+  "sources": {
+    "examFile": "uff-2023-edital-190-2022-tecnico-ti-prova.pdf",
+    "answerKeyFile": "uff-2023-edital-190-2022-tecnico-ti-gabarito.pdf",
+    "noticeFile": "uff-edital-190-2022-completo.pdf",
+    "answerKeyRoleIdentifier": "Cargo: Técnico em Tecnologia da Informação (D-209)",
+    "answerKeyPage": 1
+  }
+}

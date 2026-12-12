@@ -1,0 +1,68 @@
+{
+  "id": "selecon-ifrj-03-2022-analista-ti",
+  "title": "IFRJ - Analista de Tecnologia da Informação",
+  "institution": "Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ)",
+  "institutionAcronym": "IFRJ",
+  "board": "SELECON - Instituto Nacional de Seleções e Concursos",
+  "boardAcronym": "SELECON",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "NS-06",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "roleDutiesSource": "Edital IFRJ nº 03/2022 — Anexo V (Atribuições) e item 2.2",
+  "roleDuties": [
+    "Analisar e estabelecer a utilização de sistemas de processamento de dados em uma empresa ou organização.",
+    "Planejar, organizar, executar ou avaliar as atividades inerentes ao apoio técnico-administrativo ao ensino, à pesquisa e à extensão no IFRJ.",
+    "Executar tarefas específicas, utilizando-se de recursos materiais, financeiros e outros de que o IFRJ disponha, a fim de assegurar a eficiência, a eficácia e a efetividade das atividades de ensino, pesquisa e extensão.",
+    "Atuar como gestor ou fiscal de contratos administrativos inerentes à sua área de atuação, quando designado."
+  ],
+  "notice": "03/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 8,
+      "questionCount": 8
+    },
+    {
+      "id": "legislacao-e-etica",
+      "name": "Legislação e Ética",
+      "startQuestion": 9,
+      "endQuestion": 15,
+      "questionCount": 7
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 16,
+      "endQuestion": 50,
+      "questionCount": 35
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto para as questões 1 a 8 — Ucrânia e o mundo civilizado",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8],
+      "text": "Cobertura ocidental sobre Ucrânia. Na CBS: \"Este não é um lugar como o Iraque ou o Afeganistão. Esta é uma cidade relativamente civilizada, relativamente europeia\". Na ITV britânica: \"O impensável aconteceu. Esta não é uma nação em desenvolvimento do terceiro mundo – esta é a Europa!\". Na BBC: \"É muito emocionante para mim porque vejo europeus com olhos azuis e cabelos loiros sendo mortos\".\n\nHá quase meio milhão de refugiados da Ucrânia, metade deles para a Polônia, a mesma que há pouco mandava tropas para bater em refugiados. Há relatos de africanos e de brasileiros barrados em trens fugindo da Ucrânia. Enfatizar que nossa dor é seletiva – geográfica e racialmente – não apaga a realidade da dor (na Ucrânia, é real e cruel); apenas ressalta que nossa empatia é proporcional à humanidade que concedemos a quem sofre.\n\nRaça é uma fronteira, nos lembra Achiume em \"Racial Borders\". Regimes formais (status de refugiado) e informais (ser aceito em um trem) conferem privilégios raciais a uns e imobilidade a outros. A quem chamamos civilizados, a compaixão. Aos bárbaros, a penúria. O maior campo de refugiados do mundo, no Quênia, continua ameaçado de fechar. Sanções econômicas dos EUA continuam a levar o Afeganistão à fome.\n\nNo livro \"History of White People\", Painter nos lembra que o reconhecimento de povos do Leste Europeu como igualmente brancos no Ocidente foi objeto de disputa. Foi por ter admirado a beleza de um crânio oriundo das montanhas do Cáucaso na Rússia, aliás, que Blumenbach, em 1795, classificou o grupo europeu como caucasiano.\n\nA anedota persiste e nos lembra que raça é, ao mesmo tempo, arbitrária e poderosa. No mesmo século 18, o termo \"civilização\" era inventado para separar europeus dos bárbaros colonizados (nós, no caso). Por baixo do derramar de sangue da guerra, desumano e inútil, reside paradoxalmente a chave para compreender a nossa humanidade: todos sangramos, nós que somos seletivos no olhar.\n\nThiago Amparo — Folha de São Paulo, 03/03/2022"
+    }
+  ],
+  "sources": {
+    "examFile": "ifrj-03-2022-analista-ti-prova.pdf",
+    "answerKeyFile": "ifrj-03-2022-analista-ti-gabarito.pdf",
+    "noticeFile": "ifrj-edital-03-2022-completo.pdf",
+    "answerKeyRoleIdentifier": "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  }
+}

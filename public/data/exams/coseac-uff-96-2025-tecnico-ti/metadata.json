@@ -1,0 +1,82 @@
+{
+  "id": "coseac-uff-96-2025-tecnico-ti",
+  "title": "UFF - Técnico de Tecnologia da Informação",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "D-209",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "roleDutiesSource": "Edital UFF nº 96/2025 — Anexo I (Atividades típicas do cargo)",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; gerar aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para médias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos e metas de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: identificar demanda de mercado; coletar dados; desenvolver leiaute de telas e relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas em CNC; projetar dispositivos, ferramentas e posicionamento de peças em máquinas; dimensionar vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "96/2025",
+  "noticeYear": 2025,
+  "examYear": 2025,
+  "durationMinutes": 270,
+  "objectiveCount": 65,
+  "discursiveCount": 0,
+  "annulledQuestions": [59],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 65,
+      "questionCount": 35
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto 1 — Com licença poética (Adélia Prado)",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "text": "Quando nasci um anjo esbelto,\ndesses que tocam trombeta, anunciou:\nvai carregar bandeira.\nCargo muito pesado pra mulher,\n5 esta espécie ainda envergonhada.\nAceito os subterfúgios que me cabem,\nsem precisar mentir.\nNão tão feia que não possa casar,\nacho o Rio de Janeiro uma beleza e\n10 ora sim, ora não, creio em parto sem dor.\nMas o que sinto escrevo. Cumpro a sina.\nInauguro linhagens, fundo reinos\n— dor não é amargura.\nMinha tristeza não tem pedigree,\n15 já a minha vontade de alegria,\nsua raiz vai ao meu mil avô.\nVai ser coxo na vida é maldição pra homem.\nMulher é desdobrável. Eu sou.\n\nPrado, Adélia. Bagagem [recurso eletrônico]. Rio de Janeiro: Editora Record, 2025. p. 7."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto 2 — As mulheres e o eterno mas... (Maitena)",
+      "questionNumbers": [10, 11, 12],
+      "text": "Quadrinho 1: É MARAVILHOSO! — É, mas... foi caríssimo!\nQuadrinho 2: É MUITO MODERNO! — É, mas... bem vagabundo.\nQuadrinho 3: É SUPERSEXY! — É, mas... muito desconfortável!\nQuadrinho 4: É GOSTOSÍSSIMO! — É, mas... não sabe como engorda!\nQuadrinho 5: É UM SUCESSO! — É, mas... me estressa...\nQuadrinho 6: É UM AMOR! — É, mas... me dá culpa...\nQuadrinho 7: É DIVERTIDO! — É, mas... é pobre...\nQuadrinho 8: É INTERESSANTE! — É, mas... é entediante.\nQuadrinho 9: É PERFEITO! — É, mas... é casado!!\n\nMAITENA. Mulheres Alteradas. Rio de Janeiro: Rocco, 2003. p. 36."
+    },
+    {
+      "id": "texto-3-pt",
+      "title": "Texto 3 — VEJA O MANUAL PRÁTICO DE VIRAR 'MÃE DA SUA MÃE' (Martha Medeiros)",
+      "questionNumbers": [13, 14, 15, 16, 17, 18, 19, 20],
+      "text": "Ao me visitar, uma amiga trouxe um vinho e o livro “A minha mãe é a minha filha”, de Valter Hugo Mãe. Uma edição minúscula, menos de 50 páginas, que trata sobre a relação do autor com sua progenitora. Minúscula no tamanho, claro, pois o assunto é da maior grandeza.\nMinha amiga e eu estamos passando pela mesma situação: nossas mães, que tão bem nos cuidaram na infância e na adolescência, agora precisam segurar na nossa mão para atravessar essa rua assustadora chamada velhice. Valter Hugo Mãe é só doçura em seu texto e faz tudo parecer um piquenique no parque com a matriarca. De fato, que oportunidade fabulosa de ficarmos mais próximos delas e retribuir o tanto que fizeram por nós.\nNa prática, porém, é um tsunami, que o digam as mulheres na faixa dos 50 e 60 que tinham outros planos.\nEm tese, perfeito: os papéis se invertem, o ciclo se fecha e o amor vence no final.\nNinguém deseja, aos 60 anos, já ter perdido os pais. Quem tem a sorte de ainda tê-los, sabe que eles, depois dos 80, correm riscos atrás de um volante, mal conseguem caminhar sozinhos e a ida ao mercado vira um passeio na selva. Não todos: muitos mantêm-se autônomos, mesmo em idade avançada. Cada pessoa tem seu próprio prazo de validade, e é um privilégio quando se consegue chegar tão longe sem depender dos outros. Mas não é a norma.\nDezenas de perguntas nos invadem. Terapeutas, acudam. Amor existe de sobra, mas com pitadas de impaciência, tempero que não é bem-vindo nesta receita. Por enquanto, um elemento tem facilitado a jornada dos Medeiros: o bom humor. Minha família nunca foi de fazer drama. Vamos rindo enquanto dá para rir, e assim todos se ajudam. Talvez esteja aí a beleza do caos: reconhecer que todos os envolvidos precisam de ajuda, e vivenciar a troca de papéis com a leveza necessária, sem ficar apostando em quem vai pirar primeiro.\n\nDisponível em https://oglobo.globo.com/ela/martha-medeiros/coluna/2025/04/veja-o-manual-pratico-de-virar-mae-da-sua-mae.ghtml. Acesso em: 07 maio 2025. Fragmento adaptado."
+    }
+  ],
+  "sources": {
+    "examFile": "uff-2025-edital-96-tecnico-ti-prova.pdf",
+    "answerKeyFile": "uff-2025-edital-96-tecnico-ti-gabarito.pdf",
+    "noticeFile": "uff-edital-96-2025-completo.pdf",
+    "answerKeyRoleIdentifier": "Cargo: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  }
+}

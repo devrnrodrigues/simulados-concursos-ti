@@ -1,0 +1,1097 @@
+{
+  "examId": "selecon-ifrj-03-2022-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A discussão central do texto se sustenta na relação entre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "realidade econômica e sensacionalismo midiático" },
+        { "letter": "B", "text": "origem geográfica e motivação para a guerra" },
+        { "letter": "C", "text": "afeto humanitário e acirramento neoliberal" },
+        { "letter": "D", "text": "segregação racial e parcialidade na reação" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No primeiro parágrafo, uma premissa considerada comum à perspectiva sustentada em todos os relatos remete à seguinte ideia:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a estética deve ser um critério de visibilidade" },
+        { "letter": "B", "text": "um continente é superior em relação aos demais" },
+        { "letter": "C", "text": "alguns povos assumem posturas mais violentas" },
+        { "letter": "D", "text": "intervenções bélicas estão superadas no mundo contemporâneo" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No segundo parágrafo, a perspectiva adotada pelo autor se baseia na seguinte ideia:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os sofrimentos podem ser relativizados" },
+        { "letter": "B", "text": "a reação varia de acordo com quem seja o alvo" },
+        { "letter": "C", "text": "a fuga de uma população não se justifica facilmente" },
+        { "letter": "D", "text": "a invasão de território estrangeiro deve ser criminalizada" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No terceiro parágrafo, o autor menciona o campo de refugiados, situado no Quênia.\nEssa menção estabelece, com a discussão apresentada no parágrafo, a função textual de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "demonstração da distinção construída entre grupos" },
+        { "letter": "B", "text": "contraposição à tese da existência do privilégio racial" },
+        { "letter": "C", "text": "reforço da fronteira entre regimes formais e informais" },
+        { "letter": "D", "text": "ênfase à semelhança entre os exemplos apresentados" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No quinto parágrafo, o autor destaca uma articulação que ele considera paradoxal.\nO paradoxo se refere à relação entre os seguintes aspectos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inutilidade dos conflitos e utilidade do conhecimento sobre a realidade" },
+        { "letter": "B", "text": "importância dos avanços tecnológicos e desperdício com uso em guerras" },
+        { "letter": "C", "text": "aprimoramento dos valores humanos e instintos animais primitivos" },
+        { "letter": "D", "text": "progresso civilizatório implacável e fragilidade do corpo" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "“Enfatizar que nossa dor é seletiva – geográfica e racialmente – não apaga a realidade da dor” (2º parágrafo)\nNo trecho, a palavra “que” introduz uma oração com a função de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "complemento nominal" },
+        { "letter": "B", "text": "objeto indireto" },
+        { "letter": "C", "text": "objeto direto" },
+        { "letter": "D", "text": "predicativo" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No segundo parágrafo, o emprego da palavra “mesma” estabelece uma coesão entre as partes da frase, com o propósito de enfatizar uma relação de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concessão entre benefícios e malefícios indicados" },
+        { "letter": "B", "text": "explicação para a adoção do procedimento apresentado" },
+        { "letter": "C", "text": "contradição entre as duas iniciativas mencionadas" },
+        { "letter": "D", "text": "motivação para o empreendimento militar proposto" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O emprego da vírgula marca a elipse de um verbo em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“na Ucrânia, é real e cruel” (2º parágrafo)" },
+        { "letter": "B", "text": "“Aos bárbaros, a penúria” (3º parágrafo)" },
+        { "letter": "C", "text": "“Foi por ter admirado a beleza de um crânio oriundo das montanhas do Cáucaso na Rússia, aliás” (4º parágrafo)" },
+        { "letter": "D", "text": "“A anedota persiste e nos lembra que raça é, ao mesmo tempo, arbitrária e poderosa” (5º parágrafo)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Determinado servidor público civil da União, nomeado para cargo de provimento efetivo, se encontra submetido a estágio probatório por período de 24 (vinte e quatro) meses, durante o qual sua aptidão e capacidade serão objeto de avaliação para o desempenho do cargo, devendo ser observados os seguintes fatores, à luz da Lei nº 8.112/90:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inovação, motivação, empreendedorismo e engajamento" },
+        { "letter": "B", "text": "assertividade, imobilidade, capacidade de adaptação e dinamismo" },
+        { "letter": "C", "text": "assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade" },
+        { "letter": "D", "text": "comprometimento com o desenvolvimento pessoal, gestor do tempo e positivismo" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "DJ pretende obter informações da Administração Pública baseado no exercício do direito de petição para defesa de direitos.\nNos termos da Constituição Federal, o direito de petição é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "custeado por taxas" },
+        { "letter": "B", "text": "restrito a cidadãos" },
+        { "letter": "C", "text": "independente de quaisquer pagamentos" },
+        { "letter": "D", "text": "contrário à publicidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Abner é professor e estava degustando um café no bar da escola X quando um grupo de estudantes, recebendo um novo aluno, determinou que este abrisse uma melancia com a cabeça e comesse a fruta, sob ameaças físicas, caso não concluísse a tarefa.\nNesse caso, nos termos da Lei nº 13.185/2015, trata-se de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "trote" },
+        { "letter": "B", "text": "bullying" },
+        { "letter": "C", "text": "recepção" },
+        { "letter": "D", "text": "acolhimento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Break foi acusado de cometer o crime de racismo e alegou, como defesa, que os fatos seriam antigos, o que não permitiria o julgamento decorrente desse crime.\nNos termos da Constituição Federal, a prática do racismo constitui crime:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "afiançável" },
+        { "letter": "B", "text": "temporário" },
+        { "letter": "C", "text": "momentâneo" },
+        { "letter": "D", "text": "imprescritível" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Para muitos estudiosos da Administração Pública, a razão de existir do Estado é a prestação de serviços para a população.\nÀ vista disso, os servidores públicos civis, com base na Lei nº 8.112/90, devem tratar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "com urgência as ordens superiores ainda que ilegais" },
+        { "letter": "B", "text": "com urbanidade os demais servidores públicos e o público em geral" },
+        { "letter": "C", "text": "com menoscabo a economia do material e da conservação do patrimônio público" },
+        { "letter": "D", "text": "com detração as atribuições legais e regulamentares inerentes ao cargo ou função" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Loren é professora e deseja participar da gestão da escola municipal onde leciona. A escolha da Diretora deu-se em eleição que ocorre em processo similar às eleições nacionais, com registro, debate e voto, secreto. Após a apuração dos votos, Loren perde por um voto. Nos termos da Lei nº 9.394, de 20 de dezembro de 1996, os sistemas de ensino definirão as normas da gestão do ensino público na educação básica, que será:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "imposta" },
+        { "letter": "B", "text": "democrática" },
+        { "letter": "C", "text": "seletiva" },
+        { "letter": "D", "text": "popular" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Di é um criança que perdeu seus pais em decorrência de doença grave. Diante da situação de orfandade, o menor foi encaminhado para entidade assistencial e aguarda família substituta. Nos termos do Estatuto da Criança e do Adolescente, a colocação em família substituta far-se-á mediante:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "curatela" },
+        { "letter": "B", "text": "interdição" },
+        { "letter": "C", "text": "apadrinhamento" },
+        { "letter": "D", "text": "tutela" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A figura I abaixo mostra uma codificação da estrutura de controle repita ... fimrepita, em pseudocódigo, e a figura II, o resultado da execução.\n\nA estrutura enquanto ... faça ... fimenquanto correspondente, que gera o mesmo resultado, está indicada na alternativa:",
+      "images": [],
+      "codeBlocks": [
+        {
+          "language": "text",
+          "caption": "I.",
+          "content": "algoritmo \"ALG\"\nvar\n  NR : inteiro\ninicio\n  NR <- -2\n  repita\n    NR <- NR + 1\n    escreva(NR)\n  ate NR = 1\nfimrepita\nfimalgoritmo"
+        },
+        {
+          "language": "text",
+          "caption": "II.",
+          "content": "-1 0 1\n*** Fim da execução.\n*** Feche esta janela para retornar ao Visualg."
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "text",
+            "content": "algoritmo \"ALG\"\nvar\n  NR : inteiro\ninicio\n  NR <- -2\n  enquanto NR = 1 faca\n    escreva(NR)\n    NR <- NR + 1\n  fimenquanto\nfimalgoritmo"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "text",
+            "content": "algoritmo \"ALG\"\nvar\n  NR : inteiro\ninicio\n  NR <- -2\n  enquanto NR = 1 faca\n    NR <- NR + 1\n    escreva(NR)\n  fimenquanto\nfimalgoritmo"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "text",
+            "content": "algoritmo \"ALG\"\nvar\n  NR : inteiro\ninicio\n  NR <- -2\n  enquanto NR < 1 faca\n    NR <- NR + 1\n    escreva(NR)\n  fimenquanto\nfimalgoritmo"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "text",
+            "content": "algoritmo \"ALG\"\nvar\n  NR : inteiro\ninicio\n  NR <- -2\n  enquanto NR < 1 faca\n    escreva(NR)\n    NR <- NR + 1\n  fimenquanto\nfimalgoritmo"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O algoritmo usa o recurso passagem de parâmetros, de MG para PX por valor, e de RESP para PW por referência.\n\nApós a execução, os valores finais para as variáveis RESP e MG são, respectivamente:",
+      "images": [],
+      "codeBlock": {
+        "language": "text",
+        "content": "algoritmo \"AN_TI\"\nvar\n  MG : inteiro\n  RESP : caractere\nprocedimento PRC(PX:inteiro;var PW:caractere)\ninicio\n  PX <- 55\n  PW <- \"BRASIL\"\nfimprocedimento\ninicio\n  MG <- 99\n  RESP <- \"ARGENTINA\"\n  PRC(MG,RESP)\n  escreval(RESP:-13,MG)\nfimalgoritmo"
+      },
+      "options": [
+        { "letter": "A", "text": "BRASIL e 55" },
+        { "letter": "B", "text": "BRASIL e 99" },
+        { "letter": "C", "text": "ARGENTINA e 55" },
+        { "letter": "D", "text": "ARGENTINA e 99" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O algoritmo ordena 13 números em ordem crescente, com o auxílio de uma variável auxiliar AUX.\n\nUma solução com o mesmo resultado, mas sem o uso dessa variável auxiliar AUX, é possível por meio da substituição das linhas de código da figura [AUX <- TAB[K]; TAB[K] <- TAB[K+1]; TAB[K+1] <- AUX] por:",
+      "images": [],
+      "codeBlock": {
+        "language": "text",
+        "content": "procedimento ORDENAR\ninicio\n  repita\n    troca <- VERDADEIRO\n    para K de 1 ate 12 faca\n      se TAB[K] > TAB[K+1] entao\n        AUX <- TAB[K]\n        TAB[K] <- TAB[K+1]\n        TAB[K+1] <- AUX\n        TROCA <- FALSO\n      fimse\n    fimpara\n  ate TROCA = VERDADEIRO\nfimrepita\nfimprocedimento"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "text",
+            "content": "TAB[K] <- TAB[K] + TAB[K+1]\nTAB[K] <- TAB[K+1] - TAB[K]\nTAB[K+1] <- TAB[K] - TAB[K+1]"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "text",
+            "content": "TAB[K] <- TAB[K] + TAB[K+1]\nTAB[K] <- TAB[K] - TAB[K+1]\nTAB[K+1] <- TAB[K] - TAB[K+1]"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "text",
+            "content": "TAB[K] <- TAB[K] + TAB[K+1]\nTAB[K+1] <- TAB[K] - TAB[K+1]\nTAB[K] <- TAB[K] - TAB[K+1]"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "text",
+            "content": "TAB[K+1] <- TAB[K] + TAB[K+1]\nTAB[K] <- TAB[K] - TAB[K+1]\nTAB[K+1] <- TAB[K] - TAB[K+1]"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito à segurança, um mecanismo de acesso a sistemas controla o acesso às contas de usuário e, quando ocorre uma determinada quantidade de tentativas de acesso malsucedidas, consequência da digitação de senhas incorretas, ocorre o bloqueio da conta desse usuário. Exemplificando, se no acesso a um site de uma instituição bancária em um microcomputador, ou notebook ou mesmo em um celular, um usuário errar a digitação de sua senha por três vezes consecutivas, a conta é bloqueada de forma indeterminada ou temporária.\nEste mecanismo é conhecido por intruder:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "checkout" },
+        { "letter": "B", "text": "strikeout" },
+        { "letter": "C", "text": "dropout" },
+        { "letter": "D", "text": "lockout" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O padrão IEEE 802.1x é uma solução para os problemas de autenticação encontrados no IEEE-802.11, que tem suporte a diversos métodos de autenticação existentes. Para melhorar o nível de segurança em redes wi-fi, atualmente é utilizado um protocolo de certificação que utiliza o AES (Advanced Encryption Standard), sistema de encriptação mais seguro e mais pesado para os padrões existentes, baseado na utilização das chaves com 128 a 256 bits. É um protocolo que utiliza o RADIUS, 802.1x, EAP, TKP, AES e RSN (Robust Security Network) e oferece os modos de operação Enterprise (Infraestrutura) e Personal (Preshared Key).\nEsse protocolo de certificação é conhecido pela sigla:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "WEP" },
+        { "letter": "B", "text": "WPA" },
+        { "letter": "C", "text": "WPS" },
+        { "letter": "D", "text": "WPA2" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "RAID é uma sigla para “Redundant Array of Independent Disks”, que visa obter vantagens na utilização de subsistemas de dois ou mais discos, como aumento de desempenho, segurança, alta disponibilidade e tolerância a falhas. Nesse contexto, observe-se a figura a seguir.\n\n• É um tipo de RAID conhecido como “Strip Set com paridade”, muito utilizado em servidores e storages com pelo menos três discos rígidos instalados. Ele cria uma camada de redundância, necessitando de parte da capacidade de armazenamento do sistema para gerar maior segurança aos dados.\n• Essa configuração funciona criando bits de paridade e gravando-os juntamente com cada um dos bytes. Neste tipo de RAID ocorre uma leve perda em performance, causada principalmente durante o processo de gravação. É recomendado para aplicações com até 8 discos.\n• Nessa solução, o espaço reservado para segurança dos dados será o equivalente a um disco do arranjo, independentemente da quantidade total, sendo que todos terão o mesmo espaço sacrificado. Quanto mais drives utilizados no arranjo, menor será o desperdício.\n\nEsse tipo é conhecido como RAID:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q21-raid.png",
+          "alt": "Arranjo RAID com 5 discos de 4TB totalizando 16TB úteis e paridade distribuída entre os discos"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "1 + 0" },
+        { "letter": "B", "text": "0 + 1" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "5" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A notação BPMN tem por significado Business Process Model and Notation e especifica o processo de negócio em um diagrama que é fácil, tanto para os usuários técnicos quanto para os usuários de negócios, de ler. A diagramação BPMN é intuitiva e permite a representação de detalhes complexos do processo, colocando um fim na lacuna de comunicação entre a modelagem do processo e sua execução. Nessa notação, pode-se identificar quatro tipos de símbolos BPMN 2.0 referentes a elementos que representam o comportamento do processo, objetos de fluxo, objetos de conexão, swimlanes e artefatos.\nExistem três tipos de objetos de fluxo, descritos a seguir.\n\nI. O trabalho que é executado, algo que é feito (por exemplo a cotação do hotel) simbolizado por quadrado que mostra o trabalho a ser realizado.\nII. As ocorrências, algo que acontece (por exemplo, o início do processo, o pedido de plano), são simbolizadas por círculos. Mostram ocorrências exteriores ao processo que o influenciam.\nIII. Pontos de desvio que determinarão o caminho que o processo seguirá (por exemplo, a decisão de consolidar as informações), simbolizados por losangos. Mostram a ramificação e a reunião do fluxo de tarefas.\n\nOs três tipos de objetos descritos em I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "gateways, conectores e atividades" },
+        { "letter": "B", "text": "eventos, gateways e conectores" },
+        { "letter": "C", "text": "atividades, eventos e gateways" },
+        { "letter": "D", "text": "conectores, atividades e eventos" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Model-View-Controller (MVC) é um padrão de arquitetura de aplicações que divide a aplicação em três camadas, conforme indicado na figura, e tem a finalidade de ser utilizado como arquitetura para aplicativos desktop, mas que se popularizou para uso em sistemas web, a partir da adesão de milhares de frameworks de mercado.\n\nA seguir, são listadas três funções dessas camadas.\n\nI. Responsável por tratar as regras de negócio.\nII. Responsável por validar as requisições dos usuários de acordo com as regras de autenticação e autorização.\nIII. Responsável por usar as informações modeladas para produzir interfaces de apresentação conforme a necessidade.\n\nAs funções listadas em I, II e III são de responsabilidade, respectivamente, das camadas:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q23-mvc.png",
+          "alt": "Diagrama do padrão MVC mostrando Controller, Model e View e fluxo de request HTTP e response Html, XML"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "View, Model e Controller" },
+        { "letter": "B", "text": "View, Controller e Model" },
+        { "letter": "C", "text": "Model, Controller e View" },
+        { "letter": "D", "text": "Model, View e Controller" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O objetivo do processo de engenharia de requisitos é criar e manter um documento de requisitos do sistema, e inclui quatro subprocessos de alto nível. Em um desses, os engenheiros de software trabalham com os clientes e os usuários finais do sistema para aprender sobre o domínio da aplicação, quais serviços o sistema deve fornecer, o desempenho esperado do sistema, além das restrições de hardware. Esse subprocesso é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "validação de requisitos" },
+        { "letter": "B", "text": "especificação de requisitos" },
+        { "letter": "C", "text": "homologação de requisitos" },
+        { "letter": "D", "text": "elicitação e análise de requisitos" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O framework Scrum constitui um conjunto de valores, princípios e práticas que fornecem a base para que a organização adicione suas práticas particulares de gestão e que sejam relevantes para a realidade da sua empresa. Serve para organizar e gerenciar trabalhos complexos, tal como projetos de desenvolvimento de software. No emprego da metodologia, dois termos são usados com finalidades específicas, caracterizados a seguir.\n\nI. Tempo com duração média de duas a quatro semanas, em que são feitas reuniões diárias de acompanhamento do trabalho.\nII. Documento que contém um conjunto de funcionalidades, compilados em uma única lista priorizada.\n\nEsses termos são conhecidos, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Sprint e Product Owner" },
+        { "letter": "B", "text": "Sprint e Product Backlog" },
+        { "letter": "C", "text": "Scrum Master e Product Owner" },
+        { "letter": "D", "text": "Scrum Master e Product Backlog" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em conformidade com os conceitos de gestão de projetos do PMI/PMBok, no que diz respeito ao gerenciamento da qualidade do projeto, um processo preconiza executar a auditoria dos requisitos de qualidade e dos resultados das medições do controle da qualidade para assegurar que sejam usados os padrões de qualidade e as definições operacionais apropriadas.\nEsse processo é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "planejar a qualidade" },
+        { "letter": "B", "text": "elaborar o gráfico de controle" },
+        { "letter": "C", "text": "realizar a garantia da qualidade" },
+        { "letter": "D", "text": "executar o controle da qualidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o Guia PMBoK, há diversas ferramentas que podem ser usadas no gerenciamento de projetos. Uma delas é ilustrada por meio da figura abaixo.\n\nEste gráfico possui diversas características como:\n• É usado para destacar os elementos de um grupo de acordo com a sua importância, permitindo a divisão desses conjuntos em diversas partes.\n• Serve para tornar mais clara a relação entre ação e benefício, priorizando, dessa forma, aquele que dará um resultado melhor para a empresa. Através da representação gráfica em barras, localiza-se facilmente a eliminação de perdas e ajuda a localizar os problemas da empresa.\n\nEssa ferramenta é conhecida por Diagrama de:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q27-pareto.png",
+          "alt": "Gráfico de barras de ocorrências e linha de percentual acumulado"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Ishikawa" },
+        { "letter": "B", "text": "Pareto" },
+        { "letter": "C", "text": "Delphi" },
+        { "letter": "D", "text": "Venn" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Information Technology Infrastructure Library - ITILv3 é uma abordagem sistemática para a entrega de serviços de TI, que passou a adotar, a partir de sua terceira versão, um modelo denominado ciclo de vida do serviço de TI, mostrado na figura abaixo.\n\nTal modelo divide o gerenciamento de serviços de TI em cinco etapas. Uma das fases cuida das mudanças nos serviços e das novas implementações, além de garantir que atendam às expectativas do negócio, conforme acordado e documentado. Paralelamente, cuida também dos riscos envolvidos com os serviços novos ou alterados, prevenindo impactos negativos.\nEssa fase é denominada:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q28-itil.png",
+          "alt": "Ciclo de vida ITIL com Estratégia, Desenho, Transição, Operação e Melhoria"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Transição de Serviço" },
+        { "letter": "B", "text": "Desenho de Serviço" },
+        { "letter": "C", "text": "Operação de Serviço" },
+        { "letter": "D", "text": "Estratégia de Serviço" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O COBIT® 5 é a mais recente versão do framework de boas práticas de governança e gerenciamento empresarial de TI, que incorpora muitos conceitos e teorias amplamente aceitos. O COBIT® 5 identifica um conjunto de habilitadores da governança e do gerenciamento que inclui vários processos. Nesse contexto, a camada de gerenciamento é definida por quatro domínios, sendo que um deles se refere à identificação de como a TI pode contribuir melhor com os objetivos de negócio. Processos específicos desse domínio estão relacionados com a estratégia e táticas de TI, arquitetura empresarial, inovação e gerenciamento de portfólio.\nEsse domínio é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "APO (Align - Alinhar, Plan - Planejar e Organize - Organizar)" },
+        { "letter": "B", "text": "BAI (Build - Construir, Acquire - adquirir e Implement - implementar)" },
+        { "letter": "C", "text": "DSS (Deliver - Entregar, Service - Servir e Support - Suportar)" },
+        { "letter": "D", "text": "MEA (Monitor - Monitorar, Evaluate - Analisar e Assess - Avaliar)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A classificação e controle dos ativos de informação da organização propõe que as informações sejam classificadas de forma a permitir um nível adequado de proteção. Nesse contexto, os ativos podem ser classificados em quatro níveis, descritos a seguir.\n\nI. Informações que, se forem divulgadas fora da organização, não trarão impactos aos negócios. A integridade dos dados não é vital.\nII. O acesso interno ou externo não autorizado a estas informações é extremamente crítico para a organização. A integridade dos dados é vital.\nIII. O acesso externo às informações deve ser evitado. Entretanto, se estes dados tornarem-se públicos, as consequências não são críticas. Existe seleção de funcionários para o acesso interno. A integridade dos dados é importante, mas não vital.\nIV. As informações devem ser protegidas de acesso externo. Se alguns destes dados forem acessados por pessoas não autorizadas, as operações da organização podem ser comprometidas, causando perdas financeiras e perda de competitividade. A integridade dos dados é vital.\n\nOs níveis em I, II, III e IV são denominados, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "público, secreto, interno e confidencial" },
+        { "letter": "B", "text": "secreto, interno, confidencial e público" },
+        { "letter": "C", "text": "interno, confidencial, público e secreto" },
+        { "letter": "D", "text": "confidencial, público, secreto e interno" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito ao conhecimento sobre as principais técnicas de ataque e de fraudes em Internet Banking, o uso de um programa torna inacessíveis os dados armazenados em um equipamento, geralmente usando criptografia, que exige pagamento de resgate para restabelecer o acesso ao usuário. Essa fraude é conhecida por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "trojan" },
+        { "letter": "B", "text": "rootkit" },
+        { "letter": "C", "text": "screenlogger" },
+        { "letter": "D", "text": "ramsomware" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quanto ao cabeamento estruturado empregado na implementação física de redes de computadores padrão Ethernet, é seguida a especificação EIA/TIA 568A que define um sistema de codificação com quatro cores básicas, em combinação com o branco, para os condutores UTP de 100 Ohms, assim como a ordem dos pares no conector RJ-45. Dessa forma, para o cabeamento UTP 100 ohms, de acordo com a norma EIA/TIA 568A, em correspondência aos pinos 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8, é usada a seguinte sequência de cores:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "VERDE / BRANCO-VERDE / LARANJA / BRANCO-AZUL / AZUL / BRANCO-LARANJA / MARROM / BRANCO-MARROM" },
+        { "letter": "B", "text": "BRANCO-VERDE / VERDE / BRANCO-LARANJA / AZUL / BRANCO-AZUL / LARANJA / BRANCO-MARROM / MARROM" },
+        { "letter": "C", "text": "BRANCO-LARANJA / LARANJA / BRANCO-VERDE / MARROM / BRANCO-MARROM / VERDE / BRANCO-AZUL / AZUL" },
+        { "letter": "D", "text": "LARANJA / BRANCO-LARANJA / VERDE / BRANCO-MARROM / MARROM / BRANCO-VERDE / AZUL / BRANCO-AZUL" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma sub-rede de computadores foi configurada para acesso à internet, tendo sido atribuída a faixa de endereços IP de 183.204.75.128 até 183.204.75.191 e máscara 255.255.255.192. Nessas condições, a configuração dessa sub-rede em conformidade com a notação CIDR é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "183.204.75.128/24" },
+        { "letter": "B", "text": "183.204.75.128/25" },
+        { "letter": "C", "text": "183.204.75.128/26" },
+        { "letter": "D", "text": "183.204.75.128/27" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com respeito à arquitetura TCP/IP, uma camada tem por função realizar o roteamento dos IP da origem ao destino, ou seja, é responsável pela permissão de envio de pacotes por hosts a qualquer rede e pela garantia de que esses dados cheguem ao seu destino final.\nEssa camada é denominada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "interface de rede" },
+        { "letter": "B", "text": "transporte" },
+        { "letter": "C", "text": "aplicação" },
+        { "letter": "D", "text": "internet" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "NAT é uma sigla para um recurso que fornece a tradução de endereços privados para endereços públicos. Isso permite que um dispositivo com um endereço IPv4 privado acesse recursos fora de sua rede privada, como aqueles encontrados na internet. O NAT, combinado com endereços IPv4 privados, tem sido o principal método de preservação de endereços IPv4 públicos. Um único endereço IPv4 público pode ser compartilhado por centenas, até milhares de dispositivos, cada um configurado com um endereço IPv4 privado exclusivo. Os endereços privados da internet são definidos no RFC 1918 para as classes A, B e C, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16" },
+        { "letter": "B", "text": "10.0.0.0/8, 172.16.0.0/16 e 192.168.0.0/24" },
+        { "letter": "C", "text": "10.0.0.0/10, 172.16.0.0/12 e 192.168.0.0/16" },
+        { "letter": "D", "text": "10.0.0.0/10, 172.16.0.0/16 e 192.168.0.0/24" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito à gerência de redes, dois tipos de gerenciamento são caracterizados a seguir.\n\nI. Envolve o controle do acesso a recursos disponíveis na rede, assim como detectar e prevenir ataques que possam comprometer estes recursos. Estes ataques podem causar um estado de negação de serviço, ou ainda permitir que um atacante tenha acesso a conteúdo sigiloso armazenado em um sistema da rede. Firewalls, sistemas de detecção de intrusão (IDSs), sistemas de prevenção de intrusão (IPSs) e sistemas de antivírus são ferramentas empregadas neste tipo de gerenciamento.\nII. Envolve o monitoramento do hardware da rede e dos dispositivos que a compõe, de forma que os diversos elementos de hardware e software sejam rastreáveis e gerenciáveis. Em geral, esta tarefa resulta em um banco de dados que concentra a informação topológica de todos os sistemas da organização. Tal gerenciamento possibilita agilidade no caso de uma atualização de um ou mais componentes da rede, bem como em transições para novas aplicações e tecnologias.\n\nOs tipos de gerenciamento em I e II são denominados, respectivamente, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "desempenho e segurança" },
+        { "letter": "B", "text": "segurança e configuração" },
+        { "letter": "C", "text": "falhas e desempenho" },
+        { "letter": "D", "text": "configuração e falhas" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A UML é uma linguagem visual para modelar sistemas orientados a objetos, com o objetivo de representar os paradigmas da orientação orientada a objetos. Por meio dos elementos gráficos, pode-se construir diagramas que representam diversas perspectivas de um sistema, oferecendo visões que ressaltam aspectos diferentes do sistema. Entre essas visões,\n\nI. uma enfatiza as características do sistema que dão suporte, tanto estrutural quanto comportamental, às funcionalidades externamente visíveis do sistema;\nII. outra corresponde à distribuição física do sistema em seus subsistemas e à conexão entre essas partes.\n\nAs visões caracterizadas em I e II são denominadas, respectivamente, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Projeto e Implantação" },
+        { "letter": "B", "text": "Processo e Implantação" },
+        { "letter": "C", "text": "Projeto e Implementação" },
+        { "letter": "D", "text": "Processo e Implementação" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um dos diagramas da UML representa graficamente por meio dos atores as funcionalidades externamente observáveis do sistema e dos elementos externos ao sistema que interagem com ele. É uma ferramenta que corresponde a uma visão externa do sistema e tem por objetivo ilustrar em um nível alto de abstração quais elementos externos interagem com que funcionalidades do sistema.\nEssa ferramenta é conhecida como diagrama de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "funções de processos" },
+        { "letter": "B", "text": "classes de objetos" },
+        { "letter": "C", "text": "fluxo de dados" },
+        { "letter": "D", "text": "casos de uso" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O paradigma da orientação a objetos visualiza um sistema de software como uma coleção de agentes interconectados chamados objetos. Cada objeto é responsável por realizar tarefas específicas. É através da interação entre objetos que uma tarefa é realizada. Um dos princípios da POO é qualquer modelo que inclui os aspectos mais importantes, essenciais de alguma coisa, ao mesmo tempo que ignora os detalhes menos importantes. Esse princípio permite gerenciar a complexidade e concentrar a atenção nas características essenciais de um objeto. Finalizando, esse princípio é dependente da perspectiva: o que é importante em um contexto, pode não ser importante em outro.\nTrata-se do princípio denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança" },
+        { "letter": "B", "text": "abstração" },
+        { "letter": "C", "text": "polimorfismo" },
+        { "letter": "D", "text": "encapsulamento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A arquitetura ANSI/SPARC para bancos de dados é composta por três níveis independentes, cada um deles descrevendo o banco de dados em um nível diferente de abstração. Esse tipo de arquitetura permite três tipos de independência, caracterizadas a seguir.\n\nI. Alterações no nível interno não repercutem no nível conceitual.\nII. Alterações no esquema conceitual não têm, necessariamente, de alterar o esquema externo.\nIII. Alterações que envolvam a estrutura dos dados ou a sua implementação física não obrigam a alterações no nível da aplicação.\n\nOs tipos de independência em I, II e III são denominados, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "física, lógica e de dados" },
+        { "letter": "B", "text": "lógica, física e de dados" },
+        { "letter": "C", "text": "física, de dados e lógica" },
+        { "letter": "D", "text": "lógica, de dados e física" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "SQL é uma linguagem de consulta estruturada, um padrão de gerenciamento de dados que interage com os principais bancos de dados baseados no modelo relacional. Em bancos de dados Cliente/Servidor, o recurso trigger permite executar tarefas relacionadas com validações, consistência de dados, restrições de acesso e rotinas de segurança, e que utiliza um bloco de códigos SQL.\nNesse caso, os comandos que disparam um trigger podem ser:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DROP, ALTER e REVOKE" },
+        { "letter": "B", "text": "UPDATE, DROP e ALTER" },
+        { "letter": "C", "text": "DELETE, INSERT e UPDATE" },
+        { "letter": "D", "text": "REVOKE, DELETE e INSERT" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na tomada de decisão, um termo é definido como uma coleção de dados orientada por assuntos, integrada e variante no tempo. É um banco de dados contendo dados extraídos do ambiente de produção da empresa, que foram selecionados e depurados, tendo sido otimizados para processamento de consulta e não para processamento de transações. Em geral, requer a consolidação de outros recursos de dados além dos armazenados em base de dados relacionais, incluindo informações provenientes de planilhas eletrônicas e documentos textuais.\nEsse termo é conhecido por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Data Mart" },
+        { "letter": "B", "text": "Data Tools" },
+        { "letter": "C", "text": "Data Mining" },
+        { "letter": "D", "text": "Data Warehouse" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Códigos em JavaScript a seguir para análise:\n\nApós a execução dos códigos em (a) e em (b), os valores finais para a variável nr serão, respectivamente:",
+      "images": [],
+      "codeBlocks": [
+        {
+          "language": "html",
+          "caption": "(a)",
+          "content": "<script>\nfor (i = 0; i < 9; i++)\n{\n  nr = i\n}\nalert(nr)\n</script>"
+        },
+        {
+          "language": "html",
+          "caption": "(b)",
+          "content": "<script>\nnr = 0\nwhile (nr <= 17)\n{\n  nr++\n}\nalert(nr)\n</script>"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "8 e 17" },
+        { "letter": "B", "text": "8 e 18" },
+        { "letter": "C", "text": "7 e 17" },
+        { "letter": "D", "text": "7 e 18" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A figura abaixo mostra o resultado da execução de um código HTML.\n\nNa programação, foram adotados os procedimentos listados a seguir.\n\nI. Se, por meio do mouse clicar na imagem do arquivo IFRJ.JPG, nada acontece.\nII. Se passar o mouse sobre a sigla IFRJ, aparece a \"mãozinha\" sobre ela, significando que há um hiperlink. Ao clicar nela, será mostrada a homepage do IFRJ que corresponde à URL https://portal.ifrj.edu.br/\n\nNessas condições, o código HTML para essa situação está indicado na seguinte alternativa:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q44-ifrj-logo.png",
+          "alt": "Resultado HTML exibindo o logotipo do Instituto Federal Rio de Janeiro e abaixo o link IFRJ"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "html",
+            "content": "<h1>\n<img src=\"IFRJ.JPG\" alt=\"LOGO_IFRJ\"><br>\n<a href=\"https://portal.ifrj.edu.br/\">IFRJ</a>\n</h1>"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "html",
+            "content": "<h1>\n<img src=\"IFRJ.JPG\" alt=\"LOGO_IFRJ\"><br>\n<a link=\"https://portal.ifrj.edu.br/\">IFRJ</a>\n</h1>"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "html",
+            "content": "<h1>\n<a href=\"https://portal.ifrj.edu.br/\">\n<img src=\"IFRJ.JPG\" alt=\"LOGO_IFRJ\"><br>IFRJ</a>\n</h1>"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "html",
+            "content": "<h1>\n<a link=\"https://portal.ifrj.edu.br/\">\n<img src=\"IFRJ.JPG\" alt=\"LOGO_IFRJ\"><br>IFRJ</a>\n</h1>"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em códigos HTML/CSS, as cores podem ser especificadas usando valores RGB, HEX, HSL, RGBA e HSLA, como nas situações abaixo.\n\nI. Na sintaxe <h1 style=\"background-color:rgb(0,255,0)\">RJ</h1>\nII. Na sintaxe <h1 style=\"background-color:#FFFF00;\">MG</h1>\n\nNessas condições, as palavras RJ e MG serão mostradas com fundo, respectivamente, nas seguintes cores:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "verde e cian" },
+        { "letter": "B", "text": "magenta e cian" },
+        { "letter": "C", "text": "verde e amarelo" },
+        { "letter": "D", "text": "magenta e amarelo" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Atualmente, a Segurança da Informação constitui um dos setores fundamentais em uma organização, pois o espaço cibernético está deixando as empresas cada dia mais expostas às vulnerabilidades, ameaças externas e internas, exigindo cada vez mais das equipes de TI que se adaptem ao cenário da Segurança. Nesse contexto, os pilares da Segurança da Informação, descritos a seguir, representam peças vitais na proteção dos dados, tornando-se essenciais para um bom funcionamento das infraestruturas.\n\nI. Refere-se à acessibilidade que se tem os dados e sistemas da empresa, ou seja, as informações devem estar sempre acessíveis para que aos dados possam ser consultados a qualquer momento para quem é autorizado.\nII. Refere-se aos procedimentos e métodos que garantem o controle de acesso às informações sensíveis, dessa forma restringindo os dados a quem está autorizado.\nIII. Refere-se à preservação da informação, em que as informações não infram nenhuma alteração sem a devida autorização e, desse modo, é necessário assegurar que as informações não sejam modificadas no tráfego.\n\nOs pilares descritos em I, II e III são denominados, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "disponibilidade, confidencialidade e integridade" },
+        { "letter": "B", "text": "autenticidade, disponibilidade e confidencialidade" },
+        { "letter": "C", "text": "integridade, autenticidade e disponibilidade" },
+        { "letter": "D", "text": "confidencialidade, integridade e autenticidade" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Entre os serviços para testar e monitorar a segurança de todos os seus sistemas, três são descritos a seguir.\n\nI. Testa as interfaces expostas em busca de vulnerabilidades, sendo o teste feito de fora para dentro, da mesma forma que um invasor faria. Neste caso, a interface já é o suficiente para que o especialista realize o teste. À medida em que o aplicativo vai mudando e se atualizando, é preciso atualizar as regras dessa ferramenta, o que obriga a necessidade em investimento e acompanhamento durante todo o ciclo de vida do desenvolvimento.\nII. Tem como objetivo identificar as vulnerabilidades no código-fonte antes de ele ser colocado em produção. Para tanto, são usadas técnicas de análise de código estático para procurar problemas sem precisar executar o código. Com isso, é uma ferramenta que consegue encontrar problemas com antecedência, antes da implantação e, por estar agindo no código, pode dar informações detalhadas à equipe para que os ajustes sejam feitos.\n\nAs ferramentas descritas em I e II são conhecidas, respectivamente, pelas siglas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SAST e IAST" },
+        { "letter": "B", "text": "DAST e SAST" },
+        { "letter": "C", "text": "IAST e PENTEST" },
+        { "letter": "D", "text": "PENTEST e DAST" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nem todas as nuvens são iguais e não há um tipo de computação em nuvem que seja ideal para todas as pessoas. Vários modelos, tipos e serviços diferentes evoluíram para ajudar a oferecer a solução certa para suas necessidades. Dois tipos de computação em nuvem são descritos a seguir:\n\nI. Pertence a um provedor de serviço de nuvem terceirizado e é administrada por ele, que fornece recursos de computação, como servidores de armazenamento, por exemplo, pela internet. Neste modelo, todo o hardware, software e outras infraestruturas de suporte são de propriedade e gerenciadas pelo provedor de nuvem. O contratante acessa esses serviços e gerencia sua conta por meio de um browser da web.\nII. Pertence a uma única empresa, que é a proprietária dos recursos de computação, podendo estar localizada fisicamente no datacenter local da empresa. Existem casos em que empresas pagam provedores de serviços terceirizados para hospedar uma nuvem desse tipo. Os serviços e infraestrutura são mantidos em uma rede particular.\n\nAs modalidades de computação em nuvem em I e II são, respectivamente, dos tipos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "replicada e compartilhada" },
+        { "letter": "B", "text": "compartilhada e replicada" },
+        { "letter": "C", "text": "pública e privada" },
+        { "letter": "D", "text": "privada e pública" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A NBR ISO/IEC 27001 especifica requisitos para um Sistema de Gestão de Segurança da Informação (SGSI), definido como um sistema de gestão desenvolvido para a segurança da informação de uma organização e baseado em uma abordagem de riscos do negócio. Essa norma também adota o ciclo denominado PDCA para estruturar todos os processos envolvidos em um SGSI, conforme ilustrado na figura abaixo.\n\nSendo o PDCA uma ferramenta gerencial que possibilita a melhoria contínua de processos e a solução de problemas, os indicadores I, II, III e IV são referenciados, respectivamente, como:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-analista-ti/assets/q49-pdca-sgsi.png",
+          "alt": "Ciclo PDCA aplicado ao SGSI com indicadores I (Implementar e Operar), II (Estabelecer), III (Manter e Melhorar) e IV (Monitorar e Analisar Criticamente)"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Do, Plan, Act e Check" },
+        { "letter": "B", "text": "Plan, Act, Check e Do" },
+        { "letter": "C", "text": "Act, Check, Do e Plan" },
+        { "letter": "D", "text": "Check, Do, Plan e Act" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Lei nº 13.709/2018 dispõe sobre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a política de segurança cibernética e sobre os requisitos para a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem a serem observados pelas instituições financeiras" },
+        { "letter": "B", "text": "o estabelecimento de princípios, garantias, direitos e deveres para o uso da internet no Brasil, bem como regular como se daria nesse contexto a atuação da União, dos Estados, do Distrito Federal e dos Municípios" },
+        { "letter": "C", "text": "a normatização de investimentos de empresas em atividades de pesquisa, desenvolvimento e inovação (PD&I), referentes ao setor de tecnologias da informação e comunicação (TIC), do cumprimento de processo produtivo básico (PPB) e da consequente possibilidade de geração de crédito financeiro" },
+        { "letter": "D", "text": "o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

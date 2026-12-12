@@ -1,0 +1,1328 @@
+{
+  "examId": "coseac-uff-190-2022-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No texto 1, é correto afirmar que há",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "paráfrases elucidativas, como em \"A propósito, ele dá o veredito sobre a expressão ‘testar positivo’...\" (Linhas 8-9)." },
+        { "letter": "B", "text": "marcas da coloquialidade, como a ênclise em \"Equivoca-se, porém, quem imagina que o conhecimento da teoria garanta todas as condições para escrever bem\" (Linhas 23-25)." },
+        { "letter": "C", "text": "injunções direcionadas ao leitor, como em \"Cabe aos professores de português, portanto, a tarefa...\" (Linhas 32-33)." },
+        { "letter": "D", "text": "sequências expositivas com verbos no presente do indicativo, como em \"...ou seja, capacitá-lo a compreender a língua em todas as suas variantes, que podem ser regionais e sociais.\" (Linhas 34-36)." },
+        { "letter": "E", "text": "repetição exagerada do termo “Bechara”, configurando desvio da norma, como em \"Bechara, no entanto, não se alinha aos ‘puristas’...\" (Linhas 4-5) e \"Bechara, no entanto, reforça que o trabalho na escola deve tomar por base a língua-padrão\" (Linhas 37-38)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Com base na leitura do Texto 1, é correto afirmar que a ideia de “ser poliglotas na nossa língua” (Título) corresponde a de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "condenar os estrangeirismos." },
+        { "letter": "B", "text": "refutar as mudanças linguísticas." },
+        { "letter": "C", "text": "compreender as variantes da língua." },
+        { "letter": "D", "text": "sistematizar cientificamente a língua." },
+        { "letter": "E", "text": "estabelecer princípios de uso da língua." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O trecho abaixo motivará as questões 03 e 04:\n\n...ele dá o veredito sobre a expressão “testar positivo” que se incorporou rapidamente ao português em razão da pandemia de Covid-19... (Linhas 8-10)\n\nAs aspas foram usadas em “testar positivo” com a finalidade de, principalmente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "marcar o discurso direto." },
+        { "letter": "B", "text": "destacar o termo que é alvo de comentário." },
+        { "letter": "C", "text": "indicar o sentido conotativo dado ao termo." },
+        { "letter": "D", "text": "revelar o não engajamento da articulista quanto ao sentido do termo." },
+        { "letter": "E", "text": "prevenir o tom irônico atribuído ao termo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A locução “em razão da”, nesse fragmento, indica",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa" },
+        { "letter": "B", "text": "consequência" },
+        { "letter": "C", "text": "conformidade" },
+        { "letter": "D", "text": "modo" },
+        { "letter": "E", "text": "concessão" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Releia o trecho: Linguistas e gramáticos, finalmente, têm cada qual o seu espaço: \"O linguista é o teórico, aquele que estabelece os princípios de uso, e o gramático seleciona esses usos, faz uma seleção deles para falar e escrever correntemente a língua\", afirma o professor. (Linhas 17-22). Em relação ao elemento anafórico destacado em cada opção, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "seu, em têm cada qual o seu espaço, retoma “linguistas”." },
+        { "letter": "B", "text": "usos, em o gramático seleciona esses usos, retoma “esses”." },
+        { "letter": "C", "text": "o sujeito elíptico em faz uma seleção deles, retoma “o professor”." },
+        { "letter": "D", "text": "deles, em faz uma seleção deles, retoma “uma seleção”." },
+        { "letter": "E", "text": "que, em aquele que estabelece os princípios de uso, retoma “aquele”." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O emprego do pronome você, em \"o fato de você sistematizar teoricamente a língua\" (Linha 26), é recurso que caracteriza",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ocultação sintática do sujeito." },
+        { "letter": "B", "text": "designação discursiva específica." },
+        { "letter": "C", "text": "informalidade no tratamento com vocativo." },
+        { "letter": "D", "text": "indeterminação semântica do sujeito." },
+        { "letter": "E", "text": "funcionamento metalinguístico do trecho." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Segundo Bechara, “o fato de você sistematizar teoricamente a língua não significa que você seja um leitor, um bom escritor etc...” (Linhas 25-28). No trecho transcrito, o elemento sublinhado (\"Segundo\") deve ser considerado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "numeral" },
+        { "letter": "B", "text": "advérbio" },
+        { "letter": "C", "text": "conector" },
+        { "letter": "D", "text": "nome" },
+        { "letter": "E", "text": "determinante" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O elemento “se” apresenta mesma natureza morfossintática daquela observada em \"se traduz bem\" (Linha 11) na seguinte opção:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "...se funciona bem... (Linhas 12-13)" },
+        { "letter": "B", "text": "... não se alinha aos \"puristas\" (Linhas 4-5)" },
+        { "letter": "C", "text": "... que se incorporou rapidamente (Linha 9)" },
+        { "letter": "D", "text": "... Equivoca-se, porém... (Linha 23)" },
+        { "letter": "E", "text": "... Observa-se, então, a introdução de uma nova expressão na língua. (Linhas 13-14)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia. A pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante. (Linhas 38-43). Considerando a relação de causalidade entre as duas frases transcritas, para explicitá-la poderia ser empregado o conector sublinhado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia, no entanto a pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante." },
+        { "letter": "B", "text": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia, se a pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante." },
+        { "letter": "C", "text": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia, aliás a pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante." },
+        { "letter": "D", "text": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia, ou a pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante." },
+        { "letter": "E", "text": "No Brasil, o ensino da língua portuguesa é um ensino muito feito para o dia a dia, portanto a pessoa não estuda a língua para ser um escritor exemplar, capaz de transmitir os seus pensamentos de modo claro e elegante." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em conformidade com o Acordo Ortográfico da Língua Portuguesa, a forma verbal “têm”, em \"têm visões diferentes da língua\" (Linhas 1-2), recebe acento circunflexo porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é oxítona terminada em ditongo nasal." },
+        { "letter": "B", "text": "é paroxítona terminada em “m”." },
+        { "letter": "C", "text": "toda proparoxítona é acentuada." },
+        { "letter": "D", "text": "o acento é facultativo nesse caso." },
+        { "letter": "E", "text": "está no plural e é foneticamente paroxítona." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Considerando a compreensão global do Texto 2, em confronto com o Texto 1, é possível afirmar que “o poeta” é aquele que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "equivale ao linguista, que estabelece os princípios de uso da língua." },
+        { "letter": "B", "text": "aproveita com “elegância” os recursos que a língua põe à sua disposição." },
+        { "letter": "C", "text": "assume o papel do gramático, que teoriza usos linguísticos para falar e escrever corretamente a língua." },
+        { "letter": "D", "text": "age como um professor, que tem o papel de garantir o uso da língua-padrão." },
+        { "letter": "E", "text": "condena estrangeirismos e mudanças linguísticas em geral." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "A prosa poética de Eduardo Galeano apresenta, predominantemente, o emprego",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "do período composto por coordenação, por causa da dissertação." },
+        { "letter": "B", "text": "do conector “e”, por causa da simultaneidade das ações." },
+        { "letter": "C", "text": "do pretérito imperfeito do indicativo, por causa da descrição." },
+        { "letter": "D", "text": "da estrutura com verbo transitivo, por causa da prolixidade." },
+        { "letter": "E", "text": "da inversão sintática de termos, por causa do ritmo das frases." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Na descrição, é comum o emprego da estratégia da adjetivação. Exemplifica o uso desse recurso a expressão destacada em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "frascos de cristal (Linha 3)" },
+        { "letter": "B", "text": "loucas de vontade (Linhas 4-5)" },
+        { "letter": "C", "text": "vontade de ser escolhidas (Linha 5)" },
+        { "letter": "D", "text": "busca de palavras (Linha 10)" },
+        { "letter": "E", "text": "se servia da cor (Linha 15)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O trecho abaixo motivará as questões 14 e 15:\n\nNa casa das palavras, sonhou Helena Villagra, chegavam os poetas. (Linhas 1-2)\n\nNesse fragmento, o par de vírgulas é utilizado para",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "separar três orações coordenadas entre si." },
+        { "letter": "B", "text": "indicar o adjunto adverbial deslocado." },
+        { "letter": "C", "text": "mostrar uma enumeração de fatos." },
+        { "letter": "D", "text": "marcar a oração intercalada." },
+        { "letter": "E", "text": "interromper os períodos justapostos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Considerando ainda o fragmento, o termo destacado “os poetas” exerce a mesma função sintática do elemento sublinhado em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As palavras, guardadas em velhos frascos de cristal, esperavam pelos poetas... (Linhas 2-4)" },
+        { "letter": "B", "text": "... elas rogavam aos poetas que as olhassem... (Linhas 5-6)" },
+        { "letter": "C", "text": "... e então lambiam os lábios... (Linhas 8-9)" },
+        { "letter": "D", "text": "Na casa das palavras havia uma mesa das cores. (Linhas 13-14)" },
+        { "letter": "E", "text": "Em grandes travessas as cores eram oferecidas... (Linhas 14-15)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O trecho abaixo motivará as questões 16 e 17:\n\nAs palavras, guardadas em velhos frascos de cristal, esperavam pelos poetas e se ofereciam, loucas de vontade de ser escolhidas: elas rogavam aos poetas que as olhassem, as cheirassem, as tocassem, as provassem. (Linhas 2-7)\n\nTodos os seguintes mecanismos retomam a forma nominal “as palavras” do trecho em destaque, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o reflexivo se, em se ofereciam (Linha 4)" },
+        { "letter": "B", "text": "a elipse do sujeito, em se ofereciam (Linha 4)" },
+        { "letter": "C", "text": "o pronome elas, em elas rogavam (Linha 5)" },
+        { "letter": "D", "text": "a conjunção que, em que as olhassem (Linha 6)" },
+        { "letter": "E", "text": "o oblíquo as, em as provassem (Linha 7)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Em \"As palavras, guardadas em velhos frascos de cristal, esperavam pelos poetas e se ofereciam\" (Linhas 2-4), emprega-se o seguinte recurso:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sinestesia" },
+        { "letter": "B", "text": "personificação" },
+        { "letter": "C", "text": "comparação" },
+        { "letter": "D", "text": "hipérbole" },
+        { "letter": "E", "text": "metonímia" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O trecho sublinhado, em \"Os poetas andavam em busca de palavras que não conheciam\" (Linhas 9-11),",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é uma oração adjetiva restritiva." },
+        { "letter": "B", "text": "começa com uma conjunção integrante." },
+        { "letter": "C", "text": "apresenta sujeito representado pelo pronome “que”." },
+        { "letter": "D", "text": "retoma “os poetas” por meio do “que”." },
+        { "letter": "E", "text": "é uma oração substantiva objetiva direta." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "De acordo com a norma-padrão, a frase na voz passiva sintética correspondente a \"Em grandes travessas as cores eram oferecidas\" (Linhas 14-15) é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Em grandes travessas ofereceram-se as cores." },
+        { "letter": "B", "text": "Em grandes travessas ofereciam-se as cores." },
+        { "letter": "C", "text": "Em grandes travessas oferecia-se as cores." },
+        { "letter": "D", "text": "Em grandes travessas ofereciam as cores." },
+        { "letter": "E", "text": "Em grandes travessas as cores foram oferecidas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Considerando, mais uma vez, o Novo Acordo Ortográfico vigente, em \"amarelo-limão\", o hífen é utilizado porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o segundo elemento da composição inicia com “l”." },
+        { "letter": "B", "text": "o prefixo amarelo exige hífen." },
+        { "letter": "C", "text": "os elementos constituem uma unidade sintagmática e semântica." },
+        { "letter": "D", "text": "o primeiro elemento da composição termina com vogal." },
+        { "letter": "E", "text": "a palavra composta designa uma espécie." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Em sua célebre obra “O Príncipe”, Nicolau Maquiavel estuda a política na Antiguidade e revoluciona a Teoria do Estado e da Conspiração, criando as bases da Ciência Política. Nesta obra, o autor elabora uma teoria realista e sistemática que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cria a base para o desenvolvimento do conceito de Ética por Platão." },
+        { "letter": "B", "text": "inspirou a elaboração e promulgação da Constituição austríaca de Weimar." },
+        { "letter": "C", "text": "separa a ética individual da ética do Estado (fundada na noção do bem comum)." },
+        { "letter": "D", "text": "comprova a tese de que somente aquele que julga não saber, afirmando sua própria ignorância, é o que busca o verdadeiro conhecimento." },
+        { "letter": "E", "text": "entende essencial a integração entre a moral comum e a moral política, inexistindo distinção entre a ética almejada pelos indivíduos que compõem a sociedade e aquela esperada dos órgãos de Estado, que exercem a função pública." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Dentre os princípios administrativos expressos na Constituição Federal, aquele que exige que o administrador público não dispense os preceitos éticos que devem estar presentes em sua conduta, é o princípio da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "moralidade." },
+        { "letter": "B", "text": "publicidade." },
+        { "letter": "C", "text": "eficiência." },
+        { "letter": "D", "text": "autotutela." },
+        { "letter": "E", "text": "segurança jurídica." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Acerca dos Direitos e Deveres Individuais e Coletivos, previstos no artigo 5º da Constituição Federal, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A irredutibilidade do salário é direito do trabalhador e visa à melhoria da sua condição social." },
+        { "letter": "B", "text": "A gestante tem direito à licença-maternidade, com duração de 60 (sessenta) dias." },
+        { "letter": "C", "text": "São permitidas no Brasil as penas cruéis e de caráter perpétuo." },
+        { "letter": "D", "text": "O direito de propriedade não é um direito garantido na Constituição Federal." },
+        { "letter": "E", "text": "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Havendo compatibilidade de horários e respeitado o teto constitucional de remuneração, a Constituição Federal permite o acúmulo remunerado de cargos públicos, como por exemplo, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "três cargos de professor." },
+        { "letter": "B", "text": "três cargos técnicos ou científicos." },
+        { "letter": "C", "text": "dois cargos técnicos ou científicos." },
+        { "letter": "D", "text": "dois cargos de professor com outro técnico ou científico." },
+        { "letter": "E", "text": "dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Anexo do Decreto nº 1.171/1994):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade." },
+        { "letter": "B", "text": "a dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor público, seja no exercício do cargo ou função, ou fora dele, já que refletirá o exercício da vocação do próprio poder estatal." },
+        { "letter": "C", "text": "são brasileiros natos os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país." },
+        { "letter": "D", "text": "são direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados." },
+        { "letter": "E", "text": "a soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Segundo a Lei de Improbidade Administrativa (Lei nº 8.429/1992), o mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "configura ato de improbidade administrativa." },
+        { "letter": "B", "text": "exclui a culpabilidade do crime de improbidade administrativa." },
+        { "letter": "C", "text": "exclui a antijuridicidade do crime de improbidade administrativa." },
+        { "letter": "D", "text": "afasta a responsabilidade por ato de improbidade administrativa." },
+        { "letter": "E", "text": "afasta a responsabilidade por crime político previsto no Decreto-Lei 201/1967." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "O funcionário público que revela fato de que tem ciência em razão do cargo e que deva permanecer em segredo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não pratica crime." },
+        { "letter": "B", "text": "pratica crime de roubo." },
+        { "letter": "C", "text": "pratica crime de apropriação indébita." },
+        { "letter": "D", "text": "pratica crime de violação de sigilo funcional." },
+        { "letter": "E", "text": "pratica crime de violação do sigilo de proposta de concorrência." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Suponha que um servidor público federal seja reincidente na seguinte falta funcional: “ausentar-se do serviço durante o expediente, sem prévia autorização do chefe imediato”, falta esta punida com advertência. Sendo assim, em razão da reincidência, o citado servidor será punido agora com pena de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nova advertência." },
+        { "letter": "B", "text": "suspensão." },
+        { "letter": "C", "text": "demissão." },
+        { "letter": "D", "text": "reclusão." },
+        { "letter": "E", "text": "prisão simples." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "A responsabilidade do servidor público federal que praticou ato de improbidade administrativa será apurada mediante instauração:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "obrigatória de processo administrativo disciplinar." },
+        { "letter": "B", "text": "facultativa de processo administrativo disciplinar." },
+        { "letter": "C", "text": "obrigatória de sindicância." },
+        { "letter": "D", "text": "facultativa de sindicância." },
+        { "letter": "E", "text": "de processo criminal." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "A Lei nº 9.784/99, que regula os processos administrativos em âmbito federal, dispõe que terão prioridade na tramitação, em qualquer órgão ou instância, os procedimentos administrativos em que figure como parte ou interessado pessoa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "natural." },
+        { "letter": "B", "text": "com idade igual ou superior a 40 (quarenta) anos." },
+        { "letter": "C", "text": "com idade igual ou superior a 60 (sessenta) anos." },
+        { "letter": "D", "text": "portadora de qualquer doença." },
+        { "letter": "E", "text": "jurídica de direito público externo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As memórias de nível L1, de nível L2 e de nível L3 são tipicamente memórias:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "secundárias." },
+        { "letter": "B", "text": "cache." },
+        { "letter": "C", "text": "ROM." },
+        { "letter": "D", "text": "EPROM." },
+        { "letter": "E", "text": "virtuais." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os sistemas operacionais proprietários e as linguagens de programação são exemplos típicos de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "software utilitário." },
+        { "letter": "B", "text": "software básico." },
+        { "letter": "C", "text": "interface." },
+        { "letter": "D", "text": "software aplicativo." },
+        { "letter": "E", "text": "software livre." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dos nomes de arquivos e pastas seguintes, identifique aquele que é um nome permitido no sistema operacional Windows:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Primeiro_Teste" },
+        { "letter": "B", "text": "Primeiro\\Teste" },
+        { "letter": "C", "text": "Primeiro>Teste" },
+        { "letter": "D", "text": "Primeiro?Teste" },
+        { "letter": "E", "text": "Primeiro*Teste" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Você deseja encontrar um documento pdf em uma busca no Google®. O documento tem escrito exatamente as palavras teste com impacto e encontra-se disponibilizado no site www.exemplo.br. Neste caso, a forma mais eficaz de fazer a sua busca no Google® pelo documento é digitando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“teste com impacto” site: www.exemplo.br filetype:pdf" },
+        { "letter": "B", "text": "www.exemplo.br filetype: teste com impacto.pdf" },
+        { "letter": "C", "text": "pdf + www.exemplo.br filetype: teste com impacto" },
+        { "letter": "D", "text": "site www.exemplo.br filetype: teste com impacto.pdf" },
+        { "letter": "E", "text": "www.exemplo.br filetype: pdf + teste com impacto" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura da classe Carro em diagrama de classes UML 2.0 na página 9 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe a seguinte figura que representa uma classe carro em um diagrama de classes da UML 2.0.\n\n[Figura na página 9 do caderno de questões — Classe Carro: # situação / + mover ()]\n\nOs símbolos “#” e “+” na classe carro representam, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "que o atributo é protegido e o método é privado." },
+        { "letter": "B", "text": "que o atributo é composto e que o método é protegido." },
+        { "letter": "C", "text": "que o atributo é privado e que o método é público." },
+        { "letter": "D", "text": "que o atributo é multivalorado e que o método é público." },
+        { "letter": "E", "text": "que o atributo é protegido e o método é público." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem PHP existe um comando utilizado dentro dos blocos de repetição que ignora o restante das instruções pertencentes ao laço corrente e vai para a próxima iteração iniciando novamente o laço. Este comando é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "continue." },
+        { "letter": "B", "text": "break." },
+        { "letter": "C", "text": "while." },
+        { "letter": "D", "text": "switch." },
+        { "letter": "E", "text": "for." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na UML 2.0, são componentes do diagrama de sequência, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "linhas de vida." },
+        { "letter": "B", "text": "focos de controle." },
+        { "letter": "C", "text": "mensagens de retorno." },
+        { "letter": "D", "text": "auto delegações." },
+        { "letter": "E", "text": "transições." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura de árvore enraizada na página 9 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe a seguinte figura.\n\n[Figura na página 9 do caderno de questões]\n\nA altura e o grau da árvore representada são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 e 2." },
+        { "letter": "B", "text": "2 e 3." },
+        { "letter": "C", "text": "4 e 3." },
+        { "letter": "D", "text": "3 e 2." },
+        { "letter": "E", "text": "4 e 2." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dos métodos de pesquisa e ordenação seguintes, aqueles que necessitam de que o vetor esteja previamente ordenado são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pesquisa sequencial e pesquisa binária." },
+        { "letter": "B", "text": "pesquisa binária e busca por interpolação." },
+        { "letter": "C", "text": "busca por interpolação e pesquisa sequencial." },
+        { "letter": "D", "text": "hashing e pesquisa sequencial." },
+        { "letter": "E", "text": "pesquisa binária e hashing." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São instrumentos gráficos ou instrumentos narrativos utilizados para entendimento do algoritmo da lógica de programação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fluxogramas, gráficos de estrutura e português estruturado." },
+        { "letter": "B", "text": "gráficos de estrutura, diagrama de casos de uso e tabela de decisão." },
+        { "letter": "C", "text": "modelo entidade-relacionamento, árvore de decisão e português estruturado." },
+        { "letter": "D", "text": "árvore de decisão, gráficos de estrutura e diagrama de classes." },
+        { "letter": "E", "text": "pseudocódigo, tabela de decisão e diagrama hierárquico de fluxo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na orientação a objetos, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma classe é uma coleção de dados e operações." },
+        { "letter": "B", "text": "o polimorfismo está associado ao conceito de herança simples." },
+        { "letter": "C", "text": "no encapsulamento os objetos manipulam diretamente os dados e operações de outros objetos." },
+        { "letter": "D", "text": "o polimorfismo consiste em os objetos responderem a um conjunto comum de operações de modo diferente." },
+        { "letter": "E", "text": "na herança múltipla um objeto herda os dados e mensagens de mais de um objeto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da Cascading Style Sheets (CSS), EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "define cores, fontes e layout de apresentação do documento." },
+        { "letter": "B", "text": "descreve o estilo de documentos estruturados utilizando HTML, PHP e XML." },
+        { "letter": "C", "text": "permite a redução do código que determina o conteúdo do que vai ser apresentado na página." },
+        { "letter": "D", "text": "possibilita utilizar as características herdadas de folhas de estilo já existentes para a criação de novas folhas de estilo." },
+        { "letter": "E", "text": "permite que usuários diferentes possam ter folhas de estilo diferentes, proporcionando apresentações de dados de forma personalizada." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São comandos da Linguagem de Definição de Dados (DDL):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "INSERT e UPDATE." },
+        { "letter": "B", "text": "UPDATE e DELETE." },
+        { "letter": "C", "text": "CREATE e DELETE." },
+        { "letter": "D", "text": "INSERTE e DELETE." },
+        { "letter": "E", "text": "CREATE e DROP." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No modelo relacional de dados são características ou propriedades de uma tabela, EXCETO que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as linhas são distintas." },
+        { "letter": "B", "text": "os nomes das colunas são únicos." },
+        { "letter": "C", "text": "as linhas com atributos são chamadas de campo." },
+        { "letter": "D", "text": "a ordem das colunas é irrelevante." },
+        { "letter": "E", "text": "a ordem das linhas é irrelevante." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um Data Warehouse o OLAP cria, administra, analisa e gera relatórios sobre dados multidimensionais. Este recurso é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma camada de acesso à informação." },
+        { "letter": "B", "text": "um metadado." },
+        { "letter": "C", "text": "um modo de processamento de dados." },
+        { "letter": "D", "text": "uma arquitetura de bancos de dados." },
+        { "letter": "E", "text": "uma biblioteca do minerador de dados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Existe uma biblioteca de componentes utilizada em aplicações JSF que simplifica o uso conjunto de AJAX em aplicações web. Esta biblioteca é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Facelets." },
+        { "letter": "B", "text": "JBoss RichFaces." },
+        { "letter": "C", "text": "MVC." },
+        { "letter": "D", "text": "Java Persistence API." },
+        { "letter": "E", "text": "Servlets." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Linux o comando para mudar o diretório atual do usuário é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ln" },
+        { "letter": "B", "text": "rm" },
+        { "letter": "C", "text": "cd" },
+        { "letter": "D", "text": "rmdir" },
+        { "letter": "E", "text": "ls" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No modelo TCP/IP são protocolos da camada de aplicação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DHCP e Finger." },
+        { "letter": "B", "text": "FTP e TCP." },
+        { "letter": "C", "text": "UDP e HTTP." },
+        { "letter": "D", "text": "SSH e ARP." },
+        { "letter": "E", "text": "IPsec e DNS." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São funções básicas do sistema operacional, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fornecer uma interface de comunicação." },
+        { "letter": "B", "text": "gerenciar a operação dos dispositivos de hardware." },
+        { "letter": "C", "text": "gerenciar e manter o sistema de arquivos." },
+        { "letter": "D", "text": "fazer o teste automático de ligação e verificar a RAM." },
+        { "letter": "E", "text": "dar suporte aos programas que são executados." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de linguagens de 3ª e 4ª geração, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "C++ e Java." },
+        { "letter": "B", "text": "Python e SQL." },
+        { "letter": "C", "text": "Java e Python." },
+        { "letter": "D", "text": "Pascal e C++." },
+        { "letter": "E", "text": "PHP e Python." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O balance-line é uma técnica utilizada como procedimento em arquivos sequenciais para realizar uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pesquisa." },
+        { "letter": "B", "text": "inclusão." },
+        { "letter": "C", "text": "exclusão." },
+        { "letter": "D", "text": "ordenação." },
+        { "letter": "E", "text": "atualização." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No SQL o comando para selecionar de uma tabela pessoa os 10 primeiros indivíduos com nome e idade igual ou superior a 18, ordenados pelo nome é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SELECT nome, idade FROM pessoa WHERE idade >= 18 ORDER BY nome LIMIT 10;" },
+        { "letter": "B", "text": "SELECT pessoa FROM nome WHERE idade >= 18 ORDER nome LIMIT 10;" },
+        { "letter": "C", "text": "SELECT nome, idade INTO pessoa WHERE idade >= 18 ORDER BY nome LIMIT “10”;" },
+        { "letter": "D", "text": "SELECT nome, idade INTO pessoa WHERE idade >= 18 ORDER nome LIMIT 10;" },
+        { "letter": "E", "text": "SELECT pessoa, nome, idade WHERE idade >= 18 ORDER BY nome LIMIT “10”;" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de banco de dados relacional e banco de dados não relacional, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Cassandra e PostgreSQL." },
+        { "letter": "B", "text": "PostgreSQL e MS Access." },
+        { "letter": "C", "text": "MS Access e MySQL." },
+        { "letter": "D", "text": "MySQL e MongoDB." },
+        { "letter": "E", "text": "Redis e MongoDB." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Windows 10 o explorador de arquivos permite exibir os arquivos em várias formas. A forma de visualização de arquivos neste recurso explorador de arquivos que se estabelece após a instalação padrão do Windows é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "lista." },
+        { "letter": "B", "text": "conteúdo." },
+        { "letter": "C", "text": "blocos." },
+        { "letter": "D", "text": "ícones médios." },
+        { "letter": "E", "text": "detalhes." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de sistema de arquivos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "NTFS e Ext." },
+        { "letter": "B", "text": "exe e bat." },
+        { "letter": "C", "text": "pdf e txt." },
+        { "letter": "D", "text": "Debian e Ubuntu." },
+        { "letter": "E", "text": "Fat32 e avi." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No SQL existe uma cláusula para junção que retorna o produto cartesiano entre a tabela primária e a tabela relacionada. Esta cláusula é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "NATURAL JOIN." },
+        { "letter": "B", "text": "INNER JOIN." },
+        { "letter": "C", "text": "OUTER JOIN." },
+        { "letter": "D", "text": "NON EQUIJOIN." },
+        { "letter": "E", "text": "CROSS JOIN." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo as boas práticas de gerenciamento do PMBOK, os papéis e as responsabilidades em um projeto podem ser definidas por meio da ferramenta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Business Model Canvas." },
+        { "letter": "B", "text": "Matriz Poder Interesse." },
+        { "letter": "C", "text": "Estrutura Analítica do Projeto." },
+        { "letter": "D", "text": "Matriz RACI." },
+        { "letter": "E", "text": "Histograma de Recursos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Scrum, existe uma técnica para ajudar a priorizar histórias de usuário. Esta técnica é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "backlog da sprint." },
+        { "letter": "B", "text": "MOSCOW." },
+        { "letter": "C", "text": "gráfico de Burndown." },
+        { "letter": "D", "text": "backlog do produto." },
+        { "letter": "E", "text": "reunião diária." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Você está utilizando o PHP e necessita excluir um ou mais registros de uma determinada tabela de um banco de dados e também um outro banco de dados inteiro. Neste caso você utiliza no código, respectivamente, os comandos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ALTER TABLE e UPDATE." },
+        { "letter": "B", "text": "UPDATE e DROP DATABASE." },
+        { "letter": "C", "text": "DELETE e DROP TABLE." },
+        { "letter": "D", "text": "DROP TABLE e DELETE." },
+        { "letter": "E", "text": "DELETE e DROP DATABASE." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito oficial após recursos alterado de C para E."
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São tipos de dados aceitos para uso pelos bancos de dados Postgree e MySQL, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "varchar e polygon." },
+        { "letter": "B", "text": "date e point." },
+        { "letter": "C", "text": "blob e text." },
+        { "letter": "D", "text": "polygon e blob." },
+        { "letter": "E", "text": "point e line." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos roteadores e protocolos de roteamento, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o roteador é utilizado para interligar redes locais a redes internas por meio de uma porta WAN." },
+        { "letter": "B", "text": "se o roteador não consegue ler o endereço de destino de um datagrama ele o descarta." },
+        { "letter": "C", "text": "o protocolo RIP utiliza o algoritmo distance-vector e trabalha com o caminho mais curto." },
+        { "letter": "D", "text": "o protocolo de roteamento OSPF é utilizado em pequenas redes." },
+        { "letter": "E", "text": "o RIP e o ATM estão entre os protocolos de roteamento mais conhecidos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de sistemas de suporte à gestão e sistemas de suporte à operação, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sistemas de informação gerencial e sistemas de suporte à decisão." },
+        { "letter": "B", "text": "sistemas de processamento de transação e sistemas de controle de processos." },
+        { "letter": "C", "text": "sistemas de processamento de transação e sistemas de suporte à decisão." },
+        { "letter": "D", "text": "sistemas de controle de processos e sistemas de informação gerencial." },
+        { "letter": "E", "text": "sistemas de suporte à decisão e sistemas de processamento de transação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na tecnologia da informação existem defesas contra malwares e botnets. O tipo de defesa que bloqueia um endereço específico de IP sempre que uma anomalia no fluxo do tráfego for detectada é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sistema de detecção de invasão (IDS)." },
+        { "letter": "B", "text": "sniffer." },
+        { "letter": "C", "text": "criptografia simétrica com algoritmo IDEA." },
+        { "letter": "D", "text": "sistema de prevenção de invasão (IPS)." },
+        { "letter": "E", "text": "esteganografia." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A tecnologia NAC ajuda as empresas a bloquearem o acesso de criminosos a suas redes por meio de medidas de segurança da rede. Essas medidas envolvem três tipos de defesa: a segurança de perímetro, a autenticação e a autorização. São recursos utilizados na autenticação e na autorização, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "firewalls e Infraestrutura de Chave Pública (PKI)." },
+        { "letter": "B", "text": "Sistema de Detecção de Intrusos (IDS) e biometria." },
+        { "letter": "C", "text": "sincronização de senha e controle de acesso baseado em regras." },
+        { "letter": "D", "text": "diretórios compartilhados da empresa e firewalls." },
+        { "letter": "E", "text": "Infraestrutura de Chave Pública (PKI) e tokens." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características do protocolo HTTPS, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utiliza o protocolo SSL ou TLS para criptografia dos dados." },
+        { "letter": "B", "text": "é importante nas comunicações envolvendo dados sigilosos." },
+        { "letter": "C", "text": "é um protocolo de roteamento para redes IP." },
+        { "letter": "D", "text": "envia um certificado digital ao navegador para confirmar a autenticidade do servidor." },
+        { "letter": "E", "text": "utiliza a porta 443 para se comunicar com a camada de transporte." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

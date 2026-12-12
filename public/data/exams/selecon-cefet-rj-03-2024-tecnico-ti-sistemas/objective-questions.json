@@ -1,0 +1,1039 @@
+{
+  "examId": "selecon-cefet-rj-03-2024-tecnico-ti-sistemas",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O texto anterior tem como objetivo principal:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "explicar o que são os mitos brasileiros" },
+        { "letter": "B", "text": "informar sobre a origem da famosa obra “O Menino Maluquinho”" },
+        { "letter": "C", "text": "destacar aspectos da vida e da obra de Ziraldo, como uma forma de homenageá-lo" },
+        { "letter": "D", "text": "defender a tese de que estudar não é tão importante, já que a leitura sempre será algo mais valioso" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "“Ziraldo foi preso político pelo conjunto de edições e produção no semanário, publicado durante a ditadura militar no Brasil, de 1964 a 1985” (4º parágrafo). No trecho, o termo destacado ('semanário') faz referência:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a Ziraldo" },
+        { "letter": "B", "text": "ao Pasquim" },
+        { "letter": "C", "text": "à ditadura militar no Brasil" },
+        { "letter": "D", "text": "à obra “O Menino Maluquinho”" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No título do texto, a expressão ‘Ler é mais importante que estudar’ está entre aspas. Esse sinal de pontuação foi empregado para indicar que essa expressão é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a transcrição de uma citação" },
+        { "letter": "B", "text": "um trecho famoso de uma obra literária oriental" },
+        { "letter": "C", "text": "o título de uma revista brasileira muito conhecida" },
+        { "letter": "D", "text": "uma expressão popular, muito empregada no período do exílio" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “Ziraldo deu início à revisão da literatura infantojuvenil que se produzia na nação” (5º parágrafo), a palavra destacada ('infantojuvenil') foi grafada sem hífen. Isso ocorreu porque:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "essa é a forma correta de escrita do termo, à luz da ortografia padrão" },
+        { "letter": "B", "text": "houve um erro na revisão do texto publicado pelo veículo jornalístico" },
+        { "letter": "C", "text": "há duas alternativas para a escrita dessa palavra: “infanto-juvenil” ou “infantojuvenil”" },
+        { "letter": "D", "text": "o autor da matéria quis empregar um tom mais inovador e original ao seu estilo de redação" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra SIMBÓLICO é acentuada pela mesma razão da palavra:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "órgão" },
+        { "letter": "B", "text": "cônsul" },
+        { "letter": "C", "text": "ônibus" },
+        { "letter": "D", "text": "confiável" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “Ziraldo sempre disse que escrever e desenhar um livro são como gerar e criar um filho” (1º parágrafo), as palavras destacadas ('sempre', 'que', 'e') são classificadas, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "advérbio – conjunção – conjunção" },
+        { "letter": "B", "text": "advérbio – conjunção – preposição" },
+        { "letter": "C", "text": "pronome – preposição – conjunção" },
+        { "letter": "D", "text": "pronome – preposição – preposição" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “O artista mineiro vivia recluso desde 2018, por causa da saúde debilitada” (3º parágrafo), a forma verbal destacada ('vivia') está flexionada no:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pretérito perfeito do indicativo" },
+        { "letter": "B", "text": "pretérito imperfeito do indicativo" },
+        { "letter": "C", "text": "pretérito imperfeito do subjuntivo" },
+        { "letter": "D", "text": "pretérito mais-que-perfeito do indicativo" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “Nesse momento, o texto vale tanto quanto o cartum, que fala mais alto em tempos de vozes silenciadas, exílios e prisões” (4º parágrafo), os termos destacados ('tanto quanto') veiculam o sentido de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa" },
+        { "letter": "B", "text": "tempo" },
+        { "letter": "C", "text": "proporção" },
+        { "letter": "D", "text": "comparação" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 44,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “O autor do personagem Menino Maluquinho inventou um padrão visual e um estilo de escrever para o público infantil” (2º parágrafo), o sujeito da oração é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "autor" },
+        { "letter": "B", "text": "O autor" },
+        { "letter": "C", "text": "O autor do personagem" },
+        { "letter": "D", "text": "O autor do personagem Menino Maluquinho" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “Com isso, pôs em xeque o imaginário brasileiro durante pelo menos 50 anos” (6º parágrafo), o significado da expressão destacada ('pôs em xeque') é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "elogiar com grande intensidade" },
+        { "letter": "B", "text": "fazer ordem de pagamento a alguém" },
+        { "letter": "C", "text": "questionar uma situação já estabelecida" },
+        { "letter": "D", "text": "prejudicar ou destruir a reputação de alguém" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Conforme determina a Lei de Diretrizes e Bases da Educação (Lei 9394/96), os entes da federação são responsáveis por organizar, em regime de colaboração, os respectivos sistemas de ensino. É uma incumbência dos Estados:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "autorizar, reconhecer, credenciar, supervisionar e avaliar, respectivamente, os cursos das instituições de educação superior e os estabelecimentos do seu sistema de ensino" },
+        { "letter": "B", "text": "estabelecer diretrizes e procedimentos para identificação, cadastramento e atendimento, na educação básica e na educação superior, de alunos com altas habilidades ou superdotação" },
+        { "letter": "C", "text": "prestar assistência técnica e financeira aos Municípios para o desenvolvimento de seus sistemas de ensino e o atendimento prioritário à escolaridade obrigatória, exercendo sua função redistributiva e supletiva" },
+        { "letter": "D", "text": "oferecer a educação infantil em creches e pré-escolas, e, com prioridade, o ensino fundamental, permitida a atuação em outros níveis de ensino somente quando estiverem atendidas plenamente as necessidades de sua área de competência" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "O Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ) apresenta, em sua organização básica, a Diretoria Geral, em que atua a procuradoria da instituição. De acordo com o regimento interno da instituição, compete à procuradoria:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "decidir, uma vez consultada, sobre a realização de concurso público para admissão de pessoal Técnico-Administrativo e Docente da instituição" },
+        { "letter": "B", "text": "atuar nos processos administrativos de apuração de infrações disciplinares, realizando sindicâncias e emitindo pareceres" },
+        { "letter": "C", "text": "atuar em quaisquer processos judiciais de natureza administrativa, interesse acadêmico ou institucional do CEFET-RJ" },
+        { "letter": "D", "text": "prestar assistência jurídica ao Conselho Diretor, à Diretoria Geral e aos demais órgãos do Centro" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Na forma da lei, é considerada intimidação sistemática (bullying) todo ato de violência física ou psicológica, intencional e repetitivo, que ocorre sem motivação evidente, praticado por indivíduo ou grupo, contra uma ou mais pessoas, com o objetivo de intimidá-la ou agredi-la, causando dor e angústia à vítima, em uma relação de desequilíbrio de poder entre as partes envolvidas. De acordo com a Lei nº 13.185/15, as ações praticadas que caracterizam o bullying social são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ignorar, isolar e excluir" },
+        { "letter": "B", "text": "perseguir, amedrontar e aterrorizar" },
+        { "letter": "C", "text": "difamar, caluniar e disseminar rumores" },
+        { "letter": "D", "text": "insultar, xingar e apelidar pejorativamente" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "As normas de conduta dos servidores públicos civis da União, das Autarquias e das Fundações Públicas preveem as hipóteses em que o servidor comete infrações. Opor resistência ao andamento de documento, ao andamento de processo ou à execução de serviço é uma falta administrativa punível com a pena de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "multa, no valor de 1 a 5 salários, podendo ser aplicada de forma cumulativa" },
+        { "letter": "B", "text": "suspensão, cumulada, se couber, com a destituição do cargo em comissão" },
+        { "letter": "C", "text": "demissão, a bem do serviço público" },
+        { "letter": "D", "text": "advertência por escrito" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Os Direitos e Garantias fundamentais abrangem uma gama de previsões que envolvem a proteção do indivíduo frente à atuação do Estado. Na esfera penal, o constituinte previu que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei" },
+        { "letter": "B", "text": "é reconhecida a instituição do júri com a competência para o julgamento dos crimes culposos e dolosos contra a vida" },
+        { "letter": "C", "text": "cabe à lei regular a individualização da pena, sendo irredutivelmente vedada a condenação à pena de morte sob qualquer hipótese" },
+        { "letter": "D", "text": "nenhuma pena passará da pessoa do condenado, não podendo a obrigação de reparar o dano e ser, nos termos da lei, estendidas aos sucessores" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "O voto direto e secreto, o plebiscito, o referendo e a iniciativa popular são as formas de exercício da soberania popular. Com relação ao referendo, cabe ao Congresso Nacional:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apurar o resultado do pleito com posterior edição de decreto legislativo" },
+        { "letter": "B", "text": "fazer a lei ou o ato administrativo após a consulta popular" },
+        { "letter": "C", "text": "convocar eleições para aprovar ou rejeitar ato legislativo" },
+        { "letter": "D", "text": "autorizar a realização da consulta popular" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "O instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido, configura o processo disciplinar. É uma fase desse processo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a audiência" },
+        { "letter": "B", "text": "a execução" },
+        { "letter": "C", "text": "o julgamento" },
+        { "letter": "D", "text": "a sindicância" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 45,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "A proteção integral à criança e ao adolescente é garantida pelo Estatuto da Criança e do Adolescente. De acordo com as disposições gerais do Estatuto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os direitos previstos na Lei são aplicados a todas as crianças e adolescentes, nascidos em solo brasileiro sem discriminação de idade, sexo, etnia ou cor" },
+        { "letter": "B", "text": "as regras nele previstas são aplicadas excepcionalmente às pessoas entre dezoito e vinte e um anos de idade" },
+        { "letter": "C", "text": "na interpretação da Lei serão levados em conta os fins sociais, existenciais e patrimoniais a que ela se dirige" },
+        { "letter": "D", "text": "à criança é assegurada a primazia de atendimento nos serviços de qualquer natureza, públicos e privados" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Ética refere-se aos valores que norteiam a ação do ser humano no mundo. Especificamente no serviço público, a ética envolve o conjunto de normas que rege a conduta dos agentes públicos. Nesse sentido, quanto ao tema, tendo em vista os princípios da administração pública:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, apesar de potencialmente gerar dano material não tem o condão de gerar dano moral" },
+        { "letter": "B", "text": "o uso do cargo ou função, facilidades, amizades, tempo, posição e influências para obter qualquer favorecimento, para si ou para outrem viola dever ético apesar de não poder configurar crime" },
+        { "letter": "C", "text": "permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses de ordem pessoal interfiram no trato com o público são condutas que necessariamente acarretam na pena de demissão" },
+        { "letter": "D", "text": "deixar de utilizar os avanços técnicos e científicos ao alcance ou do seu conhecimento do servidor para atendimento do seu mister é uma conduta que viola o princípio da eficiência da Administração" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "É inconstitucional o ato normativo municipal, editado no exercício de competência legislativa suplementar, que proíba a participação em licitação ou contratação de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "agentes eletivos" },
+        { "letter": "B", "text": "ocupantes de cargo em comissão ou função de confiança" },
+        { "letter": "C", "text": "empresas que não tenham cumprido contratos anteriores" },
+        { "letter": "D", "text": "cônjuge, companheiro ou parente em linha reta de agente eletivo" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa de marketing vai utilizar um sistema de gerenciamento de conteúdo. Ela escolheu trabalhar com o Wordpress para essa tarefa. Nesse caso, para que o Wordpress funcione corretamente no servidor, é importante que nele esteja instalado pelo menos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "PHP v5.6 e MongoDB v4.0" },
+        { "letter": "B", "text": "PHP v5.6 e MariaDB v10.0" },
+        { "letter": "C", "text": "LibreOffice v7.0 e MySQL v5.6" },
+        { "letter": "D", "text": "MS Office 2016 e SQL Server v6.0" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um usuário de um computador está trabalhando com o sistema de gerenciamento de conteúdo Joomla. No momento, ele deseja iniciar a criação de uma página de contato. Para isso, a partir da barra de menu principal, em português, ele deve acessar o caminho:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Componentes->Contatos->Novo" },
+        { "letter": "B", "text": "Conteúdo->Categorias->Contatos" },
+        { "letter": "C", "text": "Extensões->Gerenciar->Contatos" },
+        { "letter": "D", "text": "Componentes-> Gerenciar->Contatos" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um computador com sistema operacional Linux, foi criado o seguinte código bash:\n\nEntrando com valores 2, 4 e 3 (nessa ordem), ao executar esse arquivo bash, vai aparecer em “Resultado”:",
+      "images": [],
+      "codeBlock": {
+        "language": "bash",
+        "content": "#!/bin/bash\ncalculo(){\ncalc=$(($1*($2-$3)))\nreturn $calc\n}\nread -p \"Entre com numero: \" int1\nread -p \"Entre com numero: \" int2\nread -p \"Entre com numero: \" int3\nadd $int1 $int2 $int3\necho \"Resultado: \" $?"
+      },
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "2" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "4" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa deseja utilizar um aplicativo, de modo que ele funcione em diferentes sistemas como VPS, usando containers do tipo Docker. Isso significa que o Docker:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vai portar o aplicativo para uma máquina virtual, simulando um sistema especifico" },
+        { "letter": "B", "text": "utilizará um software de código aberto para implantar o aplicativo em containers virtuais" },
+        { "letter": "C", "text": "gerenciará o aplicativo em máquinas virtuais de larga e grande escala, como um sistema dedicado" },
+        { "letter": "D", "text": "fará o aplicativo rodar como um sistema de automação central com integração contínua e entrega contínua" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa desenvolvedora de sistemas para web vai passar a usar o framework Django 4. Esse framework apresenta uma arquitetura dividida nas camadas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Event, Template e Object" },
+        { "letter": "B", "text": "Business, Event e View" },
+        { "letter": "C", "text": "Middle, Model e Object" },
+        { "letter": "D", "text": "Model, View e Template" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 46,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja o seguinte código Python:\n\nAo se executar esse código, se a variável “dado” receber o valor 23, a variável “Aux” será exibida com valor:",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "import math\ndado = int (input('limite: '))\nB: int = dado + 3\nif B <= 12:\n Aux = 30 + B\nif B > 12:\n Aux = 21 + B\nprint (Aux)"
+      },
+      "options": [
+        { "letter": "A", "text": "41" },
+        { "letter": "B", "text": "44" },
+        { "letter": "C", "text": "47" },
+        { "letter": "D", "text": "53" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe a seguinte representação de um Diagrama de Classes UML:\n\nNesse diagrama, as classes CINF1, CINF2 e CINF3 são Filhos da classe Pai CSUP. Considerando esse quadro, o método ConstroiC(), existente em todas as classes, pode ser considerado, dentro da ideia de Orientação a Objeto, como um tipo de aplicação de:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q27-uml-polimorfismo.png",
+          "alt": "Diagrama de Classes UML com classe pai CSUP e classes filhas CINF1, CINF2 e CINF3 contendo o método +ConstroiC()"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "polimorfismo" },
+        { "letter": "B", "text": "encobrimento" },
+        { "letter": "C", "text": "modelo multithread" },
+        { "letter": "D", "text": "técnica de fluxo repetido" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um usuário de um sistema de banco de dados deseja utilizar o comando SQL para apagar uma tabela de um banco de dados. Esse comando SQL é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DROP" },
+        { "letter": "B", "text": "ERASE" },
+        { "letter": "C", "text": "DELETE" },
+        { "letter": "D", "text": "KILLTAB" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de páginas Web deseja realizar uma requisição cliente-servidor com HTTP, de modo a solicitar uma representação de um recurso especificado, utilizando tal requisição para recuperar dados. Essa requisição é do tipo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ADD" },
+        { "letter": "B", "text": "GET" },
+        { "letter": "C", "text": "PUT" },
+        { "letter": "D", "text": "POST" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de banco de dados (BD) deseja inserir o registro (‘012’, ‘JJJ’,’programador’) na Tabela ‘Funcionario’ de um BD, que tem os campos ‘código’, ‘nome’ e ‘funcao’. Ele vai usar, para isso, comandos do SQL. No caso, o comando para essa ação é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ALTER INTO Funcionario (código, nome funcao) VALUES (‘012’, ’JJJ’, ’programador’)" },
+        { "letter": "B", "text": "UPDATE INTO Funcionario WHERE VALUES EQUAL (‘012’, ’JJJ’, ’programador’)" },
+        { "letter": "C", "text": "INSERT INTO Funcionario (código, nome, função) VALUES (‘012’, ‘JJJ’, ’programador’)" },
+        { "letter": "D", "text": "SELECT Funcionario WHERE (‘012’, ’JJJ’, ’programador’)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando um desenvolvedor de softwares voltados à orientação a objeto faz uso de modelos simplificados de entidades complexas do mundo real, focando apenas nos aspectos que são importantes para a aplicação sendo desenvolvida, ele está utilizando a característica de Orientação a Objeto chamada de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Domínio" },
+        { "letter": "B", "text": "Conjunto" },
+        { "letter": "C", "text": "Abstração" },
+        { "letter": "D", "text": "Acessibilidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o diagrama de classe UML a seguir:\n\nNesse diagrama, a classe X não pode ser instanciada, mas pode ser uma classe Pai de outras (tais como as classes Filhos Y e Z). Isso faz com que as classes X, Y e Z sejam consideradas, respectivamente, classes do tipo:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q32-uml-abstrata.png",
+          "alt": "Diagrama de classe UML com classe pai X e classes filhas Y e Z"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Abstrata, Concreta e Concreta" },
+        { "letter": "B", "text": "Abstrata, Abstrata e Abstrata" },
+        { "letter": "C", "text": "Concreta, Abstrata e Abstrata" },
+        { "letter": "D", "text": "Concreta, Concreta e Concreta" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 47,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um desenvolvedor de páginas Web utilizou o seguinte código JSON para representação de dados:\n\nSe ele quiser colocar esse código de representação de dados no formato XML, para garantir a interoperabilidade desses dados, o formato adequado é:",
+      "images": [],
+      "codeBlock": {
+        "language": "json",
+        "content": "{\"cursos\":[\n { \"turma\":\"Informática\", \"ano\":\"primeiro\" },\n { \"turma\":\"Eletrônica\", \"ano\":\"segundo\" }\n]}"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "xml",
+            "content": "<cursos>\n\t<1> \"turma\" \"Informática\" \"ano\" \"primeiro\" </1>\n\t<2> \"turma\" \"Eletrônica\" \"ano\" \"segundo\" </2>\n</cursos>"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "xml",
+            "content": "<curso>\n\t<turma>Informática primeiro ano </turma>\n</curso>\n<curso>\n\t<turma>Eletrônica segundo ano turma>\n</curso>"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "xml",
+            "content": "<cursos>\n\t<turma>Informática</turma> <ano>primeiro</ano>\n\t<turma>Eletrônica</turma> <ano>segundo</ano>\n</cursos>"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "xml",
+            "content": "<cursos>\n\t<curso>\n\t\t<turma>Informática</turma> <ano>primeiro</ano>\n\t</curso>\n\t<curso>\n\t\t<turma>Eletrônica</turma> <ano>segundo</ano>\n\t</curso>\n</cursos>"
+          }
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de página para internet vai utilizar um modelo de arquitetura criado para garantir a integração entre sistemas Web, conhecido como REST. Para fazer uma API REST interfacear dados, uma das etapas é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "criar um ambiente ERP" },
+        { "letter": "B", "text": "verificar o log de registros REST" },
+        { "letter": "C", "text": "criar uma chave de integração REST" },
+        { "letter": "D", "text": "formatar e enviar uma solicitação ao servidor" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de banco de dados instalou o Postgres em um servidor com sistema operacional Linux. Após instalar o sistema Postgres, ele criou o banco de dados XPTO. O comando dado foi o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "insertdb XPTO" },
+        { "letter": "B", "text": "createdb XPTO" },
+        { "letter": "C", "text": "insert database XPTO" },
+        { "letter": "D", "text": "create database XPTO" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um usuário do Postgres vai utilizar uma função desse sistema de banco de dados, que executa um cálculo em um conjunto de linhas da tabela, que estão, de alguma forma, relacionadas a uma linha indicada. Essa função, no Postgres, é denominada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Calc" },
+        { "letter": "B", "text": "SetRow" },
+        { "letter": "C", "text": "Intregate" },
+        { "letter": "D", "text": "Windows" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de dados está confeccionando um banco de dados (BD) a ser inserido em um sistema gerenciador de banco de dados (SGBD). No momento, ele está trabalhando no projeto desse BD e está na fase de construir o modelo de mais alto nível, ou seja, aquele que está mais próximo da realidade dos usuários, que tem um alto nível de abstração, e representa os requisitos do sistema, extraídos na fase de levantamento de requisitos. Esse modelo é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "físico" },
+        { "letter": "B", "text": "lógico" },
+        { "letter": "C", "text": "conceitual" },
+        { "letter": "D", "text": "hierárquico" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um ambiente de rede, com sistema operacional Linux, foi instalado o Sistema gerenciador de banco de dados (SGBD) MySQL. No momento, estão sendo realizados testes para verificar a conexão do cliente MySQL com o servidor MySQL. Essas conexões precisam de alguns parâmetros para serem estabelecidas, sendo eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nome do host, o número da porta do serviço MySQL, o nome do usuário e a senha de acesso" },
+        { "letter": "B", "text": "nome do usuário, porta de comunicação do MySQL, senha de acesso e o nome do banco de dados" },
+        { "letter": "C", "text": "nome do usuário, senha de acesso, endereço IP (Ipv4) do servidor MySQL e nome do banco de dados" },
+        { "letter": "D", "text": "endereço IP (IPv4) do host, endereço MAC do servidor MySQL, nome do banco de dados e nome do usuário" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um servidor do sistema gerenciador de banco de dados MySQL recebeu uma consulta feita por um usuário. Para que a consulta possa ser respondida, o MySQL trabalha com uma série de etapas, de modo a processar essa solicitação. Uma das etapas diz respeito a determinar a melhor estratégia para a execução final dessa consulta, considerando os índices usados, as chaves, as estatísticas e outras informações relevantes. No MySQL, essa etapa é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "execução" },
+        { "letter": "B", "text": "otimização" },
+        { "letter": "C", "text": "análise sintática" },
+        { "letter": "D", "text": "gerenciamento de transações" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um desenvolvedor de aplicativos está utilizando o sistema de controle de versão GIT. Esse programador vai fazer uso de uma ferramenta de administração de ramificações de uso geral do GIT, que vai permitir criar ambientes de desenvolvimento isolados em um único repositório. O comando GIT usado para isso é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Commit" },
+        { "letter": "B", "text": "Rebase" },
+        { "letter": "C", "text": "Branch" },
+        { "letter": "D", "text": "Add" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao trabalhar no ambiente GIT, é possível manter o controle das ramificações utilizando um mecanismo especifico denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reset" },
+        { "letter": "B", "text": "revert" },
+        { "letter": "C", "text": "reflog" },
+        { "letter": "D", "text": "remote" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de um computador com sistema operacional Linux deseja instalar o aplicativo Robodil na sua máquina. Para isso, ele deve utilizar, via linha de comando, o comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sudo apt install Robodil" },
+        { "letter": "B", "text": "sudo dpkg -i Robodil.exec" },
+        { "letter": "C", "text": "sudo exec RoboDil source" },
+        { "letter": "D", "text": "sudo install -a RoboDil.snap" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um designer de páginas web vai utilizar um recurso responsável por estilizar os elementos visuais no site, definindo cores, tamanhos, posicionamentos, sombras, transições, animações e outros aspectos visuais usados para a página. Esse recurso é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as" },
+        { "letter": "B", "text": "css" },
+        { "letter": "C", "text": "xls" },
+        { "letter": "D", "text": "mps" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Usando o Framework Django 4, ao executá-lo para criar um projeto, o arquivo relacionado ao projeto, que permite acessar a função runserver para visualizar o site do projeto no ar, denomina-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "db.py" },
+        { "letter": "B", "text": "asgi.py" },
+        { "letter": "C", "text": "deploy.py" },
+        { "letter": "D", "text": "manage.py" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 48,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao se criar uma classe, na qual um dos seus métodos vai ser encapsulado, restringindo seu acesso, precisa-se utilizar um modificador de acesso para realizar essa operação. Esse modificador de acesso fará o método ser indicado como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "comum" },
+        { "letter": "B", "text": "público" },
+        { "letter": "C", "text": "privado" },
+        { "letter": "D", "text": "coletivizado" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 49,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de dados de um Sistema de Gerenciador de banco de dados deseja remover todas as linhas de uma tabela. O comando SQL adequado para isso é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DENY" },
+        { "letter": "B", "text": "GRANT" },
+        { "letter": "C", "text": "REVOKE" },
+        { "letter": "D", "text": "TRUNCATE" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 49,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No projeto lógico de banco de dados, é importante a definição das chaves que auxiliarão nas buscas de dados entre as tabelas. Nesse caso, a chave estrangeira é definida como a chave que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "identifica uma tupla de uma tabela de modo único" },
+        { "letter": "B", "text": "permite a referência à tuplas oriundas de outras tabelas" },
+        { "letter": "C", "text": "vai trabalhar com atributos compostos multivalorados das tuplas" },
+        { "letter": "D", "text": "identifica atributos repetidos nas tabelas e nas tuplas dessas tabelas" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 49,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja a seguinte situação encontrada em uma empresa de TI:\n• a empresa tem 3 servidores (S1, S2 e S3) e 4 projetos a serem controlados (P1, P2, P3 e P4).\n• o servidor S1 cuida dos projetos P2 e P4;\n• o servidor S2 cuida do P1;\n• o servidor S3 cuida do P3.\n\nCaso se necessite representar o relacionamento entre os servidores e projetos, utilizando o modelo Entidade-Relacionamento de Peter-Chen, sem se preocupar com os atributos, a representação seria:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q48-a-er.png",
+            "alt": "Diagrama Entidade-Relacionamento com cardinalidade 1 para 1 entre Servidores e Projetos"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q48-b-er.png",
+            "alt": "Diagrama Entidade-Relacionamento com cardinalidade N para 1 entre Servidores e Projetos"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q48-c-er.png",
+            "alt": "Diagrama Entidade-Relacionamento com cardinalidade N para N entre Servidores e Projetos"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/selecon-cefet-rj-03-2024-tecnico-ti-sistemas/assets/q48-d-er.png",
+            "alt": "Diagrama Entidade-Relacionamento com cardinalidade 1 para N entre Servidores e Projetos"
+          }
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 49,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao utilizar um código PHP, um usuário escreveu:\n\nAo executar esse código, se o navegador do usuário for o Mozilla Firefox, o código apresentará como resultado:",
+      "images": [],
+      "codeBlock": {
+        "language": "php",
+        "content": "<?php\nif (str_contains ($_SERVER['HTTP_USER_AGENT'], 'Edg')\n!== FALSE\n{ echo '2';} else\nif (str_contains($_SERVER['HTTP_USER_AGENT'], 'Firefox')\n!== FALSE\n{echo '1';} else\nif (str_contains($_SERVER['HTTP_USER_AGENT'], 'MSIE')\n!== FALSE\n{echo '4';} else\nif (str_contains($_SERVER['HTTP_USER_AGENT'], 'Chrome')\n!== FALSE\n{echo '3';}\n?>"
+      },
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "2" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "4" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 49,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador está utilizando o JQuery API para escrever programas em páginas Web. Ele deseja utilizar uma função que vai adicionar o conjunto anterior de elementos da pilha ao conjunto atual, podendo ser filtrado por um seletor. Essa função é a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": ".add()" },
+        { "letter": "B", "text": ".after()" },
+        { "letter": "C", "text": ".addBack()" },
+        { "letter": "D", "text": ";addClass()" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

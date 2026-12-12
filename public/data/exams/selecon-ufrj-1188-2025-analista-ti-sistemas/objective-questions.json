@@ -1,0 +1,1129 @@
+{
+  "examId": "selecon-ufrj-1188-2025-analista-ti-sistemas",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A Lei Federal de n.º 8.112/1990 estabelece o prazo de validade dos concursos públicos no âmbito federal. Com base nessa Lei, determinado concurso, estabelecido pelo prazo de 1 (um) ano, poderá ser prorrogado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma única vez pelo prazo de 2 (dois) anos" },
+        { "letter": "B", "text": "uma única vez pelo prazo de 1 (um) ano" },
+        { "letter": "C", "text": "duas vezes pelo prazo de 2 (dois) anos" },
+        { "letter": "D", "text": "duas vezes pelo prazo de 1 (um) ano" },
+        { "letter": "E", "text": "não pode ser prorrogado" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Conforme disposto na Lei Federal de n.º 8.112/1990, constituem indenizações ao servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adicionais" },
+        { "letter": "B", "text": "gratificações" },
+        { "letter": "C", "text": "auxílio-moradia" },
+        { "letter": "D", "text": "auxílio pré-escolar" },
+        { "letter": "E", "text": "bônus de produtividade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Gael, servidor público efetivo da UFRJ, foi demitido após procedimento administrativo que apontou improbidade administrativa do agente. Depois de buscar apoio jurídico, Gael obteve sentença judicial transitada em julgada, que reconheceu falhas no procedimento. Diante do êxito obtido, o servidor busca retornar ao cargo anteriormente ocupado, o que poderá ser feito pelo provimento de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reintegração, mas somente receberá os valores no período que efetivamente laborou" },
+        { "letter": "B", "text": "reversão, com recebimento integral de todos os proventos do período que esteve afastado" },
+        { "letter": "C", "text": "reintegração, com recebimento integral de todos os proventos do período que esteve afastado" },
+        { "letter": "D", "text": "aproveitamento, mas somente receberá os valores no período que efetivamente laborou" },
+        { "letter": "E", "text": "aproveitamento, com recebimento integral de todos os proventos do período que esteve afastado" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "O princípio da supremacia do interesse público sobre o privado é basilar, pois está presente tanto no momento de elaboração da lei quanto no momento de aplicação desta pela Administração Pública. Com relação a esse princípio, pode-se afirmar que ele é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "implícito, e como exemplo de sua aplicação podemos mencionar a desapropriação" },
+        { "letter": "B", "text": "implícito, e como exemplo de sua aplicação podemos mencionar o direito de petição" },
+        { "letter": "C", "text": "explícito, e como exemplo de sua aplicação podemos mencionar o procedimento de licitação" },
+        { "letter": "D", "text": "explícito, e como exemplo de sua aplicação podemos mencionar o exercício do poder de polícia" },
+        { "letter": "E", "text": "indiferente tal classificação, visto que esse princípio pode ser considerado implícito ou explícito, dependendo da ocasião" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Nos termos do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, é vedado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "facilitar a fiscalização de todos atos ou serviços por quem de direito" },
+        { "letter": "B", "text": "apresentar-se ao trabalho com vestimentas adequadas ao exercício da função" },
+        { "letter": "C", "text": "desempenhar, a tempo, as atribuições do cargo, função ou emprego público de que seja titular" },
+        { "letter": "D", "text": "deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento do seu mister" },
+        { "letter": "E", "text": "participar dos movimentos e estudos que se relacionem com a melhoria do exercício de suas funções, tendo por escopo a realização do bem comum" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A Lei Federal n.º 11.091/2005 dispõe que o desenvolvimento do servidor de carreira dar-se-á, exclusivamente, pela mudança de nível de capacitação e de padrão de vencimento mediante, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Progressão por nível de Classificação “E” até Classificação “A”" },
+        { "letter": "B", "text": "Progressão por Tempo de Serviço ou Progressão por Mérito Profissional" },
+        { "letter": "C", "text": "Progressão por Certificação ou Progressão por Apoio Profissional" },
+        { "letter": "D", "text": "Progressão por Capacitação Profissional ou Progressão por Tempo de Serviço" },
+        { "letter": "E", "text": "Progressão por Capacitação Profissional ou Progressão por Mérito Profissional" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Conforme dispõe a Lei de n.º 9.784/1999, que regula o processo administrativo no âmbito da administração Pública Federal, pode-se afirmar que os atos administrativos devem ser motivados por meio de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ato de delegação de competência que é irrevogável a qualquer tempo pela autoridade delegante" },
+        { "letter": "B", "text": "decisões de órgãos colegiados e comissões ou de decisões orais que não precisarão constar da respectiva ata ou de termo escrito, pelo princípio da oralidade" },
+        { "letter": "C", "text": "declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, com motivação explícita, que, nesse caso, serão parte integrante do ato" },
+        { "letter": "D", "text": "decisões tomadas por delegação, ainda que devam indicar essa condição, considerando-se, para todos os efeitos, como editadas pela autoridade delegante, que é a titular da competência" },
+        { "letter": "E", "text": "atos administrativos que não necessariamente deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, ainda que importem anulação, revogação, suspensão ou convalidação de ato administrativo, como ocorre em situações sigilosas" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Com base no disposto na Lei Federal de n.º 9.784/1999, têm legitimidade para interpor recurso administrativo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "associações na defesa de interesse de seu associado" },
+        { "letter": "B", "text": "titulares de direitos, mesmo que não forem parte no processo" },
+        { "letter": "C", "text": "Ministérios Públicos Estaduais na defesa de interesses de qualquer cidadão" },
+        { "letter": "D", "text": "as organizações e associações representativas, no tocante a direitos e interesses coletivos" },
+        { "letter": "E", "text": "quaisquer cidadãos, independente da existência de direitos ou interesses afetados pela decisão recorrida" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Com relação à administração pública direta e indireta, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a exploração de atividade econômica pelo Estado será realizada por intermédio de pessoas jurídicas de direito público ou privado integrantes da Administração Direta, sendo-lhe vedada a atuação direta nessas atividades" },
+        { "letter": "B", "text": "as autarquias respondem de forma indireta e subjetiva. A Administração Direta deverá ser acionada judicialmente de forma solidária, ainda que a autarquia não disponha de condições patrimoniais ou orçamentárias para arcar integralmente com o valor da condenação" },
+        { "letter": "C", "text": "a administração pública indireta é composta por entidades dotadas de personalidade jurídica própria e de autonomia administrativa, financeira e patrimonial, tais como as autarquias, as empresas públicas e as fundações públicas de direito público, instituídas ou autorizadas por lei específica" },
+        { "letter": "D", "text": "as sociedades de economia mista integrantes da administração indireta podem explorar atividade econômica sem se submeter ao controle da administração direta, privilegiando a aplicação integral do regime de direito privado para assegurar maior flexibilidade operacional e dispensando a fiscalização quanto à finalidade pública" },
+        { "letter": "E", "text": "de acordo com a legislação brasileira e com o entendimento doutrinário consolidado, entidade é a unidade de atuação dotada de personalidade jurídica, integrante da Administração Indireta. Órgão, por sua vez, é a unidade de atuação integrante da estrutura da Administração Direta ou Indireta, desprovida de personalidade jurídica própria, criada para o desempenho de funções estatais" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A Lei Federal de n.º 14.230/2021 promoveu grande atualização na Lei 8.429/2021, que dispõe da improbidade administrativa. Uma das alterações mais substanciais ocorridas foi a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possibilidade de extinção do processo sem julgamento do mérito em qualquer fase do processo" },
+        { "letter": "B", "text": "alteração do elemento objetivo, passando a considerar punição também em caso de culpa grave" },
+        { "letter": "C", "text": "decretação de indisponibilidade do bem de família do réu, mesmo que não comprovado que o imóvel seja fruto de vantagem patrimonial indevida" },
+        { "letter": "D", "text": "decretação de indisponibilidade da quantia de até 40 (quarenta) salários mínimos depositados em caderneta de poupança e em outras aplicações financeiras" },
+        { "letter": "E", "text": "ampliação do prazo prescricional, que foi alterado para 8 (oito) anos, contados a partir da ocorrência do fato, ou, no caso de infrações permanentes, do dia em que cessou a permanência" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial (X). Enunciado original cita 'Lei 8.429/2021'."
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas, mediante o cumprimento de metas de resultados entre receitas e despesas. Nos termos da Lei Federal Complementar de n.º 101/2000, a lei de diretrizes orçamentárias disporá sobre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos" },
+        { "letter": "B", "text": "demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e metas" },
+        { "letter": "C", "text": "refinanciamento da dívida pública que constará separadamente na lei orçamentária e nas de crédito adicional" },
+        { "letter": "D", "text": "normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados com recursos dos orçamentos" },
+        { "letter": "E", "text": "estimativa global de incentivos concedidos e benefícios de natureza tributária, financeira e creditícia e para pessoas físicas e jurídicas" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "O Decreto Federal de n.º 9.758/2019 instituiu uniformização na forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal. Com base em tal decreto, o único pronome de tratamento utilizado passou a ser:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ilustre" },
+        { "letter": "B", "text": "doutor" },
+        { "letter": "C", "text": "senhor" },
+        { "letter": "D", "text": "excelência" },
+        { "letter": "E", "text": "respeitável" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei n.º 12.527/2011 tem por finalidade precípua a regulamentação do direito constitucionalmente garantido de acesso às informações públicas. No que diz respeito a essa lei, pode-se afirmar que a decisão denegatória de acesso a informações por órgãos e entidades do poder público:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é irrecorrível" },
+        { "letter": "B", "text": "não autoriza o requerente a obter seu inteiro teor por certidão ou cópia" },
+        { "letter": "C", "text": "pode ensejar a interposição de recurso contra a decisão no prazo de 15 dias a contar da sua ciência" },
+        { "letter": "D", "text": "pode motivar a interposição de recurso que será dirigido à autoridade hierarquicamente superior à que exarou a decisão impugnada, devendo esta se manifestar no prazo de 5 dias" },
+        { "letter": "E", "text": "pode levar o requerente a recorrer à Controladoria-Geral da União, caso a negativa advenha de órgãos ou entidades do Poder Executivo Federal, que deliberará no prazo de 10 dias se o acesso à informação não classificada como sigilosa for negado" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O Decreto n.º 7.724/2012 regulamenta, de forma detalhada, a aplicação da Lei n.º 12.527/2011 no âmbito do Poder Executivo Federal. Consoante a esse decreto, no que diz respeito ao pedido de acesso à informação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "qualquer pessoa, natural ou jurídica, poderá formulá-lo" },
+        { "letter": "B", "text": "os órgãos e as entidades do Poder Executivo federal poderão fazer exigências relativas aos motivos desse pedido" },
+        { "letter": "C", "text": "não serão atendidos pedidos genéricos de acesso à informação, salvo nos casos em que seja apresentada justificativa plausível" },
+        { "letter": "D", "text": "é vedado ao requerente, devidamente identificado no sistema eletrônico, optar pela preservação de sua identidade perante os órgãos ou as entidades demandados" },
+        { "letter": "E", "text": "este será apresentado em formulário padrão, presencialmente, no SIC dos órgãos e das entidades, não sendo permitida a apresentação por meio de sistema eletrônico específico" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei n.º 13.709 de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), versa sobre o tratamento de dados pessoais, objetivando proteger os direitos fundamentais de liberdade e de privacidade, bem como o livre desenvolvimento da personalidade da pessoa natural. Consoante o artigo 6º dessa lei, as atividades de tratatamento de dados pessoais deverão observar a boa-fé e determinados princípios. Trata-se de princípio expressamente previsto nesse artigo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "eficácia" },
+        { "letter": "B", "text": "moralidade" },
+        { "letter": "C", "text": "publicidade" },
+        { "letter": "D", "text": "transparência" },
+        { "letter": "E", "text": "qualidade dos dados" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial (X)."
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "Considere a seguinte situação hipotética: faz-se necessária a contratação de uma empresa para a realização de obras de modernização energética em prédios administrativos, por parte de um consórcio público intermunicipal. Essa obra inclui a troca de equipamentos, a implementação de um sistema de monitoramento e a garantia de uma redução mínima no consumo de energia. Tal redução deve ser confirmada por indicadores objetivos durante a execução do contrato. No que tange à remuneração da empresa contratada, o edital prevê que esta será parcialmente ligada ao desempenho relacionado à economia realmente alcançada. Consoante o disposto na Lei n.º 14.133/2021, pode-se afirmar que a licitação deve adotar, respectivamente, a modalidade e o critério de julgamento:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concorrência e técnica e preço, devido à complexidade do objeto" },
+        { "letter": "B", "text": "diálogo competitivo e melhor técnica, devido à inovação tecnológica envolvida" },
+        { "letter": "C", "text": "leilão e maior retorno econômico, pois se trata de economia futura para a Administração" },
+        { "letter": "D", "text": "pregão e menor preço, por se tratar de contratação com indicadores objetivos de desempenho" },
+        { "letter": "E", "text": "concorrência e maior retorno econômico, pois envolve contrato de eficiência com remuneração relacionada à economia gerada" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Constituição Federal de 1988, em seu Título II, aborda os chamados direitos e garantias fundamentais, regulados do artigo 5º ao 17. No art. 5º, estão previstos os direitos e deveres individuais e coletivos, nos quais encontra-se o direito de associação. Em consonância com o texto constitucional, pode-se assumir que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ninguém poderá ser compelido a associar-se ou a permanecer associado" },
+        { "letter": "B", "text": "é vedada a liberdade de associação para fins lícitos, sendo permitida apenas para fins expressamente autorizados em lei" },
+        { "letter": "C", "text": "as entidades associativas têm legitimidade para representar seus filiados judicial ou extrajudicialmente, ainda que não haja autorização expressa" },
+        { "letter": "D", "text": "a criação de associações e, na forma da lei, a de cooperativas dependem de autorização, sendo vedada a interferência estatal em seu funcionamento" },
+        { "letter": "E", "text": "as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, em ambos os casos, o trânsito em julgado" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O caput do art. 205 da CRFB/88 preconiza: “A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho”. Nesse sentido, o texto constitucional estabelece que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o acesso ao ensino obrigatório e gratuito é direito público objetivo" },
+        { "letter": "B", "text": "é vedado às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei" },
+        { "letter": "C", "text": "as universidades obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão" },
+        { "letter": "D", "text": "as universidades gozam de autonomia didático-científica e administrativa, mas não de gestão financeira e patrimonial" },
+        { "letter": "E", "text": "compete às escolas recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O artigo 37 da Constituição da República Federativa do Brasil de 1988 (CRFB/88) versa sobre a Administração Pública. Além dos vinte e dois incisos, esse artigo apresenta dezesseis parágrafos, que complementam os princípios e regras gerais previstos no caput e nos incisos. Um desses incisos determina que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a lei estabelecerá os prazos decadenciais para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento" },
+        { "letter": "B", "text": "os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei" },
+        { "letter": "C", "text": "os atos de improbidade administrativa importarão a perda dos direitos políticos e da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível" },
+        { "letter": "D", "text": "a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos" },
+        { "letter": "E", "text": "o servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, devendo sua remuneração sofrer a devida alteração" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": true,
+      "notes": "Questão anulada no gabarito oficial retificado (destacada em vermelho no documento)."
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei nº 12.288/2010 (Estatuto da Igualdade Racial) objetiva efetivar a garantia da igualdade de oportunidades à população negra, a defesa de seus direitos, bem como o combate a todo e qualquer tipo de discriminação racial e intolerância étnica. No que tange à saúde, o conjunto de ações voltadas à população negra constitui a Política Nacional de Saúde Integral da População Negra, organizada de acordo com as diretrizes previstas no artigo 7º do referido Estatuto. Uma dessas diretrizes consiste no(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fomento à realização de estudos e pesquisas sobre racismo e saúde da população negra" },
+        { "letter": "B", "text": "inclusão do conteúdo da saúde da população negra nos processos de formação e educação permanente dos trabalhadores da saúde" },
+        { "letter": "C", "text": "melhoria da qualidade dos sistemas de informação do SUS no que tange à coleta, ao processamento e à análise dos dados desagregados por cor, etnia e gênero" },
+        { "letter": "D", "text": "ampliação e fortalecimento da participação de lideranças dos movimentos sociais em defesa da saúde da população negra nas instâncias de participação e controle social do SUS" },
+        { "letter": "E", "text": "inclusão da temática saúde da população negra nos processos de formação política das lideranças de movimentos sociais para o exercício da participação e controle social no SUS" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei n.º 14.540/2023 é um marco no que se refere ao combate ao assédio sexual e à violência sexual, na medida em que institui diretrizes, mecanismos de proteção às vítimas, canais de denúncia e ações educativas destinadas à promoção de um ambiente institucional seguro e respeitoso. De acordo com essa lei, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nas duas primeiras etapas da educação básica, o Programa restringir-se-á à formação continuada dos profissionais de educação" },
+        { "letter": "B", "text": "os órgãos e entidades abrangidos por esta Lei deverão manter, pelo período de dez anos, os registros de frequência, físicos ou eletrônicos, dos programas de capacitação ministrados na forma prevista no inciso VII do caput do art. 5º desta Lei" },
+        { "letter": "C", "text": "o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual aplica-se no âmbito da administração pública, direta e indireta, federal, estadual, distrital e municipal, mas não se aplica às instituições privadas" },
+        { "letter": "D", "text": "no seu âmbito de atuação, o Poder Judiciário monitorará o desenvolvimento do Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual, a fim de subsidiar o planejamento de ações futuras e a análise e consecução de seus objetivos e diretrizes" },
+        { "letter": "E", "text": "um dos objetivos do Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual é o de enfrentar e punir a prática do assédio sexual e demais crimes contra a dignidade sexual e de todas as formas de violência sexual nos órgãos e entidades abrangidos por essa Lei" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei n.º 13.146/2015 (Estatuto da Pessoa com Deficiência), em seu capítulo VI, seção III, trata da inclusão da pessoa com deficiência no trabalho, concretizando princípios tais como o da dignidade da pessoa humana e o da igualdade material. A inserção competitiva da pessoa com deficiência pode ocorrer por meio de trabalho com apoio, devendo ser observadas algumas diretrizes, dentre elas o(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "articulação intrassetorial das políticas públicas" },
+        { "letter": "B", "text": "respeito ao perfil vocacional e ao interesse da pessoa com deficiência apoiada" },
+        { "letter": "C", "text": "proibição de realização de avaliações periódicas, de modo a não constranger a pessoa com deficiência" },
+        { "letter": "D", "text": "prioridade no atendimento à pessoa com deficiência com menor dificuldade de inserção no campo de trabalho" },
+        { "letter": "E", "text": "oferta de aconselhamento e de apoio aos empregados, com vistas à definição de estratégias de inclusão e de superação de barreiras, inclusive atitudinais" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "De acordo com o Manual de Redação da Presidência da República (MRPR), a não utilização de regionalismos e neologismos, na redação de comunicações oficiais e atos normativos, confere ao texto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "clareza" },
+        { "letter": "B", "text": "precisão" },
+        { "letter": "C", "text": "concisão" },
+        { "letter": "D", "text": "coerência" },
+        { "letter": "E", "text": "formalidade" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O padrão ofício é o expediente usado na comunicação oficial pela Administração Pública. No que tange às suas características formais e estruturais, de acordo com o Manual de Redação da Presidência da República (MRPR):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o texto da data deve ser alinhado à margem esquerda da página" },
+        { "letter": "B", "text": "o Manual estabelece o emprego de somente um fecho para todas as modalidades de comunicação oficial, que é a forma “Respeitosamente”" },
+        { "letter": "C", "text": "excluídas as comunicações assinadas pelo Presidente da República, todas as demais comunicações oficiais não precisam informar o signatário." },
+        { "letter": "D", "text": "o texto do documento oficial deve seguir a mesma padronização de estrutura, independentemente do fato de ser usado para encaminhamento de documentos ou não" },
+        { "letter": "E", "text": "o pronome de tratamento no endereçamento das comunicações dirigidas às autoridades tratadas por Vossa Excelência terá a seguinte forma: “A Sua Excelência o Senhor” ou “A Sua Excelência a Senhora”" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Em relação ao uso de recursos dos sistemas operacionais, nas distribuições Linux, um diretório armazena as pastas dos usuários no mesmo local em que se localizam os scripts de carga de perfil e do shell bash de cada usuário. Já no Windows 10 BR, um atalho de teclado tem por finalidade possibilitar o acesso a programas que estejam abertos e em execução na modalidade de processamento conhecida por multitarefa preemptiva. O diretório e o atalho de teclado são, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "/boot e Alt + F2" },
+        { "letter": "B", "text": "/home e Alt + F2" },
+        { "letter": "C", "text": "/boot e Alt + Ins" },
+        { "letter": "D", "text": "/home e Alt + Tab" },
+        { "letter": "E", "text": "/boot e Alt + Tab" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 5,
+      "validationStatus": "needs_review",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Após digitar um texto no editor Word 2024 BR, um funcionário da UFRJ posicionou o ponteiro do mouse no início do texto e realizou a verificação e correção ortográfica em todo o documento, utilizando uma tecla de função. O mesmo resultado poderia ser obtido a partir do acionamento de um ícone exibido na \"Faixa de Opções\", ao pressionar a guia \"Revisão\", na \"Barra de Menu\". A tecla de função e o ícone são, respectivamente:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "F7 e",
+          "image": {
+            "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q26-opt-a.png",
+            "alt": "Ícone ABC com marca de seleção Ortografia e Gramática",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "B",
+          "text": "F9 e",
+          "image": {
+            "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q26-opt-b.png",
+            "alt": "Ícone ABC com marca de seleção Ortografia e Gramática",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "C",
+          "text": "F7 e",
+          "image": {
+            "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q26-opt-c.png",
+            "alt": "Ícone de documento Ortografia e Gramática",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "D",
+          "text": "F9 e",
+          "image": {
+            "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q26-opt-d.png",
+            "alt": "Ícone de lupa Ortografia e Gramática",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "E",
+          "text": "F7 e",
+          "image": {
+            "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q26-opt-e.png",
+            "alt": "Ícone de lupa Ortografia e Gramática",
+            "placement": "inline"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Requer recorte e conferência dos 5 ícones das alternativas."
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "needs_review",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "A planilha abaixo foi criada no software Calc da Suíte LibreOffice 25.8.3.2, versão em português. Para tanto, foram realizados os procedimentos listados abaixo.\n{{img:0}}\n• Nas células de C7 a E10, foram digitadas as cotações dos fornecedores e participantes da licitação.\n• Em F7, foi inserida uma fórmula utilizando a função MENOR para determinar a menor cotação dos fornecedores para o item “Notebook Intel”. Essa fórmula foi selecionada e copiada para as células de F8 a F10 para determinar a menor cotação nos demais itens.\n• Em G7, foi inserida uma fórmula usando a função SE, que compara a cotação do fornecedor com a menor cotação usando o conceito de referência absoluta, e indica, em G7, o fornecedor vencedor no item em B7. Essa fórmula foi selecionada e copiada para as células de G8 a G10.\nA partir disso, pode-se assumir que as fórmulas inseridas em F8 e G7 foram, respectivamente:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q27-planilha.png",
+          "alt": "Planilha do LibreOffice Calc intitulada LICITAÇÃO - AVALIAÇÃO DAS PROPOSTAS",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "=MENOR(C8:E8) e =SE(F7=C7;$C$6;SE(G7=C7;$D$6;$E$6)" },
+        { "letter": "B", "text": "=MENOR(C8:E8) e =SE(F7=C7;#C#6;SE(G7=C7;#D#6;#E#6)" },
+        { "letter": "C", "text": "=MENOR(C8:E8;1) e =SE(F7=C7;&C&6;SE(G7=C7;&D&6;&E&6)" },
+        { "letter": "D", "text": "=MENOR(C8:E8;1) e =SE(F7=C7;#C#6;SE(G7=C7;#D#6;#E#6)" },
+        { "letter": "E", "text": "=MENOR(C8:E8;1) e =SE(F7=C7;$C$6;SE(G7=C7;$D$6;$E$6)" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial (X). Requer recorte da imagem da planilha."
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "No que diz respeito aos conceitos da internet, é comum baixar, de sites específicos, arquivos e softwares para leitura de arquivos em formato PDF, o que caracteriza a realização de uma determinada atividade. Para isso, é imprescindível usar o acesso a sites por meio de browsers, como o Google Chrome, particularmente quando se utiliza um notebook Intel com Windows 11 BR (x64). Nesse browser, o atalho de teclado Ctrl + D é executado com uma função bem específica. A atividade e a função do atalho de teclado são conhecidas, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "download e excluir conteúdo armazenado em Histórico" },
+        { "letter": "B", "text": "downsize e adicionar ou editar site à Barra de Favoritos" },
+        { "letter": "C", "text": "download e adicionar ou editar site à Barra de Favoritos" },
+        { "letter": "D", "text": "downsize e imprimir página visualizada na tela do monitor" },
+        { "letter": "E", "text": "download e imprimir página visualizada na tela do monitor" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "No que se relaciona às tecnologias, atualmente, em algumas organizações, é implementada uma rede de computadores privada, acessível apenas para usuários autorizados. Ela funciona como uma espécie de internet interna, permitindo a comunicação e o compartilhamento seguro de informações e dados entre os colaboradores de uma empresa. Essa rede emprega os mesmos protocolos da Internet, como TCP/IP, mas atua de forma isolada da rede WAN. A rede privada usa a tecnologia Ethernet para conectar todos os dispositivos, permitindo a troca de arquivos e envio de mensagens de forma segura. Essa rede é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "bitnet" },
+        { "letter": "B", "text": "infnet" },
+        { "letter": "C", "text": "intranet" },
+        { "letter": "D", "text": "extranet" },
+        { "letter": "E", "text": "metronet" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Em relação à segurança da informação, ameaça pode ser considerada qualquer ação que coloque em risco as propriedades de segurança de um sistema. Nesse sentido, três tipos de ameaças às propriedades básicas de segurança são descritas a seguir.\nI. um processo vasculhar as áreas de memória de outros processos, arquivos de outros usuários, tráfego de rede nas interfaces locais ou áreas do núcleo do sistema, buscando dados sensíveis como números de cartão de crédito, senhas e e-mails privados.\nII. um processo alterar as senhas de outros usuários, instalar programas, drivers ou módulos de núcleo maliciosos, visando a obter o controle do sistema, roubar informações ou impedir o acesso de outros usuários.\nIII. Um processo no qual um usuário busca alocar para si todos os recursos do sistema, como a memória, o processador ou o espaço em disco, para impedir que outros usuários possam utilizá-lo.\nOs tipos de ameaça descritos são caracterizados, respectivamente, como ameaças à:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "integridade, disponibilidade e autenticidade" },
+        { "letter": "B", "text": "disponibilidade, autenticidade e irretratabilidade" },
+        { "letter": "C", "text": "confidencialidade, integridade e disponibilidade" },
+        { "letter": "D", "text": "irretratabilidade, confidencialidade e integridade" },
+        { "letter": "E", "text": "autenticidade, irretratabilidade e confidencialidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 6,
+      "validationStatus": "needs_review",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que se refere aos conceitos básicos de informática, observe a figura que mostra a placa mãe de um microcomputador Intel.\n{{img:0}}\nOs componentes identificados por C3 e C6 são conhecidos, respectivamente, como barramento:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q31-placa-mae.png",
+          "alt": "Placa-mãe Intel Gigabyte com marcadores C1 a C6",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "IDE e slot/soquete PCI" },
+        { "letter": "B", "text": "SATA e slot/soquete PCI" },
+        { "letter": "C", "text": "IDE e slot/soquete PCI-EXPRESS" },
+        { "letter": "D", "text": "IDE e slot/soquete para memória DDR" },
+        { "letter": "E", "text": "SATA e slot/soquete para memória DDR" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial (X). Requer recorte da imagem da placa-mãe."
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos básicos de informática e no que diz respeito aos parâmetros de desempenho de discos rígidos, dois tempos são caracterizados a seguir.\nI. Indica o tempo necessário em ms para que a cabeça de leitura e gravação se posicione no setor do disco que deve ser lido ou mesmo gravado. Esse parâmetro sofre influência do tempo de rotação dos discos, atualmente na faixa de 5.400, 7.200 e 10.000 rpm;\nII. Indica o tempo que a cabeça de leitura e gravação leva para se deslocar até uma trilha do disco ou mesmo de uma trilha a outra. Cabe ressaltar que quanto menor esse tempo, melhor o desempenho.\nOs parâmetros descritos em I e em II são conhecidos, respectivamente, como tempos de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "busca e acesso" },
+        { "letter": "B", "text": "latência e busca" },
+        { "letter": "C", "text": "efetividade e latência" },
+        { "letter": "D", "text": "acesso e transferência" },
+        { "letter": "E", "text": "transferência e efetividade" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Atualmente, é fundamental ter instalado um software antivírus, visando à proteção dos microcomputadores e notebooks, incluindo anexos de e-mails. O vírus infecta o computador por meio da multiplicação dele (cópias), com intenção de causar dano na máquina ou roubar dados. O antivírus analisa os arquivos do computador, buscando padrões de comportamento e códigos que não seriam comuns em algum tipo de arquivo, e compara com seu banco de dados. Com isso, o antivírus avisa ao usuário que tem algo suspeito para que seja tomada providência. Nesse contexto, três exemplos de antivírus são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Defrag, e Paint e Viewer" },
+        { "letter": "B", "text": "RealPlayer, AVG e Winzip" },
+        { "letter": "C", "text": "Avast, McAfee e Kaspersky" },
+        { "letter": "D", "text": "WinRAR, Panda e QuickTime" },
+        { "letter": "E", "text": "Ccleaner, ChatGPT e Thunderbird" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "needs_review",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No aplicativo Explorador de Arquivos do Windows 11 BR (x64), um Analista de TI da UFRJ acessou {{img:0}}. Para selecionar todos os arquivos armazenados nessa pasta, conforme mostrado na figura {{img:1}}, ele pode executar dois procedimentos, descritos a seguir.\n(1) Executar um atalho de teclado ou\n(2) Selecionar {{img:2}}, que está no topo da lista e, levando o cursor do mouse sobre o nome do último arquivo {{img:3}}, pressionar, simultaneamente, uma tecla específica.\nO atalho de teclado e a tecla pressionada são, respectivamente:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q34-caminho.png",
+          "alt": "Barra de endereço: Este Computador > OS (C:) > UFRJ",
+          "placement": "inline",
+          "inlineIndex": 0
+        },
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q34-arquivos.png",
+          "alt": "Lista de arquivos: CONTRATO, EDITAL, HIP_HOP_MP3, LibreOffice_25.8.3.2_Win_x86-64, SOL&LUA, VÍDEO_MP4",
+          "placement": "block",
+          "inlineIndex": 1
+        },
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q34-contrato.png",
+          "alt": "Ícone e nome CONTRATO",
+          "placement": "inline",
+          "inlineIndex": 2
+        },
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q34-video.png",
+          "alt": "Ícone e nome VÍDEO_MP4",
+          "placement": "inline",
+          "inlineIndex": 3
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Ctrl + A e Alt" },
+        { "letter": "B", "text": "Ctrl + F e Ctrl" },
+        { "letter": "C", "text": "Ctrl + A e Ctrl" },
+        { "letter": "D", "text": "Ctrl + F e Shift" },
+        { "letter": "E", "text": "Ctrl + A e Shift" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Requer recorte das 4 imagens embutidas no enunciado."
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito à organização hierárquica dos diretórios, os sistemas GNU/Linux possuem um padrão rígido e específico, definido pela Filesystem Hierarquy Standard, sendo dois deles descritos a seguir.\nI. É um diretório que armazena as bibliotecas essenciais e os módulos do kernel Linux, sendo que bibliotecas são conjuntos de funções e recursos utilizados por programas;\nII. É um diretório que armazena informações do sistema, como spool de impressora, caixas postais, logs do sistema e cache de programas.\nEsses diretórios são conhecidos, respectivamente, por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "/lib/ e /var/" },
+        { "letter": "B", "text": "/sys/ e /lib/" },
+        { "letter": "C", "text": "/bin/ e /sys/" },
+        { "letter": "D", "text": "/usr/ e /bin/" },
+        { "letter": "E", "text": "/var/ e /usr/" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito aos conceitos de tecnologias relacionadas à internet, busca e pesquisa na web, um serviço é conhecido por uma sigla que define um sistema composto por servidores que cooperam juntos para a tradução de domínios para endereços IP. É uma infraestrutura invisível que funciona e opera com servidores em várias camadas, para garantir a eficácia da tradução de domínios em endereços IP e que os dispositivos possam se comunicar efetivamente na rede global. Nesse contexto, quando se acessa o endereço eletrônico https://ufrj.br/, na verdade, o sistema utiliza o IP que corresponde a esse endereço. Assim sendo, esse serviço de tradução de endereços para o IP e o próprio endereço eletrônico são conhecidos, respectivamente, pelas siglas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SSH e URL" },
+        { "letter": "B", "text": "DNS e UDP" },
+        { "letter": "C", "text": "DNS e FTP" },
+        { "letter": "D", "text": "DNS e URL" },
+        { "letter": "E", "text": "SSH e UDP" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um Analista de TI que trabalha na UFRJ está navegando pela internet por meio do Google Chrome, em uma de suas últimas versões, em um notebook Intel, com Windows 11 BR (x64). No momento, encontra-se visualizando a página da Lei de Proteção de Dados no Brasil (LGPD), por meio do endereço eletrônico https://www.gov.br/esporte/pt-br/acesso-a-informacao/lgpd. Para realizar uma pesquisa na página desse site, ele executou um atalho de teclado, suportado pelo browser, que mostrou uma pequena janela de diálogo no canto superior direito. Feita a pesquisa, ele executou outro atalho de teclado que mostrou o histórico dos downloads realizados. Esses dois atalhos de teclado são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ctrl + B e Ctrl + D" },
+        { "letter": "B", "text": "Ctrl + F e Ctrl + W" },
+        { "letter": "C", "text": "Ctrl + F e Ctrl + J" },
+        { "letter": "D", "text": "Ctrl + F e Ctrl + D" },
+        { "letter": "E", "text": "Ctrl + B e Ctrl + J" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que se refere aos pilares da segurança da informação, um tem por objetivo assegurar que a informação deva estar correta, ser verdadeira e não estar corrompida, enquanto outro visa a garantir que um usuário é de fato quem alega ser. Paralelamente, códigos maliciosos, conhecidos como malware, são usados como intermediários para prática de golpes, realização de ataques e envio de spam. Dentre eles, um programa é capaz de capturar e armazenar as teclas digitadas pelo usuário no teclado do computador. Sua ativação, em muitos casos, está condicionada a uma ação prévia do usuário, como o acesso a um site específico de comércio eletrônico ou de Internet Banking. Nesse contexto, os dois pilares e o nome pelo qual é conhecido o malware descrito são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "usabilidade, prevenção e backdoor" },
+        { "letter": "B", "text": "integridade, autenticação e keylogger" },
+        { "letter": "C", "text": "autenticação, usabilidade e keylogger" },
+        { "letter": "D", "text": "homologação, integridade e ransomware" },
+        { "letter": "E", "text": "confidencialidade, homologação e ransomware" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de programadores está desenvolvendo uma API web que vai tratar da transmissão de dados online, possibilitando, assim, a comunicação dos dados com outras aplicações. Tal API fará uso do protocolo SOAP para troca de mensagens. Nesse contexto, quando uma solicitação for recebida por essa API, as mensagens de retorno serão no formato de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sinais IoT" },
+        { "letter": "B", "text": "scripts PHP" },
+        { "letter": "C", "text": "scripts JSON" },
+        { "letter": "D", "text": "documentos PDF" },
+        { "letter": "E", "text": "documentos XML" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um empreendimento de TI resolveu implantar uma arquitetura cliente-servidor de três camadas na sua estrutura web. A equipe de desenvolvimento está, então, trabalhando na camada que vai representar a interface de usuário com a camada de comunicação. Cabe a essa camada a exibição das informações gerais, além da coleta de informações dos usuários, podendo ser executada em um navegador da web. Considerando esse modelo de arquitetura, a camada na qual a equipe está trabalhando é a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "física" },
+        { "letter": "B", "text": "sessão" },
+        { "letter": "C", "text": "aplicação" },
+        { "letter": "D", "text": "apresentação" },
+        { "letter": "E", "text": "endereçamento" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de desenvolvimento Web pretende utilizar um framework backend em uma das suas aplicações. Esse framework é aplicável com PHP, utiliza o paradigma arquitetural MVC (Model-View-Controller) e usa o Eloquent como implementação integrada de mapeamento objeto-relacional (ORM). Para esse caso, o framework a ser utilizado é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Angular" },
+        { "letter": "B", "text": "Laravel" },
+        { "letter": "C", "text": "Bootstrap" },
+        { "letter": "D", "text": "Spring Boot" },
+        { "letter": "E", "text": "Java Persistence" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de desenvolvimento de software vai utilizar a metodologia Scrum em seus projetos de sistemas. Uma das características dessa metodologia é a existência do Scrum Master, que tem como atribuição:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "assumir o papel de um líder técnico e facilitador do time Scrum, focando em treinar e guiar a equipe, visando aos valores ágeis a entregar" },
+        { "letter": "B", "text": "focar na organização dos dados através de modelos lógicos e conceituais elaborados via diagramas, combinando as habilidades técnicas de um DBA" },
+        { "letter": "C", "text": "ter a capacidade de lidar com ações de prevenção e manutenção de problemas nos equipamentos de rede usados pela equipe participante do Scrum" },
+        { "letter": "D", "text": "trabalhar com ciclos iterativos de períodos curtos e entregas incrementais de valor, gerando tal valor nos eventos de Planejamento, Diárias, Revisão e Retrospectiva e usando dados dinâmicos" },
+        { "letter": "E", "text": "direcionar o projeto de acordo com os desejos dos stakeholders, sendo o único responsável parar traçar as definições do produto final, visando a incrementá-lo de acordo com o andamento do projeto" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de sistemas está aprendendo a usar uma linguagem de programação orientada a objetos (OO). Dentre as características dessa linguagem, há a implementação do paradigma OO, que trata de permitir que objetos de diferentes classes trabalhem, com um mesmo método, de maneiras diferentes. Esse paradigma é o(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança" },
+        { "letter": "B", "text": "abstração" },
+        { "letter": "C", "text": "polimorfismo" },
+        { "letter": "D", "text": "conceituação" },
+        { "letter": "E", "text": "encapsulamento" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa científica deseja instalar uma infraestrutura de computação em GRID, a fim de fazer análises complexas para diversas pesquisas nacionais. Eles estão, no momento, adquirindo um software específico que vai servir para conectar os recursos computacionais do GRID, permitindo que vários nós se comuniquem e troquem esses recursos. Esse tipo de software, que é um componente da infraestrutura de um GRID, é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adware" },
+        { "letter": "B", "text": "middleware" },
+        { "letter": "C", "text": "peopleware" },
+        { "letter": "D", "text": "shoveslware" },
+        { "letter": "E", "text": "bundlesware" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa de software precisa contratar um profissional, no contexto de TI, que trabalhe para identificar e analisar as transformações e as necessidades dos problemas apresentados, buscando soluções para satisfazer as necessidades observadas. Esse profissional também precisa ser capaz de criar, realizar, trocar ou armazenar valores dos assuntos das relações comerciais das empresas-alvo. Além disso, ele precisa saber conversar e obter as necessidades e perspectivas dos stakeholders envolvidos, extraindo, desse modo, os valores importantes. Esse profissional também precisa saber contextualizar todas essas informações junto à área comercial da empresa. O profissional que atende a esses requisitos é o analista de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "suporte" },
+        { "letter": "B", "text": "finanças" },
+        { "letter": "C", "text": "predição" },
+        { "letter": "D", "text": "negócios" },
+        { "letter": "E", "text": "qualidade" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um desenvolvedor de aplicações de TI está utilizando um sistema de controle de versão distribuído, o GIT, no desenvolvimento de um aplicativo. No momento, ele precisa enviar as alterações recém-realizadas nesse aplicativo para um repositório remoto. O comando do ambiente GIT a ser usado, para tal, é o :git",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pull" },
+        { "letter": "B", "text": "push" },
+        { "letter": "C", "text": "merge" },
+        { "letter": "D", "text": "status" },
+        { "letter": "E", "text": "branch" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "needs_review",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de projeto de TI está trabalhando com o desenvolvimento de aplicações e utiliza, para isso, padrões de projeto. A figura a seguir representa a estrutura arquitetural de padrão de projeto utlizado por essa equipe.\n{{img:0}}\nFonte: Gamma, E; Helm, R.; Johnson, R. e Vlissides, J. (2000). “Padrões de Projeto: soluções reutilizáveis de software orientado a objetos”. 1. Ed, Bookman.\nA utilização desse padrão é ideal para uma situação em que:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/q47-uml.png",
+          "alt": "Diagrama UML com ComponentFactory abstrata, PocketFactory, PCFactory, Cliente, TEdit, TForm e TLabel",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "é fornecida uma interface para criação de famílias de objetos relacionados ou dependentes, sem especificar suas classes concretas" },
+        { "letter": "B", "text": "define-se um esqueleto de algoritmo e de uma aplicação, usando de postergação para confeccionar operações de subclasses" },
+        { "letter": "C", "text": "um objeto possuirá apenas uma única instância, sendo que uma classe irá gerar apenas um objeto, disponível de forma única para todo o escopo da aplicação" },
+        { "letter": "D", "text": "seja necessário converter a interface de uma classe para outras interfaces, sendo estas determinadas de modo múltiplo pelos clientes da classe principal" },
+        { "letter": "E", "text": "cria-se um objeto intermediário, entre um objeto base e seus clientes, sendo que estes não têm uma referência direta para o objeto base, só para o intermediário" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Requer recorte da imagem do diagrama UML."
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de ambiente WEB precisa utilizar o JSON para armazenar e transmitir dados de um estudante de uma universidade, sendo essas informações: nome, ano de entrada, matrícula e disciplinas. No caso, as informações são do estudante J. Edward, que entrou em 2025, tem a matrícula F234567G9 e está cursando Cálculo 1 e Programação. A representação dessas informações na sintaxe JSON é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "xml",
+            "content": "<estudante>\n  <nome>J Edward</nome>\n  <entrada>2025 </entrada>\n  <matricula>F234567G9 </matricula\n  <disciplinas>Cálculo 1, Programação</disciplinas>\n</estudante>"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "text",
+            "content": "{\n  “nome”:J Edward:”nome”.\n  “entrada”:2025:”entrada”.\n  “matricula”:F234567G9:”matricula”.\n  “disciplinas”:[Cálculo 1,Programação]:“disciplinas”.\n}"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "json",
+            "content": "{\n  “nome”: “J Edward”,\n  “entrada”: 2025,\n  “matricula”: “F234567G9”,\n  “disciplinas”: [“Cálculo 1”,“Programação”]\n}"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "text",
+            "content": "{\n  <J. Edward>\n  <entrada> 2025\n  <matricula>: F234567G9\n  <disciplinas>: Cálculo 1,Programação\n  </J Edward>\n}"
+          }
+        },
+        {
+          "letter": "E",
+          "codeBlock": {
+            "language": "text",
+            "content": "<Estudante>\n  “nome”: “J Edward ”,\n  “entrada”: 2025,\n  “matricula”: “F234567G9”,\n  “disciplinas”: [“Cálculo 1”,”Programação”]\n</Estudante>"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em conformidade com a Lei n.º 14.129, de 29 de março de 2021, que dispõe sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública e altera a Lei n.º 7.116, de 29 de agosto de 1983, a Lei n.º 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), a Lei n.º 12.682, de 9 de julho de 2012, e a Lei n.º 13.460, de 26 de junho de 2017, de acordo com o Art. 4º, as ferramentas digitais e serviços comuns aos órgãos, normalmente ofertados de forma centralizada e compartilhada, necessárias para a oferta digital de serviços e de políticas públicas, recebe a seguinte denominação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "base nacional de serviços públicos" },
+        { "letter": "B", "text": "plataformas de governo digital" },
+        { "letter": "C", "text": "governo como plataforma" },
+        { "letter": "D", "text": "laboratório de inovação" },
+        { "letter": "E", "text": "registros de referência" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o Decreto n.º 9756, de 11 de abril de 2019, que dispõe sobre as regras de unificação dos canais digitais do Governo Federal, em conformidade com o Art. 1º, fica instituído o portal único, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional do Poder Executivo Federal, por meio do qual informações institucionais, notícias e serviços públicos prestados pelo Governo Federal serão disponibilizados de maneira centralizada. Esse portal único é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "GSI" },
+        { "letter": "B", "text": "MCTI" },
+        { "letter": "C", "text": "e-CAC" },
+        { "letter": "D", "text": "FLICKR" },
+        { "letter": "E", "text": "GOV.BR" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

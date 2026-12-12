@@ -1,0 +1,1338 @@
+{
+  "examId": "coseac-uff-96-2025-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Adélia Prado, vencedora do Prêmio Camões 2024, é considerada a maior poeta brasileira da atualidade. No poema “Com licença poética”, a autora afirma: “Cumpro a sina” (Verso 11). De acordo com o texto, “sina” corresponde a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“esta espécie ainda envergonhada” (Verso 5)" },
+        { "letter": "B", "text": "“Não tão feia que não possa casar” (Verso 8)" },
+        { "letter": "C", "text": "“vai carregar bandeira” (Verso 3)" },
+        { "letter": "D", "text": "“Minha tristeza não tem pedigree” (Verso 14)" },
+        { "letter": "E", "text": "“Vai ser coxo na vida” (Verso 17)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O poema de Adélia Prado se assemelha a outro, “Poema de sete faces”, de Carlos Drummond de Andrade, que começa assim: “Quando nasci, um anjo torto/Desses que vivem na sombra/Disse: Vai, Carlos,/ser gauche na vida” (Antologia poética, Editora Record, 2021, p. 14). Nesse caso, o aproveitamento de um texto anterior na construção do atual é considerado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "plágio" },
+        { "letter": "B", "text": "ironia" },
+        { "letter": "C", "text": "intencionalidade" },
+        { "letter": "D", "text": "coesão" },
+        { "letter": "E", "text": "intertextualidade" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No enunciado “Aceito os subterfúgios **que me cabem**,...”(Verso 6), a oração sublinhada – “que me cabem” – tem função de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "assinalar uma circunstância" },
+        { "letter": "B", "text": "indicar uma característica" },
+        { "letter": "C", "text": "substituir um pronome" },
+        { "letter": "D", "text": "apresentar uma nominalização" },
+        { "letter": "E", "text": "introduzir uma aposição" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Leia o trecho a seguir para responder às questões 04 e 05:\n\n“acho o Rio de Janeiro uma beleza e ora sim, ora não, creio em parto sem dor.” (Versos 9-10)\n\nA frase “acho o Rio de Janeiro uma beleza” apresenta uma estrutura",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de predicado verbo-nominal com predicativo do objeto direto" },
+        { "letter": "B", "text": "de predicado verbal com complemento nominal" },
+        { "letter": "C", "text": "de predicado verbo-nominal com predicativo do sujeito" },
+        { "letter": "D", "text": "de predicado nominal com predicativo do sujeito" },
+        { "letter": "E", "text": "de predicado verbal com objeto indireto" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “Ora sim, ora não, creio em parto sem dor”, a expressão “ora...ora” exprime um valor",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "final" },
+        { "letter": "B", "text": "concessivo" },
+        { "letter": "C", "text": "conformativo" },
+        { "letter": "D", "text": "temporal" },
+        { "letter": "E", "text": "condicional" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A expressão “não tem pedigree”, sublinhada no enunciado “minha tristeza **não tem pedigree**” (Verso 14), indica que a tristeza da voz poética é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nobre, afetada – considerando-se o sentido dado pelo eufemismo." },
+        { "letter": "B", "text": "herança de família – considerando-se o sentido dado pela metonímia." },
+        { "letter": "C", "text": "comum, sem distinção – considerando-se o sentido dado pela metáfora." },
+        { "letter": "D", "text": "desconhecida – considerando-se o sentido dado pela comparação." },
+        { "letter": "E", "text": "baseada em mentiras – considerando-se o sentido dado pela denotação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho “**já** a minha vontade de alegria, /sua raiz vai ao meu mil avô” (Versos 15 e 16) —, o emprego da palavra sublinhada (“já”) tem como objetivo orientar discursivamente o enunciado para",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um momento diferente ao de “Vai ser coxo na vida é maldição pra homem” (Verso 17)." },
+        { "letter": "B", "text": "uma condição semelhante à de “minha tristeza” (Verso 14)." },
+        { "letter": "C", "text": "uma informação apenas adicionada à de “sua raiz vai ao meu mil avô” (Verso 16)." },
+        { "letter": "D", "text": "um sentido análogo ao de “Vai ser coxo na vida” (Verso 17)." },
+        { "letter": "E", "text": "uma direção contrária à de “minha tristeza não tem pedigree” (Verso 14)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No enunciado “Vai ser coxo na vida é maldição **pra** homem” (Verso 17), a preposição contraída “pra” é um exemplo de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "arcaísmo" },
+        { "letter": "B", "text": "anacronismo" },
+        { "letter": "C", "text": "regionalismo" },
+        { "letter": "D", "text": "coloquialidade" },
+        { "letter": "E", "text": "prolixidade" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No verso “Mulher é desdobrável. Eu sou.”, temos orações classificadas como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "coordenadas." },
+        { "letter": "B", "text": "absolutas." },
+        { "letter": "C", "text": "relativas." },
+        { "letter": "D", "text": "subordinadas." },
+        { "letter": "E", "text": "principais." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O título da tirinha “As mulheres e o eterno mas...” sugere uma crítica",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ao suposto hábito recorrente de insatisfação feminina." },
+        { "letter": "B", "text": "à suposta dificuldade feminina de empregar conjunções variadas." },
+        { "letter": "C", "text": "ao suposto erro no emprego das conjunções." },
+        { "letter": "D", "text": "às supostas atitudes das mulheres de antigamente." },
+        { "letter": "E", "text": "ao suposto fato de as mulheres estarem sempre se divertindo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto 2 possui tirinha ilustrada na página 4 do PDF original; falas transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "As reticências que finalizam o título “As mulheres e o eterno mas...” se justificam por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reproduzir o corte de fala do enunciador por outro personagem." },
+        { "letter": "B", "text": "assinalar inflexão emocional de entusiasmo." },
+        { "letter": "C", "text": "indicar uma ideia que vai além do enunciado." },
+        { "letter": "D", "text": "marcar suspensão provocada por surpresa de quem fala." },
+        { "letter": "E", "text": "sugerir que o enunciador fala um segredo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto 2 possui tirinha ilustrada na página 4 do PDF original; falas transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "A conjunção “mas”, presente em todos os quadrinhos, veicula ideia de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reforço" },
+        { "letter": "B", "text": "finalidade" },
+        { "letter": "C", "text": "condição" },
+        { "letter": "D", "text": "adição" },
+        { "letter": "E", "text": "oposição" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto 2 possui tirinha ilustrada na página 4 do PDF original; falas transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "Martha Medeiros, autora do texto “Veja o manual prático de virar 'mãe da sua mãe'”, é uma das melhores cronistas brasileiras da atualidade. Para descrever a relação dos filhos com a velhice das mães, Martha emprega vários recursos linguísticos, dentre os quais",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o objeto direto: “Na prática, porém, é um tsunami (...)” (Linha 17)" },
+        { "letter": "B", "text": "o sujeito indeterminado: “Terapeutas, acudam.” (Linhas 32-33)" },
+        { "letter": "C", "text": "o adjunto adnominal: “(...) nossas mães, que tão bem nos cuidaram na infância e na adolescência, agora precisam segurar na nossa mão (...)” (Linhas 8-10)" },
+        { "letter": "D", "text": "o aposto: “Amor existe de sobra, mas com pitadas de impaciência, tempero que não é bem-vindo nesta receita.” (Linhas 33-35)" },
+        { "letter": "E", "text": "a oração adjetiva: “De fato, que oportunidade fabulosa (...) (Linhas 13-14)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "Leia o trecho para responder às questões 14 e 15.\n\n“Ao me visitar, uma amiga trouxe um vinho e o livro ‘A minha mãe é a minha filha’, de Valter Hugo Mãe. Uma edição minúscula, menos de 50 páginas, que trata sobre a relação do autor com sua progenitora. Minúscula no tamanho, claro, pois o assunto é da maior grandeza.” (Linhas 1-6)\n\nA oração “Ao me visitar”, sublinhada no enunciado “**Ao me visitar**, uma amiga trouxe um vinho e o livro ‘A minha mãe é a minha filha’, de Valter Hugo Mãe” (Linhas 1-3), veicula ideia de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modo" },
+        { "letter": "B", "text": "tempo" },
+        { "letter": "C", "text": "espaço" },
+        { "letter": "D", "text": "causa" },
+        { "letter": "E", "text": "consequência" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "No trecho, é exemplo de recurso linguístico próprio de retomada coesiva o emprego de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pronome oblíquo: “Ao me visitar...”, referindo-se à Martha Medeiros." },
+        { "letter": "B", "text": "pronome possessivo: “...com sua progenitora”, referindo-se a “o livro ‘A minha mãe é a minha filha’”." },
+        { "letter": "C", "text": "pronome relativo: “...que trata sobre a relação do autor com sua progenitora”, referindo-se a “Uma edição minúscula, menos de 50 páginas”." },
+        { "letter": "D", "text": "artigo definido: “...o assunto é da maior grandeza”, referindo-se a “assunto”." },
+        { "letter": "E", "text": "artigo indefinido: “...uma amiga trouxe um vinho e o livro ‘A minha mãe é a minha filha’, de Valter Hugo Mãe”, referindo-se à narradora." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "Pode-se dizer que o verbo “virar”, em “... e a ida ao mercado **vira** um passeio na selva” (Linhas 25-26) é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "transitivo direto" },
+        { "letter": "B", "text": "intransitivo" },
+        { "letter": "C", "text": "transitivo indireto" },
+        { "letter": "D", "text": "de ligação" },
+        { "letter": "E", "text": "transitivo direto e indireto" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "São exemplos, respectivamente, de derivação sufixal e regressiva as palavras sublinhadas em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“...o assunto é da maior **grandeza**” (Linha 6) – “os envolvidos precisam de **ajuda**” (Linhas 40-41)" },
+        { "letter": "B", "text": "“...é um **privilégio**...” (Linha 29) - “...que **trata** sobre a relação...” (Linha 4)" },
+        { "letter": "C", "text": "“...faz tudo parecer um **piquenique**...” (Linhas 12-13) - “Uma edição **minúscula**...” (Linha 3)" },
+        { "letter": "D", "text": "“...com pitadas de **impaciência**...” (Linhas 33- 34) – “...tempero que não é **bem-vindo**...” (Linha 34)" },
+        { "letter": "E", "text": "“...é um **tsunami**...” (Linha17) – “...com a leveza **necessária**...” (Linhas 41-42)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "Leia o fragmento seguinte para responder à questão 18:\n\n“Cada pessoa tem seu próprio prazo de validade, e é um privilégio quando se consegue chegar tão longe sem depender dos outros. Mas não é a norma.” (Linhas 28-31)\n\nNo enunciado “e é um privilégio quando **se** consegue chegar tão longe sem depender dos outros” (Linhas 29-31), o emprego do “se” indica:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "realce de termo" },
+        { "letter": "B", "text": "reflexividade do sujeito" },
+        { "letter": "C", "text": "indeterminação do sujeito" },
+        { "letter": "D", "text": "passividade do sujeito" },
+        { "letter": "E", "text": "marca de condição" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "Considerando o enunciado “Na prática, porém, é um tsunami...” (Linha 17), assinale a opção em que a troca do conectivo MANTÉM o sentido do texto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Na prática, por conseguinte, é um tsunami." },
+        { "letter": "B", "text": "Na prática, no entanto, é um tsunami." },
+        { "letter": "C", "text": "Na prática, porquanto, é um tsunami." },
+        { "letter": "D", "text": "Na prática, consoante, é um tsunami." },
+        { "letter": "E", "text": "Na prática, portanto, é um tsunami." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3-pt",
+      "statement": "No enunciado “**Vamos rindo** enquanto dá para rir,...” (linhas 37-38), a locução verbal “vamos rindo” indica ação",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "irrepetível" },
+        { "letter": "B", "text": "finalizada" },
+        { "letter": "C", "text": "hipotética" },
+        { "letter": "D", "text": "possível" },
+        { "letter": "E", "text": "progressiva" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Visando a um atendimento de excelência, o ordenamento jurídico brasileiro dispõe de diversos mecanismos para garantir a eficiência e o controle da qualidade do serviço público prestado. Assim, para evitar a morosidade e a ineficiência nos processos, é assegurado ao administrado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a dilação indevida na resolução dos litígios." },
+        { "letter": "B", "text": "o retardamento abusivo da prestação jurisdicional." },
+        { "letter": "C", "text": "a burocratização dos procedimentos no serviço público." },
+        { "letter": "D", "text": "a celeridade de tramitação apenas dos processos judiciais." },
+        { "letter": "E", "text": "a razoável duração do processo, no âmbito judicial e administrativo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A pluralidade de ideias, o respeito às divergências, a publicidade do exercício do poder e a certeza de que o poder será acessível a todos e exercido de forma precária e transitória, são características do(a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cidadão." },
+        { "letter": "B", "text": "totalitarismo." },
+        { "letter": "C", "text": "democracia." },
+        { "letter": "D", "text": "moral." },
+        { "letter": "E", "text": "ética." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Segundo as Regras Deontológicas contidas no Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), o servidor público não poderá jamais desprezar o elemento ético de sua conduta. Assim, ele terá que decidir, principalmente, entre",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o legal e o ilegal." },
+        { "letter": "B", "text": "o justo e o injusto." },
+        { "letter": "C", "text": "o conveniente e o inconveniente." },
+        { "letter": "D", "text": "o oportuno e o inoportuno" },
+        { "letter": "E", "text": "o honesto e o desonesto." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Considere que um servidor público da administração autárquica federal, ocupante de cargo público efetivo, tenha sido eleito para um mandato eletivo federal. Nesse caso, de acordo com o que dispõe a Constituição Federal, no exercício do mandato o referido servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ficará afastado de seu cargo." },
+        { "letter": "B", "text": "será afastado do cargo, sendo-lhe facultado optar pela sua remuneração." },
+        { "letter": "C", "text": "receberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo." },
+        { "letter": "D", "text": "será demitido de seu cargo." },
+        { "letter": "E", "text": "será exonerado de seu cargo, a bem do serviço público." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Considerando o que prevê a Constituição Federal acerca dos princípios fundamentais, é correto afirmar que um dos fundamentos da República Federativa do Brasil é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a defesa da paz." },
+        { "letter": "B", "text": "a dignidade da pessoa humana." },
+        { "letter": "C", "text": "a garantia do desenvolvimento nacional." },
+        { "letter": "D", "text": "o repúdio ao terrorismo e ao racismo." },
+        { "letter": "E", "text": "a autodeterminação dos povos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Um técnico-administrativo da Universidade Federal Fluminense – UFF, funcionário público de carreira, decidiu intencionalmente atrasar a expedição do diploma de graduação de um aluno da universidade, com a intenção de prejudicá-lo, já que o aluno seria seu desafeto pessoal. Diante do atraso, o estudante teve problemas para assumir o cargo público para o qual havia sido aprovado em concurso público, e por isso decidiu denunciar o caso perante as autoridades.\n\nNessa hipótese, a conduta do funcionário",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é penalmente relevante, podendo configurar o crime de concussão." },
+        { "letter": "B", "text": "é penalmente relevante, podendo configurar o crime de prevaricação." },
+        { "letter": "C", "text": "é penalmente relevante, podendo configurar o crime de corrupção passiva." },
+        { "letter": "D", "text": "é penalmente relevante, podendo configurar o crime de violência arbitrária." },
+        { "letter": "E", "text": "não tem relevância penal, podendo configurar apenas infração administrativa-disciplinar." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Acerca dos atos de improbidade administrativa e a Lei no 8.429/1992, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consideram-se atos de improbidade administrativa as condutas dolosas e culposas tipificadas na Lei no 8.429/1992." },
+        { "letter": "B", "text": "pratica ato de improbidade administrativa o agente público que se omite, fundamentado em interpretação divergente da lei, baseada em jurisprudência não pacificada e minoritária." },
+        { "letter": "C", "text": "o estagiário de órgão público, sem remuneração, não está inserido na definição de agente público para fins de responsabilização por improbidade administrativa." },
+        { "letter": "D", "text": "o sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido." },
+        { "letter": "E", "text": "o agente público que ordena ou permite a realização de despesas não autorizadas em lei ou regulamento comete ato de improbidade administrativa que importa enriquecimento ilícito." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Suponha que um servidor público federal, decida gozar férias de 30 (trinta) dias no mês de dezembro. Nesse caso, segundo a Lei nº 8.112/1990, ele terá direito a receber, além do vencimento, as seguintes vantagens:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adicional noturno e ajuda de férias." },
+        { "letter": "B", "text": "ajuda de custo e gratificação de férias." },
+        { "letter": "C", "text": "gratificação natalina e adicional de férias." },
+        { "letter": "D", "text": "indenização de transporte e diárias de férias." },
+        { "letter": "E", "text": "décimo terceiro salário e indenização de férias." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "sourcePages": [7, 8],
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Um servidor público federal foi acusado de ter praticado o crime de corrupção. Diante disso, contra ele foi ajuizada ação penal no foro competente, bem como foi instaurado processo disciplinar no órgão público onde ele exerce suas funções. É certo que a ação penal teve um trâmite rápido, encerrando-se com a absolvição criminal do servidor com o argumento de inexistência do fato. A ação penal transitou em julgado poucos dias depois, sem recurso das partes. Enquanto isso, o processo disciplinar continuava em andamento.\n\nEm vista dessa situação, é possível dizer que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o processo disciplinar deve se encerrar, sem punição ao servidor, já que a sua responsabilidade administrativa será afastada, considerando que ele foi absolvido da acusação criminal, que negou a existência do fato." },
+        { "letter": "B", "text": "o processo disciplinar deve se encerrar, sem punição ao servidor, já que a sua responsabilidade administrativa será afastada, considerando que a absolvição criminal ocorreu em razão da exclusão da culpabilidade do agente pela inimputabilidade do fato." },
+        { "letter": "C", "text": "há independência entre as instâncias penal e administrativa, devendo o processo disciplinar seguir seu trâmite normal, apesar da absolvição criminal do servidor." },
+        { "letter": "D", "text": "há independência entre as instâncias penal e administrativa, de modo que a absolvição criminal do servidor não acarretou, necessariamente, influência na esfera administrativa." },
+        { "letter": "E", "text": "o servidor deveria ser condenado, tanto criminal, como administrativamente, pela corrupção cometida." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Sobre o instituto do chamamento público, previsto na Lei nº 13.019/2014 (Parcerias entre a Administração Pública e Organizações da Sociedade Civil), é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "por sua simplicidade, o chamamento público não exige a publicação de edital." },
+        { "letter": "B", "text": "a homologação gera direito para a organização da sociedade civil à celebração da parceria." },
+        { "letter": "C", "text": "é facultativa a justificativa quando for selecionada proposta que não seja a mais adequada ao valor de referência constante do chamamento público." },
+        { "letter": "D", "text": "será considerado inexigível o chamamento público na hipótese de guerra, calamidade pública, grave perturbação da ordem pública ou ameaça à paz social." },
+        { "letter": "E", "text": "a administração pública poderá dispensar a realização do chamamento público no caso de urgência decorrente de paralisação ou iminência de paralisação de atividades de relevante interesse público, pelo prazo de até cento e oitenta dias." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O sistema de computação é formado por três elementos ou componentes básicos. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "processador, interface e registrador." },
+        { "letter": "B", "text": "canais, unidade lógica aritmética e memória secundária." },
+        { "letter": "C", "text": "memória secundária, memória principal e unidade de controle." },
+        { "letter": "D", "text": "processador, interface e unidade de armazenamento." },
+        { "letter": "E", "text": "memória principal, memória secundária e processador." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": true
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A memória cache possui duas características que a torna singular. São elas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "baixa velocidade e não volatilidade." },
+        { "letter": "B", "text": "alta velocidade e não volatilidade." },
+        { "letter": "C", "text": "baixa velocidade e volatilidade." },
+        { "letter": "D", "text": "alta velocidade e volatilidade." },
+        { "letter": "E", "text": "baixo custo e não volatilidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Paula é técnica em tecnologia da Informação e identificou 3 arquivos gravados em uma pasta no seu computador: arquivo1.rar; arquivo2.wav e arquivo3.xls. Após analisar a extensão desses 3 arquivos, Paula constatou tratar-se, respectivamente, de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "arquivo compactado, arquivo de vídeo e arquivo do excel." },
+        { "letter": "B", "text": "arquivo executável, arquivo de áudio e arquivo do excel." },
+        { "letter": "C", "text": "arquivo compactado, arquivo de figura e arquivo do excel." },
+        { "letter": "D", "text": "arquivo do acrobat, arquivo de vídeo e arquivo do excel." },
+        { "letter": "E", "text": "arquivo compactado, arquivo de áudio e arquivo do excel." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "João é técnico em tecnologia da informação e está com o Sistema Operacional Linux instalado em seu microcomputador. Ele deseja criar backups de arquivos e diretórios agrupando-os em um único arquivo compactado e para isso ele precisa saber utilizar o seguinte comando do Linux:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "GREP" },
+        { "letter": "B", "text": "MAKE" },
+        { "letter": "C", "text": "TAR" },
+        { "letter": "D", "text": "RMDIR" },
+        { "letter": "E", "text": "PS" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma característica típica da Web 2.0 quando comparada com a Web 1.0:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sítios estruturados com forte vinculação entre estrutura e conteúdo." },
+        { "letter": "B", "text": "necessidade de grande conhecimento de programação web para veicular conteúdo." },
+        { "letter": "C", "text": "sítios organizacionais meramente informativos com baixa interatividade do usuário." },
+        { "letter": "D", "text": "surgimento dos grandes portais de informação." },
+        { "letter": "E", "text": "separação entre a forma e o conteúdo na programação web." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "sourcePages": [8, 9],
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As questões críticas e éticas das redes sociais têm levantado diversos pontos polêmicos como os crimes digitais, direitos autorais, notícias falsas, privacidade e impacto na produtividade. Em relação aos direitos autorais existe uma iniciativa que conduz maior liberdade na disseminação de conteúdos na internet. Essa iniciativa é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Shareware" },
+        { "letter": "B", "text": "Creative Commons" },
+        { "letter": "C", "text": "Licença Berkeley Software Distribution" },
+        { "letter": "D", "text": "Copyright" },
+        { "letter": "E", "text": "Domínio Público" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os modelos de gerenciamento de TI são mecanismos que colocam a governança de TI em prática. Entre os modelos e melhores práticas de mercado, aquele que está diretamente relacionado ao gerenciamento de projetos de TI é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "PRINCE2" },
+        { "letter": "B", "text": "ITIL4" },
+        { "letter": "C", "text": "COBIT" },
+        { "letter": "D", "text": "BSC" },
+        { "letter": "E", "text": "CMMI" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na Computação em Nuvem os serviços podem ser classificados em 3 categorias (SaaS, PaaS e IaaS). É um exemplo de um serviço oferecido pela categoria de plataforma como um serviço PaaS:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "máquinas virtuais" },
+        { "letter": "B", "text": "e-mail" },
+        { "letter": "C", "text": "Windows Azure" },
+        { "letter": "D", "text": "equipamentos de armazenamento" },
+        { "letter": "E", "text": "CRM" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de Sistemas Gerenciadores de Bancos de Dados (SGBD):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Oracle e Tomcat" },
+        { "letter": "B", "text": "MySQL e Apache" },
+        { "letter": "C", "text": "Apache e Tomcat" },
+        { "letter": "D", "text": "IIS e Apache" },
+        { "letter": "E", "text": "PostgreSQL e MySQL" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A transição do sistema em uso na organização para a implantação de sistemas ERP disponíveis no mercado pode ser realizada por meio de três estratégias. São elas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "substituição total, baseado em funcionalidade e unidades organizacionais." },
+        { "letter": "B", "text": "TOTVS, SAP e Oracle." },
+        { "letter": "C", "text": "módulo cliente, módulo fornecedor e módulo empregados." },
+        { "letter": "D", "text": "tática, operacional e gerencial." },
+        { "letter": "E", "text": "filosófica, visão estratégica e tecnologia da informação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na segurança da informação existem diversas técnicas para a proteção das redes corporativas. Uma delas é a criação de redes isoladas de acordo com o perfil de risco dos equipamentos que nelas residirão. Essa técnica é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Sistema de detecção de intrusão (IDS)." },
+        { "letter": "B", "text": "DMZ." },
+        { "letter": "C", "text": "proteção DNS." },
+        { "letter": "D", "text": "Sistema de prevenção de intrusão (IPS)." },
+        { "letter": "E", "text": "Firewall." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na segurança da informação existe um tipo de ataque via internet usado para tornar indisponíveis websites ou serviços na internet por meio de ataques com milhares de computadores infectados. Esse tipo de ataque e sua consequência é caracterizado por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sites falsos com acesso de dados do usuário fazendo-se passar por um site verdadeiro." },
+        { "letter": "B", "text": "phishing, o que permite acesso ao equipamento do usuário." },
+        { "letter": "C", "text": "cavalos de Troia com execução de ações prejudiciais no equipamento do usuário." },
+        { "letter": "D", "text": "DDoS com geração de tráfego de centenas de gigabytes em toda a internet." },
+        { "letter": "E", "text": "injeção com furto de dados de servidores." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A representação dos dados em um arquivo de e-mail sem uma organização específica e a representação dos dados em um cadastro de um paciente com atributos não previamente definidos, são exemplos, respectivamente, de formatos de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dados estruturados e dados semiestruturados." },
+        { "letter": "B", "text": "dados semiestruturados e dados não estruturados." },
+        { "letter": "C", "text": "dados estruturados e dados não estruturados." },
+        { "letter": "D", "text": "dados não estruturados e dados semiestruturados." },
+        { "letter": "E", "text": "dados semiestruturados e dados estruturados." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um Sistema de Gerenciamento de Banco de Dados (SGBD) existe uma vantagem dessa arquitetura a qual proporciona que diferentes sistemas podem utilizar o mesmo conjunto de dados. Essa vantagem é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "maior velocidade no desenvolvimento de software." },
+        { "letter": "B", "text": "gerenciamento padronizado." },
+        { "letter": "C", "text": "compartilhamento de dados." },
+        { "letter": "D", "text": "qualidade dos sistemas." },
+        { "letter": "E", "text": "independência dos dados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "sourcePages": [9, 10],
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura de um data Warehouse os dados são oriundos de vários bancos de dados e há um processo central de ETL composto de três etapas. A(s) etapa(s) em que os dados são analisados para identificar os erros e inconsistências é de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Extração." },
+        { "letter": "B", "text": "Transformação." },
+        { "letter": "C", "text": "Carga." },
+        { "letter": "D", "text": "Extração e Carga." },
+        { "letter": "E", "text": "Transformação e Carga." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Big Data é um conjunto de dados com três características conhecidas. Essas características “3 Vs”, são",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "versatilidade, velocidade e variadas fontes de dados." },
+        { "letter": "B", "text": "valor, validade e volume." },
+        { "letter": "C", "text": "validade, volume e volatilidade." },
+        { "letter": "D", "text": "variadas fontes de dados, velocidade e volume." },
+        { "letter": "E", "text": "volatilidade, validade e velocidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos bancos de dados de grafos, os vértices de um grafo são representados por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nós." },
+        { "letter": "B", "text": "relacionamentos." },
+        { "letter": "C", "text": "folhas." },
+        { "letter": "D", "text": "linhas." },
+        { "letter": "E", "text": "colunas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Windows 10 existe um modo de comando para desligar o computador que coloca o mesmo no modo de baixo consumo de energia, com o sistema sendo executado na memória principal. Esse modo de comando é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Bloqueio." },
+        { "letter": "B", "text": "Suspender." },
+        { "letter": "C", "text": "Desligar." },
+        { "letter": "D", "text": "Reiniciar." },
+        { "letter": "E", "text": "Trocar Usuário." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Silvio foi solicitado por seu colega de trabalho para indicar uma característica da linguagem PHP. Ele, corretamente, respondeu:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "poder ser executado no lado do cliente." },
+        { "letter": "B", "text": "possuir código proprietário." },
+        { "letter": "C", "text": "ter portabilidade." },
+        { "letter": "D", "text": "ser necessário a declaração de variáveis." },
+        { "letter": "E", "text": "ter a estrutura de dados array iniciando na posição 1." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As técnicas de descrição narrativa, fluxograma e pseudocódigo são utilizadas diretamente na representação do (a) (s)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "normalização." },
+        { "letter": "B", "text": "algoritmos." },
+        { "letter": "C", "text": "sistemas operacionais." },
+        { "letter": "D", "text": "mineração de dados." },
+        { "letter": "E", "text": "estruturas de dados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o seguinte algoritmo.\n\nAo final do algoritmo observa-se que",
+      "images": [],
+      "codeBlock": {
+        "language": "portugol",
+        "content": "programa XPTO\n{\n  função inicial ( )\n  {\n    Inteiro num, a, b, c\n    escreva (“Digite um número inteiro:”)\n    leia (a)\n    escreva (“Digite outro número inteiro diferente:”)\n    leia (b)\n    Se (a > b)\n    {\n      num = a\n    } senão\n    {\n      num = b\n      c = num\n    }\n    escreva (num)\n  }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "se a for maior que b, c recebe num." },
+        { "letter": "B", "text": "se a for menor que b, num recebe a." },
+        { "letter": "C", "text": "se a for maior que b, num recebe b." },
+        { "letter": "D", "text": "o maior valor lido é escrito." },
+        { "letter": "E", "text": "o menor valor lido não é armazenado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Carla está trabalhando no Power BI e deseja criar um gráfico para comparar valores distintos de temperatura e umidade relativa do ar, mostrando a possível correlação entre essas duas grandezas. Nesse caso, Carla deve trabalhar com o gráfico de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "barras." },
+        { "letter": "B", "text": "colunas." },
+        { "letter": "C", "text": "pizza." },
+        { "letter": "D", "text": "funil." },
+        { "letter": "E", "text": "dispersão." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Power BI trabalha o relacionamento de dados entre tabelas por meio de cardinalidades. Paulo deseja que cada registro da base de dados primária se relacione apenas com um registro da base secundária e vice-versa. Nesse caso, a cardinalidade aplicada e o tipo de chave são, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "muitos-para-um e chave estrangeira." },
+        { "letter": "B", "text": "um-para-um e chave primária." },
+        { "letter": "C", "text": "um-para-muitos e chave estrangeira." },
+        { "letter": "D", "text": "muitos-para-muitos e chave primária." },
+        { "letter": "E", "text": "um-para-zero e chave secundária." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 11,
+      "validationStatus": "needs_review",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte modelo E-R.\n\n[Figura na página 11 do PDF: Entidade EMPREGADO (atributos: código [chave], nome) — (1,1) — Possui — (0,n) — Entidade fraca DEPENDENTE (atributos: número de sequência, nome)]\n\nCom base nesse modelo E-R, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o atributo número de sequência na tabela DEPENDENTE não é uma chave estrangeira." },
+        { "letter": "B", "text": "na tabela EMPREGADO o atributo código é uma chave estrangeira." },
+        { "letter": "C", "text": "o atributo nome da tabela DEPENDENTE é uma chave primária." },
+        { "letter": "D", "text": "o símbolo losango representa um auto relacionamento entre EMPREGADO e DEPENDENTE." },
+        { "letter": "E", "text": "a entidade DEPENDENTE só existe porque existe a entidade EMPREGADO." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Questão possui figura de modelo E-R na página 11 do PDF original."
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma estrutura de dados do tipo ponteiro, quando a área de memória possui um tamanho predefinido e tenta-se alocar variáveis dinâmicas e, nesse instante, a memória está esgotada, imediatamente ocorre um erro. Esse erro é conhecido por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ponteiro nulo." },
+        { "letter": "B", "text": "desempilhamento." },
+        { "letter": "C", "text": "hashing." },
+        { "letter": "D", "text": "empilhamento." },
+        { "letter": "E", "text": "estouro do heap." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos mecanismos de busca e pesquisa, quando a cada iteração o vetor é percorrido e descobre-se qual o seu menor elemento que passará para a sua posição definitiva, estamos diante do método",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ordenação shell." },
+        { "letter": "B", "text": "bubble sort." },
+        { "letter": "C", "text": "ordenação por seleção direta." },
+        { "letter": "D", "text": "quicksort." },
+        { "letter": "E", "text": "ordenação por inserção." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Manuela está trabalhando no apoio ao desenvolvimento de um aplicativo e seu colega a questionou sobre o que é um servlet na linguagem Java. Manuela, de forma correta, respondeu que se trata de um (a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ferramenta de desenvolvimento." },
+        { "letter": "B", "text": "classe java." },
+        { "letter": "C", "text": "biblioteca de componentes." },
+        { "letter": "D", "text": "framework." },
+        { "letter": "E", "text": "servidor web." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os endereços de rede IPv6 possuem 8 grupos que atendem ao endereço de rede, endereço de sub-rede e endereço do dispositivo. O formato do endereço IPv6 possui no total",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "32 bits." },
+        { "letter": "B", "text": "64 bits." },
+        { "letter": "C", "text": "128 bits." },
+        { "letter": "D", "text": "256 bits." },
+        { "letter": "E", "text": "512 bits." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Túlio recebeu em seu departamento para montagem da rede local um cabo de par trançado do tipo UTP 1000Base-T da categoria 7. Nesse caso, ele reconheceu que se trata de um cabo com taxa de transferência, frequência e tipo de blindagem, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "100 Mbps, 500 MHz e blindado." },
+        { "letter": "B", "text": "1000 Mbps, 250 MHz e não blindado." },
+        { "letter": "C", "text": "1Gbps, 600 MHz e não blindado." },
+        { "letter": "D", "text": "1 Gbps, 100 MHz e blindado." },
+        { "letter": "E", "text": "1000 Mbps, 100 MHz e não blindado." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial após recursos."
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ana está montando uma rede sem fio e precisa localizar automaticamente se existe alguma WLAN da universidade nas proximidades. Para isso ela conectou seu notebook no ambiente onde ela deseja acesso para tentar localizar o caminho deixado pelo ponto de acesso. O caminho que Ana procura é composto por um identificador da rede sem fios e de pacotes curtos enviados pelo ponto de acesso. Esses dois elementos procurados são, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DNS e IP." },
+        { "letter": "B", "text": "WPA2 e DHCP." },
+        { "letter": "C", "text": "SSID e beacon." },
+        { "letter": "D", "text": "DHCP e IP." },
+        { "letter": "E", "text": "TCP e IP." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um sistema de criptografia os algoritmos podem ser classificados em algoritmos de chave simétrica e algoritmos de chave assimétrica. A chave a ser compartilhada nos algoritmos de chave assimétrica e dois exemplos de algoritmo de chave assimétrica são, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pública, DES e IDEA." },
+        { "letter": "B", "text": "privada, RSA e RC." },
+        { "letter": "C", "text": "pública, ElGamal e RSA." },
+        { "letter": "D", "text": "privada, AES e SHA." },
+        { "letter": "E", "text": "pública, PGP e Blowfish." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Camila deparou com uma instrução em SQL com um comando de seleção do tipo SELECT <xxx> FROM <yyy> WHERE <zzz>. Nesse caso, Camila identificou em uma sintaxe correta que xxx, yyy e zzz são, respectivamente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tabela, campos e condição." },
+        { "letter": "B", "text": "campos, tabela e valores." },
+        { "letter": "C", "text": "tabela, campos e valores." },
+        { "letter": "D", "text": "campos, tabela e condição." },
+        { "letter": "E", "text": "valores, tabela e condição." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 12,
+      "validationStatus": "needs_review",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o seguinte diagrama da UML.\n\n[Figura na página 12 do PDF: Atores 'Cliente' e 'Sistema Bancário' ligados às elipses 'Efetuar saque', 'Emitir extrato' e 'Informar saldo']\n\nO cenário supracitado mostra um diagrama da UML conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "diagrama de relacionamento." },
+        { "letter": "B", "text": "diagrama de classes." },
+        { "letter": "C", "text": "diagrama de objetos." },
+        { "letter": "D", "text": "diagrama de sequência." },
+        { "letter": "E", "text": "diagrama de casos de uso." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Questão possui diagrama UML na página 12 do PDF original."
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na orientação a objetos a herança trabalha com dois conceitos básicos intrínsecos. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sobrecarga e polimorfismo." },
+        { "letter": "B", "text": "superclasses e subclasses." },
+        { "letter": "C", "text": "interfaces e pacotes." },
+        { "letter": "D", "text": "associação e extensão." },
+        { "letter": "E", "text": "construtores e métodos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De modo geral, os sistemas integrados de gestão ERP fornecem suporte a três grupos de funcionalidades: back-office, front-end e supply-chain management. Os fornecedores e os recursos humanos estão representados, respectivamente, nos grupos de funcionalidades",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "back-office e front-end." },
+        { "letter": "B", "text": "back-office e supply-chain." },
+        { "letter": "C", "text": "front-end e supply-chain." },
+        { "letter": "D", "text": "supply-chain e back-office." },
+        { "letter": "E", "text": "front-end e back-office." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

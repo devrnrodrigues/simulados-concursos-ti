@@ -1,0 +1,99 @@
+{
+  "id": "ufrrj-52-2026-analista-ti-sistemas",
+  "title": "UFRRJ - Analista de Tecnologia da Informação - Sistemas",
+  "institution": "Universidade Federal Rural do Rio de Janeiro (UFRRJ)",
+  "institutionAcronym": "UFRRJ",
+  "board": "UFRRJ",
+  "boardAcronym": "UFRRJ",
+  "role": "Analista de Tecnologia da Informação - Sistemas",
+  "roleCode": null,
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "roleDutiesSource": "Edital UFRRJ nº 52/2026 — Anexo 1 (Descrição de Atribuições dos Cargos)",
+  "roleDuties": [
+    "Desenvolver sistemas informatizados: Estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; realizar levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
+    "Administrar ambientes informatizados: Monitorar performance do sistema; administrar recursos de rede, ambiente operacional e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",
+    "Prestar suporte técnico ao usuário: Orientar áreas de apoio; consultar documentação técnica; consultar fontes alternativas de informações; simular problemas em ambiente controlado; acionar suporte de terceiros; instalar e configurar software e hardware.",
+    "Treinar usuário: Consultar referências bibliográficas; preparar conteúdo programático, material didático e instrumentos para avaliação de treinamento; determinar recursos audiovisuais, hardware e software; configurar ambiente de treinamento; ministrar treinamento.",
+    "Elaborar documentação para ambientes informatizados: Descrever processos; desenhar diagrama de fluxos de informações; elaborar dicionário de dados, manuais do sistema e relatórios técnicos; emitir pareceres técnicos; inventariar software e hardware; documentar estrutura da rede, níveis de serviços, capacidade e performance e soluções disponíveis; divulgar documentação; elaborar estudos de viabilidade técnica e econômica e especificação técnica.",
+    "Estabelecer padrões para ambientes informatizados: Estabelecer padrão de hardware e software; criar normas de segurança; definir requisitos técnicos para contratação de produtos e serviços; padronizar nomenclatura; instituir padrão de interface com usuário; divulgar utilização de novos padrões; definir metodologias a serem adotadas; especificar procedimentos para recuperação de ambiente operacional.",
+    "Coordenar projetos em ambientes informatizados: Administrar recursos internos e externos; acompanhar execução do projeto; realizar revisões técnicas; avaliar qualidade de produtos gerados; validar produtos junto a usuários em cada etapa.",
+    "Oferecer soluções para ambientes informatizados: Propor mudanças de processos e funções; prestar consultoria técnica; identificar necessidade do usuário; avaliar proposta de fornecedores; negociar alternativas de solução com usuário; adequar soluções a necessidade do usuário; negociar com fornecedor; demonstrar alternativas de solução; propor adoção de novos métodos e técnicas; organizar fóruns de discussão.",
+    "Pesquisar tecnologias em informática: Pesquisar padrões, técnicas e ferramentas disponíveis no mercado; identificar fornecedores; solicitar demonstrações de produto; avaliar novas tecnologias por meio de visitas técnicas; construir plataforma de testes; analisar funcionalidade do produto; comparar alternativas tecnológicas; participar de eventos para qualificação profissional.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "52/2026",
+  "noticeYear": 2026,
+  "examYear": 2026,
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "preliminary",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15
+    },
+    {
+      "id": "ingles",
+      "name": "Inglês",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "TEXTO I — Arte prescrita: médicos passam a recomendar atividades culturais para lidar com depressão e solidão",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "text": "Imagine sair de uma consulta médica com a prescrição de, assim que possível, visitar um museu, ir ao teatro, ao cinema ou a um show — tudo isso sendo seriamente considerado como uma ferramenta de tratamento. Parece insólito, é verdade, mas a prática começa a ganhar força no Brasil e no mundo e tem até nome. São as “prescrições sociais” que miram na necessidade de conexão com o outro e, portanto, na capacidade da arte (e outras atividades coletivas) de aproximar pessoas, contar histórias, partilhar contextos, entre outros aspectos.\n\nProjetos realizados na Bélgica e na Suíça, por exemplo, permitiam que médicos dessem indicações de visitas a museus para quem passa por desafios de ordem psicológica, da depressão ao burnout, como uma forma de promover o bem-estar.\n\nNo Brasil, a conversa sobre atividades artísticas também ocupa as consultas e fazem parte da anamnese (a conversa entre médico e paciente que coleta informações para diagnóstico e tratamento) de diversos psiquiatras.\n\n— A prescrição de atividades culturais entra como uma ferramenta terapêutica adjuvante, ela não substitui medicação — explica Priscila Rocco, psiquiatra e psicoterapeuta do Hospital Sírio-Libanês. — Ela pode colaborar com o alívio do sofrimento psíquico. E, nesse caso, a gente não precisa de um diagnóstico psiquiátrico para oferecer. O nosso foco pode ser aliviar o estresse, por exemplo.\n\nPriscilla explica que um dos ganhos desse tipo de atividade é, basicamente, a manifestação “não verbal” de alguns dos sentimentos. Ou seja, vai além de só incentivar o paciente a sair de casa e dar uma volta, tem a ver com o contato com novas narrativas e interpretações do mundo, da sociedade.\n\nALIADA NA PREVENÇÃO\n\nLuiz Gustavo Zoldan, psiquiatra e gerente médico da unidade de saúde mental do Einstein, diz ainda que esse tipo de prescrição pode ir além e não só “remediar” diagnósticos de saúde já conhecidos, mas trabalhar na promoção da boa saúde, ou seja, na área da prevenção de problemas psíquicos.\n\n— São atividades que ajudam a reduzir estresse, desacelerar o ritmo mental, ampliar a percepção de si, do mundo, gerar emoções positivas, que ajudam a contrabalancear emoções negativas — diz. — Isso contribui para o bem-estar emocional de forma concreta, e tem impacto na promoção de saúde e no cuidado de transtornos como depressão e ansiedade.\n\nA prescrição, dizem os especialistas, não pode ser feita de maneira generalista, mas deve levar em consideração experiências anteriores e os gostos do paciente. Ou seja, se a pessoa costumava ir a exposições e em algum momento deixou de ir, é uma ótima ideia voltar ao hábito de visitar museus. Mostras temáticas sobre assuntos como futebol, música e história — quando se conectam com algo que já despertava uma vontade anterior — também são mais do que válidas. Além disso, o vínculo entre médico e paciente também pesa na hora de aderir, ou não, à indicação.\n\nNo Reino Unido as chamadas “prescrições sociais” miram ainda em pessoas que estão sozinhas ou se sentem isoladas, além de questões mentais diversas. O serviço abrange atividades culturais como grupos de coral, aulas de dança, visitas a galerias, sessões musicais e ainda abre espaço para atividades como grupos esportivos e práticas onde há contato com a natureza.\n\nUma das maiores especialistas no tema em todo o mundo, a pesquisadora e professora Jill Sonke, ligada à Universidade da Flórida, conta que ao menos 40 países adotam algum tipo de prescrição social, e a maior parte dessas localidades conta com prescrições de atividades artísticas. O Canadá e o Reino Unido, ela explica, têm avançado rapidamente nesse tipo de prática.\n\nUma publicação recente da professora Sonke junto a outros pesquisadores, porém, chama atenção ao demonstrar que as atividades culturais têm impactos positivos que vão além dos desafios de ordem mental. Eles podem ser benéficos também para reduzir doenças não transmissíveis, como diabetes e obesidade, que figuram como grandes desafios em termos de saúde global. O estudo — que fez uma revisão de 95 artigos com análises de programas artísticos em 27 países — foi publicado em outubro de 2025 na revista Nature.\n\nREVOLUÇÃO A CAMINHO\n\nEmbora ainda exista uma resistência em incluir atividades artísticas como verdadeiras promotoras de saúde, a professora acredita que viveremos uma verdadeira “revolução”, na qual esse tipo de participação se tornará cada vez mais relevante para a saúde individual e coletiva.\n\nROSÁRIO, Mariana. Arte prescrita: médicos passam a recomendar atividades culturais para lidar com depressão e solidão. O Globo, São Paulo, 4 jan. 2026. Caderno Saúde."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "TEXTO II — Tirinha Bichinhos de Jardim (Clara Gomes)",
+      "questionNumbers": [13, 14, 15],
+      "text": "Descrição da imagem: A imagem é uma tirinha composta por quatro quadrinhos. No primeiro, há dois personagens, paciente e terapeuta, um em frente do outro. No segundo, o paciente inicia o diálogo (\"ESTOU DE VOLTA À TERAPIA...\") e permanece assim, conversando com o seu terapeuta, no terceiro (\"...E TENHO O FIRME PROPÓSITO DE PERMANECER AQUI...\") e quarto quadrinhos (\"...EM SILÊNCIO, ENQUANTO VOCÊ PROFISSIONALMENTE RESOLVE TODOS OS MEUS PROBLEMAS!\").\n\nGOMES, Clara. Bichinhos de Jardim. Disponível em: https://bichinhosdejardim.com. Acesso em: março de 2026."
+    },
+    {
+      "id": "texto-1-en",
+      "title": "TEXTO I — Internet of Things",
+      "questionNumbers": [16, 17, 18],
+      "text": "What is an example of IoT in action?\n\nConsider a truck that communicates the location and temperature of goods in transit, helping logistics teams ensure timely delivery and protect perishable items. Or a factory pump that senses when it’s about to fail and automatically triggers a maintenance alert, preventing costly downtime. That’s the Internet of Things in action, where connected devices generate real-time insights that drive smarter decisions.\n\nIoT helps businesses monitor performance, predict issues before they occur, reduce manual tasks, and respond more quickly to changing conditions. Whether it’s tracking energy usage in a smart building, monitoring inventory in a warehouse, or optimizing routes for delivery vehicles, IoT makes it possible to act on data as it happens, boosting efficiency, improving safety, and supporting proactive operations across industries.\n\nWhy is IoT important to enterprises?\n\nIoT delivers businesses real-time information from the edge of their operations, turning data into actionable insights, choices, and results. It supports organizations by connecting assets, infrastructure, and environments. With real-time monitoring, predictive maintenance can help you cut down on unplanned downtime by:\n- Keeping an eye on the status of your assets and optimizing their performance to make them last longer.\n- Improving visibility along the supply chain, from raw materials to delivery at the last mile.\n- Using AI-powered analytics to make sense of IoT data and speed up decision-making.\n- Allowing innovative ideas to come to life and open up new ways to generate revenue, such as subscription-based or usage-based services.\n\nAdaptado de: https://www.opentext.com/what-is/internet-of-things. Acesso em: 18 fev. 2026."
+    },
+    {
+      "id": "texto-2-en",
+      "title": "TEXTO II — Tirinha (Steinfeld)",
+      "questionNumbers": [19, 20],
+      "text": "Descrição da imagem: O texto é uma tirinha dividida em dois quadros. No primeiro, um homem de roupa social está sentado diante de um computador enquanto fala ao telefone (\"MY COMPUTER DOESN'T WORK! THE HARD DRIVE CRASHED! WHAT DO I DO?!\" — \"DID YOU BACK UP?\"). No segundo, o homem, ainda falando ao telefone, aparece em pé, afastado do computador, com a cadeira caída no chão e encostado à parede. Ele mantém o telefone na mão e apresenta expressão facial de surpresa (\"WHY? IS IT GONNA BLOW?!\").\n\nDisponível em: https://www.chno.co.uk/backups-storage-series-part-3-home-users/1951hard_drive_crash10980_5708058/#prettyPhoto[postimages]/0/. Acesso em: 19 fev. 2026."
+    }
+  ],
+  "sources": {
+    "examFile": "ufrrj-2026-edital-52-analista-ti-sistemas-prova.pdf",
+    "answerKeyFile": "ufrrj-2026-edital-52-analista-ti-sistemas-gabarito.pdf",
+    "noticeFile": "ufrrj-edital-52-2026-completo.pdf",
+    "answerKeyRoleIdentifier": "CARGO: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO/ SISTEMAS",
+    "answerKeyPage": 3
+  }
+}

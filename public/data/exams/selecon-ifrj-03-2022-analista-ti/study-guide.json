@@ -1,0 +1,149 @@
+{
+  "examId": "selecon-ifrj-03-2022-analista-ti",
+  "roleCode": "NS-06",
+  "notice": "03/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII, p. 36",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão, interpretação e tipologia textual",
+              "subtopics": [
+                "Norma culta da Língua Portuguesa, tipologia textual, normas gramaticais e ortográficas.",
+                "Coesão e coerência textual, estrutura frasal, pontuação, acentuação e adequação frente a textos atuais e clássicos literários.",
+                "Relações de intertextualidade e interdiscursividade, identificação de posicionamentos ou perspectivas, paráfrases, paródias e estilizações."
+              ]
+            },
+            {
+              "id": "lp-2",
+              "title": "Morfologia, sintaxe e semântica",
+              "subtopics": [
+                "Ortografia oficial, acentuação gráfica e emprego da crase.",
+                "Emprego das classes de palavras; emprego/correlação de tempos e modos verbais.",
+                "Valor semântico das preposições, conjunções, locuções e advérbios.",
+                "Sintaxe da oração e do período; orações coordenadas e subordinadas.",
+                "Pronomes e regras pronominais; formação de palavras; concordância e regência nominal e verbal; significação das palavras."
+              ]
+            },
+            {
+              "id": "lp-3",
+              "title": "Redação, gêneros e práticas de linguagem",
+              "subtopics": [
+                "Normas para elaboração de redações; adequação da linguagem ao tipo de documento e do formato ao gênero.",
+                "Recursos e variações linguísticas; oralidade, leitura/escuta, produção (escrita e multissemiótica) e análise linguística/semiótica."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao-e-etica",
+      "discipline": "Legislação e Ética",
+      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII, p. 36",
+      "groups": [
+        {
+          "id": "le-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "le-1",
+              "title": "Legislação constitucional, estatutária e institucional",
+              "subtopics": [
+                "Constituição da República Federativa do Brasil: artigos 1º ao 15.",
+                "Lei nº 8.112/1990: Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais.",
+                "Lei nº 9.394/1996: Lei de Diretrizes e Bases da Educação.",
+                "Lei nº 8.069/1990: Estatuto da Criança e do Adolescente.",
+                "Lei nº 13.185/2015: Programa de Combate à Intimidação Sistemática (Bullying).",
+                "Resolução nº 16/2011 do Conselho Superior: Regimento Geral do IFRJ."
+              ]
+            },
+            {
+              "id": "le-2",
+              "title": "Ética no serviço público e Direito Administrativo",
+              "subtopics": [
+                "Lei nº 8.027/1990: Código de Ética dos Servidores Públicos.",
+                "Ética e moral; ética, princípios e valores; ética e democracia (exercício da cidadania); ética e função pública; princípios do Direito Administrativo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII (Analista de Tecnologia da Informação), pp. 37–39",
+      "groups": [
+        {
+          "id": "ce-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "Lógica de programação e estruturas de dados",
+              "subtopics": [
+                "Construção de algoritmos, tipos de dados, variáveis, constantes, estruturas de controle, seleção, repetição e desvio, passagem de parâmetros, recursividade, programação estruturada e OO.",
+                "Métodos de ordenação, pesquisa e hashing; listas lineares (ordenadas, encadeadas, pilhas e filas) e árvores."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "Engenharia de software, requisitos, métodos ágeis e qualidade",
+              "subtopics": [
+                "Arquitetura de software: multicamadas, padrões de projeto, MVC, SOA, arquitetura web.",
+                "Engenharia de requisitos: elicitação, gerenciamento, especificação, validação e prototipação.",
+                "Métodos ágeis: Scrum, XP, Kanban, user stories, product backlog, entrega e integração contínuas, TDD, ATDD, BDD e automação de testes.",
+                "Qualidade e testes de software: Processo Unificado, Análise por Pontos de Função (IFPUG e NESMA), CMMI, ISO 9001, ISO/IEC 12207 e ISO/IEC 25000.",
+                "Análise e projeto orientados a objetos: UML, padrões de projeto; POO (classes, objetos, herança, polimorfismo, interfaces, exceções)."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "Bancos de dados, BI e linguagem/tecnologias de programação",
+              "subtopics": [
+                "SGBDs (IBM DB2 e MS SQL Server), SQL (consultas, subconsultas, triggers, views, functions, stored procedures, cursores), modelagem relacional, normalização, self BI, governança de dados, Data Warehouse, Data Mining e OLAP.",
+                "Linguagens e tecnologias: Java EE, .NET, JavaScript, AJAX, HTML, CSS, XML/XSD/XSLT, SOAP, REST, JSON, AngularJS, microsserviços, DevOps, mobile (Android/iOS), JPA/JSF/JNDI/JDBC.",
+                "Interação Homem-Máquina (IHC), usabilidade e segurança no desenvolvimento (SDL, revisão de código, controles web)."
+              ]
+            },
+            {
+              "id": "ce-4",
+              "title": "Gestão de projetos, governança e serviços de TI",
+              "subtopics": [
+                "Computação em nuvem (IaaS, PaaS, SaaS; privada, pública, híbrida), middlewares, mensageria, BPEL e BPMN.",
+                "Gerência de projetos: PMBoK, Lean, Kanban e Scrum.",
+                "Gerenciamento de serviços de TI: ITIL v3 (estratégia, desenho, transição, operação e melhoria).",
+                "Governança de TI: COBIT 5 (domínios, processos e objetivos de controle)."
+              ]
+            },
+            {
+              "id": "ce-5",
+              "title": "Sistemas de computação e sistemas operacionais",
+              "subtopics": [
+                "Organização de computadores, álgebra booleana, Von Neumann, RISC/CISC, compiladores, ligadores e interpretadores.",
+                "Sistemas operacionais: gerenciamento de memória, processador, periféricos, sistemas de arquivos, SAN/NAS, virtualização e RAID."
+              ]
+            },
+            {
+              "id": "ce-6",
+              "title": "Redes de computadores, telecomunicações e segurança corporativa",
+              "subtopics": [
+                "Comunicação de dados, switching/roteamento (RIP, OSPF, BGP), Ethernet, GPON, MPLS, QoS, família TCP/IP, IPv4/IPv6, cabeamento estruturado, redes sem fio (802.1x, EAP, WEP, WPA, WPA2).",
+                "Perímetro de segurança (firewalls, IDS/IPS, proxies, NAT), SAN/Fibre Channel, VPNs (IPSec, L2TP), gerenciamento (SNMP, RMON) e VoIP.",
+                "Segurança corporativa: NGFW, EPP, DLP, WAF, SSO, DNSSEC, SIEM, PAM, criptografia, ataques TCP/IP, SAST/DAST/PenTest, NBR ISO/IEC 27001:2013 e 27002:2013, LGPD (Lei nº 13.709/2018)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

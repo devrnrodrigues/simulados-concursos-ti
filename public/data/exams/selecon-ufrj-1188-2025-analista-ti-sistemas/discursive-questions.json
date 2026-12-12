@@ -1,0 +1,73 @@
+{
+  "examId": "selecon-ufrj-1188-2025-analista-ti-sistemas",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "statement": "O Decreto n.º 12.572, de 4 de agosto de 2025, institui a Política Nacional de Segurança da Informação e dispõe sobre a governança da segurança da informação no âmbito da administração pública federal. Em uma instituição pública federal, precisa-se implementar, de forma clara, os instrumentos que vão ser utilizados para aplicar essa Política Nacional de Segurança da Informação. Apresente esses instrumentos, que são definidos no decreto referido.",
+      "images": [],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    },
+    {
+      "id": "d02",
+      "number": 2,
+      "sourcePage": 12,
+      "validationStatus": "needs_review",
+      "statement": "Uma equipe de Ciência de Dados confeccionou o diagrama \"entidade-relacionamento\" de um banco de dados, criado via MySQL. Esse diagrama pode ser observado a seguir.\n{{img:0}}\nCom base no diagrama, as situações a), b) e c) abaixo devem ser resolvidas. Para tanto, utilize scripts SQL.",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-analista-ti-sistemas/assets/d2-der.png",
+          "alt": "Diagrama entidade-relacionamento com as tabelas Pessoa e Projeto",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "items": [
+        {
+          "letter": "A",
+          "prompt": "Criar a tabela \"Pessoa\", com todos os campos, tipos e restrições;"
+        },
+        {
+          "letter": "B",
+          "prompt": "Obter somente as matrículas e os nomes de todos os funcionários que trabalham no projeto de nome \"projeto1\";"
+        },
+        {
+          "letter": "C",
+          "prompt": "Descobrir quais projetos (nome do projeto) não têm pessoas alocadas."
+        }
+      ],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    },
+    {
+      "id": "d03",
+      "number": 3,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "statement": "Uma empresa está iniciando a etapa de análise de requisitos para a construção de um novo software de controle de material de TI. Para isso, é importante reconhecer os conceitos e elementos básicos de uma análise de requisitos de sistema. A partir disso:",
+      "images": [],
+      "items": [
+        {
+          "letter": "A",
+          "prompt": "Indique pelo menos três métodos usados para levantamento de requisitos;"
+        },
+        {
+          "letter": "B",
+          "prompt": "Indique uma categoria de requisitos funcionais e uma categoria de requisitos não funcionais que podem ser aplicados a esse sistema;"
+        },
+        {
+          "letter": "C",
+          "prompt": "Escreva um caso de uso referente ao controle de entrada de material através do Setor de Compras. A resposta deve ser descritiva (não serão aceitos desenhos), indicar atores, possíveis entradas e saídas e um esboço do fluxo básico ou normal."
+        }
+      ],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    }
+  ]
+}

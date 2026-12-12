@@ -1,0 +1,73 @@
+{
+  "id": "selecon-ufrj-1188-2025-analista-ti-sistemas",
+  "title": "UFRJ - Analista de Tecnologia da Informação - Sistemas",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "SELECON - Instituto Nacional de Seleções e Concursos",
+  "boardAcronym": "SELECON",
+  "role": "Analista de Tecnologia da Informação - Sistemas",
+  "roleCode": "E-005",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "roleDutiesSource": "Edital UFRJ nº 1.188/2025 — Anexo III (Descrição sumária dos cargos)",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados.",
+    "Prestar treinamento e suporte técnico ao usuário.",
+    "Elaborar documentação técnica.",
+    "Estabelecer padrões.",
+    "Coordenar projetos e oferecer soluções para ambientes informatizados.",
+    "Pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "1.188/2025",
+  "noticeYear": 2025,
+  "examYear": null,
+  "durationMinutes": 300,
+  "objectiveCount": 50,
+  "discursiveCount": 3,
+  "discursiveMaxScore": 10,
+  "annulledQuestions": [10, 15, 19, 27, 31],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "administracao-publica",
+      "name": "Conhecimentos de Administração Pública",
+      "startQuestion": 1,
+      "endQuestion": 12,
+      "questionCount": 12
+    },
+    {
+      "id": "conhecimentos-gerais",
+      "name": "Conhecimentos Gerais",
+      "startQuestion": 13,
+      "endQuestion": 24,
+      "questionCount": 12
+    },
+    {
+      "id": "informatica",
+      "name": "Conhecimentos de Informática",
+      "startQuestion": 25,
+      "endQuestion": 30,
+      "questionCount": 6
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 50,
+      "questionCount": 20
+    }
+  ],
+  "sources": {
+    "examFile": "selecon-2026-ufrj-analista-de-tecnologia-da-informacao-sistemas-prova.pdf",
+    "answerKeyFile": "selecon-2026-ufrj-administrador-gabarito.pdf",
+    "noticeFile": "selecon-ufrj-edital-1188-2025-completo.pdf",
+    "answerKeyRoleIdentifier": "E-005 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - SISTEMAS",
+    "answerKeyPage": 1
+  }
+}

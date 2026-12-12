@@ -1,0 +1,210 @@
+{
+  "examId": "coseac-uff-96-2025-tecnico-ti",
+  "roleCode": "D-209",
+  "notice": "96/2025",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático Nível Médio (COSEAC/UFF), p. 1",
+      "groups": [
+        {
+          "id": "pt-geral",
+          "title": "Programa oficial (para todos os cargos)",
+          "items": [
+            {
+              "id": "pt-1",
+              "title": "Variação linguística",
+              "subtopics": [
+                "Língua portuguesa, a variedade padrão e a variação: variantes diatópicas, diastráticas, diafásicas, diacrônicas e diamésicas."
+              ]
+            },
+            {
+              "id": "pt-2",
+              "title": "Ortografia, acentuação e pontuação",
+              "subtopics": [
+                "Ortografia oficial.",
+                "Acentuação gráfica.",
+                "Pontuação."
+              ]
+            },
+            {
+              "id": "pt-3",
+              "title": "Léxico, morfologia e morfossintaxe",
+              "subtopics": [
+                "Léxico e significação das palavras.",
+                "Classes, estrutura e formação de palavras.",
+                "Flexão nominal e verbal; emprego de tempos e modos verbais.",
+                "Concordância, regência e colocação.",
+                "Estrutura sintática da frase; processos de conexões e conectores."
+              ]
+            },
+            {
+              "id": "pt-4",
+              "title": "Estilística, texto e discurso",
+              "subtopics": [
+                "Estilo e figuras de linguagem.",
+                "Texto e discurso.",
+                "Critérios de textualidade: coesão, coerência, informatividade, intencionalidade, aceitabilidade, situacionalidade e intertextualidade.",
+                "Processos de referenciação.",
+                "Gêneros textuais e tipos de textos: descritivo, narrativo, expositivo, argumentativo e injuntivo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções Básicas de Administração Pública",
+      "sourceReference": "Conteúdo Programático Nível Médio (COSEAC/UFF), pp. 1–2",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Programa oficial (para todos os cargos)",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "Ética e Serviço Público",
+              "subtopics": [
+                "Ética e Moral: conceito, princípios e valores.",
+                "Ética e democracia: exercício da cidadania.",
+                "Princípios do atendimento de excelência: a ética na Administração Pública.",
+                "Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "Normas Constitucionais",
+              "subtopics": [
+                "Constituição Federal de 1988: art. 1º a 16 e art. 37 ao 41."
+              ]
+            },
+            {
+              "id": "adm-3",
+              "title": "Responsabilidade e Regime Jurídico do Servidor",
+              "subtopics": [
+                "Punição do servidor pela conduta antiética (demais esferas de responsabilidade): Lei nº 8.429/92 (Lei de Improbidade Administrativa) e Decreto-Lei nº 2.848/1940 (Código Penal), artigos 312 a 327 (Crimes praticados pelo funcionário público contra a Administração Pública).",
+                "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais)."
+              ]
+            },
+            {
+              "id": "adm-4",
+              "title": "Legislação Administrativa Complementar",
+              "subtopics": [
+                "Lei nº 9.784/1999 (Processo administrativo no âmbito da Administração Pública Federal).",
+                "Lei nº 12.527/2011 (Lei de Acesso à Informação).",
+                "Lei nº 11.107/2005 (Contratação de Consórcios Públicos).",
+                "Lei nº 13.019/2014 (Parcerias entre a Administração Pública e Organizações da Sociedade Civil)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Conteúdo Programático Nível Médio (COSEAC/UFF), pp. 11–13",
+      "groups": [
+        {
+          "id": "esp-tti",
+          "title": "Programa oficial — Técnico de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "tti-1",
+              "title": "Hardware",
+              "subtopics": [
+                "Conceitos. Arquitetura e funcionamento de computadores.",
+                "CPU e Processadores, memórias, placa-mãe, barramentos, interfaces, chipset, impressoras e periféricos."
+              ]
+            },
+            {
+              "id": "tti-2",
+              "title": "Software",
+              "subtopics": [
+                "Conceitos, arquivos, pastas e estruturas de disco, utilização, configurações, diagnóstico e solução de falhas de hardware e software.",
+                "Software livre, software básico, software utilitário, software aplicativo e interfaces.",
+                "Tecnologias de computação móvel e aplicativos móveis.",
+                "Conceitos de virtualização e cloud computing. Ferramentas de suporte remoto."
+              ]
+            },
+            {
+              "id": "tti-3",
+              "title": "Sistemas Operacionais",
+              "subtopics": [
+                "Conceitos. Processo de inicialização do Sistema Operacional. Instalação, configuração e gerenciamento de sistemas operacionais.",
+                "Sistema de pastas, diretórios e arquivos. Segurança de arquivos. Sistemas operacionais multimídia.",
+                "Linux, Unix e Windows: conceitos, sistema de arquivos, comandos, operações, manipulação de arquivos, gerenciamento de arquivos, usuários e permissões, configurações, recursos e utilização.",
+                "Scripts e comandos em linha de comando (Windows CMD e Linux Shell)."
+              ]
+            },
+            {
+              "id": "tti-4",
+              "title": "Orientação a Objetos",
+              "subtopics": [
+                "Conceitos, objetos, classes, interfaces, métodos, assinatura, abstração, herança, encapsulamento, polimorfismo e sobrecarga.",
+                "Identificação e utilização da UML 2.0."
+              ]
+            },
+            {
+              "id": "tti-5",
+              "title": "Estrutura de Dados e Algoritmos",
+              "subtopics": [
+                "Conceitos. Elementos de estruturas de dados, mecanismos de busca e pesquisa, interpretação e escrita de algoritmos.",
+                "Representação de algoritmos, estruturas de controle e modularização.",
+                "Conhecimento dos algoritmos gráficos e narrativos."
+              ]
+            },
+            {
+              "id": "tti-6",
+              "title": "Linguagem de Programação e Desenvolvimento Web",
+              "subtopics": [
+                "Conceitos. Linguagens Compiladas x Linguagens Interpretadas. Características das principais linguagens de programação. Linguagens de 1ª, 2ª, 3ª e 4ª gerações.",
+                "Java, Python, PHP, ASP.net, C#, HTML, CSS, JavaScript e Microsoft Power BI: conceitos, bibliotecas, variáveis, operadores, métodos, expressões, estruturas de controle de fluxo, manipulação de dados, funções e orientação a objetos, pacotes, modificadores, coleções, principais APIs, tratamento de erros e exceções, criação de sites, formulários com HTML e CSS, e acesso a banco de dados.",
+                "ODBC e JDBC; funções de acesso a banco de dados. Aplicativos web e web services.",
+                "Arquitetura Java J2EE, J2SE, J2SDK e J2ME: conceitos, fundamentos e sintaxe. Desenvolvimento de aplicações e interfaces gráficas. Uso de servlets e JSP. RichFaces, JBoss. IDEs: conceitos, Eclipse. Acesso a dados com JSP. SOAP, Webserver e servlets. Apache e Tomcat.",
+                "Linguagens da web de marcação, transformação e apresentação. Conceito e padrões da tecnologia web, intranets e extranets. Mecanismos de busca na internet."
+              ]
+            },
+            {
+              "id": "tti-7",
+              "title": "Linguagem SQL e Banco de Dados",
+              "subtopics": [
+                "Linguagem SQL: conceitos, comandos, cláusulas, operadores, relacionamento utilizando operadores e funções.",
+                "Padrão ANSI para arquitetura de SGBD. Modelo Conceitual, Lógico e Físico. Modelos (relacional, de rede, hierárquico, multidimensional, documental e grafo).",
+                "Álgebra relacional, cálculo relacional, normalização e desnormalização, transações.",
+                "Modelagem E-R (entidades, atributos, relacionamentos, cardinalidade, generalização e especialização), mapeamentos no modelo relacional, DDL e DML.",
+                "Data Warehouse, Data Mining e Data Marts. Sites de Busca, Linguagem de Comandos do Google e metabuscadores.",
+                "Gerenciamento de Arquivos: organização de arquivos, métodos de acesso, alocação de espaço em disco, proteção de acesso, ACL, tipos de sistemas de arquivo.",
+                "Criação de tabelas, visões, controle de acesso aos dados, consultas hierárquicas e analíticas, operadores de conjuntos, declaração e manipulação de dados, cláusulas, funções de agregação, junções, operações em tabelas, expressões condicionais.",
+                "Procedimentos de extração, transformação e carga (ETL), triggers, stored procedures, concorrência, segurança, otimização e bancos de dados centralizados x distribuídos.",
+                "Conceitos e fundamentos de MySQL, PostgreSQL, SQLite, Oracle, SQL Server, Firebird e DBX. Banco de Dados NoSQL."
+              ]
+            },
+            {
+              "id": "tti-8",
+              "title": "Tecnologia da Informação",
+              "subtopics": [
+                "Conceitos. Sistemas de Informação, Infraestrutura de TI e Sistemas de Suporte, Sistemas de Planejamento e Controle Operacionais, Web 2.0 e Mídia Social.",
+                "Aplicações corporativas (ERP, SCM, CRM, B2B e Computação em nuvem), Business Intelligence e Suporte à Decisão, Data Warehouse e Data Mart, OLAP, ETL e Big Data.",
+                "Planejamento Estratégico de TI, Gestão de Processos de Negócio e Desenvolvimento de Sistemas.",
+                "Ecologia Global, Ética e Responsabilidade Social. Redes Sociais e Web 2.0.",
+                "Modelos e melhores práticas de governança de TI. Transformação digital."
+              ]
+            },
+            {
+              "id": "tti-9",
+              "title": "Segurança da Informação e Redes de Computadores",
+              "subtopics": [
+                "Segurança da informação: conceitos e princípios; segurança em redes de computadores, vulnerabilidades, mecanismos de ataques e defesa, políticas de segurança, sistemas de criptografia e assinatura eletrônica, backup e recuperação de dados, firewalls, antivírus, antispywares.",
+                "Redes de computadores: conceitos, topologia, tipos e protocolos, estrutura e arquitetura, formas e meios de transmissão e comunicação, equipamentos de conectividade, endereçamento IP, DNS, DHCP, NAT, VPN, firewall, tecnologias, redes sem fio e segurança em redes, ferramentas, aplicativos e serviços, montagem e manutenção de redes.",
+                "Modelo de referência OSI e modelo TCP/IP."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

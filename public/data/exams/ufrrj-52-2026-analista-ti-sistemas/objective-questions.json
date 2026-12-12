@@ -1,0 +1,1229 @@
+{
+  "examId": "ufrrj-52-2026-analista-ti-sistemas",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Levando-se em consideração as características formais desse texto, bem como seu conteúdo, é possível afirmar que ele é um exemplar do gênero jornalístico denominado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "notícia." },
+        { "letter": "B", "text": "crônica." },
+        { "letter": "C", "text": "editorial." },
+        { "letter": "D", "text": "reportagem." },
+        { "letter": "E", "text": "resenha crítica." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A ideia central do texto é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A \"prescrição social\" vem se consolidando para quem passa por desafios de ordem psicológica." },
+        { "letter": "B", "text": "As atividades artísticas têm aproximado, cada vez mais, psiquiatras de seus pacientes." },
+        { "letter": "C", "text": "A prática atual de prescrições sociais está ganhando força no Brasil e no mundo." },
+        { "letter": "D", "text": "As \"prescrições sociais\" têm impactos positivos, porque estão centradas em atividades esportivas." },
+        { "letter": "E", "text": "A ida ao museu ou ao teatro é uma ferramenta terapêutica relevante para a saúde individual." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A função que predomina no texto é a referencial, uma vez que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atua sobre o interlocutor, procurando convencê-lo de se render às prescrições sociais." },
+        { "letter": "B", "text": "coloca em evidência o canal de comunicação pelo uso do verbo “imagine” no imperativo." },
+        { "letter": "C", "text": "privilegia apresentar conteúdo de base informativa sobre as prescrições sociais." },
+        { "letter": "D", "text": "relaciona atividades artísticas para quem apresenta problemas de ordem psicológica." },
+        { "letter": "E", "text": "descreve atividades culturais que impactam positivamente quem sofre de solidão." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em “São as “prescrições sociais” que **miram** na necessidade de conexão com o outro” (1º§), o verbo “mirar” comporta-se como transitivo indireto, uma vez que assume o sentido de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fixar." },
+        { "letter": "B", "text": "visar." },
+        { "letter": "C", "text": "analisar." },
+        { "letter": "D", "text": "apontar." },
+        { "letter": "E", "text": "observar." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "“São as ‘prescrições sociais’ que miram na necessidade de conexão com o outro **e**, **portanto**, na capacidade da arte (e outras atividades coletivas) de aproximar pessoas, contar histórias, partilhar contextos, entre outros aspectos”. (1º§)\n\nNo trecho, as palavras em destaque estabelecem, respectivamente, relação de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adição e conclusão." },
+        { "letter": "B", "text": "adição e finalidade." },
+        { "letter": "C", "text": "adversativa e finalidade." },
+        { "letter": "D", "text": "comparação e conclusão." },
+        { "letter": "E", "text": "adversativa e comparação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "“[..] a professora acredita que viveremos uma verdadeira **“revolução”**, na qual esse tipo de participação se tornará cada vez mais relevante para a saúde individual e coletiva [...] (12º §)\n\nA palavra destacada pode ser substituída, sem alteração de sentido do fragmento, por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "guerra." },
+        { "letter": "B", "text": "tumulto." },
+        { "letter": "C", "text": "subversão." },
+        { "letter": "D", "text": "insurreição." },
+        { "letter": "E", "text": "reviravolta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Há uma conjunção e uma preposição destacadas, nessa ordem, em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“No Brasil, a conversa **sobre** atividades artísticas também ocupa **as** consultas e fazem parte da anamnese [...]”(3º§)" },
+        { "letter": "B", "text": "“Ela pode colaborar **com** o alívio do sofrimento psíquico. E, **nesse** caso, a gente não precisa de um diagnóstico psiquiátrico para oferecer.” (4º§)" },
+        { "letter": "C", "text": "“Isso contribui **para** o bem-estar emocional de forma concreta, e tem impacto na promoção de saúde e no cuidado de transtornos **como** depressão e ansiedade.” (7º§)" },
+        { "letter": "D", "text": "“A prescrição, dizem os especialistas, não pode ser feita de maneira generalista, **mas** deve levar em consideração experiências anteriores **e** os gostos do paciente.” (8º§)" },
+        { "letter": "E", "text": "“Projetos realizados na Bélgica e na Suíça, por exemplo, permitiam **que** médicos dessem indicações de visitas a museus para quem passa **por** desafios de ordem psicológica” (2º§)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A alternativa que apresenta duas orações coordenadas assindéticas é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "‘São as “prescrições sociais” que miram na necessidade de conexão com o outro [...]’ (1º§)" },
+        { "letter": "B", "text": "“— A prescrição de atividades culturais entra como uma ferramenta terapêutica adjuvante, ela não substitui medicação [...]” (4º§)" },
+        { "letter": "C", "text": "“A prescrição, dizem os especialistas, não pode ser feita de maneira generalista, mas deve levar em consideração experiências anteriores e os gostos do paciente.” (8º§)" },
+        { "letter": "D", "text": "‘No Reino Unido as chamadas “prescrições sociais” miram ainda em pessoas que estão sozinhas ou se sentem isoladas [...]’ (9º§)" },
+        { "letter": "E", "text": "“O estudo — que fez uma revisão de 95 artigos com análises de programas artísticos em 27 países — foi publicado em outubro de 2025 na revista Nature.” (11º§)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em ‘Luiz Gustavo Zoldan, **psiquiatra e gerente médico da unidade de saúde mental do Einstein**, diz ainda que esse tipo de prescrição pode ir além e não só “remediar” diagnósticos de saúde [...]’ (6º§), o termo destacado assume a função sintática de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adjunto adverbial." },
+        { "letter": "B", "text": "adjunto adnominal." },
+        { "letter": "C", "text": "aposto explicativo." },
+        { "letter": "D", "text": "complemento verbal." },
+        { "letter": "E", "text": "complemento nominal." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Assinale a alternativa que apresenta o núcleo do sujeito da seguinte oração: “... e ainda **abre** espaço para atividades como grupos esportivos e práticas onde há contato com a natureza.” (8º§).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“coral”." },
+        { "letter": "B", "text": "“dança”." },
+        { "letter": "C", "text": "“espaço”." },
+        { "letter": "D", "text": "“contato”." },
+        { "letter": "E", "text": "“serviço”." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Considere o seguinte fragmento do texto: “Projetos realizados na Bélgica e na Suíça, por exemplo, permitiam que médicos dessem indicações de visitas **a** museus para quem passa por desafios de ordem psicológica [...]” (2º§)\n\nNo trecho, o termo em destaque, por ser apenas uma preposição, não recebe acento grave. A alternativa em que se verifica o mesmo caso é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“[...] Ou seja, vai além de só incentivar o paciente a sair de casa e dar uma volta, tem a ver com o contato com novas narrativas e interpretações do mundo, da sociedade.[...]” (5º §)" },
+        { "letter": "B", "text": "“— São atividades que ajudam a reduzir estresse, desacelerar o ritmo mental, ampliar a percepção de si, do mundo, gerar emoções positivas [...]”(7º§)" },
+        { "letter": "C", "text": "“[...] No Reino Unido as chamadas “prescrições sociais” miram ainda em pessoas que estão sozinhas ou se sentem isoladas, além de questões mentais diversas.[...]” (9º§)" },
+        { "letter": "D", "text": "“ [...] Uma publicação recente da professora Sonke junto a outros pesquisadores, porém, chama atenção ao demonstrar que as atividades culturais têm impactos positivos [...]”(11º§)" },
+        { "letter": "E", "text": "“[...] esse tipo de participação se tornará cada vez mais relevante para a saúde individual e coletiva [...]”(12º§)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O pronome substitui o complemento verbal, de maneira adequada, em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“[...] visitar um museu [...]” – vistá-lo." },
+        { "letter": "B", "text": "“[...] ela não substitui medicação[...]” – substitui-na." },
+        { "letter": "C", "text": "“[...] O serviço abrange atividades culturais [...]” – abrange-lhe." },
+        { "letter": "D", "text": "“[...] e ainda abre espaço para atividades [...]” – abre-lhe." },
+        { "letter": "E", "text": "“[...] e paciente também pesa na hora de aderir, ou não, à indicação [...]” – aderi-las." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 10,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O emprego das reticências, nos quadrinhos da tirinha, tem por objetivo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "revelar diálogo marcado pela sintonia." },
+        { "letter": "B", "text": "causar expectativa e surpresa no leitor." },
+        { "letter": "C", "text": "realçar cortes contínuos de pensamentos." },
+        { "letter": "D", "text": "preparar o leitor para um desfecho ilógico." },
+        { "letter": "E", "text": "mostrar oscilações na fala do personagem." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto II possui tirinha na página 10 do PDF original; falas e descrição transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 11,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O humor da tirinha se constrói por meio do/da",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "contraste entre a visão do paciente sobre a terapia e a da postura impassível do terapeuta." },
+        { "letter": "B", "text": "oposição entre a fala bastante ingênua do paciente e a atitude negligente do terapeuta." },
+        { "letter": "C", "text": "destaque à forma despachada do emissor e do modo autoritário como o terapeuta reage." },
+        { "letter": "D", "text": "dúvida do paciente sobre a função da terapia e da surpresa provocada no terapeuta." },
+        { "letter": "E", "text": "questionamento realizado pelo paciente ao terapeuta e a reação do terapeuta." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto II possui tirinha na página 10 do PDF original; falas e descrição transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Na oração “... Estou de volta **à terapia**”, o termo em destaque é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "predicativo." },
+        { "letter": "B", "text": "objeto indireto." },
+        { "letter": "C", "text": "agente da passiva." },
+        { "letter": "D", "text": "adjunto adnominal." },
+        { "letter": "E", "text": "complemento nominal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-1-en",
+      "statement": "O objetivo central do texto é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "discutir a Internet das Coisas, apresentando seus prós e contras para as empresas." },
+        { "letter": "B", "text": "definir o que é a Internet das Coisas e comentar sobre os benefícios para o mundo inteiro." },
+        { "letter": "C", "text": "explicar o que é a Internet das Coisas e o porquê de ela ser importante para as empresas." },
+        { "letter": "D", "text": "elencar os benefícios da Internet das Coisas no uso de caminhões de entrega para empresas." },
+        { "letter": "E", "text": "estabelecer a relação entre a Internet das Coisas e os aparelhos com os quais ela é compatível." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-1-en",
+      "statement": "Das afirmações abaixo a que melhor exemplifica a Internet das Coisas em ação é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um gerente de armazém revisa o relatório de inventário do mês anterior e cria planilhas para os próximos meses." },
+        { "letter": "B", "text": "Um motorista de caminhão registra manualmente o horário de entrega no final do dia e faz a comunicação à empresa." },
+        { "letter": "C", "text": "Um gerente de vendas verifica as faturas de entregas recebidas imediatamente após a chegada delas no destino final." },
+        { "letter": "D", "text": "Uma fábrica aumenta a contratação de pessoal para evitar que as máquinas se deteriorem pela realização de manutenção programada." },
+        { "letter": "E", "text": "Um sistema automatizado conectado a dispositivos físicos comunica, em tempo real, informações importantes sobre produtos em operação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-1-en",
+      "statement": "No texto Internet of Things, há um advérbio em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "manual tasks. (line 8)" },
+        { "letter": "B", "text": "timely delivery. (line 3)" },
+        { "letter": "C", "text": "perishable items. (line 3)" },
+        { "letter": "D", "text": "costly downtime. (line 5)" },
+        { "letter": "E", "text": "automatically triggers. (line 4)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 14,
+      "validationStatus": "needs_review",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-2-en",
+      "statement": "Uma tira cômica (tirinha) é uma pequena narrativa verbo-visual organizada em poucos quadros. Na tirinha acima, o humor ocorre",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pela interpretação literal de um termo técnico." },
+        { "letter": "B", "text": "pela reação exagerada do personagem." },
+        { "letter": "C", "text": "pela relação entre HD e computador." },
+        { "letter": "D", "text": "pela ambiguidade do verbo crash." },
+        { "letter": "E", "text": "pela polissemia do verbo drive." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto II possui tirinha na página 14 do PDF original; falas e descrição transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 15,
+      "validationStatus": "needs_review",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-2-en",
+      "statement": "No texto acima, em “Did you back up?”, temos",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "plano futuro." },
+        { "letter": "B", "text": "ação concluída." },
+        { "letter": "C", "text": "ação interrompida." },
+        { "letter": "D", "text": "situação permanente." },
+        { "letter": "E", "text": "ação em desenvolvimento." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Texto II possui tirinha na página 14 do PDF original; falas e descrição transcritas no contexto compartilhado."
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "À luz da Lei de Acesso à Informação (Lei nº 12.527/2011), a alternativa correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Disponibilidade é a qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema." },
+        { "letter": "B", "text": "Autenticidade é qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações." },
+        { "letter": "C", "text": "Primariedade é o conjunto de ações referentes à produção, recepção, classificação, utilização, acesso da informação." },
+        { "letter": "D", "text": "Documentos são os dados, processados ou não, que podem ser utilizados para produção e transmissão de conhecimento." },
+        { "letter": "E", "text": "Integridade é a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um cidadão que pretende ser servidor público em uma autarquia federal deseja saber quais direitos e vantagens seu cargo proporcionará. Para isso, decidiu consultar a Lei nº 8.112/90, que estabelece o Regime Jurídico dos servidores públicos da União, suas Autarquias e Fundações Públicas. Ao realizar essa consulta, o cidadão verificou que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os servidores não terão direito à licença para capacitação, durante o estágio probatório." },
+        { "letter": "B", "text": "O servidor que se afastar da sede de forma permanente para exercer seu cargo fará jus a passagens e diárias destinadas a indenizar as despesas com pousada e alimentação." },
+        { "letter": "C", "text": "Os servidores farão jus a licença para tratamento da própria saúde, não havendo previsão caso a doença seja em uma pessoa da família." },
+        { "letter": "D", "text": "O servidor terá licença concedida para acompanhar cônjuge ou companheiro que foi deslocado para outro ponto do território nacional, sem prejuízo da remuneração." },
+        { "letter": "E", "text": "A Lei nº 8.112/90 não prevê gratificação natalina a servidores públicos por se tratar de um regime jurídico, concedida somente a trabalhadores celetistas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um determinado setor de uma Universidade Pública Federal vem recebendo diversas reclamações sobre o atendimento ao público. Ao analisar as reclamações, à luz do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, instituído pelo Decreto nº 1.171/94, é correto afirmar que o servidor",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exerce suas funções, não sendo necessário tratar com cuidado os usuários dos serviços." },
+        { "letter": "B", "text": "desrespeita a hierarquia, caso faça representação contra irregularidades recebidas." },
+        { "letter": "C", "text": "pode exercer suas funções com finalidade estranha ao interesse público, desde que observando as formalidades legais." },
+        { "letter": "D", "text": "deve comunicar imediatamente a seus superiores e exigir as providências cabíveis, quando tiver ciência de ato ou fato contrário ao interesse público." },
+        { "letter": "E", "text": "deve manter limpo e em perfeita ordem o local de trabalho, devendo ele mesmo custear os produtos de limpeza e higienizar pessoalmente todo o setor." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor público efetivo está respondendo a um processo por ato de improbidade administrativa consistente em ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento. Considerando o que dispõe a Lei nº 8.429/92, assinale a alternativa correta sobre a situação do servidor.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A caracterização do ato imputado depende de ter praticado a conduta com dolo ou culpa." },
+        { "letter": "B", "text": "A conduta imputada corresponde a um ato de improbidade administrativa que importa enriquecimento ilícito." },
+        { "letter": "C", "text": "A penalidade aplicada poderá ser a perda da função pública caso fique demonstrada sua responsabilidade pelo ato." },
+        { "letter": "D", "text": "A conduta imputada pode ser praticada com culpa grave, por se tratar de ato que atenta contra os princípios da Administração Pública." },
+        { "letter": "E", "text": "A penalidade aplicada poderá ser a suspensão dos seus direitos políticos até 14 (catorze) anos, se demonstrada sua responsabilidade pelo ato imputado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando o que dispõem a Constituição da República Federativa do Brasil de 1988 e a Lei nº 8.112/90, marque a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A emenda constitucional nº 138 de 2025 passou a permitir a acumulação de um cargo de professor com outro de qualquer natureza." },
+        { "letter": "B", "text": "Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, excluídos os estrangeiros, na forma da lei." },
+        { "letter": "C", "text": "As autarquias são pessoas jurídicas de direito público e responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros. Por isso, tais agentes ficarão isentos de qualquer responsabilidade." },
+        { "letter": "D", "text": "A nomeação para cargo público de provimento efetivo depende de prévia habilitação em concurso público de provas e títulos, que terá validade de até 3 (três) anos, renovável por igual período." },
+        { "letter": "E", "text": "A Constituição Brasileira prevê expressamente que a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão. Contudo, não foi editada a referida lei, de modo que o legislador está em mora com a fixação desse percentual." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A alternativa que indica corretamente um ato de improbidade administrativa que atenta contra os princípios da Administração Pública é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Permitir, facilitar ou concorrer para que terceiro se enriqueça ilicitamente." },
+        { "letter": "B", "text": "Ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento." },
+        { "letter": "C", "text": "Celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária, ou sem observar as formalidades previstas na lei." },
+        { "letter": "D", "text": "Descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas." },
+        { "letter": "E", "text": "Celebrar parcerias da administração pública com entidades privadas sem a observância das formalidades legais ou regulamentares aplicáveis à espécie." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, constitui dever fundamental do servidor público:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Exercer suas prerrogativas funcionais livremente, mesmo quando em desacordo com os interesses dos usuários do serviço público." },
+        { "letter": "B", "text": "Exercer suas atribuições com rapidez, perfeição e rendimento, buscando evitar atrasos na prestação dos serviços públicos." },
+        { "letter": "C", "text": "Omitir informações sobre irregularidades administrativas quando inexistir determinação superior para comunicação." },
+        { "letter": "D", "text": "Priorizar a resolução de demandas internas do órgão, ainda que isso implique atraso no atendimento ao público." },
+        { "letter": "E", "text": "Retardar a prestação de contas quando houver necessidade de revisão administrativa prévia." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A penalidade de advertência, prevista na Lei nº 8.112/90, será aplicada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas quando houver reincidência." },
+        { "letter": "B", "text": "em caso de crime contra a Administração Pública." },
+        { "letter": "C", "text": "com registro permanente nos assentamentos funcionais." },
+        { "letter": "D", "text": "exclusivamente após processo administrativo disciplinar." },
+        { "letter": "E", "text": "por escrito, nos casos de violação de dever funcional de menor gravidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Configura ato de improbidade administrativa, que atenta contra os princípios da Administração Pública,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cometer erro formal sanável." },
+        { "letter": "B", "text": "frustrar a licitude de concurso público." },
+        { "letter": "C", "text": "receber vantagem econômica indevida." },
+        { "letter": "D", "text": "causar prejuízo material direto ao erário." },
+        { "letter": "E", "text": "agir com negligência leve sem repercussão administrativa." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Lei nº 14.133/2021, sobre o processo licitatório e a participação de interessados em licitações públicas, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os atos do processo licitatório são sigilosos até a homologação do certame, garantindo-se publicidade apenas após a contratação." },
+        { "letter": "B", "text": "As empresas integrantes do mesmo grupo econômico poderão concorrer entre si na mesma licitação, desde que não participem em consórcio." },
+        { "letter": "C", "text": "A participação de pessoa jurídica em consórcio dispensa a indicação de empresa líder responsável pela representação perante a Administração." },
+        { "letter": "D", "text": "A empresa responsável pela elaboração do projeto básico poderá participar da licitação correspondente, desde que não integre consórcio com outros licitantes." },
+        { "letter": "E", "text": "A habilitação dos licitantes ocorrerá, como regra, após a fase de julgamento das propostas, podendo excepcionalmente anteceder essa fase mediante previsão expressa no edital e ato motivado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A governança de dados estabelece políticas e padrões para garantir que os ativos de dados da organização sejam confiáveis e suportem as decisões de negócio. O conceito da governança de dados que foca na linhagem e na origem do dado, permitindo rastrear sua transformação desde a fonte até o destino final é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Dicionário de Metadados." },
+        { "letter": "B", "text": "Proveniência de Dados." },
+        { "letter": "C", "text": "Qualidade de Dados." },
+        { "letter": "D", "text": "Catálogo de Dados." },
+        { "letter": "E", "text": "Custódia de Dados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Modelos de aprendizado de máquina supervisionados podem apresentar baixa capacidade de generalização quando se ajustam excessivamente aos dados de treino. A técnica de regularização aplicada em modelos de regressão para penalizar a complexidade do modelo através da soma dos valores absolutos dos coeficientes é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Regressão Lasso (L1)." },
+        { "letter": "B", "text": "Regressão Ridge (L2)." },
+        { "letter": "C", "text": "Árvore de Decisão C4.5." },
+        { "letter": "D", "text": "Validação Cruzada K-Fold." },
+        { "letter": "E", "text": "K-Nearest Neighbors (KNN)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O CBSE foca no projeto e construção de sistemas computacionais utilizando componentes de software reutilizáveis e interfaces bem definidas. A característica fundamental de um componente de software no modelo CBSE para que ele seja considerado independente e reutilizável é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Acesso direto ao código fonte para modificações pelo usuário." },
+        { "letter": "B", "text": "Encapsulamento total e interação exclusivamente por interfaces." },
+        { "letter": "C", "text": "Dependência obrigatória de um framework específico de terceiros." },
+        { "letter": "D", "text": "Implementação exclusiva em linguagens de programação funcionais." },
+        { "letter": "E", "text": "Armazenamento de dados em arquivos de texto locais não estruturados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As ferramentas CASE (Computer-Aided Software Engineering) auxiliam nas diversas etapas da engenharia de software, aumentando a produtividade. As ferramentas CASE que dão suporte às atividades de implementação, testes e manutenção do ciclo de vida são classificadas como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Meta CASE." },
+        { "letter": "B", "text": "Upper CASE." },
+        { "letter": "C", "text": "Lower CASE." },
+        { "letter": "D", "text": "Integrated CASE." },
+        { "letter": "E", "text": "Horizontal CASE." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A modelagem conceitual de dados requer a identificação correta dos tipos de atributos para representar as regras de negócio fielmente. O atributo que pode ser decomposto em partes menores com significados independentes, como o atributo \"Endereço\", denomina-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Atributo Multivalorado." },
+        { "letter": "B", "text": "Atributo Identificador." },
+        { "letter": "C", "text": "Atributo Composto." },
+        { "letter": "D", "text": "Atributo Derivado." },
+        { "letter": "E", "text": "Atributo Simples." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O gerenciamento do valor agregado (EVM) é uma técnica que integra escopo, cronograma e recursos para medir o desempenho do projeto. Se um projeto apresenta um Índice de Desempenho de Custos (IDC) igual a 0,85, a interpretação correta sobre a situação financeira do projeto é que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "está operando com alta eficiência e economia." },
+        { "letter": "B", "text": "está gastando exatamente o que foi planejado." },
+        { "letter": "C", "text": "está gastando menos do que o valor planejado." },
+        { "letter": "D", "text": "foi concluído e os custos finais foram auditados." },
+        { "letter": "E", "text": "está com custos acima do valor orçado para o trabalho." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Testes de ponta a ponta (End-to-End) visam validar o comportamento do sistema sob uma perspectiva de fluxo completo de negócio. O principal desafio técnico ao automatizar testes de ponta a ponta em sistemas distribuídos de microserviços é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A facilidade de manter os testes atualizados com mudanças de UI." },
+        { "letter": "B", "text": "A baixa latência na execução dos testes em ambientes de dev." },
+        { "letter": "C", "text": "A gestão de massa de dados e o sincronismo entre serviços." },
+        { "letter": "D", "text": "A independência total de infraestrutura e conexões de rede." },
+        { "letter": "E", "text": "A simplicidade de isolar falhas em componentes unitários." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A flexibilidade do código orientado a objetos é ampliada pelo uso de polimorfismo, mas a confusão entre tipos de polimorfismo pode gerar erros de design e implementação. A característica que distingue fundamentalmente a sobrescrita (overriding) da sobrecarga (overloading) de métodos em uma hierarquia de classes é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A sobrescrita requer o uso de herança para redefinir o comportamento." },
+        { "letter": "B", "text": "A sobrescrita ocorre em uma mesma classe com parâmetros diferentes." },
+        { "letter": "C", "text": "A sobrecarga depende da resolução em tempo de execução (dinâmica)." },
+        { "letter": "D", "text": "A sobrescrita proíbe o uso de modificadores de acesso na subclasse." },
+        { "letter": "E", "text": "A sobrecarga exige que os métodos possuam assinaturas idênticas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em determinadas situações de alto risco, a LGPD exige que o controlador documente os processos de tratamento e as medidas de mitigação. A finalidade do Relatório de Impacto à Proteção de Dados Pessoais (RIPD) previsto na legislação é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Listar o salário de todos os operadores de dados da empresa." },
+        { "letter": "B", "text": "Registrar as multas pagas pela organização à Receita Federal." },
+        { "letter": "C", "text": "Catalogar os endereços físicos onde os servidores de backup estão." },
+        { "letter": "D", "text": "Publicar o código-fonte de todos os sistemas que tratam dados pessoais." },
+        { "letter": "E", "text": "Descrever os riscos às liberdades civis e as medidas de segurança adotadas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma autarquia federal foi notificada judicialmente após a identificação de que o seu portal continha uma página oculta com informações capazes de identificar os endereços de cidadãos. O portal vinha sendo mantido, ao longo dos últimos anos, por um sistema de rodízio de estagiários em razão da limitação de recursos da instituição. À luz da Lei Geral de Proteção de Dados Pessoais (LGPD), a notificação deve ser considerada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "improcedente, pois a responsabilidade recai sobre os estagiários responsáveis pela manutenção técnica do portal." },
+        { "letter": "B", "text": "improcedente, pois o tratamento de dados realizado por entidade pública possui presunção de legitimidade administrativa." },
+        { "letter": "C", "text": "improcedente, pois a divulgação decorreu de falha operacional associada à limitação de recursos humanos da autarquia." },
+        { "letter": "D", "text": "procedente, pois o controlador responde objetivamente por qualquer vazamento de dados pessoais, ainda que decorrente de caso fortuito ou força maior." },
+        { "letter": "E", "text": "procedente, pois o tratamento de dados pessoais pelo poder público exige a adoção de medidas técnicas e administrativas que impeçam acessos não autorizados." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista costuma implementar programas em Java com uso intensivo de herança entre classes. Durante uma revisão de código, um colega sugeriu substituir alguns casos de herança por composição entre objetos. Considerando princípios de projeto em programação orientada a objetos, este tipo de substituição",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "impede a reutilização de funcionalidades implementadas em classes existentes do sistema." },
+        { "letter": "B", "text": "reduz o acoplamento entre classes e aumenta a flexibilidade na reutilização de comportamentos." },
+        { "letter": "C", "text": "torna a estrutura do sistema mais previsível, centralizando comportamentos em uma hierarquia fixa." },
+        { "letter": "D", "text": "aumenta o número de dependências rígidas entre classes e simplifica a manutenção do sistema." },
+        { "letter": "E", "text": "exige a criação de hierarquias profundas de subclasses para que comportamentos possam ser reutilizados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Lei nº 14.133/2021, que regulamenta licitações e contratos no Brasil, trouxe mudanças importantes em relação à legislação anterior. Um dos principais objetivos dessa lei consiste em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "determinar que todos as modalidades de licitação sejam realizadas de forma eletrônica, substituindo definitivamente os procedimentos presenciais." },
+        { "letter": "B", "text": "substituir o regime de responsabilidade civil dos agentes públicos nas contratações, transferindo a responsabilidade integral para as empresas contratadas." },
+        { "letter": "C", "text": "estabelecer regras que aumentem a transparência, competitividade e eficiência nos processos de contratação pública." },
+        { "letter": "D", "text": "modernizar os instrumentos de planejamento e controle, permitindo que órgãos públicos contratem fornecedores sem análise concorrência em casos de urgência." },
+        { "letter": "E", "text": "simplificar o processo licitatório por meio da adoção do critério do menor preço em substituição a julgamentos baseados em critérios mistos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um indício de problema estrutural na modelagem de um diagrama de classes consiste em uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "classe possuir mais associações do que classes herdeiras." },
+        { "letter": "B", "text": "agregação possuir multiplicidade de um para muitos." },
+        { "letter": "C", "text": "classe sem classes filhas ser abstrata." },
+        { "letter": "D", "text": "classe possuir herança múltipla." },
+        { "letter": "E", "text": "superclasse ser concreta." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre as diferenças estruturais das linguagens de programação Java e Python, destacam-se as seguintes:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Java não suporta orientação a objetos; Python não permite polimorfismo nem herança." },
+        { "letter": "B", "text": "Java é fortemente tipada e compilada; Python é dinamicamente tipada e interpretada." },
+        { "letter": "C", "text": "Java utiliza indentação para definir blocos de código; Python utiliza chaves {} para delimitar blocos." },
+        { "letter": "D", "text": "Java permite tipagem dinâmica e não requer compilação; Python exige tipagem explícita e compilação para bytecode." },
+        { "letter": "E", "text": "Java permite redefinição de tipos de variáveis em tempo de execução; Python não suporta atribuição de valores a variáveis já declaradas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista desenvolveu um script que contém configurações em sequência sobre compilação, testes automatizados, verificação de padrões, empacotamento e deploy de um software. Considerando este conjunto de informações, pode-se concluir que este script corresponde a um(a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pipeline de integração contínua." },
+        { "letter": "B", "text": "relatório técnico de execução." },
+        { "letter": "C", "text": "revisão técnica de código." },
+        { "letter": "D", "text": "modelo de ciclo de vida." },
+        { "letter": "E", "text": "backlog do produto." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um exemplo de requisito não funcional completo, objetivo e mensurável pode ser encontrado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O sistema deve apresentar uma interface amigável e intuitiva." },
+        { "letter": "B", "text": "O sistema deve permitir que um usuário registre uma ocorrência." },
+        { "letter": "C", "text": "O sistema deve permitir que todos os novos alunos realizem sua matrícula." },
+        { "letter": "D", "text": "Os servidores da secretaria devem elucidar dúvidas dos alunos sobre a matrícula." },
+        { "letter": "E", "text": "O sistema deve permitir que até 100 requisições de matrícula sejam processadas por segundo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um cientista de dados está investigando tendências nas vendas via sistema de uma rede de lojas de varejo. Ele percebe um aumento geral nas vendas, mas deseja evidenciar quais produtos, filiais e formas de pagamento estão contribuindo mais para esse crescimento. A abordagem de análise mais adequada para esse objetivo é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Construir um modelo preditivo para estimar as vendas futuras, evitando segmentar os dados." },
+        { "letter": "B", "text": "Gerar gráficos de linha e barra mostrando somatórios dos dados agregados por característica, a partir dos dados das vendas." },
+        { "letter": "C", "text": "Aplicar técnicas de clustering sobre os dados das vendas para agrupar lojas com padrões semelhantes, analisando tendências gerais de vendas." },
+        { "letter": "D", "text": "Coletar amostras aleatórias de vendas estratificadas por filiais, considerando categorias de produtos e regiões para contextualizar os resultados." },
+        { "letter": "E", "text": "Realizar drill-down sobre os dados das vendas, detalhando dados agregados por produto e região para identificar os principais responsáveis pelo aumento." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma startup de tecnologia está desenvolvendo um novo aplicativo de entrega. A equipe de desenvolvimento optou por utilizar o framework Scrum para garantir entregas rápidas e frequentes. Durante o planejamento, o Product Owner (PO) priorizou os itens que trazem maior valor de negócio imediato. No Scrum, o artefato que consiste em uma lista ordenada de tudo o que é conhecido como necessário no produto, servindo como a única fonte de requisitos para qualquer mudança a ser feita, é denominado de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Incremento." },
+        { "letter": "B", "text": "Sprint Backlog." },
+        { "letter": "C", "text": "Product Backlog." },
+        { "letter": "D", "text": "Burndown Chart." },
+        { "letter": "E", "text": "Definition of Done (DoD)." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um sistema de e-commerce, existe uma classe base chamada Pagamento com um método processar(). As classes derivadas PagamentoCartao e PagamentoBoleto herdam de Pagamento e reescrevem o método processar() para executar suas respectivas regras de negócio de forma específica. O conceito da programação orientada a objetos que permite que referências da classe base Pagamento invoquem o método processar() e que o comportamento executado mude dinamicamente em tempo de execução, dependendo do objeto real apontado, é o/a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Sobrecarga." },
+        { "letter": "B", "text": "Polimorfismo." },
+        { "letter": "C", "text": "Herança Múltipla." },
+        { "letter": "D", "text": "Agregação por valor." },
+        { "letter": "E", "text": "Encapsulamento Restrito." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a fase de modelagem de um sistema de recursos humanos, o analista de sistemas precisa representar como os objetos de negócio como Funcionario, FolhaPagamento e Banco, trocam mensagens entre si ao longo do tempo para realizar o depósito do salário. Para focar explicitamente na ordem temporal em que as mensagens são enviadas e recebidas pelas linhas de vida dos objetos, o diagrama da UML2 mais adequado é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Diagrama de Classes." },
+        { "letter": "B", "text": "Diagrama de Casos de Uso." },
+        { "letter": "C", "text": "Diagrama de Sequência." },
+        { "letter": "D", "text": "Diagrama de Componentes." },
+        { "letter": "E", "text": "Diagrama de Objetos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A equipe de QA (Quality Assurance) de uma fábrica de software recebeu a especificação de requisitos de um novo portal de serviços governamentais. Eles precisam elaborar os casos de teste sem ter acesso ao código-fonte interno do sistema, avaliando apenas se as entradas produzem as saídas esperadas em conformidade com os requisitos. A estratégia de teste de software descrita, que se concentra puramente nos requisitos funcionais e na interface externa do componente ou sistema, ignorando a estrutura lógica interna do código, é denominada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Teste de Cobertura de Caminhos." },
+        { "letter": "B", "text": "Teste Estatístico de Código." },
+        { "letter": "C", "text": "Teste de Caixa Branca." },
+        { "letter": "D", "text": "Teste de Caixa Preta." },
+        { "letter": "E", "text": "Teste de Mutação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os contêineres diferem das máquinas virtuais em relação ao sistema operacional porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utilizam um hypervisor para cada aplicação." },
+        { "letter": "B", "text": "executam um sistema operacional independente." },
+        { "letter": "C", "text": "possuem um kernel próprio para cada aplicação." },
+        { "letter": "D", "text": "executam uma máquina virtual para cada processo." },
+        { "letter": "E", "text": "compartilham o kernel do sistema operacional hospedeiro." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 30,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No desenvolvimento de um sistema de gestão acadêmica, o arquiteto de software mapeou duas relações estruturais importantes na UML:\n\n1. Uma Universidade é composta por vários Departamentos. Se a Universidade for extinta, todos os seus Departamentos deixam de existir.\n2. Um Professor está lotado em um Departamento. Se o Departamento for extinto, o Professor continua existindo de forma independente no sistema.\n\nConsiderando os conceitos de orientação a objetos e a representação correta na UML 2, as relações estruturais 1 e 2 são classificadas, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Herança (representada por seta vazia) e Dependência (representada por linha tracejada)." },
+        { "letter": "B", "text": "Agregação (representada por losango preenchido) e Composição (representada por losango vazio)." },
+        { "letter": "C", "text": "Composição (representada por losango preenchido) e Agregação (representada por losango vazio)." },
+        { "letter": "D", "text": "Composição (representada por losango vazio) e Agregação (representada por losango preenchido)." },
+        { "letter": "E", "text": "Generalização (representada por losango preenchido) e Especialização (representada por seta)." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 31,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um sistema de dados financeiros de alta disponibilidade, o time de arquitetura precisa criar visões atualizáveis e controlar a integridade referencial ao mapear uma hierarquia de herança da orientação a objetos para tabelas relacionais. O modelo adota a estratégia de Class Table Inheritance (uma tabela para a classe base e uma tabela para cada subclasse, ligadas por chaves estrangeiras). Do ponto de vista do Modelo Relacional estrito e da integridade referencial no banco de dados, assinale a afirmação correta sobre os impactos dessa estratégia de modelagem.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A estratégia reduz a quantidade de operações de JOIN durante consultas analíticas complexas na hierarquia completa se comparada à estratégia de Single Table Inheritance." },
+        { "letter": "B", "text": "As operações de inserção em uma subclasse tornam-se atômicas por padrão sem a necessidade de transações (ACID), já que o motor do SGBD insere a tupla na tabela base e na tabela filha em uma única instrução SQL INSERT simples." },
+        { "letter": "C", "text": "O isolamento absoluto entre subclasses é garantido automaticamente pelo SGBD, impedindo que uma mesma tupla da tabela pai seja vinculada a mais de uma tabela filha simultaneamente - garantia de disjunção sem necessidade de triggers ou restrições do tipo CHECK." },
+        { "letter": "D", "text": "A chave primária da tabela da subclasse deve ser obrigatoriamente um atributo autoincremento independente, sendo vedada a utilização da própria chave estrangeira apontando para a classe base como chave primária da subclasse, para garantir a integridade de exclusão em cascata." },
+        { "letter": "E", "text": "A garantia de integridade de cobertura e disjunção entre as subclasses exige mecanismos adicionais no banco relacional como Triggers ou Assertions, pois restrições de Chave Estrangeira convencionais apenas garantem a existência do pai, mas não impedem overlapping indesejado ou garantem a instanciação de ao menos uma subclasse." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 32,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante uma sessão de retrospectiva de um time que utiliza práticas do Kanban e do Extreme Programming (XP), o Agile Coach analisa o gráfico de Cumulative Flow Diagram (CFD) e constata que a faixa referente ao estágio de \"Em Testes/QA\" está se alargando continuamente ao longo das últimas três semanas, enquanto a taxa de vazão (Throughput) na etapa de \"Pronto em Produção\" permanece estagnada. Analisando a Teoria das Restrições, as métricas do CFD e a Lei de Little, assinale a interpretação correta desse diagnóstico no fluxo e a prática da Engenharia de Software Ágil que mitiga diretamente a sua causa raiz.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O fenômeno reflete a redução de Work in Progress na etapa de desenvolvimento, que deve ser corrigida elevando-se o limite de WIP na coluna de testes e aumentando a capacidade operacional de QA." },
+        { "letter": "B", "text": "O fenômeno indica uma queda no Cycle Time da etapa de testes, o que significa que os testes estão sendo concluídos mais rapidamente do que a capacidade do ambiente de produção consegue absorver." },
+        { "letter": "C", "text": "O fenômeno aponta para uma falha exclusiva do Product Owner na priorização, devendo ser corrigido com sessões semanais de refinamento de backlog e redistribuição das tarefas entre os desenvolvedores." },
+        { "letter": "D", "text": "O fenômeno caracteriza o acúmulo de estoque intermediário, aumentando o Lead Time; a causa raiz deve ser mitigada adotando a integração contínua (CI) com automação de testes e Pair Programming." },
+        { "letter": "E", "text": "O fenômeno demonstra a estabilidade do fluxo contínuo na esteira, indicando que a métrica de Lead Time reduziu proporcionalmente ao aumento da fila de itens aguardando homologação em ambiente de testes." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 32,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um sistema de atendimento ao cliente de um banco precisa processar as solicitações de senhas de atendimento presencial. A regra do negócio determina estritamente que o primeiro cliente a chegar e retirar a senha deve ser o primeiro a ser atendido pela equipe de caixas. Para modelar corretamente o fluxo de atendimento descrito, a estrutura de dados linear estrita que deve ser utilizada é a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Pilha (Stack), que opera sob a lógica LIFO." },
+        { "letter": "B", "text": "Fila (Queue), que opera sob a lógica FIFO." },
+        { "letter": "C", "text": "Lista Duplamente Encadeada Ordenada por Valor." },
+        { "letter": "D", "text": "Árvore Binária de Busca (BST), que opera sob ordenação de chaves." },
+        { "letter": "E", "text": "Matriz Bidimensional, que opera sob indexação por coordenadas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 33,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a modelagem do diagrama de classes de um sistema, um analista identificou que os objetos da Classe A devem estar associados, de forma independente, a um ou mais objetos da Classe B e a um ou mais objetos da Classe C. Em um diagrama de classes, isso deve ser representado como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Uma associação ternária entre as Classes A, B e C." },
+        { "letter": "B", "text": "Uma composição entre a Classe A e as Classes B e C." },
+        { "letter": "C", "text": "Duas agregações: Classe A e Classe B; Classe B e Classe C." },
+        { "letter": "D", "text": "Duas associações: Classe A e Classe B; Classe A e Classe C." },
+        { "letter": "E", "text": "Duas especializações: Classe A para Classe B; Classe A para Classe C." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 33,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista comandou a execução de um programa Python no qual deve ser executada uma linha contendo uma chamada de função parametrizada com uma variável não declarada. Neste cenário, o interpretador Python",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "interromperá a execução e lançará uma exceção." },
+        { "letter": "B", "text": "executará a função e ignorará a variável não declarada." },
+        { "letter": "C", "text": "executará a função usando null como valor da variável." },
+        { "letter": "D", "text": "executará a função usando None como valor da variável." },
+        { "letter": "E", "text": "declarará automaticamente a variável antes de executar a função." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 33,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista de requisitos precisa definir qual técnica de elicitação de requisitos e qual técnica de especificação irá utilizar em determinado projeto. Assinale a alternativa que apresenta uma combinação correta de técnica de elicitação e técnica de especificação de requisitos, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Entrevista e casos de uso." },
+        { "letter": "B", "text": "Brainstorming e entrevista." },
+        { "letter": "C", "text": "Questionário e brainstorming." },
+        { "letter": "D", "text": "Casos de uso e histórias do usuário." },
+        { "letter": "E", "text": "Histórias do usuário e prototipação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 34,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sob a perspectiva do Scrum, o papel do Product Owner (PO) inclui:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Definir a arquitetura e as tecnologias utilizadas pelo time Scrum." },
+        { "letter": "B", "text": "Elaborar os casos de teste e validar a implementação de cada Sprint." },
+        { "letter": "C", "text": "Distribuir tarefas e controlar a execução das atividades do time Scrum." },
+        { "letter": "D", "text": "Gerenciar e priorizar o backlog do produto conforme o valor do produto." },
+        { "letter": "E", "text": "Conduzir as reuniões diárias e acompanhar o desempenho dos desenvolvedores." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

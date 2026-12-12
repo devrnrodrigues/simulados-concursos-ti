@@ -1,0 +1,219 @@
+{
+  "examId": "coseac-uff-190-2022-analista-ti-e102",
+  "roleCode": "E-102",
+  "notice": "190/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático Nível Superior (COSEAC/UFF), p. 1",
+      "groups": [
+        {
+          "id": "pt-geral",
+          "title": "Programa oficial (para todos os cargos)",
+          "items": [
+            {
+              "id": "pt-1",
+              "title": "Variação linguística",
+              "subtopics": [
+                "Língua portuguesa, a variedade padrão e a variação: variantes diatópicas, diastráticas, diafásicas, diacrônicas e diamésicas."
+              ]
+            },
+            {
+              "id": "pt-2",
+              "title": "Ortografia, léxico, morfologia e sintaxe",
+              "subtopics": [
+                "Ortografia oficial.",
+                "Léxico e significação das palavras.",
+                "Classes, estrutura e formação de palavras.",
+                "Flexão nominal e verbal; emprego de tempos e modos verbais.",
+                "Concordância, regência e colocação.",
+                "Estrutura sintática da frase; processos de conexões e conectores.",
+                "Pontuação."
+              ]
+            },
+            {
+              "id": "pt-3",
+              "title": "Estilística, texto e discurso",
+              "subtopics": [
+                "Estilo e figuras de linguagem.",
+                "Texto e discurso.",
+                "Fatores pragmáticos da textualidade: coesão, coerência, informatividade, intencionalidade, aceitabilidade, situacionalidade e intertextualidade.",
+                "Processos de referenciação.",
+                "Gêneros textuais e tipos de textos: descritivo, narrativo, expositivo, argumentativo e injuntivo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções de Administração Pública",
+      "sourceReference": "Conteúdo Programático Nível Superior (COSEAC/UFF), pp. 2–3",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Programa oficial (para todos os cargos)",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "Ética e Serviço Público",
+              "subtopics": [
+                "Conceito: Ética e Moral. Ética, princípios e valores. Ética e democracia: exercício da cidadania.",
+                "Princípios do atendimento de excelência: a ética na Administração Pública.",
+                "Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "Normas Constitucionais",
+              "subtopics": [
+                "Constituição Federal de 1988, art. 1º a 16 e art. 37 ao 41."
+              ]
+            },
+            {
+              "id": "adm-3",
+              "title": "Responsabilidade e Regime Jurídico do Servidor",
+              "subtopics": [
+                "Punição do servidor pela conduta antiética (demais esferas de responsabilidade): Lei nº 8.429/92 (Lei de Improbidade Administrativa) e Decreto-Lei nº 2.848/1940 (Código Penal): art. 312 a 327 (Crimes praticados pelo funcionário público contra a Administração Pública).",
+                "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais)."
+              ]
+            },
+            {
+              "id": "adm-4",
+              "title": "Processo Administrativo e Acesso à Informação",
+              "subtopics": [
+                "Lei nº 9.784/1999 (Processo administrativo no âmbito da Administração Pública Federal).",
+                "Lei nº 12.527/2011 (Lei de Acesso à Informação)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimento Específico",
+      "sourceReference": "Conteúdo Programático Nível Superior (COSEAC/UFF), pp. 7–10",
+      "groups": [
+        {
+          "id": "esp-ati",
+          "title": "Programa oficial — Analista de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "ati-1",
+              "title": "1. Arquitetura de Computadores e Sistemas Operacionais",
+              "subtopics": [
+                "Fundamentos de computação: conceitos, organização e arquitetura de computadores, componentes e periféricos (hardware e software).",
+                "Sistemas operacionais: conceitos básicos, tipos, estrutura, processos, ambientes operacionais monoprocessados, multiprocessados e de processamento paralelo, gerência de processador, gerência de memória, concorrência, processos e threads, sistemas de arquivos, sistemas multiprogramáveis, representação de instruções.",
+                "Sistema Operacional Linux e Software Livre: conceitos, comandos básicos, gerenciamento do sistema de arquivos, RAID, gerenciamento de usuários e gerenciamento de processos.",
+                "Arquitetura OLAP. Bancos de Dados Distribuídos.",
+                "Programas: montagem, compilação, linkedição e interpretação; conceitos de organização de arquivos e métodos de acesso. Aritmética computacional.",
+                "Internet: conceito e padrões da tecnologia Web, Intranets e Extranets."
+              ]
+            },
+            {
+              "id": "ati-2",
+              "title": "2. Banco de Dados",
+              "subtopics": [
+                "Modelo de dados relacional: conceitos, dependência funcional e formas normais.",
+                "Sistema Gerenciador de Banco de Dados Relacional (SGBDR): arquitetura, segurança, integridade, concorrência e gerenciamento de transações.",
+                "Consultas sobre Banco de Dados relacionais utilizando comandos SQL padrão ANSI 92. Linguagem de Definição e Manipulação de Dados (DDL e DML).",
+                "Modelo entidade-relacionamento. Projeto lógico e físico de Banco de Dados. Dependências Funcionais. Normalização.",
+                "Modelagem multidimensional. Bancos de dados multidimensionais."
+              ]
+            },
+            {
+              "id": "ati-3",
+              "title": "3. Análise e Projeto de Sistemas",
+              "subtopics": [
+                "Levantamento de requisitos.",
+                "Metodologias de Análise e Projeto de software.",
+                "Análise Orientada a Objetos. Padrões de Projeto.",
+                "Modelagem de software usando UML (Unified Modelling Language)."
+              ]
+            },
+            {
+              "id": "ati-4",
+              "title": "4. Engenharia de Software",
+              "subtopics": [
+                "Conceitos, Ciclo de Vida, Modelos de Processo de Software, metodologias e modelos de desenvolvimento de software.",
+                "Processo de software: conceitos, artefatos e atividades. Requisitos. Teste de software. Métricas de software. Prototipagem. Qualidade de software.",
+                "Projeto de arquitetura, arquitetura de sistemas distribuídos, projeto orientado a objetos, projeto de software de tempo real, projeto com reuso, projeto de interface com o usuário. Sistemas críticos.",
+                "Verificação e validação. Garantia da Qualidade de Software. Ferramentas de desenvolvimento de software. Ferramentas CASE.",
+                "Metodologias Ágeis: conceitos, princípios e características (Scrum, Kanban, Lean, FDD, XP, MSF, SAFe, TDD, DSDM e ASD)."
+              ]
+            },
+            {
+              "id": "ati-5",
+              "title": "5. Programação de Computadores",
+              "subtopics": [
+                "Conceitos, construção de algoritmos, procedimentos, funções, bibliotecas e estruturas de dados. Lógica de programação. Codificação e teste de programas.",
+                "Características das linguagens Java, Python, PHP, C++ e JavaScript.",
+                "Programação Orientada a Objetos e Programação para Web."
+              ]
+            },
+            {
+              "id": "ati-6",
+              "title": "6. Desenvolvimento Web",
+              "subtopics": [
+                "XHTML e HTML5, CSS, XML.",
+                "Servidores Web de Aplicação. SOA."
+              ]
+            },
+            {
+              "id": "ati-7",
+              "title": "7. Governança e Gestão de TI",
+              "subtopics": [
+                "Conceitos e Componentes. Regulamentações de Compliance. Modelos e Melhores Práticas de Governança de TI. Framework VAL IT e CMMI.",
+                "Fundamentos do ITIL® (v3 e v4): aspectos gerais, estrutura, conceitos, finalidade, suporte a serviços, entrega de serviços.",
+                "Fundamentos de COBIT (versão 5 e 2019): aspectos gerais, estrutura, conceitos, finalidade, modelos de maturidade, objetivos de controle, objetivos de negócios e objetivos de TI, domínios e processos.",
+                "Boas Práticas de Governança de TIC de governo: Guia de Governança de TIC do SISP (v2.0 e v2.1).",
+                "Modelos PMI de Gestão. PMBOK 5ª edição. Prince 2. ISO/IEC 20000 (grafado ISO/IEC 2000 no edital). Modelos para Outsourcing de TI (eSCM-SP e eSCM-CL). Seis Sigma."
+              ]
+            },
+            {
+              "id": "ati-8",
+              "title": "8. Redes e Conectividade",
+              "subtopics": [
+                "Conceitos. Arquiteturas, topologias e protocolos. Meios Físicos de Transmissão. Modelo OSI. Modelo TCP/IP. Protocolos de acesso ao meio. Canais de Comunicação.",
+                "Hardware de redes. Sistemas Operacionais de Rede. Redes Ponto a Ponto. Rede WI-FI. Arquitetura Cliente/Servidor. Aplicações e Soluções. Integração dos Sistemas de Voz.",
+                "Segurança e Autenticação: VPN e VLANs. Conceitos básicos de Segurança de Informação, políticas de segurança, classificação de informações, análise de vulnerabilidade, plano de continuidade de negócio, tratamento de incidentes, normas ISO 27001 e ISO 27002, auditoria e conformidade."
+              ]
+            },
+            {
+              "id": "ati-9",
+              "title": "9. Arquiteturas e Tecnologias de Sistemas de Informação",
+              "subtopics": [
+                "Conceitos básicos. Arquitetura cliente-servidor. Arquitetura orientada a serviço. Arquitetura de Microsserviços.",
+                "Data Mining. Data Warehouse. Business Intelligence. Computação em GRID, conceitos de computação em cluster, conceitos de computação em nuvem.",
+                "Conceitos de aplicação em dispositivos móveis. Workflow e gerenciamento eletrônico de documentos.",
+                "Portais corporativos: usabilidade e acessibilidade na internet, padrões W3C e eMAG, JavaScript e toolkits jQuery, CSS3, HTML5, XML, XSLT (grafado XLST no edital), JSON.",
+                "Sistemas colaborativos. Gestão de conteúdo: ferramentas, principais características, componentes, arquitetura, instalação e configuração de sítios web – WordPress. Especificação de metadados e web services."
+              ]
+            },
+            {
+              "id": "ati-10",
+              "title": "10. Gestão de Processos de Negócio",
+              "subtopics": [
+                "Gerenciamento de processos (PMI 2022). Cadeia de valor do negócio.",
+                "Modelagem de processos com BPMN (versão 2.0) e BPM CBOK (v4.0).",
+                "Técnicas de análise de processos. Melhoria de processos. Integração de processos."
+              ]
+            },
+            {
+              "id": "ati-11",
+              "title": "11. Tecnologia da Informação na Administração Pública",
+              "subtopics": [
+                "Planejamento Plurianual (PPA). Planejamento de TI: estratégico e tático. Balanced Scorecard (BSC). Matriz SWOT.",
+                "Processo de contratação de soluções de Tecnologia da Informação e Comunicação - TIC pelos órgãos e entidades integrantes do SISP do Poder Executivo Federal.",
+                "Compras Públicas. Lei de Licitações e Contratos Administrativos."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

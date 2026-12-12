@@ -1,0 +1,1331 @@
+{
+  "examId": "coseac-uff-190-2022-analista-ti-e102",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Maria Helena de Moura Neves, falecida recentemente, é considerada uma das maiores estudiosas da língua portuguesa. No texto 1, a respeito da “linguagem neutra” (“todes”, “prezadxs”, “amig@” etc.), ela defende que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o objetivo da “linguagem neutra” é discriminar um grupo social." },
+        { "letter": "B", "text": "“linguagem inclusiva” é uma expressão mais adequada." },
+        { "letter": "C", "text": "a expressão “linguagem neutra” serve para indicar palavras de outra língua." },
+        { "letter": "D", "text": "esse tipo de linguagem atrapalha o sistema linguístico." },
+        { "letter": "E", "text": "o uso da “linguagem neutra” é um equívoco de certos grupos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra sublinhada, na frase transcrita, está corretamente interpretada pelo termo entre colchetes em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“Quando alguém usa, nas suas produções linguísticas, orais ou escritas, as marcas linguísticas que têm sido propostas com essa finalidade, ele está exercendo um papel social, marcado e importante, de condenação das discriminações”, diz a decana. (Linhas 17-21) [SEPTUAGENÁRIA]" },
+        { "letter": "B", "text": "“Entretanto, não se pode supor que, em um determinado momento da vida da sociedade, algum falante de uma língua, ou algum contingente de falantes (...) terá sucesso propondo uma alteração do 'sistema' da língua.” (Linhas 22-27) [CONTINGENCIAMENTO]" },
+        { "letter": "C", "text": "“Entretanto, não se pode supor que, em um determinado momento da vida da sociedade, algum falante de uma língua (...), impelido pela motivação de uma conduta desejável, terá sucesso propondo uma alteração do 'sistema' da língua.” (Linhas 22-27) [IMPEDIDO]" },
+        { "letter": "D", "text": "“Se recuperarmos historicamente as alterações de sistemas linguísticos, até com extinção de línguas e com criação de novas línguas, veremos que as mudanças (...) fizeram-se a partir do uso natural da língua por uma comunidade.” (Linhas 32-36) [DESAPARECIMENTO]" },
+        { "letter": "E", "text": "“(...) veremos que as mudanças, em cada sistema, fizeram-se a partir do uso natural da língua por uma comunidade.” (Linhas 34-36) [FORMAL]" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Considere o trecho abaixo para responder às questões 03, 04 e 05:\n\nTambém segue atualizada em debates em torno da língua portuguesa, como no do uso da linguagem neutra, que entende não ser o termo apropriado, apesar de \"louvável\". (Linhas 5-9)\n\nO termo sublinhado em \"Também segue atualizada em debates em torno da língua portuguesa\" funciona como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "verbo principal da locução, pois carrega o sentido mais importante." },
+        { "letter": "B", "text": "complemento verbal, porque completa o sentido do verbo “seguir”." },
+        { "letter": "C", "text": "adjunto adnominal, visto que concorda com o sujeito." },
+        { "letter": "D", "text": "adjunto adverbial, na medida em que indica o modo como a ação de “seguir” ocorre." },
+        { "letter": "E", "text": "predicativo do sujeito, já que adjetiva o sujeito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O emprego das aspas em apesar de “louvável” funciona para indicar",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "citação" },
+        { "letter": "B", "text": "paráfrase" },
+        { "letter": "C", "text": "ironia" },
+        { "letter": "D", "text": "interrupção" },
+        { "letter": "E", "text": "relatividade" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "“Apesar de” em apesar de “louvável” pode ser substituído, sem prejuízo do sentido que apresenta no texto, por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "embora louvável" },
+        { "letter": "B", "text": "portanto louvável" },
+        { "letter": "C", "text": "somente louvável" },
+        { "letter": "D", "text": "haja vista louvável" },
+        { "letter": "E", "text": "por conseguinte louvável" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O vocábulo sublinhado em \"Considero um equívoco o uso desse termo ‘linguagem neutra’\" (Linhas 10-11) foi formado por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "conversão" },
+        { "letter": "B", "text": "parassíntese" },
+        { "letter": "C", "text": "abreviação" },
+        { "letter": "D", "text": "derivação regressiva" },
+        { "letter": "E", "text": "composição por aglutinação" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O termo sublinhado em \"...o que é extremamente louvável\" (Linhas 15-16) é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um hiperônimo de “imensamente”." },
+        { "letter": "B", "text": "uma hipérbole de “muito”." },
+        { "letter": "C", "text": "uma metáfora de “bastante”." },
+        { "letter": "D", "text": "um superlativo de “extremo”." },
+        { "letter": "E", "text": "um sinônimo de “muitíssimo”." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O mecanismo de coesão referencial \"o qual\", extraído do trecho \"... dentro do qual seus falantes constroem linguagem naturalmente...\" (Linhas 29-30), remete, no texto, ao termo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sistema" },
+        { "letter": "B", "text": "sucesso" },
+        { "letter": "C", "text": "contingente" },
+        { "letter": "D", "text": "aprendizado" },
+        { "letter": "E", "text": "momento da vida" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Quando alguém usa, nas suas produções linguísticas, orais ou escritas, as marcas linguísticas que têm sido propostas com essa finalidade, ele está exercendo um papel social, marcado e importante, de condenação das discriminações\", diz a decana (Linhas 17-21).\n\nNesse parágrafo, a alusão feita ao uso de determinadas marcas linguísticas, em produções orais ou escritas, corresponde ao emprego do seguinte recurso argumentativo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "definição" },
+        { "letter": "B", "text": "contraste" },
+        { "letter": "C", "text": "exemplificação" },
+        { "letter": "D", "text": "comparação" },
+        { "letter": "E", "text": "enumeração" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"... a paulista Maria Helena de Moura Neves, 91 anos recém-completados, viu que era ali a sua segunda casa\" (Linhas 2-4), o termo sublinhado (\"que\") pertence, do ponto de vista da abordagem normativa, à mesma classe gramatical da palavra destacada em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“... como o uso da linguagem neutra, que entende não ser o termo apropriado...” (Linhas 7-8)" },
+        { "letter": "B", "text": "“Considero um equívoco o uso desse termo ‘linguagem neutra’ para a proposta que ele representa.” (Linhas 10-12)" },
+        { "letter": "C", "text": "“... o que é extremamente louvável”, diz Maria Helena.” (Linhas 15-16)" },
+        { "letter": "D", "text": "“Quando alguém usa, nas suas produções linguísticas, as marcas linguísticas que têm sido propostas...” (Linhas 17-19)" },
+        { "letter": "E", "text": "“Entretanto, não se pode supor que (...) algum falante de uma língua (...) terá sucesso...” (Linhas 22-26)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Mia Couto é um dos escritores mais renomados da atualidade, tanto por seus contos e romances, quanto por seus textos de opinião. Em relação a “Línguas que não sabemos que sabíamos”, é correto afirmar que se trata de texto",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ficcional com apoio em estrutura de predominância dialógica." },
+        { "letter": "B", "text": "argumentativo com apoio em argumento de natureza narrativa." },
+        { "letter": "C", "text": "narrativo com apoio em fatos argumentativos." },
+        { "letter": "D", "text": "descritivo com apoio em ditos relatados." },
+        { "letter": "E", "text": "poético com apoio em estrutura em versos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Num conto que nunca cheguei a publicar acontece o seguinte: uma mulher, em fase terminal de doença, pede ao marido que lhe conte uma história para apaziguar as insuportáveis dores. (Linhas 1-5) A expressão “o seguinte”, no trecho destacado, é um elemento",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "anafórico e recupera o sujeito elíptico da oração de que participa." },
+        { "letter": "B", "text": "conector e une a primeira e a segunda orações do período." },
+        { "letter": "C", "text": "catafórico e antecipa uma oração complexa equivalente a esse termo." },
+        { "letter": "D", "text": "referencial e age na alternância de tema no período." },
+        { "letter": "E", "text": "pragmático e atua na interpelação do leitor." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "As palavras sublinhadas em \"Que eu preciso tanto de não compreender nada!\" (Linhas 9-10) — \"tanto\" e \"nada\" —, morfologicamente, devem ser classificadas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ambas como pronomes indefinidos" },
+        { "letter": "B", "text": "ambas como advérbios" },
+        { "letter": "C", "text": "ambas como adjetivos" },
+        { "letter": "D", "text": "como advérbio e pronome indefinido, respectivamente" },
+        { "letter": "E", "text": "como adjetivo e advérbio, respectivamente" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Desconhecida? – pergunta ele. (Linha 8)\n\nEsse trecho é exemplo de discurso",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "direto" },
+        { "letter": "B", "text": "indireto" },
+        { "letter": "C", "text": "indireto livre" },
+        { "letter": "D", "text": "direto livre" },
+        { "letter": "E", "text": "direto-indireto" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "“...não sabemos que sabíamos” (Título). A palavra “sabíamos” recebe acento gráfico porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a sílaba tônica formada com ditongo em proparoxítona deve ser acentuada." },
+        { "letter": "B", "text": "é proparoxítona e tem, na sílaba tônica, a vogal “i”." },
+        { "letter": "C", "text": "todo ditongo nasal deve ser acentuado." },
+        { "letter": "D", "text": "é paroxítona terminada em –s." },
+        { "letter": "E", "text": "deve ser acentuado o “i” do hiato." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Foram usadas vírgulas em \"Essa relação, meus amigos, é aquilo que faz mover a escrita\" (Linhas 31-32) para",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "separar as orações." },
+        { "letter": "B", "text": "marcar o sujeito." },
+        { "letter": "C", "text": "destacar o vocativo." },
+        { "letter": "D", "text": "indicar a inversão de termos." },
+        { "letter": "E", "text": "delimitar o aposto." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Tomando a gradação como a reunião de palavras ou expressões que se sucedem, paulatinamente, segundo uma lógica semântica, reconhece-se o emprego desse recurso para garantir o encadeamento das ideias em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“Uma língua que não exista. Que eu preciso tanto de não compreender nada!” (Linhas 9-10)" },
+        { "letter": "B", "text": "“Começa por balbuciar umas palavras estranhas e sente-se ridículo...” (Linhas 12-14)" },
+        { "letter": "C", "text": "“... repara que a mulher está adormecida, e mora em seu rosto o mais tranquilo sorriso.” (Linhas 18-20)" },
+        { "letter": "D", "text": "“Na nossa infância, todos nós experimentamos este primeiro idioma, o idioma do caos...” (Linhas 25-27)" },
+        { "letter": "E", "text": "“... qualquer que seja o continente, qualquer que seja a nação, a língua ou o género literário.” (Linhas 33-34)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Considerando os Textos 1 e 2, o termo destacado em \"O marido se interroga...\" (Linha 11 do Texto 2) exerce a mesma função daquele sublinhado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“... tratando-se, pois, da proposta de uma ‘linguagem inclusiva’” (Linhas 14-15 do Texto 1)" },
+        { "letter": "B", "text": "“E ele já não sabe se fala...” (Linha 17 do Texto 2)" },
+        { "letter": "C", "text": "“Quando se detém, repara que a mulher está adormecida...” (Linhas 18-19 do Texto 2)" },
+        { "letter": "D", "text": "“... toda e qualquer língua se rege por um sistema...” (Linhas 28-29 do Texto 1)" },
+        { "letter": "E", "text": "\"Se recuperarmos historicamente as alterações de sistemas linguísticos...” (Linhas 32-33 do Texto 1)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Considerando os trechos extraídos dos Textos 1 e 2, os termos sublinhados são exemplos de conector com valor temporal, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“Desde que pisou em uma sala de aula como professora...” (Linhas 1-2 do Texto 1)" },
+        { "letter": "B", "text": "“Também segue atualizada em debates em torno da língua portuguesa...” (Linhas 5-7 do Texto 1)" },
+        { "letter": "C", "text": "“Mal ele inicia a narração...” (Linha 5 do Texto 2)" },
+        { "letter": "D", "text": "“Quando se detém, repara que a mulher está adormecida...” (Linhas 18-19 do Texto 2)" },
+        { "letter": "E", "text": "“...as mudanças (...) fizeram-se a partir do uso natural da língua por uma comunidade.” (Linhas 34-36 do Texto 1)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Tomando do Texto 1 o ensinamento da professora Maria Helena de Moura Neves de que \"... toda e qualquer língua se rege por um sistema, dentro do qual seus falantes constroem linguagem naturalmente...\" (Linhas 28-30), constata-se que o neologismo \"caosmologia\", extraído do Texto 2, é regido por uma sistemática regra de formação de palavras em que se verifica a presença de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“caosmo”, como pseudoprefixo, cujo sentido remete à origem." },
+        { "letter": "B", "text": "“caos”, como primeiro elemento da composição, cujo sentido remete a mundo." },
+        { "letter": "C", "text": "“logia”, como segundo elemento da derivação, cujo sentido remete à loucura." },
+        { "letter": "D", "text": "“logia”, como segundo elemento da composição, cujo sentido remete à ciência." },
+        { "letter": "E", "text": "“caos”, como primeiro elemento da derivação, cujo sentido remete à bagunça." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Existem diversas correntes do pensamento filosófico que classificam a Ética. A vertente da ética empírica, nomeada ética subjetivista, coloca o indivíduo como fonte da conduta moral, podendo ser exemplificada pela seguinte frase:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Só sei que nada sei." },
+        { "letter": "B", "text": "Só sei que tudo sei." },
+        { "letter": "C", "text": "O homem é a medida de todas as coisas." },
+        { "letter": "D", "text": "O homem é mortal por seus temores e imortal por seus desejos." },
+        { "letter": "E", "text": "Despreza as estradas largas, segue os carreiros." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Para entregar um atendimento de excelência, os servidores públicos da Administração devem agir pautados na ética, dispensando igualdade de tratamento aos administrados que se encontrem em idêntica situação jurídica. De outro lado, a Administração deve voltar-se exclusivamente para o interesse público, e não para o privado, vedando-se, em consequência, sejam favorecidos alguns indivíduos em detrimento de outros e prejudicados alguns para favorecimento de outros. O princípio administrativo que melhor define essa característica da Administração é o princípio da",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "autotutela." },
+        { "letter": "B", "text": "publicidade." },
+        { "letter": "C", "text": "impessoalidade." },
+        { "letter": "D", "text": "segurança jurídica." },
+        { "letter": "E", "text": "continuidade dos serviços públicos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Observe as assertivas abaixo, extraídas do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Anexo do Decreto nº 1.171/1994).\n\nI A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.\nII A remuneração do servidor público é custeada pelos tributos pagos direta ou indiretamente por todos, até por ele próprio, e por isso se exige, como contrapartida, que a moralidade administrativa se integre no Direito, como elemento indissociável de sua aplicação e de sua finalidade, erigindo-se, como consequência, em fator de legalidade.\nIII O trabalho desenvolvido pelo servidor público perante a comunidade deve ser entendido como acréscimo ao seu próprio bem-estar, já que, como cidadão, integrante da sociedade, o êxito desse trabalho pode ser considerado como seu maior patrimônio.\nIV É vedado ao servidor público o uso do cargo ou função, facilidades, amizades, tempo, posição e influências, para obter qualquer favorecimento, para si ou para outrem.\n\nConfiguram Regras Deontológicas previstas expressamente no referido Código, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "II e III." },
+        { "letter": "C", "text": "I, II e III." },
+        { "letter": "D", "text": "I, III e IV." },
+        { "letter": "E", "text": "II, III e IV." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Considerando as regras para o servidor público, previstas na Constituição Federal, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o servidor público estável perderá o cargo em virtude de sentença judicial da qual ainda caiba recurso." },
+        { "letter": "B", "text": "o servidor público estável perderá o cargo mediante processo administrativo em que não lhe seja garantido o direito de ampla defesa." },
+        { "letter": "C", "text": "o servidor público que praticar crime será exonerado a bem do serviço público." },
+        { "letter": "D", "text": "de acordo com a nova emenda constitucional o servidor público não possui mais estabilidade no serviço." },
+        { "letter": "E", "text": "são estáveis após 3 (três) anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Sobre as funções de confiança, é correto afirmar, com base na Constituição Federal, que elas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são exercidas exclusivamente por servidores ocupantes de cargo efetivo." },
+        { "letter": "B", "text": "são exercidas exclusivamente por servidores ocupantes de cargo em comissão." },
+        { "letter": "C", "text": "são idênticas aos cargos em comissão." },
+        { "letter": "D", "text": "não se destinam às atribuições de chefia." },
+        { "letter": "E", "text": "não se destinam às atribuições de assessoramento." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Com fundamento na Lei de Improbidade Administrativa (Lei 8.429/92), o agente público que recebe para si diretamente R$10.000 (dez mil reais) em dinheiro, a título de comissão, de pessoa que tem interesse direto que pode ser atingido por ação decorrente das atribuições do agente público",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não pratica ato de improbidade administrativa." },
+        { "letter": "B", "text": "pratica ato de improbidade administrativa que importa enriquecimento ilícito." },
+        { "letter": "C", "text": "pratica ato de improbidade administrativa que causa prejuízo ao erário." },
+        { "letter": "D", "text": "pratica ato de improbidade administrativa que atenta contra os princípios da Administração Pública." },
+        { "letter": "E", "text": "pratica ato de improbidade administrativa decorrente de concessão indevida de benefício tributário." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Acerca dos crimes contra a Administração Pública, praticados por funcionário público, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "estes crimes não estão previstos no Código Penal." },
+        { "letter": "B", "text": "estes crimes só podem ser praticados na forma dolosa, isto é, não existe crime culposo contra a Administração Pública, praticado por funcionário público." },
+        { "letter": "C", "text": "prevaricação não é um crime contra a Administração Pública, praticado por funcionário público." },
+        { "letter": "D", "text": "corrupção passiva é um crime contra a Administração Pública, praticado por funcionário público." },
+        { "letter": "E", "text": "furto qualificado é um crime contra a Administração Pública, praticado por funcionário público." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Segundo dispõe o Estatuto do Servidor Público Federal (Lei 8.112/90), a investidura em cargo público ocorrerá com a(o):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aprovação no concurso público." },
+        { "letter": "B", "text": "promoção." },
+        { "letter": "C", "text": "nomeação." },
+        { "letter": "D", "text": "exercício." },
+        { "letter": "E", "text": "posse." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Sobre a Lei de acesso à informação (Lei 12.527/2011), é correto afirmar que, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a publicidade é a regra e o sigilo, a exceção." },
+        { "letter": "B", "text": "é diretriz da lei a divulgação de informações de interesse público, independentemente de solicitações." },
+        { "letter": "C", "text": "será fraqueado acesso à informação mediante procedimentos objetivos e ágeis, de forma transparente, clara e em linguagem de fácil compreensão." },
+        { "letter": "D", "text": "a negativa de acesso às informações objeto de pedido formulado aos órgãos e entidades públicas deve ser fundamentada, sob pena de responsabilidade disciplinar." },
+        { "letter": "E", "text": "o acesso à informação de que trata a lei não compreende o direito de obter orientação sobre os procedimentos para a consecução de acesso, nem sobre o local onde poderá ser obtida a informação desejada." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções de Administração Pública",
+      "statement": "Considere o processo administrativo no âmbito federal, regulado pela Lei 9.784/99.\nEm decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, a própria Administração poderá, com relação aos atos que apresentarem defeitos sanáveis:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "multiplicá-los" },
+        { "letter": "B", "text": "revogá-los" },
+        { "letter": "C", "text": "promovê-los" },
+        { "letter": "D", "text": "convalidá-los" },
+        { "letter": "E", "text": "anulá-los" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "O computador pode ser compreendido como uma máquina de camadas ou máquina de níveis. Essa visão modular e abstrata é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "linguagem de máquina." },
+        { "letter": "B", "text": "microprogramação." },
+        { "letter": "C", "text": "multiprogramação." },
+        { "letter": "D", "text": "software livre." },
+        { "letter": "E", "text": "máquina virtual." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em relação aos tipos de sistemas operacionais é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os sistemas monoprogramáveis ou monotarefas comparados aos sistemas multiprogramáveis e multitarefas são de difícil implementação." },
+        { "letter": "B", "text": "nos sistemas monoprogramáveis e monotarefas, o processador, a memória e os periféricos permanecem exclusivamente dedicados à execução de um único programa." },
+        { "letter": "C", "text": "nos sistemas multiprogramáveis e multitarefas seus recursos não são compartilhados e caso o programa não preencha totalmente a memória ela fica subutilizada." },
+        { "letter": "D", "text": "os sistemas multiprogramáveis multiusuários são usualmente encontrados em computadores pessoais e estações de trabalho." },
+        { "letter": "E", "text": "os sistemas multiprogramáveis tem como principal vantagem a dedicação da memória auxiliar entre os usuários." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "O princípio básico para o projeto e a implementação dos sistemas mutiprogramáveis é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o conceito de concorrência." },
+        { "letter": "B", "text": "o ordenamento das rotinas na memória principal." },
+        { "letter": "C", "text": "a execução da linguagem de comandos." },
+        { "letter": "D", "text": "o endereçamento por memória virtual ou paginação." },
+        { "letter": "E", "text": "a utilização do método de acesso direto a arquivos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na gerência do processador, são critérios utilizados em políticas de escalonamento, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "redução do tempo de espera dos processos." },
+        { "letter": "B", "text": "minimização do tempo de turnaround." },
+        { "letter": "C", "text": "redução do tempo de processador ou CPU." },
+        { "letter": "D", "text": "maximização do throughput." },
+        { "letter": "E", "text": "permanência com alta taxa de utilização do processador." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "No que tange à interpretação e à compilação de um programa, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a área de memória requerida para interpretação é menor que a área requerida se o programa fosse compilado." },
+        { "letter": "B", "text": "o tempo para execução do programa interpretado é menor que o tempo para execução do mesmo programa caso fosse compilado." },
+        { "letter": "C", "text": "a tradução do código durante a interpretação é realizada a partir do código-objeto do programa." },
+        { "letter": "D", "text": "durante a interpretação, se houver uma instrução errada, ela só é detectada após ter sido rodado todo o código." },
+        { "letter": "E", "text": "tanto o montador quanto o compilador são exemplos de utilitários." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em relação ao método de acesso direto da organização de arquivos é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "existe uma restrição à ordem na qual os arquivos são lidos ou gravados." },
+        { "letter": "B", "text": "é possível quando o arquivo é definido com registros de tamanho variável." },
+        { "letter": "C", "text": "pode ser combinado com o método de acesso sequencial." },
+        { "letter": "D", "text": "é realizada uma pesquisa na área de índice com um acesso direto ao registro desejado." },
+        { "letter": "E", "text": "independe do número do registro." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "O resultado na base decimal quando se adiciona o número 101 representado na base binária ao número 1001 representado na base binária é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "14" },
+        { "letter": "B", "text": "65" },
+        { "letter": "C", "text": "10" },
+        { "letter": "D", "text": "31" },
+        { "letter": "E", "text": "1102" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura do modelo relacional (Entidade Funcionário com atributos Matrícula, Nome, *Telefone, Cargo, Endereço -> Rua, CEP, Bairro) na página 9 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Observe a figura seguinte representativa de uma entidade de dados em um modelo relacional.\n\n[Figura na página 9 do caderno de questões — Fonte: Fernandes e Taveira, 2012]\n\nNesse modelo o telefone e o endereço são considerados atributos, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "multivalorado e composto" },
+        { "letter": "B", "text": "chave primária e composto" },
+        { "letter": "C", "text": "simples e determinante" },
+        { "letter": "D", "text": "determinante e multivalorado" },
+        { "letter": "E", "text": "composto e multivalorado" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Existe uma forma normal (FN) que trata especificamente do relacionamento entre campos chaves e campos não chaves e outra em que os campos são definidos em termos de dependências funcionais. Estas FN são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1FN e 2FN" },
+        { "letter": "B", "text": "3FN e 2FN" },
+        { "letter": "C", "text": "3FN e 4FN" },
+        { "letter": "D", "text": "2FN e 3FN" },
+        { "letter": "E", "text": "4FN e 3FN" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Existe um tipo de redundância de armazenamento de dados em que há a paridade distribuída de blocos entrelaçados, ou seja, os bits de paridade são armazenados em todos os discos, misturados aos dados armazenados, mas com o detalhe de que a paridade dos dados de um disco é armazenada em outro disco. Este tipo redundância é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAID 1" },
+        { "letter": "B", "text": "RAID 2" },
+        { "letter": "C", "text": "RAID 3" },
+        { "letter": "D", "text": "RAID 4" },
+        { "letter": "E", "text": "RAID 5" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Os sistemas distribuídos de bancos de dados apresentam alguns objetivos. São dois desses objetivos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuir baixa disponibilidade / ter uma independência de sistemas operacionais." },
+        { "letter": "B", "text": "ter autonomia local / possuir independência de localização." },
+        { "letter": "C", "text": "apresentar baixa confiabilidade / ter independência de hardware." },
+        { "letter": "D", "text": "possuir processamento de transações centralizado / ter alta fragmentação de dados." },
+        { "letter": "E", "text": "apresentar independência do tipo de rede / ter processamento de consultas centralizado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em relação à estrutura de dados do tipo fila é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "trata-se de uma estrutura de dados estática." },
+        { "letter": "B", "text": "possui duas regiões conhecidas como topo e base." },
+        { "letter": "C", "text": "permite a utilização das operações básicas push e pop." },
+        { "letter": "D", "text": "seus elementos são inseridos no final da fila e retirados pelo início." },
+        { "letter": "E", "text": "possui um modo de acesso Last In First Out (LIFO)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em relação às transações em sistemas gerenciadores de bancos de dados (SGBD), quando há falhas e interrupção no processo de atualização de valores, o sistema deve manter os valores imediatamente anteriores, ou seja, os efeitos parciais desta transação no banco de dados devem ser desfeitos. Esta propriedade é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "isolamento" },
+        { "letter": "B", "text": "redundância" },
+        { "letter": "C", "text": "durabilidade" },
+        { "letter": "D", "text": "consistência" },
+        { "letter": "E", "text": "atomicidade" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na modelagem do projeto de banco de dados, existe um modelo que enriquece com detalhes o banco de dados para influenciá-lo no desempenho sem interferir na sua funcionalidade, e outro modelo que define como o banco de dados será implementado em um SGBD específico. Estes modelos são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modelo lógico e modelo físico" },
+        { "letter": "B", "text": "modelo conceitual e modelo lógico" },
+        { "letter": "C", "text": "modelo físico e modelo conceitual" },
+        { "letter": "D", "text": "modelo lógico e modelo conceitual" },
+        { "letter": "E", "text": "modelo físico e modelo lógico" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na utilização da orientação a objetos, o conceito em que há uma única superclasse e várias subclasses criadas, e o objeto responde a um conjunto comum de operações de modo diferente, é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança simples." },
+        { "letter": "B", "text": "cardinalidade." },
+        { "letter": "C", "text": "encapsulamento." },
+        { "letter": "D", "text": "abstração." },
+        { "letter": "E", "text": "polimorfismo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na orientação a objetos, quando apenas objetos de uma classe e de classes derivadas podem ter visibilidade no código, estamos diante do acesso",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "abstrato." },
+        { "letter": "B", "text": "público." },
+        { "letter": "C", "text": "privado." },
+        { "letter": "D", "text": "protegido." },
+        { "letter": "E", "text": "concreto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em um diagrama de classes da UML 2.0, o losango em branco e a linha tracejada com uma flecha significam, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "agregação e relacionamento semântico." },
+        { "letter": "B", "text": "composição e acesso público." },
+        { "letter": "C", "text": "relacionamento semântico e cardinalidade." },
+        { "letter": "D", "text": "composição e relacionamento semântico." },
+        { "letter": "E", "text": "agregação e acesso privado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Segundo a Gangue dos Quatro, existe um padrão de projeto para utilização em mais alto nível que facilita o uso do subsistema e cuja intenção é “fornecer uma interface unificada para um conjunto de interfaces de um subsistema”. Este padrão é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Adapter" },
+        { "letter": "B", "text": "Facade" },
+        { "letter": "C", "text": "Abstract Factory" },
+        { "letter": "D", "text": "Bridge" },
+        { "letter": "E", "text": "Observer" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito oficial após recursos alterado de D para B."
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "No modelo conceitual tecnológico da arquitetura orientada a serviços (SOA), o componente que se utiliza de padrões e ferramentas de modelagem e desenvolvimento para unir e conectar serviços, aplicações e recursos de TI da organização é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SOAP." },
+        { "letter": "B", "text": "WSDL." },
+        { "letter": "C", "text": "JMS." },
+        { "letter": "D", "text": "barramento de serviços." },
+        { "letter": "E", "text": "MVC." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Nos padrões de projeto, são exemplos de padrões de criação, de padrões estruturais e de padrões comportamentais, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Strategy, Composite e Prototype." },
+        { "letter": "B", "text": "Decorator, Bridge e Adapter." },
+        { "letter": "C", "text": "Adapter, Composite e Visitor." },
+        { "letter": "D", "text": "Singleton, Adapter e Observer." },
+        { "letter": "E", "text": "Builder, Visitor e Composite." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "São exemplos de Sistemas Gerenciadores de Banco de Dados (SGBD) relacionais:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "PostgreSQL, MySQL, Firebird e Informix." },
+        { "letter": "B", "text": "OracleBD, Hibernate, MySQL e PostgreSQL." },
+        { "letter": "C", "text": "Firebird, Tomcat, MySQL e OracleBD." },
+        { "letter": "D", "text": "Informix, eXist, MySQL e Tomcat." },
+        { "letter": "E", "text": "Tomcat, Hibernate, PostgreSQL e Informix." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 11,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura de modelo de desenvolvimento de software (Sommerville, 2011) na página 11 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Observe o seguinte modelo de desenvolvimento de software:\n\n[Figura na página 11 do caderno de questões — Fonte: Sommerville, 2011]\n\nTrata-se de um modelo de desenvolvimento",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em cascata." },
+        { "letter": "B", "text": "incremental." },
+        { "letter": "C", "text": "orientado a reuso." },
+        { "letter": "D", "text": "espiral." },
+        { "letter": "E", "text": "de prototipação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "No processo de engenharia de requisitos há uma etapa em que podem ser gerados modelos de sistema que ajudam a entender o sistema a ser especificado. Esta etapa é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "estudo de viabilidade." },
+        { "letter": "B", "text": "elicitação e análise de requisitos." },
+        { "letter": "C", "text": "especificação de requisitos." },
+        { "letter": "D", "text": "validação de requisitos." },
+        { "letter": "E", "text": "análise de componentes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na engenharia de software, são saídas que usualmente fazem parte do processo de projeto de software:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "especificação de interface, arquitetura de sistema, especificação de requisitos e especificação de componentes." },
+        { "letter": "B", "text": "especificação de componentes, especificação de banco de dados, especificação de requisitos e especificação de interface." },
+        { "letter": "C", "text": "arquitetura de sistema, especificação de banco de dados, especificação de interface e especificação de componentes." },
+        { "letter": "D", "text": "especificação de banco de dados, arquitetura de sistema, especificação de componentes e especificação de requisitos." },
+        { "letter": "E", "text": "especificação de requisitos, especificação de banco de dados, especificação de interface e arquitetura de sistema." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na engenharia de software existe um teste que envolve a entrega de um sistema em um ambiente real a um número potencial de clientes que concordam em utilizá-lo, e que os clientes relatam os problemas para os desenvolvedores e, com isso, são antecipados os erros que não puderam ser detectados previamente. Este teste é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "teste alfa." },
+        { "letter": "B", "text": "teste de sistema." },
+        { "letter": "C", "text": "teste de integração." },
+        { "letter": "D", "text": "teste beta." },
+        { "letter": "E", "text": "teste de componente." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Suponha que você faz parte de uma equipe que está trabalhando no desenvolvimento ágil de software utilizando extreme programming (XP). Quando você está focado em possíveis melhorias para o software sem alterar a funcionalidade e na implementação imediata destas melhorias, está estabelecida a prática de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "refatoração" },
+        { "letter": "B", "text": "programação em pares" },
+        { "letter": "C", "text": "integração contínua" },
+        { "letter": "D", "text": "planejamento incremental" },
+        { "letter": "E", "text": "pequenos releases" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "No gerenciamento ágil com Scrum são atribuições do Scrum Master, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "realizar reuniões diárias." },
+        { "letter": "B", "text": "controlar o backlog de trabalho." },
+        { "letter": "C", "text": "registrar decisões." },
+        { "letter": "D", "text": "comunicar com os clientes e a gerência externa." },
+        { "letter": "E", "text": "estabelecer uma hierarquia top-down com a equipe." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Existe uma métrica de software que contabiliza o número de funções ou métodos que chamam outra função ou método. Esta métrica é conhecida como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "comprimento de código." },
+        { "letter": "B", "text": "complexidade ciclomática." },
+        { "letter": "C", "text": "índice Fog." },
+        { "letter": "D", "text": "profundidade de aninhamento condicional." },
+        { "letter": "E", "text": "Fan-in." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Em relação às características da linguagem PHP, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é necessário fazer declaração de variáveis." },
+        { "letter": "B", "text": "o trecho de programação deve estar entre tags “php” e “/php”." },
+        { "letter": "C", "text": "o programador pode inserir suas próprias constantes com o comando “define”." },
+        { "letter": "D", "text": "os comandos “break”, “continue” e “exit” são utilizados para controle de fluxo dentro dos loops." },
+        { "letter": "E", "text": "ela não possui a General Public License (GPL) mas possui código fonte aberto." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na linguagem Python é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aceita apenas tipos imutáveis e não permite que o conteúdo das variáveis seja alterado." },
+        { "letter": "B", "text": "é de código aberto e foi escrita na linguagem C." },
+        { "letter": "C", "text": "o bytecode gerado não pode ser empacotado junto com o interpretador em um arquivo executável." },
+        { "letter": "D", "text": "os arquivos fonte normalmente são identificados pela extensão “.pyt”." },
+        { "letter": "E", "text": "possui um shell para modo gráfico “Ipython” e um shell para modo texto “Pycrust”." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na governança de TI existe um instrumento que torna claras as regras de priorização de projetos e ativos e faz com que a administração saiba onde deve investir. Este instrumento é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "acordo da Basileia II." },
+        { "letter": "B", "text": "ato Sarbanes-Oxley." },
+        { "letter": "C", "text": "ISO/IEC 9126." },
+        { "letter": "D", "text": "portfólio de TI." },
+        { "letter": "E", "text": "acordo de nível de serviço." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Na rede wi-fi é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o protocolo de comunicação padrão é o IEEE 802.15.1." },
+        { "letter": "B", "text": "os equipamentos não precisam ser avaliados e certificados." },
+        { "letter": "C", "text": "para utilizar a rede os equipamentos precisam estar ligados ao ponto de acesso." },
+        { "letter": "D", "text": "a tecnologia transmite as informações por meio de ondas de rádio." },
+        { "letter": "E", "text": "a frequência utilizada independe da versão do padrão do protocolo adotado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito oficial após recursos alterado de C para D."
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Considere uma situação de uma empresa que utiliza o framework ITIL para governança de TI e que uma pessoa nessa empresa não pode acumular papéis. Nesse contexto, o papel exercido por um recurso humano que especificamente fica responsável pelo planejamento, pela coordenação, pela execução e pelo monitoramento do processo é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dono do serviço." },
+        { "letter": "B", "text": "dono do processo." },
+        { "letter": "C", "text": "gerente do processo." },
+        { "letter": "D", "text": "dono do produto." },
+        { "letter": "E", "text": "scrum master." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 13,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura com três círculos de eventos BPMN na página 13 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Observe a representação gráfica do BPMN na seguinte figura.\n\n[Figura na página 13 do caderno de questões — Fonte: Reis, 2008]\n\nOs eventos representados por esses círculos são de três tipos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "timer, mensagem e processo." },
+        { "letter": "B", "text": "iniciais, intermediários e finais." },
+        { "letter": "C", "text": "geradores, receptores e executores." },
+        { "letter": "D", "text": "cadastro, processamento e remoção." },
+        { "letter": "E", "text": "validação, processo e exceção." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 13,
+      "validationStatus": "needs_review",
+      "notes": "Questão depende de figura de gráfico burndown na página 13 do PDF que precisa ser recortada e salva em assets.",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimento Específico",
+      "statement": "Analise o seguinte gráfico burndown:\n\n[Figura na página 13 do caderno de questões — Fonte: SOLANKI, 2009]\n\nÉ correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o trabalho executado até o quinto dia ficou abaixo do planejado." },
+        { "letter": "B", "text": "a taxa de trabalho realizado correspondente a 20 foi realizada em 5 dias a partir do início." },
+        { "letter": "C", "text": "o trabalho estimado e o trabalho realizado estão praticamente iguais no décimo dia a partir do início." },
+        { "letter": "D", "text": "a taxa estimada de trabalho é maior que o trabalho realizado no quinto dia." },
+        { "letter": "E", "text": "no eixo horizontal é mostrada a quantidade de trabalho a ser completado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}
