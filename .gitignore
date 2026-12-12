@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vite/
+4864563413/
+-w
+.DS_Store
+*.local
