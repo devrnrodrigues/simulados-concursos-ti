@@ -1,5 +1,6 @@
 import {
   ArrowRight,
+  Banknote,
   Briefcase,
   Building2,
   Calendar,
@@ -7,6 +8,7 @@ import {
   FileText,
   GraduationCap,
   Landmark,
+  MapPin,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import type { ExamIndexItem } from '../../types/exam';
@@ -105,6 +107,31 @@ export function ExamCard({ exam }: ExamCardProps) {
                     .join(' · ')}
                 </dd>
               </div>
+            </div>
+          )}
+
+          {(exam.initialSalary ||
+            (exam.totalVacancies !== null &&
+              exam.totalVacancies !== undefined)) && (
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-slate-600">
+              {exam.initialSalary && (
+                <div className="flex items-center gap-1.5">
+                  <Banknote className="h-4 w-4 shrink-0 text-slate-400" />
+                  <span className="font-medium text-slate-700">
+                    {exam.initialSalary}
+                  </span>
+                </div>
+              )}
+              {exam.totalVacancies !== null &&
+                exam.totalVacancies !== undefined && (
+                  <div className="flex items-center gap-1.5">
+                    <MapPin className="h-4 w-4 shrink-0 text-slate-400" />
+                    <span>
+                      {exam.totalVacancies}{' '}
+                      {exam.totalVacancies === 1 ? 'vaga' : 'vagas'}
+                    </span>
+                  </div>
+                )}
             </div>
           )}
         </dl>

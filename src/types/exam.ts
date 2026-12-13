@@ -148,6 +148,12 @@ export interface ExamFiles {
   discursive?: string;
 }
 
+export interface VacancyLocation {
+  location: string;
+  vacancies: number;
+  details?: string;
+}
+
 export interface ExamMetadata {
   id: string;
   title: string;
@@ -159,6 +165,10 @@ export interface ExamMetadata {
   roleCode?: string | null;
   careerClass?: string | null;
   educationLevel?: string | null;
+  initialSalary?: string | null;
+  totalVacancies?: number | null;
+  vacanciesByLocation?: VacancyLocation[];
+  vacanciesSource?: string | null;
   roleDuties?: string[];
   roleDutiesSource?: string;
   notice?: string | null;
@@ -186,6 +196,8 @@ export interface ExamIndexItem {
   roleCode?: string | null;
   careerClass?: string | null;
   educationLevel?: string | null;
+  initialSalary?: string | null;
+  totalVacancies?: number | null;
   roleDuties?: string[];
   roleDutiesSource?: string;
   notice?: string | null;

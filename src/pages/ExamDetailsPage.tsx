@@ -1,6 +1,7 @@
 import {
   AlertTriangle,
   ArrowLeft,
+  Banknote,
   BookOpen,
   Briefcase,
   Building2,
@@ -16,6 +17,7 @@ import {
   GraduationCap,
   Landmark,
   Loader2,
+  MapPin,
   PauseCircle,
   Play,
   RefreshCw,
@@ -507,8 +509,77 @@ export function ExamDetailsPage() {
               </dd>
             </div>
           </div>
+
+          {metadata.initialSalary && (
+            <div className="flex items-start gap-2.5">
+              <Banknote className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+              <div>
+                <dt className="text-xs font-medium text-slate-400">
+                  Salário inicial
+                </dt>
+                <dd className="font-medium text-slate-800">
+                  {metadata.initialSalary}
+                </dd>
+              </div>
+            </div>
+          )}
         </dl>
       </section>
+
+      {metadata.vacanciesByLocation && metadata.vacanciesByLocation.length > 0 && (
+        <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="space-y-1">
+              <div className="flex items-center gap-2">
+                <MapPin className="h-4 w-4 text-slate-500" />
+                <h3 className="text-base font-semibold text-slate-900">
+                  Vagas por Localidade
+                </h3>
+              </div>
+              {metadata.vacanciesSource && (
+                <p className="text-xs text-slate-500">
+                  Fonte: {metadata.vacanciesSource}
+                </p>
+              )}
+            </div>
+
+            {metadata.totalVacancies !== null &&
+              metadata.totalVacancies !== undefined && (
+                <span className="inline-flex items-center rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                  Total: {metadata.totalVacancies}{' '}
+                  {metadata.totalVacancies === 1 ? 'vaga' : 'vagas'}
+                </span>
+              )}
+          </div>
+
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full text-left text-sm">
+              <thead>
+                <tr className="border-b border-slate-200 text-xs font-semibold uppercase tracking-wide text-slate-500">
+                  <th className="pb-3 pr-4">Localidade</th>
+                  <th className="pb-3 pr-4">Vagas</th>
+                  <th className="pb-3">Distribuição</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {metadata.vacanciesByLocation.map((entry) => (
+                  <tr key={entry.location}>
+                    <td className="py-3 pr-4 font-medium text-slate-800">
+                      {entry.location}
+                    </td>
+                    <td className="py-3 pr-4 font-semibold text-slate-800">
+                      {entry.vacancies}
+                    </td>
+                    <td className="py-3 text-slate-600">
+                      {entry.details ?? 'Não detalhado'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
@@ -608,12 +679,15 @@ export function ExamDetailsPage() {
               loadResult={objectiveFileResult}
               isLoadingQuestions={isLoadingQuestions}
             />
-            <QuestionFileStatusRow
-              label="Prova Discursiva"
-              resource={questionFiles.discursive}
-              loadResult={discursiveFileResult}
-              isLoadingQuestions={isLoadingQuestions}
-            />
+            {(metadata.discursiveCount > 0 ||
+              questionFiles.discursive.isConfigured) && (
+              <QuestionFileStatusRow
+                label="Prova Discursiva"
+                resource={questionFiles.discursive}
+                loadResult={discursiveFileResult}
+                isLoadingQuestions={isLoadingQuestions}
+              />
+            )}
           </div>
         </section>
 
