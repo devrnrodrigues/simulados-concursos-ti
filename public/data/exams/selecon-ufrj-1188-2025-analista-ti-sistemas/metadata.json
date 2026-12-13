@@ -9,7 +9,22 @@
   "roleCode": "E-005",
   "careerClass": "Classe E",
   "educationLevel": "Nível Superior",
-  "roleDutiesSource": "Edital UFRJ nº 1.188/2025 — Anexo III (Descrição sumária dos cargos)",
+  "initialSalary": "R$ 4.967,04",
+  "totalVacancies": 14,
+  "vacanciesSource": "Edital UFRJ nº 1.188/2025",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 10,
+      "details": "Distribuição por município (30/06/2026)"
+    },
+    {
+      "location": "Macaé",
+      "vacancies": 4,
+      "details": "Distribuição por município (30/06/2026)"
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 1.188/2025, Anexo III, Analista de Tecnologia da Informação - Sistemas",
   "roleDuties": [
     "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
     "Administrar ambientes informatizados.",

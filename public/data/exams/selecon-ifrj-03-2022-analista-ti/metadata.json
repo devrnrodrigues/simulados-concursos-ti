@@ -9,7 +9,17 @@
   "roleCode": "NS-06",
   "careerClass": "Classe E",
   "educationLevel": "Nível Superior",
-  "roleDutiesSource": "Edital IFRJ nº 03/2022 — Anexo V (Atribuições) e item 2.2",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital IFRJ nº 03/2022, Anexo II",
+  "vacanciesByLocation": [
+    {
+      "location": "Região Metropolitana",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência"
+    }
+  ],
+  "roleDutiesSource": "Edital IFRJ nº 03/2022, Anexo V e item 2.2, Analista de Tecnologia da Informação",
   "roleDuties": [
     "Analisar e estabelecer a utilização de sistemas de processamento de dados em uma empresa ou organização.",
     "Planejar, organizar, executar ou avaliar as atividades inerentes ao apoio técnico-administrativo ao ensino, à pesquisa e à extensão no IFRJ.",

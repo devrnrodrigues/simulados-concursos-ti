@@ -9,7 +9,17 @@
   "roleCode": null,
   "careerClass": "Classe E",
   "educationLevel": "Nível Superior",
-  "roleDutiesSource": "Edital UFRRJ nº 52/2026 — Anexo 1 (Descrição de Atribuições dos Cargos)",
+  "initialSalary": "R$ 5.215,39",
+  "totalVacancies": 2,
+  "vacanciesSource": "Edital UFRRJ nº 52/2026, Item 1.1 e Quadro 1",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi Seropédica, Nova Iguaçu, Três Rios e Campos dos Goytacazes",
+      "vacancies": 2,
+      "details": "1 Ampla Concorrência · 1 Pretos e Pardos (distribuição a critério da Administração Central)"
+    }
+  ],
+  "roleDutiesSource": "Edital UFRRJ nº 52/2026, Anexo 1, Analista de Tecnologia da Informação - Sistemas",
   "roleDuties": [
     "Desenvolver sistemas informatizados: Estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; realizar levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
     "Administrar ambientes informatizados: Monitorar performance do sistema; administrar recursos de rede, ambiente operacional e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",

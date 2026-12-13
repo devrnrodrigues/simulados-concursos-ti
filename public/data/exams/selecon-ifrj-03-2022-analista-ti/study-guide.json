@@ -6,7 +6,7 @@
     {
       "id": "lingua-portuguesa",
       "discipline": "Língua Portuguesa",
-      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII, p. 36",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 36",
       "groups": [
         {
           "id": "lp-geral",
@@ -47,7 +47,7 @@
     {
       "id": "legislacao-e-etica",
       "discipline": "Legislação e Ética",
-      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII, p. 36",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 36",
       "groups": [
         {
           "id": "le-geral",
@@ -80,7 +80,7 @@
     {
       "id": "conhecimentos-especificos",
       "discipline": "Conhecimentos Específicos",
-      "sourceReference": "Edital IFRJ nº 03/2022 — Anexo VIII (Analista de Tecnologia da Informação), pp. 37–39",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, pp. 37 a 39",
       "groups": [
         {
           "id": "ce-geral",

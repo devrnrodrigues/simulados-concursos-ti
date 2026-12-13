@@ -6,7 +6,7 @@
     {
       "id": "lingua-portuguesa",
       "discipline": "Língua Portuguesa",
-      "sourceReference": "Edital CEFET/RJ nº 03/2024 — Anexo VI (Nível D), p. 12",
+      "sourceReference": "Edital CEFET/RJ nº 03/2024, Anexo VI, p. 12",
       "groups": [
         {
           "id": "lp-geral",
@@ -50,7 +50,7 @@
     {
       "id": "legislacao-e-etica",
       "discipline": "Legislação e Ética",
-      "sourceReference": "Edital CEFET/RJ nº 03/2024 — Anexo VI (Nível D), p. 12",
+      "sourceReference": "Edital CEFET/RJ nº 03/2024, Anexo VI, p. 12",
       "groups": [
         {
           "id": "le-geral",
@@ -84,7 +84,7 @@
     {
       "id": "conhecimentos-especificos",
       "discipline": "Conhecimentos Específicos",
-      "sourceReference": "Edital CEFET/RJ nº 03/2024 — Anexo VI (Técnico de TI - Sistemas), p. 12",
+      "sourceReference": "Edital CEFET/RJ nº 03/2024, Anexo VI, p. 12",
       "groups": [
         {
           "id": "ce-geral",

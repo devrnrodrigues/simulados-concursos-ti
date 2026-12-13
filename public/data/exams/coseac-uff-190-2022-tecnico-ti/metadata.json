@@ -9,7 +9,17 @@
   "roleCode": "D-209",
   "careerClass": "Classe D",
   "educationLevel": "Nível Médio",
-  "roleDutiesSource": "Edital UFF nº 190/2022 — Atividades típicas do cargo (Técnico de Tecnologia da Informação)",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 5,
+  "vacanciesSource": "Edital UFF nº 190/2022, Subitem 2.2.5",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 5,
+      "details": "3 Ampla Concorrência · 1 PcD · 1 Negro"
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 190/2022, Técnico de Tecnologia da Informação",
   "roleDuties": [
     "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; gerar aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
     "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para médias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos e metas de projetos de sistemas e aplicações.",

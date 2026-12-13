@@ -9,7 +9,17 @@
   "roleCode": "306",
   "careerClass": "Classe D",
   "educationLevel": "Nível Médio",
-  "roleDutiesSource": "Edital CEFET/RJ nº 03/2024 — Anexo IV (Atribuições)",
+  "initialSalary": "R$ 2.667,16",
+  "totalVacancies": 2,
+  "vacanciesSource": "Edital CEFET/RJ nº 03/2024, Anexo II",
+  "vacanciesByLocation": [
+    {
+      "location": "Campus Maracanã (Rio de Janeiro)",
+      "vacancies": 2,
+      "details": "2 Ampla Concorrência (Área: Sistemas)"
+    }
+  ],
+  "roleDutiesSource": "Edital CEFET/RJ nº 03/2024, Anexo IV, Técnico de Tecnologia da Informação - Sistemas",
   "roleDuties": [
     "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
     "Projetar, implantar e realizar manutenção de sistemas e aplicações.",

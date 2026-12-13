@@ -9,7 +9,17 @@
   "roleCode": "E-102",
   "careerClass": "Classe E",
   "educationLevel": "Nível Superior",
-  "roleDutiesSource": "Edital UFF nº 190/2022 — Atividades típicas do cargo (Analista de Tecnologia da Informação)",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 20,
+  "vacanciesSource": "Edital UFF nº 190/2022, Subitem 2.2.5",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 20,
+      "details": "12 Ampla Concorrência · 2 PcD · 6 Negros"
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 190/2022, Analista de Tecnologia da Informação",
   "roleDuties": [
     "Desenvolver sistemas informatizados: estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; fazer levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
     "Administrar ambiente informatizado: monitorar performance do sistema; administrar recursos de rede ambiente operacional, e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",
