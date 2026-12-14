@@ -10,7 +10,8 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import { RedoCustomSimulatorModal } from '../components/simulator/RedoCustomSimulatorModal';
 import {
   CodeBlockView,
@@ -19,9 +20,13 @@ import {
   SafeQuestionImage,
 } from '../components/simulator/RichContent';
 import { resolveCustomSimulatorQuestions } from '../services/questionBankService';
-import { useCustomAttemptStore } from '../stores/useCustomAttemptStore';
+import {
+  readPersistedCustomAttempt,
+  useCustomAttemptStore,
+} from '../stores/useCustomAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import type { BankObjectiveQuestion } from '../types/customSimulator';
+import { buildCustomResumeDetails } from '../utils/attemptConfirmation';
 import {
   getCompletedCustomResult,
   getCustomSimulatorById,
@@ -62,7 +67,9 @@ const STATUS_BADGE_MAP: Record<
 
 export function CustomResultPage() {
   const { customId } = useParams<{ customId: string }>();
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
+  const [isConfirmModalOpen, setIsConfirmModalOpen] = useState(false);
   const attemptIdParam = searchParams.get('attemptId');
   const [filter, setFilter] = useState<ResultFilter>('all');
   const [isRedoModalOpen, setIsRedoModalOpen] = useState(false);
@@ -105,7 +112,10 @@ export function CustomResultPage() {
       return;
     }
 
-    initCustomAttempt(customId, config.durationMinutes);
+    const existingAttempt = readPersistedCustomAttempt(customId);
+    if (existingAttempt?.isCompleted) {
+      initCustomAttempt(customId, config.durationMinutes);
+    }
 
     let isCancelled = false;
 
@@ -228,21 +238,48 @@ export function CustomResultPage() {
   }
 
   if (!isCompleted) {
+    const persisted = customId ? readPersistedCustomAttempt(customId) : null;
+    const isResume = Boolean(persisted && !persisted.isCompleted);
+
     return (
-      <section className="rounded-xl border border-slate-200 bg-white p-8 text-center shadow-xs">
-        <h2 className="text-lg font-semibold text-slate-900">
-          Simulado ainda não finalizado
-        </h2>
-        <p className="mt-1 text-sm text-slate-600">
-          Finalize o simulado personalizado para consultar a correção.
-        </p>
-        <Link
-          to={`/simulado/personalizado/${customId}`}
-          className="mt-5 inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
-        >
-          Ir para o simulado
-        </Link>
-      </section>
+      <>
+        <section className="rounded-xl border border-slate-200 bg-white p-8 text-center shadow-xs">
+          <h2 className="text-lg font-semibold text-slate-900">
+            Simulado ainda não finalizado
+          </h2>
+          <p className="mt-1 text-sm text-slate-600">
+            Finalize o simulado personalizado para consultar a correção.
+          </p>
+          <button
+            type="button"
+            onClick={() => setIsConfirmModalOpen(true)}
+            className="mt-5 inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
+          >
+            Ir para o simulado
+          </button>
+        </section>
+
+        <AttemptConfirmationModal
+          isOpen={isConfirmModalOpen}
+          mode={isResume ? 'resume' : 'start'}
+          examTitle={config.title}
+          startDetails={{
+            objectiveCount: config.questionRefs.length,
+            discursiveCount: 0,
+            durationMinutes: config.durationMinutes,
+          }}
+          resumeDetails={
+            persisted
+              ? buildCustomResumeDetails(persisted, config.questionRefs.length)
+              : undefined
+          }
+          onCancel={() => setIsConfirmModalOpen(false)}
+          onConfirm={() => {
+            setIsConfirmModalOpen(false);
+            navigate(`/simulado/personalizado/${customId}`);
+          }}
+        />
+      </>
     );
   }
 

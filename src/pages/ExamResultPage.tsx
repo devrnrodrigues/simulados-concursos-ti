@@ -10,21 +10,29 @@ import {
   MinusCircle,
   Percent,
   RotateCcw,
+  Scale,
   XCircle,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
+import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import {
   CodeBlockView,
   QuestionTableView,
   RichStatement,
   SafeQuestionImage,
 } from '../components/simulator/RichContent';
-import { useExamAttemptStore } from '../stores/useExamAttemptStore';
+import {
+  readPersistedAttempt,
+  useExamAttemptStore,
+} from '../stores/useExamAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import { useExamDetailsStore } from '../stores/useExamDetailsStore';
 import { useExamQuestionsStore } from '../stores/useExamQuestionsStore';
+import { buildExamResumeDetails } from '../utils/attemptConfirmation';
 import {
+  evaluateExamByNoticeRules,
   gradeObjectiveExam,
   type QuestionCorrectionStatus,
 } from '../utils/examGrading';
@@ -102,13 +110,19 @@ export function ExamResultPage() {
       return;
     }
 
+    const existingAttempt = readPersistedAttempt(examId);
+
     if (!details || details.metadata.id !== examId) {
-      initAttempt(examId);
+      if (existingAttempt?.isCompleted) {
+        initAttempt(examId);
+      }
       void loadExamDetails(examId, catalogItem?.path);
       return;
     }
 
-    initAttempt(examId, details.metadata.durationMinutes);
+    if (existingAttempt?.isCompleted) {
+      initAttempt(examId, details.metadata.durationMinutes);
+    }
   }, [examId, catalogItem?.path, details, initAttempt, loadExamDetails]);
 
   useEffect(() => {
@@ -139,6 +153,17 @@ export function ExamResultPage() {
       return null;
     }
     return gradeObjectiveExam(
+      objectiveQuestions,
+      effectiveObjectiveAnswers,
+      details.metadata
+    );
+  }, [details, objectiveQuestions, effectiveObjectiveAnswers]);
+
+  const noticeEvaluation = useMemo(() => {
+    if (!details) {
+      return null;
+    }
+    return evaluateExamByNoticeRules(
       objectiveQuestions,
       effectiveObjectiveAnswers,
       details.metadata
@@ -184,11 +209,22 @@ export function ExamResultPage() {
     storeDiscursiveAnswers,
   ]);
 
-  const handleRestartExam = () => {
-    if (!examId || !details) {
+  const [confirmAction, setConfirmAction] = useState<
+    'start' | 'restart' | 'resume' | null
+  >(null);
+
+  const persistedAttempt = examId ? readPersistedAttempt(examId) : null;
+
+  const handleConfirmAction = () => {
+    if (!examId || !details || !confirmAction) {
       return;
     }
-    startNewAttempt(examId, details.metadata.durationMinutes);
+
+    if (confirmAction === 'restart') {
+      startNewAttempt(examId, details.metadata.durationMinutes);
+    }
+
+    setConfirmAction(null);
     navigate(`/simulado/${examId}`);
   };
 
@@ -249,6 +285,7 @@ export function ExamResultPage() {
 
   if (!isCompleted) {
     return (
+      <>
       <section className="rounded-xl border border-slate-200 bg-white p-8 text-center shadow-xs">
         <h2 className="text-lg font-semibold text-slate-900">
           Simulado ainda não finalizado
@@ -256,13 +293,53 @@ export function ExamResultPage() {
         <p className="mt-1 text-sm text-slate-600">
           Finalize o simulado para visualizar a correção e o gabarito oficial.
         </p>
-        <Link
-          to={`/simulado/${examId}`}
+        <button
+          type="button"
+          onClick={() =>
+            setConfirmAction(
+              persistedAttempt && !persistedAttempt.isCompleted
+                ? 'resume'
+                : 'start',
+            )
+          }
           className="mt-5 inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-indigo-700"
         >
           Ir para o simulado
-        </Link>
+        </button>
       </section>
+
+      <AttemptConfirmationModal
+        isOpen={confirmAction !== null}
+        mode={confirmAction === 'resume' ? 'resume' : 'start'}
+        examTitle={details.metadata.title}
+        startDetails={{
+          objectiveCount:
+            objectiveQuestions.length > 0
+              ? objectiveQuestions.length
+              : details.metadata.objectiveCount,
+          discursiveCount:
+            discursiveQuestions.length > 0
+              ? discursiveQuestions.length
+              : details.metadata.discursiveCount,
+          durationMinutes: details.metadata.durationMinutes,
+        }}
+        resumeDetails={
+          persistedAttempt
+            ? buildExamResumeDetails(
+                persistedAttempt,
+                objectiveQuestions.length > 0
+                  ? objectiveQuestions.length
+                  : details.metadata.objectiveCount,
+                discursiveQuestions.length > 0
+                  ? discursiveQuestions.length
+                  : details.metadata.discursiveCount,
+              )
+            : undefined
+        }
+        onCancel={() => setConfirmAction(null)}
+        onConfirm={handleConfirmAction}
+      />
+      </>
     );
   }
 
@@ -306,7 +383,7 @@ export function ExamResultPage() {
           </Link>
           <button
             type="button"
-            onClick={handleRestartExam}
+            onClick={() => setConfirmAction('restart')}
             className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-700"
           >
             <RotateCcw className="h-4 w-4" />
@@ -367,9 +444,7 @@ export function ExamResultPage() {
                 {summary.accuracyPercentage}%
               </p>
               <p className="mt-1 text-xs text-slate-500">
-                {details.metadata.scoring
-                  ? `Sobre ${summary.maxScore} pontos possíveis`
-                  : `Sobre ${summary.evaluatedCount} questões válidas com gabarito`}
+                Sobre {summary.evaluatedCount} questões válidas com gabarito
               </p>
             </>
           ) : (
@@ -398,6 +473,228 @@ export function ExamResultPage() {
           )}
         </div>
       </section>
+
+      {noticeEvaluation && (
+        <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2">
+              <h2 className="flex items-center gap-2 text-lg font-bold text-slate-900">
+                <Scale className="h-5 w-5 text-indigo-600" />
+                Resultado pelas regras do edital
+              </h2>
+              <InfoPopoverButton
+                title="Referência no edital"
+                items={[
+                  details.metadata.scoring?.sourcePages,
+                  details.metadata.scoring?.notes,
+                ]}
+                ariaLabel="Ver páginas do edital e observações"
+              />
+            </div>
+
+            {noticeEvaluation.status === 'passed' && (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+                <CheckCircle2 className="h-4 w-4" />
+                Aprovado nos critérios mínimos
+              </span>
+            )}
+            {noticeEvaluation.status === 'eliminated' && (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
+                <XCircle className="h-4 w-4" />
+                Eliminado
+              </span>
+            )}
+            {noticeEvaluation.status === 'incomplete_rules' && (
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">
+                <AlertTriangle className="h-4 w-4" />
+                Critérios numéricos incompletos no edital
+              </span>
+            )}
+          </div>
+
+          {noticeEvaluation.hasDiscursive && (
+            <div className="mt-4 flex items-start gap-2 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+              <p>
+                Esta prova possui questões discursivas, que não contam com correção automática. A pontuação e a situação exibidas abaixo consideram apenas a parte objetiva.
+              </p>
+            </div>
+          )}
+
+          <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+              <p className="text-xs font-medium text-slate-500">
+                Nota na objetiva (edital)
+              </p>
+              {noticeEvaluation.objectiveScore !== null &&
+              noticeEvaluation.objectiveMaxScore !== null ? (
+                <p className="mt-1 text-xl font-bold text-slate-900">
+                  {noticeEvaluation.objectiveScore}{' '}
+                  <span className="text-sm font-normal text-slate-500">
+                    / {noticeEvaluation.objectiveMaxScore} pts
+                  </span>
+                </p>
+              ) : (
+                <p className="mt-1 text-xs text-slate-600">
+                  Não calculável: pesos ou pontos por questão não constam no PDF do edital.
+                </p>
+              )}
+              {(noticeEvaluation.passingScore !== undefined ||
+                noticeEvaluation.passingPercentage !== undefined) && (
+                <p className="mt-1 text-xs text-slate-500">
+                  Mínimo total:{' '}
+                  {noticeEvaluation.passingScore !== undefined
+                    ? `${noticeEvaluation.passingScore} pts`
+                    : ''}
+                  {noticeEvaluation.passingScore !== undefined &&
+                  noticeEvaluation.passingPercentage !== undefined
+                    ? ' · '
+                    : ''}
+                  {noticeEvaluation.passingPercentage !== undefined
+                    ? `${noticeEvaluation.passingPercentage}%`
+                    : ''}
+                </p>
+              )}
+            </div>
+
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+              <p className="text-xs font-medium text-slate-500">
+                Desempenho real sem anuladas
+              </p>
+              {noticeEvaluation.realPerformanceWithoutAnnulled
+                .accuracyPercentage !== null ? (
+                <>
+                  <p className="mt-1 text-xl font-bold text-slate-900">
+                    {
+                      noticeEvaluation.realPerformanceWithoutAnnulled
+                        .accuracyPercentage
+                    }
+                    %
+                  </p>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {
+                      noticeEvaluation.realPerformanceWithoutAnnulled
+                        .correctCount
+                    }{' '}
+                    de{' '}
+                    {
+                      noticeEvaluation.realPerformanceWithoutAnnulled
+                        .evaluatedCount
+                    }{' '}
+                    questões válidas
+                    {noticeEvaluation.annulledCount > 0
+                      ? ` (${noticeEvaluation.annulledCount} anulada(s) excluída(s))`
+                      : ''}
+                  </p>
+                </>
+              ) : (
+                <p className="mt-1 text-xs text-slate-600">
+                  Sem questões válidas avaliáveis.
+                </p>
+              )}
+            </div>
+
+            <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+              <p className="text-xs font-medium text-slate-500">
+                Observações da situação
+              </p>
+              {noticeEvaluation.status === 'eliminated' &&
+              noticeEvaluation.eliminationReasons.length > 0 ? (
+                <ul className="mt-1 list-disc space-y-1 pl-4 text-xs text-rose-700">
+                  {noticeEvaluation.eliminationReasons.map((reason) => (
+                    <li key={reason}>{reason}</li>
+                  ))}
+                </ul>
+              ) : noticeEvaluation.status === 'passed' ? (
+                <p className="mt-1 text-xs text-emerald-700">
+                  Todos os critérios mínimos definidos no edital para a prova objetiva foram atingidos.
+                </p>
+              ) : (
+                <p className="mt-1 text-xs text-slate-600">
+                  {details.metadata.scoring?.notes ??
+                    'Verifique os critérios disponíveis na tabela por disciplina.'}
+                </p>
+              )}
+            </div>
+          </div>
+
+          {noticeEvaluation.subjectResults.length > 0 && (
+            <div className="mt-5 overflow-x-auto">
+              <table className="w-full min-w-[580px] border-collapse text-left text-sm">
+                <thead>
+                  <tr className="border-b border-slate-200 text-xs font-semibold uppercase text-slate-500">
+                    <th className="py-2 pr-4">Disciplina / Parte</th>
+                    <th className="px-3 py-2 text-right">Acertos</th>
+                    <th className="px-3 py-2 text-right">Nota obtida</th>
+                    <th className="px-3 py-2 text-right">Mínimo exigido</th>
+                    <th className="py-2 pl-3 text-right">Situação</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {noticeEvaluation.subjectResults.map((subject) => {
+                    const minimumParts: string[] = [];
+                    if (subject.minimumScore !== undefined) {
+                      minimumParts.push(`${subject.minimumScore} pts`);
+                    }
+                    if (subject.minimumPercentage !== undefined) {
+                      minimumParts.push(`${subject.minimumPercentage}%`);
+                    }
+                    if (subject.mustNotZero) {
+                      minimumParts.push('Não zerar');
+                    }
+
+                    return (
+                      <tr key={subject.id}>
+                        <td className="py-2.5 pr-4 font-medium text-slate-900">
+                          {subject.name}
+                        </td>
+                        <td className="px-3 py-2.5 text-right text-slate-700">
+                          {subject.correctCount}/{subject.questionCount}
+                          {subject.annulledCount > 0 && (
+                            <span className="ml-1 text-xs text-slate-400">
+                              (+{subject.annulledCount} anul.)
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-3 py-2.5 text-right text-slate-700">
+                          {subject.score !== null && subject.maxScore !== null
+                            ? `${subject.score} / ${subject.maxScore}`
+                            : 'Não calculada'}
+                        </td>
+                        <td className="px-3 py-2.5 text-right text-slate-700">
+                          {minimumParts.length > 0
+                            ? minimumParts.join(' · ')
+                            : 'Sem mínimo específico'}
+                        </td>
+                        <td className="py-2.5 pl-3 text-right">
+                          {subject.passed === true && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
+                              Atingido
+                            </span>
+                          )}
+                          {subject.passed === false && (
+                            <span
+                              title={subject.failureReason ?? undefined}
+                              className="inline-flex items-center gap-1 rounded-full bg-rose-50 px-2.5 py-0.5 text-xs font-semibold text-rose-700"
+                            >
+                              {subject.failureReason ?? 'Eliminado'}
+                            </span>
+                          )}
+                          {subject.passed === null && (
+                            <span className="text-xs text-slate-400">
+                              Não avaliável
+                            </span>
+                          )}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </section>
+      )}
 
       {summary.totalObjective > 0 && (
         <section className="space-y-4">
@@ -663,6 +960,38 @@ export function ExamResultPage() {
           </div>
         </section>
       )}
+
+      <AttemptConfirmationModal
+        isOpen={confirmAction !== null}
+        mode={confirmAction === 'resume' ? 'resume' : 'start'}
+        examTitle={details.metadata.title}
+        startDetails={{
+          objectiveCount:
+            objectiveQuestions.length > 0
+              ? objectiveQuestions.length
+              : details.metadata.objectiveCount,
+          discursiveCount:
+            discursiveQuestions.length > 0
+              ? discursiveQuestions.length
+              : details.metadata.discursiveCount,
+          durationMinutes: details.metadata.durationMinutes,
+        }}
+        resumeDetails={
+          persistedAttempt
+            ? buildExamResumeDetails(
+                persistedAttempt,
+                objectiveQuestions.length > 0
+                  ? objectiveQuestions.length
+                  : details.metadata.objectiveCount,
+                discursiveQuestions.length > 0
+                  ? discursiveQuestions.length
+                  : details.metadata.discursiveCount,
+              )
+            : undefined
+        }
+        onCancel={() => setConfirmAction(null)}
+        onConfirm={handleConfirmAction}
+      />
     </div>
   );
 }
