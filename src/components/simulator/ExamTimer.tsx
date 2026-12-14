@@ -1,4 +1,4 @@
-import { AlarmClockOff, Clock } from 'lucide-react';
+import { AlarmClockOff, Clock, Eye, EyeOff } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 interface ExamTimerProps {
@@ -8,6 +8,8 @@ interface ExamTimerProps {
   isTimeUp: boolean;
   onTimeUp: () => void;
 }
+
+const TIMER_HIDDEN_STORAGE_KEY = 'exam-timer-hidden';
 
 function calculateRemainingSeconds(
   startedAt: number | null,
@@ -58,6 +60,17 @@ export function ExamTimer({
   const [remainingSeconds, setRemainingSeconds] = useState<number>(() =>
     calculateRemainingSeconds(startedAt, durationMinutes, endAt)
   );
+  const [isHidden, setIsHidden] = useState<boolean>(
+    () => window.localStorage.getItem(TIMER_HIDDEN_STORAGE_KEY) === 'true'
+  );
+
+  const handleToggleHidden = () => {
+    setIsHidden((current) => {
+      const next = !current;
+      window.localStorage.setItem(TIMER_HIDDEN_STORAGE_KEY, String(next));
+      return next;
+    });
+  };
 
   useEffect(() => {
     if (!hasDuration) {
@@ -108,10 +121,25 @@ export function ExamTimer({
           ? 'border-amber-300 bg-amber-50 text-amber-800'
           : 'border-slate-200 bg-slate-100 text-slate-800'
       }`}
-      aria-label="Tempo restante"
+      aria-label={isHidden ? 'Tempo restante oculto' : 'Tempo restante'}
     >
       <Clock className="h-3.5 w-3.5 shrink-0" />
-      <span>{formatRemainingTime(remainingSeconds)}</span>
+      <span className="min-w-16 text-center">
+        {isHidden ? '••:••:••' : formatRemainingTime(remainingSeconds)}
+      </span>
+      <button
+        type="button"
+        onClick={handleToggleHidden}
+        className="-mr-1 rounded p-0.5 opacity-70 transition-opacity hover:opacity-100"
+        aria-label={isHidden ? 'Mostrar temporizador' : 'Ocultar temporizador'}
+        title={isHidden ? 'Mostrar temporizador' : 'Ocultar temporizador'}
+      >
+        {isHidden ? (
+          <EyeOff className="h-3.5 w-3.5" />
+        ) : (
+          <Eye className="h-3.5 w-3.5" />
+        )}
+      </button>
     </div>
   );
 }

@@ -2,9 +2,13 @@ import { Loader2, RotateCcw, Shuffle } from 'lucide-react';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
+  clampSubjectCounts,
+  countQuestionsBySubject,
   drawRandomQuestionRefs,
+  drawRandomQuestionRefsBySubject,
   filterQuestionBank,
   loadQuestionBankForExams,
+  sumSubjectCounts,
 } from '../../services/questionBankService';
 import { useCustomAttemptStore } from '../../stores/useCustomAttemptStore';
 import { useExamCatalogStore } from '../../stores/useExamCatalogStore';
@@ -29,6 +33,9 @@ export function RedoCustomSimulatorModal({
   const [pendingPool, setPendingPool] = useState<
     BankObjectiveQuestion[] | null
   >(null);
+  const [pendingSubjectCounts, setPendingSubjectCounts] = useState<
+    Record<string, number> | null
+  >(null);
   const { exams, loadExamCatalog } = useExamCatalogStore();
   const { startNewCustomAttempt } = useCustomAttemptStore();
 
@@ -38,15 +45,22 @@ export function RedoCustomSimulatorModal({
     navigate(`/simulado/personalizado/${config.id}`);
   };
 
-  const finalizeRedraw = (pool: BankObjectiveQuestion[], count: number) => {
-    const newRefs = drawRandomQuestionRefs(pool, count);
+  const finalizeRedraw = (
+    pool: BankObjectiveQuestion[],
+    count: number,
+    subjectCounts?: Record<string, number>
+  ) => {
+    const newRefs = subjectCounts
+      ? drawRandomQuestionRefsBySubject(pool, subjectCounts)
+      : drawRandomQuestionRefs(pool, count);
     const newId = `custom-${Date.now()}`;
 
     const newConfig: CustomSimulatorConfig = {
       ...config,
       id: newId,
       createdAt: Date.now(),
-      requestedCount: count,
+      requestedCount: subjectCounts ? sumSubjectCounts(subjectCounts) : count,
+      subjectCounts,
       questionRefs: newRefs,
     };
 
@@ -84,6 +98,32 @@ export function RedoCustomSimulatorModal({
         return;
       }
 
+      if (config.subjectCounts) {
+        const clampedCounts = clampSubjectCounts(
+          config.subjectCounts,
+          countQuestionsBySubject(filtered)
+        );
+        const clampedTotal = sumSubjectCounts(clampedCounts);
+
+        if (clampedTotal === 0) {
+          setErrorMessage(
+            'Não há questões válidas disponíveis nas disciplinas originais deste simulado.'
+          );
+          setIsDrawing(false);
+          return;
+        }
+
+        if (clampedTotal < sumSubjectCounts(config.subjectCounts)) {
+          setPendingPool(filtered);
+          setPendingSubjectCounts(clampedCounts);
+          setIsDrawing(false);
+          return;
+        }
+
+        finalizeRedraw(filtered, clampedTotal, clampedCounts);
+        return;
+      }
+
       if (config.requestedCount > filtered.length) {
         setPendingPool(filtered);
         setIsDrawing(false);
@@ -96,6 +136,10 @@ export function RedoCustomSimulatorModal({
       setIsDrawing(false);
     }
   };
+
+  const pendingCount = pendingSubjectCounts
+    ? sumSubjectCounts(pendingSubjectCounts)
+    : (pendingPool?.length ?? 0);
 
   return (
     <div
@@ -117,26 +161,35 @@ export function RedoCustomSimulatorModal({
               A configuração original solicitava {config.requestedCount} questões,
               mas apenas{' '}
               <span className="font-semibold text-slate-900">
-                {pendingPool.length}
+                {pendingCount}
               </span>{' '}
-              questões válidas estão disponíveis (desconsiderando questões anuladas). Deseja iniciar o novo simulado com {pendingPool.length}{' '}
-              {pendingPool.length === 1 ? 'questão' : 'questões'}?
+              questões válidas estão disponíveis (desconsiderando questões anuladas). Deseja iniciar o novo simulado com {pendingCount}{' '}
+              {pendingCount === 1 ? 'questão' : 'questões'}?
             </p>
 
             <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
               <button
                 type="button"
-                onClick={() => setPendingPool(null)}
+                onClick={() => {
+                  setPendingPool(null);
+                  setPendingSubjectCounts(null);
+                }}
                 className="rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
               >
                 Voltar
               </button>
               <button
                 type="button"
-                onClick={() => finalizeRedraw(pendingPool, pendingPool.length)}
+                onClick={() =>
+                  finalizeRedraw(
+                    pendingPool,
+                    pendingCount,
+                    pendingSubjectCounts ?? undefined
+                  )
+                }
                 className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"
               >
-                Iniciar com {pendingPool.length} questões
+                Iniciar com {pendingCount} questões
               </button>
             </div>
           </>

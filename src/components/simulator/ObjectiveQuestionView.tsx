@@ -13,6 +13,7 @@ interface ObjectiveQuestionViewProps {
   isDisabled?: boolean;
   onSelectOption: (option: OptionKey) => void;
   onClearOption: () => void;
+  isLarge?: boolean;
 }
 
 export function ObjectiveQuestionView({
@@ -21,6 +22,7 @@ export function ObjectiveQuestionView({
   isDisabled = false,
   onSelectOption,
   onClearOption,
+  isLarge = false,
 }: ObjectiveQuestionViewProps) {
   return (
     <div className="space-y-6">
@@ -30,6 +32,7 @@ export function ObjectiveQuestionView({
         tables={question.tables}
         codeBlock={question.codeBlock}
         codeBlocks={question.codeBlocks}
+        isLarge={isLarge}
       />
 
       <div className="space-y-3" role="radiogroup" aria-label={`Alternativas da questão ${question.number}`}>
@@ -44,14 +47,16 @@ export function ObjectiveQuestionView({
               aria-checked={isSelected}
               disabled={isDisabled}
               onClick={() => onSelectOption(option.letter)}
-              className={`flex w-full items-start gap-3 rounded-xl border p-4 text-left transition-all ${
+              className={`flex w-full items-start gap-3 rounded-xl border text-left ${isLarge ? 'p-4 sm:p-5' : 'p-4'} transition-all ${
                 isSelected
                   ? 'border-indigo-600 bg-indigo-50/70 ring-1 ring-indigo-600'
                   : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50'
               } ${isDisabled ? 'cursor-not-allowed opacity-75 hover:bg-white' : ''}`}
             >
               <span
-                className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-semibold transition-colors ${
+                className={`mt-0.5 flex shrink-0 items-center justify-center rounded-lg font-semibold transition-colors ${
+                  isLarge ? 'h-8 w-8 text-sm' : 'h-7 w-7 text-xs'
+                } ${
                   isSelected
                     ? 'bg-indigo-600 text-white'
                     : 'border border-slate-300 bg-slate-50 text-slate-700'
@@ -60,7 +65,11 @@ export function ObjectiveQuestionView({
                 {option.letter}
               </span>
 
-              <div className="min-w-0 flex-1 space-y-2 text-sm text-slate-800 sm:text-base">
+              <div
+                className={`min-w-0 flex-1 space-y-2 text-slate-800 ${
+                  isLarge ? 'text-base leading-relaxed sm:text-lg' : 'text-sm sm:text-base'
+                }`}
+              >
                 {(option.text || option.image) && (
                   <div className="flex flex-wrap items-center gap-2">
                     {option.text && (

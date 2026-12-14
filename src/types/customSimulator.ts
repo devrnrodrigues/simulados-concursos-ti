@@ -27,6 +27,7 @@ export interface CustomSimulatorConfig {
   sourceExamIds: string[];
   filters: CustomSimulatorFilters;
   requestedCount: number;
+  subjectCounts?: Record<string, number>;
   durationMinutes: number | null;
   questionRefs: CustomQuestionRef[];
 }
@@ -36,6 +37,7 @@ export interface BankObjectiveQuestion {
   examTitle: string;
   board: string;
   metadata: ExamMetadata;
+  examPdfUrl: string | null;
   question: ObjectiveQuestion;
   sharedContexts: SharedContext[];
 }

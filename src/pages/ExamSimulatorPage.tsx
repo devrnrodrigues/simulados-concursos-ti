@@ -2,25 +2,19 @@ import {
   AlarmClockOff,
   AlertTriangle,
   ArrowLeft,
-  Bookmark,
   CheckCircle2,
-  ChevronLeft,
-  ChevronRight,
   FileText,
-  Flag,
   Loader2,
-  PauseCircle,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { DiscursiveQuestionView } from '../components/simulator/DiscursiveQuestionView';
-import { ExamTimer } from '../components/simulator/ExamTimer';
 import { ObjectiveQuestionView } from '../components/simulator/ObjectiveQuestionView';
-import {
-  QuestionNavigationPanel,
-  type SimulatorNavItem,
-} from '../components/simulator/QuestionNavigationPanel';
-import { RichStatement } from '../components/simulator/RichContent';
+import type { SimulatorNavItem } from '../components/simulator/QuestionNavigationPanel';
+import { SimulatorHeader } from '../components/simulator/SimulatorHeader';
+import { SimulatorQuestionCard } from '../components/simulator/SimulatorQuestionCard';
+import { SimulatorWorkspaceLayout } from '../components/simulator/SimulatorWorkspaceLayout';
+import { useSimulatorSession } from '../hooks/useSimulatorSession';
 import { useExamAttemptStore } from '../stores/useExamAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import { useExamDetailsStore } from '../stores/useExamDetailsStore';
@@ -148,13 +142,28 @@ export function ExamSimulatorPage() {
     [items, objectiveAnswers, discursiveAnswers, markedForReview]
   );
 
-  const safeIndex =
-    items.length > 0 ? Math.min(Math.max(currentIndex, 0), items.length - 1) : 0;
+  const isLocked = isTimeUp || isCompleted;
+
+  const {
+    viewMode,
+    safeIndex,
+    pageStart,
+    pageEnd,
+    handleSelectIndex,
+    handleChangePage,
+    handleToggleViewMode,
+  } = useSimulatorSession({
+    totalCount: items.length,
+    currentIndex,
+    isCompleted,
+    isTimeUp,
+    onSelectIndex: setCurrentIndex,
+  });
+
   const currentItem = items[safeIndex];
   const answeredCount = navItems.filter((item) => item.isAnswered).length;
   const unansweredCount = items.length - answeredCount;
   const reviewCount = navItems.filter((item) => item.isMarkedForReview).length;
-  const isLocked = isTimeUp || isCompleted;
 
   useEffect(() => {
     if (!examId || !details || !isCompleted || !completedAt || !attemptId) {
@@ -296,75 +305,123 @@ export function ExamSimulatorPage() {
     );
   }
 
-  const currentQuestion = currentItem.question;
-  const isCurrentMarked = Boolean(markedForReview[currentQuestion.id]);
-  const sharedContext = currentQuestion.sharedContextId
-    ? sharedContexts.find((ctx) => ctx.id === currentQuestion.sharedContextId)
-    : undefined;
+  const visibleEntries =
+    viewMode === 'single'
+      ? [{ item: currentItem, index: safeIndex }]
+      : items
+          .slice(pageStart, pageEnd)
+          .map((item, offset) => ({ item, index: pageStart + offset }));
+
+  const baseExamPdfUrl =
+    details?.pdfFiles.exam.isAvailable && details.pdfFiles.exam.url
+      ? details.pdfFiles.exam.url
+      : null;
+
+  const getQuestionPdfUrl = (
+    question: SimulatorItem['question']
+  ): string | null => {
+    if (!baseExamPdfUrl) {
+      return null;
+    }
+
+    const page = question.sourcePage ?? question.sourcePages?.[0];
+    return page ? `${baseExamPdfUrl}#page=${page}` : baseExamPdfUrl;
+  };
+
+  const renderQuestionCard = (
+    entry: { item: SimulatorItem; index: number },
+    previousEntry?: { item: SimulatorItem; index: number }
+  ) => {
+    const { item, index } = entry;
+    const question = item.question;
+    const isMarked = Boolean(markedForReview[question.id]);
+    const isActive = viewMode === 'list' && index === safeIndex;
+    const sharedContext = question.sharedContextId
+      ? sharedContexts.find((ctx) => ctx.id === question.sharedContextId)
+      : undefined;
+    const shouldShowSharedContext =
+      sharedContext !== undefined &&
+      (viewMode === 'single' ||
+        previousEntry?.item.question.sharedContextId !== question.sharedContextId);
+    const focusQuestion = () => {
+      if (viewMode === 'list' && index !== safeIndex) {
+        setCurrentIndex(index);
+      }
+    };
+
+    return (
+      <SimulatorQuestionCard
+        key={question.id}
+        index={index}
+        totalCount={items.length}
+        questionBadgeLabel={
+          item.kind === 'objective'
+            ? `Questão ${question.number}`
+            : `Questão Discursiva ${question.number}`
+        }
+        subjectName={question.subjectName}
+        pdfUrl={getQuestionPdfUrl(question)}
+        isMarkedForReview={isMarked}
+        isLocked={isLocked}
+        isActive={isActive}
+        viewMode={viewMode}
+        onToggleReviewMark={() => toggleReviewMark(question.id)}
+        onFocusQuestion={focusQuestion}
+        onPrevious={() => setCurrentIndex(safeIndex - 1)}
+        onNext={() => setCurrentIndex(safeIndex + 1)}
+        sharedContext={shouldShowSharedContext ? sharedContext : undefined}
+      >
+        {item.kind === 'objective' ? (
+          <ObjectiveQuestionView
+            question={item.question}
+            selectedOption={objectiveAnswers[item.question.id]}
+            isDisabled={isLocked}
+            isLarge
+            onSelectOption={(option) => {
+              focusQuestion();
+              selectObjectiveAnswer(item.question.id, option);
+            }}
+            onClearOption={() => clearObjectiveAnswer(item.question.id)}
+          />
+        ) : (
+          <DiscursiveQuestionView
+            question={item.question}
+            answerText={discursiveAnswers[item.question.id] ?? ''}
+            isDisabled={isLocked}
+            isLarge
+            onChangeAnswer={(text) => {
+              focusQuestion();
+              setDiscursiveAnswer(item.question.id, text);
+            }}
+          />
+        )}
+      </SimulatorQuestionCard>
+    );
+  };
+
+  const examPdfUrl = items[safeIndex]
+    ? getQuestionPdfUrl(items[safeIndex].question)
+    : baseExamPdfUrl;
 
   return (
     <div className="space-y-6">
-      <section className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <div className="min-w-0">
-          <Link
-            to={`/provas/${examId}`}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 transition-colors hover:text-indigo-700"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            Voltar aos detalhes da prova
-          </Link>
-          <h2 className="mt-1 truncate text-base font-semibold text-slate-900 sm:text-lg">
-            {details.metadata.title}
-          </h2>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
-          <ExamTimer
-            startedAt={startedAt}
-            durationMinutes={details.metadata.durationMinutes}
-            endAt={timerEndAt}
-            isTimeUp={isTimeUp}
-            onTimeUp={markTimeUp}
-          />
-          <span className="rounded-lg bg-indigo-50 px-3 py-1.5 text-indigo-700">
-            Questão {safeIndex + 1} de {items.length}
-          </span>
-          <span className="rounded-lg bg-emerald-50 px-3 py-1.5 text-emerald-700">
-            Respondidas: {answeredCount} de {items.length}
-          </span>
-          <span className="rounded-lg bg-amber-50 px-3 py-1.5 text-amber-700">
-            Revisão: {reviewCount}
-          </span>
-          {!isCompleted ? (
-            <>
-              <button
-                type="button"
-                onClick={() => setIsPauseModalOpen(true)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-xs transition-colors hover:bg-slate-50"
-              >
-                <PauseCircle className="h-3.5 w-3.5" />
-                Parar prova
-              </button>
-              <button
-                type="button"
-                onClick={() => setIsConfirmModalOpen(true)}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-indigo-700"
-              >
-                <Flag className="h-3.5 w-3.5" />
-                Finalizar prova
-              </button>
-            </>
-          ) : (
-            <Link
-              to={`/resultado/${examId}`}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition-colors hover:bg-emerald-700"
-            >
-              <CheckCircle2 className="h-3.5 w-3.5" />
-              Ver resultado
-            </Link>
-          )}
-        </div>
-      </section>
+      <SimulatorHeader
+        title={details.metadata.title}
+        startedAt={startedAt}
+        durationMinutes={details.metadata.durationMinutes}
+        timerEndAt={timerEndAt}
+        isTimeUp={isTimeUp}
+        onTimeUp={markTimeUp}
+        examPdfUrl={examPdfUrl}
+        viewMode={viewMode}
+        onToggleViewMode={handleToggleViewMode}
+        isCompleted={isCompleted}
+        onOpenPauseModal={() => setIsPauseModalOpen(true)}
+        onOpenFinishModal={() => setIsConfirmModalOpen(true)}
+        pauseLabel="Parar prova"
+        finishLabel="Finalizar prova"
+        resultUrl={`/resultado/${examId}`}
+      />
 
       {isTimeUp && (
         <div
@@ -425,116 +482,20 @@ export function ExamSimulatorPage() {
         </div>
       )}
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-        <section className="space-y-6 lg:col-span-8">
-          <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="rounded-md bg-slate-900 px-2.5 py-1 text-xs font-semibold text-white">
-                  {currentItem.kind === 'objective'
-                    ? `Questão ${currentQuestion.number}`
-                    : `Questão Discursiva ${currentQuestion.number}`}
-                </span>
-
-                {currentQuestion.subjectName && (
-                  <span className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">
-                    {currentQuestion.subjectName}
-                  </span>
-                )}
-              </div>
-
-              <button
-                type="button"
-                disabled={isLocked}
-                onClick={() => toggleReviewMark(currentQuestion.id)}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
-                  isCurrentMarked
-                    ? 'border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100'
-                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900'
-                }`}
-              >
-                <Bookmark
-                  className={`h-3.5 w-3.5 ${isCurrentMarked ? 'fill-current' : ''}`}
-                />
-                {isCurrentMarked ? 'Marcada para revisão' : 'Marcar para revisão'}
-              </button>
-            </div>
-
-            {sharedContext && (
-              <div className="mt-5 rounded-xl border border-indigo-100 bg-indigo-50/40 p-4">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-indigo-700">
-                  {sharedContext.title ?? 'Texto de Apoio'}
-                </p>
-                {sharedContext.text && (
-                  <RichStatement
-                    statement={sharedContext.text}
-                    images={sharedContext.images}
-                    tables={sharedContext.tables}
-                    codeBlocks={sharedContext.codeBlocks}
-                  />
-                )}
-              </div>
-            )}
-
-            <div className="mt-5">
-              {currentItem.kind === 'objective' ? (
-                <ObjectiveQuestionView
-                  question={currentItem.question}
-                  selectedOption={objectiveAnswers[currentItem.question.id]}
-                  isDisabled={isLocked}
-                  onSelectOption={(option) =>
-                    selectObjectiveAnswer(currentItem.question.id, option)
-                  }
-                  onClearOption={() =>
-                    clearObjectiveAnswer(currentItem.question.id)
-                  }
-                />
-              ) : (
-                <DiscursiveQuestionView
-                  question={currentItem.question}
-                  answerText={discursiveAnswers[currentItem.question.id] ?? ''}
-                  isDisabled={isLocked}
-                  onChangeAnswer={(text) =>
-                    setDiscursiveAnswer(currentItem.question.id, text)
-                  }
-                />
-              )}
-            </div>
-
-            <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-5">
-              <button
-                type="button"
-                disabled={safeIndex === 0}
-                onClick={() => setCurrentIndex(safeIndex - 1)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
-              >
-                <ChevronLeft className="h-4 w-4" />
-                Anterior
-              </button>
-
-              <button
-                type="button"
-                disabled={safeIndex >= items.length - 1}
-                onClick={() => setCurrentIndex(safeIndex + 1)}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
-              >
-                Próxima
-                <ChevronRight className="h-4 w-4" />
-              </button>
-            </div>
-          </div>
-        </section>
-
-        <div className="lg:col-span-4">
-          <div className="lg:sticky lg:top-22">
-            <QuestionNavigationPanel
-              items={navItems}
-              currentIndex={safeIndex}
-              onSelectIndex={setCurrentIndex}
-            />
-          </div>
-        </div>
-      </div>
+      <SimulatorWorkspaceLayout
+        viewMode={viewMode}
+        pageStart={pageStart}
+        pageEnd={pageEnd}
+        totalCount={items.length}
+        onChangePage={handleChangePage}
+        navItems={navItems}
+        currentIndex={safeIndex}
+        onSelectIndex={handleSelectIndex}
+      >
+        {visibleEntries.map((entry, position) =>
+          renderQuestionCard(entry, visibleEntries[position - 1])
+        )}
+      </SimulatorWorkspaceLayout>
 
       {isPauseModalOpen && (
         <div

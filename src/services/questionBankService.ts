@@ -23,6 +23,10 @@ export async function loadQuestionBankForExams(
           return [];
         }
 
+        const examPdfUrl = details.pdfFiles.exam.isAvailable
+          ? details.pdfFiles.exam.url
+          : null;
+
         return questionsPayload.objective.questions
           .filter((question) => !question.isAnnulled)
           .map((question) => ({
@@ -30,6 +34,7 @@ export async function loadQuestionBankForExams(
             examTitle: details.metadata.title,
             board: details.metadata.boardAcronym ?? exam.board,
             metadata: details.metadata,
+            examPdfUrl,
             question,
             sharedContexts: questionsPayload.sharedContexts,
           }));
@@ -63,12 +68,17 @@ export async function resolveCustomSimulatorQuestions(
         return;
       }
 
+      const examPdfUrl = details.pdfFiles.exam.isAvailable
+        ? details.pdfFiles.exam.url
+        : null;
+
       for (const question of questionsPayload.objective.questions) {
         examMap.set(`${examId}::${question.id}`, {
           examId,
           examTitle: details.metadata.title,
           board: details.metadata.boardAcronym ?? catalogItem?.board ?? '',
           metadata: details.metadata,
+          examPdfUrl,
           question,
           sharedContexts: questionsPayload.sharedContexts,
         });
@@ -146,22 +156,70 @@ export function filterQuestionBank(
   });
 }
 
-export function drawRandomQuestionRefs(
-  pool: BankObjectiveQuestion[],
-  count: number
-): CustomQuestionRef[] {
-  const copy = [...pool];
+function shuffleItems<T>(items: T[]): T[] {
+  const copy = [...items];
   for (let i = copy.length - 1; i > 0; i -= 1) {
     const j = Math.floor(Math.random() * (i + 1));
     const temp = copy[i];
     copy[i] = copy[j];
     copy[j] = temp;
   }
+  return copy;
+}
 
-  return copy.slice(0, count).map((item) => ({
+function toQuestionRef(item: BankObjectiveQuestion): CustomQuestionRef {
+  return {
     examId: item.examId,
     examTitle: item.examTitle,
     board: item.board,
     questionId: item.question.id,
-  }));
+  };
+}
+
+export function drawRandomQuestionRefs(
+  pool: BankObjectiveQuestion[],
+  count: number
+): CustomQuestionRef[] {
+  return shuffleItems(pool).slice(0, count).map(toQuestionRef);
+}
+
+export function countQuestionsBySubject(
+  pool: BankObjectiveQuestion[]
+): Record<string, number> {
+  return pool.reduce<Record<string, number>>((counts, item) => {
+    const subject = item.question.subjectName;
+    if (subject) {
+      counts[subject] = (counts[subject] ?? 0) + 1;
+    }
+    return counts;
+  }, {});
+}
+
+export function clampSubjectCounts(
+  subjectCounts: Record<string, number>,
+  availableBySubject: Record<string, number>
+): Record<string, number> {
+  return Object.fromEntries(
+    Object.entries(subjectCounts).map(([subject, count]) => [
+      subject,
+      Math.min(count, availableBySubject[subject] ?? 0),
+    ])
+  );
+}
+
+export function sumSubjectCounts(subjectCounts: Record<string, number>): number {
+  return Object.values(subjectCounts).reduce((total, count) => total + count, 0);
+}
+
+export function drawRandomQuestionRefsBySubject(
+  pool: BankObjectiveQuestion[],
+  subjectCounts: Record<string, number>
+): CustomQuestionRef[] {
+  const selected = Object.entries(subjectCounts).flatMap(([subject, count]) =>
+    shuffleItems(
+      pool.filter((item) => item.question.subjectName === subject)
+    ).slice(0, count)
+  );
+
+  return shuffleItems(selected).map(toQuestionRef);
 }

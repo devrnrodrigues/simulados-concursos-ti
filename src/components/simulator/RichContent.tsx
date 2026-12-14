@@ -114,6 +114,7 @@ interface RichStatementProps {
   tables?: QuestionTable[];
   codeBlock?: CodeBlock;
   codeBlocks?: CodeBlock[];
+  isLarge?: boolean;
 }
 
 export function RichStatement({
@@ -122,6 +123,7 @@ export function RichStatement({
   tables = [],
   codeBlock,
   codeBlocks = [],
+  isLarge = false,
 }: RichStatementProps) {
   const allCodeBlocks = codeBlock ? [codeBlock, ...codeBlocks] : codeBlocks;
   const usedImageIndices = new Set<number>();
@@ -131,7 +133,11 @@ export function RichStatement({
   const parts = statement.split(/(\{\{(?:img|table|code):\d+\}\})/g);
 
   return (
-    <div className="space-y-2 text-sm leading-relaxed text-slate-800 sm:text-base">
+    <div
+      className={`space-y-2 leading-relaxed text-slate-800 ${
+        isLarge ? 'text-base sm:text-lg' : 'text-sm sm:text-base'
+      }`}
+    >
       <div className="whitespace-pre-line">
         {parts.map((part, index) => {
           const match = part.match(/^\{\{(img|table|code):(\d+)\}\}$/);
