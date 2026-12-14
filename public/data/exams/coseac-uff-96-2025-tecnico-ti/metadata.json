@@ -16,17 +16,32 @@
     {
       "location": "Niterói",
       "vacancies": 17,
-      "details": "10 Ampla Concorrência · 1 PcD · 6 Pessoas Negras"
+      "details": "10 Ampla Concorrência · 1 PcD · 6 Pessoas Negras",
+      "modalities": {
+        "broadCompetition": 10,
+        "ppp": 6,
+        "pcdAndOthers": 1
+      }
     },
     {
       "location": "Campos dos Goytacazes",
       "vacancies": 1,
-      "details": "1 Ampla Concorrência"
+      "details": "1 Ampla Concorrência",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
     },
     {
       "location": "Rio das Ostras",
       "vacancies": 1,
-      "details": "1 Ampla Concorrência"
+      "details": "1 Ampla Concorrência",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
     }
   ],
   "roleDutiesSource": "Edital UFF nº 96/2025, Anexo I, Técnico de Tecnologia da Informação",
@@ -41,10 +56,14 @@
   "notice": "96/2025",
   "noticeYear": 2025,
   "examYear": 2025,
+  "noticePublishedAt": "2025-05-21",
+  "examAppliedAt": "2025-08-31",
   "durationMinutes": 270,
   "objectiveCount": 65,
   "discursiveCount": 0,
-  "annulledQuestions": [59],
+  "annulledQuestions": [
+    59
+  ],
   "answerKeyStatus": "rectified",
   "files": {
     "objective": "objective-questions.json"
@@ -55,40 +74,72 @@
       "name": "Língua Portuguesa",
       "startQuestion": 1,
       "endQuestion": 20,
-      "questionCount": 20
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
     },
     {
       "id": "administracao-publica",
       "name": "Noções Básicas de Administração Pública",
       "startQuestion": 21,
       "endQuestion": 30,
-      "questionCount": 10
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 4
     },
     {
       "id": "conhecimentos-especificos",
       "name": "Conhecimentos Específicos",
       "startQuestion": 31,
       "endQuestion": 65,
-      "questionCount": 35
+      "questionCount": 35,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 36
     }
   ],
   "sharedContexts": [
     {
       "id": "texto-1-pt",
       "title": "Texto 1 — Com licença poética (Adélia Prado)",
-      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
       "text": "Quando nasci um anjo esbelto,\ndesses que tocam trombeta, anunciou:\nvai carregar bandeira.\nCargo muito pesado pra mulher,\n5 esta espécie ainda envergonhada.\nAceito os subterfúgios que me cabem,\nsem precisar mentir.\nNão tão feia que não possa casar,\nacho o Rio de Janeiro uma beleza e\n10 ora sim, ora não, creio em parto sem dor.\nMas o que sinto escrevo. Cumpro a sina.\nInauguro linhagens, fundo reinos\n— dor não é amargura.\nMinha tristeza não tem pedigree,\n15 já a minha vontade de alegria,\nsua raiz vai ao meu mil avô.\nVai ser coxo na vida é maldição pra homem.\nMulher é desdobrável. Eu sou.\n\nPrado, Adélia. Bagagem [recurso eletrônico]. Rio de Janeiro: Editora Record, 2025. p. 7."
     },
     {
       "id": "texto-2-pt",
       "title": "Texto 2 — As mulheres e o eterno mas... (Maitena)",
-      "questionNumbers": [10, 11, 12],
+      "questionNumbers": [
+        10,
+        11,
+        12
+      ],
       "text": "Quadrinho 1: É MARAVILHOSO! — É, mas... foi caríssimo!\nQuadrinho 2: É MUITO MODERNO! — É, mas... bem vagabundo.\nQuadrinho 3: É SUPERSEXY! — É, mas... muito desconfortável!\nQuadrinho 4: É GOSTOSÍSSIMO! — É, mas... não sabe como engorda!\nQuadrinho 5: É UM SUCESSO! — É, mas... me estressa...\nQuadrinho 6: É UM AMOR! — É, mas... me dá culpa...\nQuadrinho 7: É DIVERTIDO! — É, mas... é pobre...\nQuadrinho 8: É INTERESSANTE! — É, mas... é entediante.\nQuadrinho 9: É PERFEITO! — É, mas... é casado!!\n\nMAITENA. Mulheres Alteradas. Rio de Janeiro: Rocco, 2003. p. 36."
     },
     {
       "id": "texto-3-pt",
       "title": "Texto 3 — VEJA O MANUAL PRÁTICO DE VIRAR 'MÃE DA SUA MÃE' (Martha Medeiros)",
-      "questionNumbers": [13, 14, 15, 16, 17, 18, 19, 20],
+      "questionNumbers": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
       "text": "Ao me visitar, uma amiga trouxe um vinho e o livro “A minha mãe é a minha filha”, de Valter Hugo Mãe. Uma edição minúscula, menos de 50 páginas, que trata sobre a relação do autor com sua progenitora. Minúscula no tamanho, claro, pois o assunto é da maior grandeza.\nMinha amiga e eu estamos passando pela mesma situação: nossas mães, que tão bem nos cuidaram na infância e na adolescência, agora precisam segurar na nossa mão para atravessar essa rua assustadora chamada velhice. Valter Hugo Mãe é só doçura em seu texto e faz tudo parecer um piquenique no parque com a matriarca. De fato, que oportunidade fabulosa de ficarmos mais próximos delas e retribuir o tanto que fizeram por nós.\nNa prática, porém, é um tsunami, que o digam as mulheres na faixa dos 50 e 60 que tinham outros planos.\nEm tese, perfeito: os papéis se invertem, o ciclo se fecha e o amor vence no final.\nNinguém deseja, aos 60 anos, já ter perdido os pais. Quem tem a sorte de ainda tê-los, sabe que eles, depois dos 80, correm riscos atrás de um volante, mal conseguem caminhar sozinhos e a ida ao mercado vira um passeio na selva. Não todos: muitos mantêm-se autônomos, mesmo em idade avançada. Cada pessoa tem seu próprio prazo de validade, e é um privilégio quando se consegue chegar tão longe sem depender dos outros. Mas não é a norma.\nDezenas de perguntas nos invadem. Terapeutas, acudam. Amor existe de sobra, mas com pitadas de impaciência, tempero que não é bem-vindo nesta receita. Por enquanto, um elemento tem facilitado a jornada dos Medeiros: o bom humor. Minha família nunca foi de fazer drama. Vamos rindo enquanto dá para rir, e assim todos se ajudam. Talvez esteja aí a beleza do caos: reconhecer que todos os envolvidos precisam de ajuda, e vivenciar a troca de papéis com a leveza necessária, sem ficar apostando em quem vai pirar primeiro.\n\nDisponível em https://oglobo.globo.com/ela/martha-medeiros/coluna/2025/04/veja-o-manual-pratico-de-virar-mae-da-sua-mae.ghtml. Acesso em: 07 maio 2025. Fragmento adaptado."
     }
   ],
@@ -98,5 +149,23 @@
     "noticeFile": "uff-edital-96-2025-completo.pdf",
     "answerKeyRoleIdentifier": "Cargo: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
     "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos (prevalecendo a mais elevada)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Noções Básicas de Administração Pública",
+      "Maior idade",
+      "Exercício da função de jurado (art. 440 do CPP)"
+    ],
+    "sourcePages": "p. 24 (itens 9.2.1.1 e 9.2.1.6), p. 27 (itens 10.1 e 10.1.2), p. 29 (item 11.3.2) e p. 31 (item 12.3)"
   }
 }

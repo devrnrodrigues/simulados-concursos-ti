@@ -122,17 +122,24 @@ export interface ExamSubject {
   weight?: number;
   pointsPerQuestion?: number;
   minimumScore?: number;
+  minimumPercentage?: number;
+  mustNotZero?: boolean;
 }
 
 export interface ScoringRules {
   type: string;
-  correctAnswerScore: number;
-  wrongAnswerPenalty: number;
-  blankScore: number;
-  annulledPolicy: string;
+  correctAnswerScore?: number;
+  wrongAnswerPenalty?: number;
+  blankScore?: number;
+  annulledPolicy?: string;
   objectiveMaxScore?: number;
   discursiveMaxScore?: number;
   passingScore?: number;
+  passingPercentage?: number;
+  discursiveCorrectionRule?: string;
+  tieBreakers?: string[];
+  notes?: string;
+  sourcePages?: string;
 }
 
 export interface ExamSources {
@@ -148,10 +155,20 @@ export interface ExamFiles {
   discursive?: string;
 }
 
+export type VacancyModalityValue = number | string | null;
+
+export interface VacancyModalities {
+  broadCompetition?: VacancyModalityValue;
+  ppp?: VacancyModalityValue;
+  pcdAndOthers?: VacancyModalityValue;
+  notes?: string;
+}
+
 export interface VacancyLocation {
   location: string;
   vacancies: number;
   details?: string;
+  modalities?: VacancyModalities;
 }
 
 export interface ExamMetadata {
@@ -178,6 +195,8 @@ export interface ExamMetadata {
   objectiveCount: number;
   discursiveCount: number;
   discursiveMaxScore?: number;
+  noticePublishedAt?: string;
+  examAppliedAt?: string;
   annulledQuestions: number[];
   answerKeyStatus: string;
   scoring?: ScoringRules;

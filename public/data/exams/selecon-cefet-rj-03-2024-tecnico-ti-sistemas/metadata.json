@@ -16,7 +16,12 @@
     {
       "location": "Campus Maracanã (Rio de Janeiro)",
       "vacancies": 2,
-      "details": "2 Ampla Concorrência (Área: Sistemas)"
+      "details": "2 Ampla Concorrência (Área: Sistemas)",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
     }
   ],
   "roleDutiesSource": "Edital CEFET/RJ nº 03/2024, Anexo IV, Técnico de Tecnologia da Informação - Sistemas",
@@ -33,10 +38,14 @@
   "notice": "03/2024",
   "noticeYear": 2024,
   "examYear": 2024,
+  "noticePublishedAt": "2024-02-16",
+  "examAppliedAt": "2024-05-12",
   "durationMinutes": 240,
   "objectiveCount": 50,
   "discursiveCount": 0,
-  "annulledQuestions": [16],
+  "annulledQuestions": [
+    16
+  ],
   "answerKeyStatus": "final",
   "files": {
     "objective": "objective-questions.json"
@@ -47,28 +56,42 @@
       "name": "Língua Portuguesa",
       "startQuestion": 1,
       "endQuestion": 10,
-      "questionCount": 10
+      "questionCount": 10,
+      "minimumPercentage": 40
     },
     {
       "id": "legislacao-e-etica",
       "name": "Legislação e Ética",
       "startQuestion": 11,
       "endQuestion": 20,
-      "questionCount": 10
+      "questionCount": 10,
+      "minimumPercentage": 40
     },
     {
       "id": "conhecimentos-especificos",
       "name": "Conhecimentos Específicos",
       "startQuestion": 21,
       "endQuestion": 50,
-      "questionCount": 30
+      "questionCount": 30,
+      "minimumPercentage": 40
     }
   ],
   "sharedContexts": [
     {
       "id": "texto-1-pt",
       "title": "Texto para as questões 1 a 10 — 'Ler é mais importante que estudar', Ziraldo repetia como um bordão eterno",
-      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
       "text": "Obras como 'O Menino Maluquinho' do cartunista, morto aos 91 anos neste sábado, integram o inventário simbólico do Brasil\n\nZiraldo sempre disse que escrever e desenhar um livro são como gerar e criar um filho. Depois da morte, aos 91 anos, do poeta, designer de primeira, também cartunista, jornalista e cronista que ele foi, sua obra, mais do que nunca, pertence a todos os brasileiros, integra o inventário simbólico do país.\n\nO autor do personagem Menino Maluquinho inventou um padrão visual e um estilo de escrever para o público infantil — nisso reside a principal contribuição para a formação da criança que tinha entre cinco e 12 anos entre 1966 a 1980.\n\nO artista mineiro vivia recluso desde 2018, por causa da saúde debilitada. A causa da morte foi uma falência múltipla dos órgãos, segundo sua filha, Daniela Thomas.\n\nOnde atuou, o Ziraldo deixou marca própria e original. O Pasquim é considerado o principal jornal crítico da contemporaneidade. Ziraldo foi preso político pelo conjunto de edições e produção no semanário, publicado durante a ditadura militar no Brasil, de 1964 a 1985. Entre os intelectuais que o criaram se destacam Paulo Francis, Millôr Fernandes, Jaguar, Luís Carlos Maciel. Nesse momento, o texto vale tanto quanto o cartum, que fala mais alto em tempos de vozes silenciadas, exílios e prisões.\n\nA partir de \"A Turma do Pererê\", de 1961, e em forma de histórias em quadrinhos, Ziraldo deu início à revisão da literatura infantojuvenil que se produzia na nação. Leitor de Monteiro Lobato, mas fã mesmo de Machado de Assis, o autor cumpriu a fase da releitura dos mitos difundidos às crianças.\n\nCom isso, pôs em xeque o imaginário brasileiro durante pelo menos 50 anos, já que o gibi se transformou em coleções de livros adquiridos pelo governo para escolas públicas. A lenda sincrética do Saci convive com a figura da onça e do indígena brasileiro e com a tartaruga das fábulas herdada do Oriente.\n\nFonte: https://www1.folha.uol.com.br/ilustrada/2024/04/ler-e-mais-importante-que-estudar-ziraldo-repetia-como-um-bordao.shtml?utm_source=facebook&utm_medium=social&utm_campaign=fbfolha. Excerto. Acesso em 06 abr. 2024."
     }
   ],
@@ -78,5 +101,23 @@
     "noticeFile": "cefet-rj-edital-03-2024-completo.pdf",
     "answerKeyRoleIdentifier": "306 - TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO - SISTEMAS",
     "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "percentage_only",
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "discursiveMaxScore": 0,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade (Estatuto do Idoso)",
+      "Maior pontuação na prova objetiva",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Legislação e Ética",
+      "Maior idade entre não idosos"
+    ],
+    "notes": "O Anexo III (p. 9) não informa o valor ou peso de cada questão por disciplina, constando apenas os mínimos percentuais do item 9.4 (40% por disciplina e 60% no total).",
+    "sourcePages": "p. 5 (itens 9.3, 9.4 e 10.3), p. 6 (item 11.8) e p. 9 (Anexo III)"
   }
 }

@@ -16,7 +16,12 @@
     {
       "location": "Campi Seropédica, Nova Iguaçu, Três Rios e Campos dos Goytacazes",
       "vacancies": 2,
-      "details": "1 Ampla Concorrência · 1 Pretos e Pardos (distribuição a critério da Administração Central)"
+      "details": "1 Ampla Concorrência · 1 Pretos e Pardos (distribuição a critério da Administração Central)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
     }
   ],
   "roleDutiesSource": "Edital UFRRJ nº 52/2026, Anexo 1, Analista de Tecnologia da Informação - Sistemas",
@@ -35,6 +40,8 @@
   "notice": "52/2026",
   "noticeYear": 2026,
   "examYear": 2026,
+  "noticePublishedAt": "2026-08-19",
+  "examAppliedAt": "2026-10-18",
   "durationMinutes": 240,
   "objectiveCount": 60,
   "discursiveCount": 0,
@@ -49,53 +56,89 @@
       "name": "Língua Portuguesa",
       "startQuestion": 1,
       "endQuestion": 15,
-      "questionCount": 15
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
     },
     {
       "id": "ingles",
       "name": "Inglês",
       "startQuestion": 16,
       "endQuestion": 20,
-      "questionCount": 5
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
     },
     {
       "id": "legislacao",
       "name": "Legislação",
       "startQuestion": 21,
       "endQuestion": 30,
-      "questionCount": 10
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
     },
     {
       "id": "conhecimentos-especificos",
       "name": "Conhecimentos Específicos",
       "startQuestion": 31,
       "endQuestion": 60,
-      "questionCount": 30
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
     }
   ],
   "sharedContexts": [
     {
       "id": "texto-1-pt",
       "title": "TEXTO I — Arte prescrita: médicos passam a recomendar atividades culturais para lidar com depressão e solidão",
-      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
       "text": "Imagine sair de uma consulta médica com a prescrição de, assim que possível, visitar um museu, ir ao teatro, ao cinema ou a um show — tudo isso sendo seriamente considerado como uma ferramenta de tratamento. Parece insólito, é verdade, mas a prática começa a ganhar força no Brasil e no mundo e tem até nome. São as “prescrições sociais” que miram na necessidade de conexão com o outro e, portanto, na capacidade da arte (e outras atividades coletivas) de aproximar pessoas, contar histórias, partilhar contextos, entre outros aspectos.\n\nProjetos realizados na Bélgica e na Suíça, por exemplo, permitiam que médicos dessem indicações de visitas a museus para quem passa por desafios de ordem psicológica, da depressão ao burnout, como uma forma de promover o bem-estar.\n\nNo Brasil, a conversa sobre atividades artísticas também ocupa as consultas e fazem parte da anamnese (a conversa entre médico e paciente que coleta informações para diagnóstico e tratamento) de diversos psiquiatras.\n\n— A prescrição de atividades culturais entra como uma ferramenta terapêutica adjuvante, ela não substitui medicação — explica Priscila Rocco, psiquiatra e psicoterapeuta do Hospital Sírio-Libanês. — Ela pode colaborar com o alívio do sofrimento psíquico. E, nesse caso, a gente não precisa de um diagnóstico psiquiátrico para oferecer. O nosso foco pode ser aliviar o estresse, por exemplo.\n\nPriscilla explica que um dos ganhos desse tipo de atividade é, basicamente, a manifestação “não verbal” de alguns dos sentimentos. Ou seja, vai além de só incentivar o paciente a sair de casa e dar uma volta, tem a ver com o contato com novas narrativas e interpretações do mundo, da sociedade.\n\nALIADA NA PREVENÇÃO\n\nLuiz Gustavo Zoldan, psiquiatra e gerente médico da unidade de saúde mental do Einstein, diz ainda que esse tipo de prescrição pode ir além e não só “remediar” diagnósticos de saúde já conhecidos, mas trabalhar na promoção da boa saúde, ou seja, na área da prevenção de problemas psíquicos.\n\n— São atividades que ajudam a reduzir estresse, desacelerar o ritmo mental, ampliar a percepção de si, do mundo, gerar emoções positivas, que ajudam a contrabalancear emoções negativas — diz. — Isso contribui para o bem-estar emocional de forma concreta, e tem impacto na promoção de saúde e no cuidado de transtornos como depressão e ansiedade.\n\nA prescrição, dizem os especialistas, não pode ser feita de maneira generalista, mas deve levar em consideração experiências anteriores e os gostos do paciente. Ou seja, se a pessoa costumava ir a exposições e em algum momento deixou de ir, é uma ótima ideia voltar ao hábito de visitar museus. Mostras temáticas sobre assuntos como futebol, música e história — quando se conectam com algo que já despertava uma vontade anterior — também são mais do que válidas. Além disso, o vínculo entre médico e paciente também pesa na hora de aderir, ou não, à indicação.\n\nNo Reino Unido as chamadas “prescrições sociais” miram ainda em pessoas que estão sozinhas ou se sentem isoladas, além de questões mentais diversas. O serviço abrange atividades culturais como grupos de coral, aulas de dança, visitas a galerias, sessões musicais e ainda abre espaço para atividades como grupos esportivos e práticas onde há contato com a natureza.\n\nUma das maiores especialistas no tema em todo o mundo, a pesquisadora e professora Jill Sonke, ligada à Universidade da Flórida, conta que ao menos 40 países adotam algum tipo de prescrição social, e a maior parte dessas localidades conta com prescrições de atividades artísticas. O Canadá e o Reino Unido, ela explica, têm avançado rapidamente nesse tipo de prática.\n\nUma publicação recente da professora Sonke junto a outros pesquisadores, porém, chama atenção ao demonstrar que as atividades culturais têm impactos positivos que vão além dos desafios de ordem mental. Eles podem ser benéficos também para reduzir doenças não transmissíveis, como diabetes e obesidade, que figuram como grandes desafios em termos de saúde global. O estudo — que fez uma revisão de 95 artigos com análises de programas artísticos em 27 países — foi publicado em outubro de 2025 na revista Nature.\n\nREVOLUÇÃO A CAMINHO\n\nEmbora ainda exista uma resistência em incluir atividades artísticas como verdadeiras promotoras de saúde, a professora acredita que viveremos uma verdadeira “revolução”, na qual esse tipo de participação se tornará cada vez mais relevante para a saúde individual e coletiva.\n\nROSÁRIO, Mariana. Arte prescrita: médicos passam a recomendar atividades culturais para lidar com depressão e solidão. O Globo, São Paulo, 4 jan. 2026. Caderno Saúde."
     },
     {
       "id": "texto-2-pt",
       "title": "TEXTO II — Tirinha Bichinhos de Jardim (Clara Gomes)",
-      "questionNumbers": [13, 14, 15],
+      "questionNumbers": [
+        13,
+        14,
+        15
+      ],
       "text": "Descrição da imagem: A imagem é uma tirinha composta por quatro quadrinhos. No primeiro, há dois personagens, paciente e terapeuta, um em frente do outro. No segundo, o paciente inicia o diálogo (\"ESTOU DE VOLTA À TERAPIA...\") e permanece assim, conversando com o seu terapeuta, no terceiro (\"...E TENHO O FIRME PROPÓSITO DE PERMANECER AQUI...\") e quarto quadrinhos (\"...EM SILÊNCIO, ENQUANTO VOCÊ PROFISSIONALMENTE RESOLVE TODOS OS MEUS PROBLEMAS!\").\n\nGOMES, Clara. Bichinhos de Jardim. Disponível em: https://bichinhosdejardim.com. Acesso em: março de 2026."
     },
     {
       "id": "texto-1-en",
       "title": "TEXTO I — Internet of Things",
-      "questionNumbers": [16, 17, 18],
+      "questionNumbers": [
+        16,
+        17,
+        18
+      ],
       "text": "What is an example of IoT in action?\n\nConsider a truck that communicates the location and temperature of goods in transit, helping logistics teams ensure timely delivery and protect perishable items. Or a factory pump that senses when it’s about to fail and automatically triggers a maintenance alert, preventing costly downtime. That’s the Internet of Things in action, where connected devices generate real-time insights that drive smarter decisions.\n\nIoT helps businesses monitor performance, predict issues before they occur, reduce manual tasks, and respond more quickly to changing conditions. Whether it’s tracking energy usage in a smart building, monitoring inventory in a warehouse, or optimizing routes for delivery vehicles, IoT makes it possible to act on data as it happens, boosting efficiency, improving safety, and supporting proactive operations across industries.\n\nWhy is IoT important to enterprises?\n\nIoT delivers businesses real-time information from the edge of their operations, turning data into actionable insights, choices, and results. It supports organizations by connecting assets, infrastructure, and environments. With real-time monitoring, predictive maintenance can help you cut down on unplanned downtime by:\n- Keeping an eye on the status of your assets and optimizing their performance to make them last longer.\n- Improving visibility along the supply chain, from raw materials to delivery at the last mile.\n- Using AI-powered analytics to make sense of IoT data and speed up decision-making.\n- Allowing innovative ideas to come to life and open up new ways to generate revenue, such as subscription-based or usage-based services.\n\nAdaptado de: https://www.opentext.com/what-is/internet-of-things. Acesso em: 18 fev. 2026."
     },
     {
       "id": "texto-2-en",
       "title": "TEXTO II — Tirinha (Steinfeld)",
-      "questionNumbers": [19, 20],
+      "questionNumbers": [
+        19,
+        20
+      ],
       "text": "Descrição da imagem: O texto é uma tirinha dividida em dois quadros. No primeiro, um homem de roupa social está sentado diante de um computador enquanto fala ao telefone (\"MY COMPUTER DOESN'T WORK! THE HARD DRIVE CRASHED! WHAT DO I DO?!\" — \"DID YOU BACK UP?\"). No segundo, o homem, ainda falando ao telefone, aparece em pé, afastado do computador, com a cadeira caída no chão e encostado à parede. Ele mantém o telefone na mão e apresenta expressão facial de surpresa (\"WHY? IS IT GONNA BLOW?!\").\n\nDisponível em: https://www.chno.co.uk/backups-storage-series-part-3-home-users/1951hard_drive_crash10980_5708058/#prettyPhoto[postimages]/0/. Acesso em: 19 fev. 2026."
     }
   ],
@@ -105,5 +148,22 @@
     "noticeFile": "ufrrj-edital-52-2026-completo.pdf",
     "answerKeyRoleIdentifier": "CARGO: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO/ SISTEMAS",
     "answerKeyPage": 3
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação na soma de Conhecimentos Gerais (Língua Portuguesa + Inglês + Legislação)",
+      "Maior idade"
+    ],
+    "sourcePages": "p. 14 (Quadro 6 e item 6.1.2), p. 15 (item 6.9.1 d, e, f) e p. 16 (itens 8.3 e 9.6)"
   }
 }

@@ -11,17 +11,27 @@
   "educationLevel": "Nível Superior",
   "initialSalary": "R$ 4.967,04",
   "totalVacancies": 14,
-  "vacanciesSource": "Edital UFRJ nº 1.188/2025",
+  "vacanciesSource": "Edital UFRJ nº 1.188/2025 e Resultado da Audiência Pública E-005 (Selecon, 07/07/2026)",
   "vacanciesByLocation": [
     {
       "location": "Rio de Janeiro",
       "vacancies": 10,
-      "details": "Distribuição por município (30/06/2026)"
+      "details": "Distribuição após Audiência Pública (07/07/2026)",
+      "modalities": {
+        "broadCompetition": 7,
+        "ppp": 3,
+        "pcdAndOthers": 0
+      }
     },
     {
       "location": "Macaé",
       "vacancies": 4,
-      "details": "Distribuição por município (30/06/2026)"
+      "details": "Distribuição após Audiência Pública (07/07/2026)",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 1
+      }
     }
   ],
   "roleDutiesSource": "Edital UFRJ nº 1.188/2025, Anexo III, Analista de Tecnologia da Informação - Sistemas",
@@ -37,12 +47,20 @@
   ],
   "notice": "1.188/2025",
   "noticeYear": 2025,
-  "examYear": null,
+  "examYear": 2026,
+  "noticePublishedAt": "2025-12-10",
+  "examAppliedAt": "2026-03-01",
   "durationMinutes": 300,
   "objectiveCount": 50,
   "discursiveCount": 3,
   "discursiveMaxScore": 10,
-  "annulledQuestions": [10, 15, 19, 27, 31],
+  "annulledQuestions": [
+    10,
+    15,
+    19,
+    27,
+    31
+  ],
   "answerKeyStatus": "rectified",
   "files": {
     "objective": "objective-questions.json",
@@ -54,28 +72,44 @@
       "name": "Conhecimentos de Administração Pública",
       "startQuestion": 1,
       "endQuestion": 12,
-      "questionCount": 12
+      "questionCount": 12,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 6,
+      "minimumPercentage": 50
     },
     {
       "id": "conhecimentos-gerais",
       "name": "Conhecimentos Gerais",
       "startQuestion": 13,
       "endQuestion": 24,
-      "questionCount": 12
+      "questionCount": 12,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 6,
+      "minimumPercentage": 50
     },
     {
       "id": "informatica",
       "name": "Conhecimentos de Informática",
       "startQuestion": 25,
       "endQuestion": 30,
-      "questionCount": 6
+      "questionCount": 6,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 3,
+      "minimumPercentage": 50
     },
     {
       "id": "especificos",
       "name": "Conhecimentos Específicos",
       "startQuestion": 31,
       "endQuestion": 50,
-      "questionCount": 20
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 20,
+      "minimumPercentage": 50
     }
   ],
   "sources": {
@@ -84,5 +118,28 @@
     "noticeFile": "selecon-ufrj-edital-1188-2025-completo.pdf",
     "answerKeyRoleIdentifier": "E-005 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - SISTEMAS",
     "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "discursiveMaxScore": 30,
+    "passingScore": 35,
+    "passingPercentage": 50,
+    "discursiveCorrectionRule": "A prova discursiva (3 questões × 10 pts, mínimo 15 pts) é corrigida apenas para os aprovados na objetiva classificados em até 4x o número de vagas ou os 10 primeiros por modalidade (considerando empates na última posição).",
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior nota na Prova Objetiva",
+      "Maior nota na Prova Discursiva",
+      "Maior nota em Conhecimentos Específicos",
+      "Maior nota em Conhecimentos de Administração Pública",
+      "Maior nota em Conhecimentos Gerais",
+      "Maior idade"
+    ],
+    "notes": "Pontuação, pesos e mínimos obtidos do Anexo V oficial (Quadro de provas, Selecon); vagas por modalidade obtidas do Resultado da Audiência Pública E-005 (07/07/2026).",
+    "sourcePages": "Edital pp. 26–27, 34, 36; Anexo V (Selecon) p. 1"
   }
 }
