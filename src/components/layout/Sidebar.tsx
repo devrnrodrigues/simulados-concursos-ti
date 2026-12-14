@@ -22,7 +22,7 @@ export function Sidebar() {
       )}
 
       <aside
-        className={`fixed inset-y-0 left-0 z-40 flex flex-col border-r border-slate-200 bg-white transition-all duration-200 lg:static ${
+        className={`fixed inset-y-0 left-0 z-40 flex flex-col border-r border-slate-200 bg-white transition-all duration-200 lg:sticky lg:top-0 lg:h-screen lg:shrink-0 ${
           isSidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         } ${isSidebarCollapsed ? 'lg:w-20' : 'w-64'}`}
       >
@@ -37,7 +37,7 @@ export function Sidebar() {
                   Simulados TI
                 </p>
                 <p className="truncate text-xs text-slate-500">
-                  Concursos Públicos
+                  Concursos para Devs
                 </p>
               </div>
             )}
@@ -68,7 +68,10 @@ export function Sidebar() {
           </button>
         </div>
 
-        <nav className="flex-1 space-y-1 p-3" aria-label="Navegação principal">
+        <nav
+          className="flex-1 space-y-1 overflow-y-auto p-3"
+          aria-label="Navegação principal"
+        >
           {NAVIGATION_ITEMS.map((item) => {
             const Icon = item.icon;
             return (
@@ -97,17 +100,17 @@ export function Sidebar() {
           {!isSidebarCollapsed ? (
             <div className="rounded-lg bg-slate-50 px-3 py-2.5">
               <p className="text-xs font-medium text-slate-700">
-                Estrutura Base
+                Foco: Sistemas &amp; Dev
               </p>
               <p className="mt-0.5 text-xs text-slate-500">
-                Ambiente configurado
+                Uso gratuito e educacional
               </p>
             </div>
           ) : (
             <div className="flex justify-center">
               <span
-                className="h-2.5 w-2.5 rounded-full bg-emerald-500"
-                title="Ambiente configurado"
+                className="h-2.5 w-2.5 rounded-full bg-indigo-500"
+                title="Foco: Sistemas & Dev · Uso gratuito e educacional"
               />
             </div>
           )}

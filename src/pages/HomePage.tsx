@@ -56,18 +56,20 @@ export function HomePage() {
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 rounded-lg bg-indigo-50 px-3 py-1.5 text-xs font-medium text-indigo-700">
               <GraduationCap className="h-4 w-4" />
-              Estudos para concursos públicos de TI
+              Concursos públicos de TI · Foco em Desenvolvimento (RJ)
             </div>
 
             <h2 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
-              Plataforma de Simulados de TI e Desenvolvimento
+              Plataforma de Simulados para Devs
             </h2>
 
             <p className="text-sm leading-relaxed text-slate-600">
-              Ambiente dedicado à preparação para concursos públicos da área de
-              Tecnologia da Informação. Pratique com provas anteriores reais,
-              crie simulados personalizados e revise seus resultados de forma
-              simples e organizada.
+              Ambiente dedicado à preparação para concursos públicos com foco em
+              Sistemas, Programação e Desenvolvimento, priorizando editais do
+              Rio de Janeiro (RJ) e concursos nacionais sem restrição de
+              estado. Pratique com provas anteriores reais, organize seu
+              pré-edital pelos conteúdos e revise seus resultados de forma
+              simples.
             </p>
           </div>
 
@@ -141,6 +143,33 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <footer className="flex flex-col gap-2 rounded-xl border border-slate-200 bg-white px-5 py-4 text-xs leading-relaxed text-slate-500 shadow-xs sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          Projeto gratuito, sem fins lucrativos e exclusivamente educacional.
+          Editais, provas e gabaritos pertencem às respectivas instituições e
+          bancas citadas. Para solicitações de remoção ou contato:
+        </p>
+        <div className="flex shrink-0 items-center gap-3 font-medium">
+          <a
+            href="https://www.linkedin.com/in/devrenanrodrigues"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-indigo-600 hover:text-indigo-700 hover:underline"
+          >
+            LinkedIn
+          </a>
+          <span className="text-slate-300">·</span>
+          <a
+            href="https://github.com/devrnrodrigues"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-indigo-600 hover:text-indigo-700 hover:underline"
+          >
+            GitHub
+          </a>
+        </div>
+      </footer>
     </div>
   );
 }

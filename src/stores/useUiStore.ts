@@ -6,6 +6,7 @@ interface UiState {
   toggleSidebar: () => void;
   setSidebarOpen: (isOpen: boolean) => void;
   toggleSidebarCollapsed: () => void;
+  setSidebarCollapsed: (isCollapsed: boolean) => void;
 }
 
 export const useUiStore = create<UiState>((set) => ({
@@ -15,4 +16,5 @@ export const useUiStore = create<UiState>((set) => ({
   setSidebarOpen: (isOpen) => set({ isSidebarOpen: isOpen }),
   toggleSidebarCollapsed: () =>
     set((state) => ({ isSidebarCollapsed: !state.isSidebarCollapsed })),
+  setSidebarCollapsed: (isCollapsed) => set({ isSidebarCollapsed: isCollapsed }),
 }));
