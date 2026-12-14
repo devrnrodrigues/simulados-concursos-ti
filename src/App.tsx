@@ -12,6 +12,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 import { PerformancePage } from './pages/PerformancePage';
 import { SettingsPage } from './pages/SettingsPage';
 import { SimulatorPage } from './pages/SimulatorPage';
+import { StudyContentsPage } from './pages/StudyContentsPage';
 import {
   applyThemeToDocument,
   useSettingsStore,
@@ -45,6 +46,7 @@ export function App() {
           <Route index element={<HomePage />} />
           <Route path="provas" element={<ExamsPage />} />
           <Route path="provas/:examId" element={<ExamDetailsPage />} />
+          <Route path="conteudos" element={<StudyContentsPage />} />
           <Route path="simulado" element={<SimulatorPage />} />
           <Route
             path="simulado/personalizado/:customId"
