@@ -10,6 +10,8 @@ export interface LoadedExamStudyGuide {
 export interface TopicOccurrence {
   examId: string;
   examTitle: string;
+  notice: string | null;
+  roleCode: string | null;
   board: string;
   educationLevel: string | null;
   discipline: string;
@@ -356,6 +358,8 @@ export function extractExamTopicKeys(
         const occurrence: TopicOccurrence = {
           examId: entry.exam.id,
           examTitle: entry.exam.title,
+          notice: entry.studyGuide.notice || entry.exam.notice || null,
+          roleCode: entry.exam.roleCode ?? entry.studyGuide.roleCode ?? null,
           board: entry.exam.board,
           educationLevel: entry.exam.educationLevel ?? null,
           discipline: section.discipline,
