@@ -16,6 +16,7 @@ export interface ExamDetailsPayload {
   };
   pdfFiles: {
     exam: ResourceAvailability;
+    basicExam?: ResourceAvailability;
     answerKey: ResourceAvailability;
     notice: ResourceAvailability;
   };
@@ -108,10 +109,11 @@ export async function fetchExamDetails(
     throw new Error('O formato do arquivo metadata.json é inválido.');
   }
 
-  const [objective, discursive, examPdf, answerKeyPdf, noticePdf] = await Promise.all([
+  const [objective, discursive, examPdf, basicExamPdf, answerKeyPdf, noticePdf] = await Promise.all([
     checkJsonAvailability(basePath, metadata.files?.objective),
     checkJsonAvailability(basePath, metadata.files?.discursive),
     checkPdfAvailability(basePath, metadata.sources?.examFile),
+    checkPdfAvailability(basePath, metadata.sources?.basicExamFile),
     checkPdfAvailability(basePath, metadata.sources?.answerKeyFile),
     checkPdfAvailability(basePath, metadata.sources?.noticeFile),
   ]);
@@ -125,6 +127,7 @@ export async function fetchExamDetails(
     },
     pdfFiles: {
       exam: examPdf,
+      basicExam: basicExamPdf,
       answerKey: answerKeyPdf,
       notice: noticePdf,
     },

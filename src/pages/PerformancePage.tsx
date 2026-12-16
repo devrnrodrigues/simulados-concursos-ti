@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useCustomAttemptStore } from '../stores/useCustomAttemptStore';
 import { useExamAttemptStore } from '../stores/useExamAttemptStore';
 import {
@@ -25,6 +26,8 @@ type ResultDeleteTarget =
   | { kind: 'custom'; record: CompletedCustomResultRecord };
 
 export function PerformancePage() {
+  usePersistedScroll(true);
+
   const [examResults, setExamResults] = useState<CompletedExamResultRecord[]>(
     () => readCompletedExamResults()
   );
