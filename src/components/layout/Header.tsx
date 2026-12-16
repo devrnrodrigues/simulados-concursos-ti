@@ -1,11 +1,13 @@
-import { Menu } from 'lucide-react';
-import { useLocation } from 'react-router-dom';
+import { BarChart3, BookOpen, ClipboardCheck, Layers, Menu } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
 import { NAVIGATION_ITEMS } from '../../config/navigation';
+import { useSectionPersistenceStore } from '../../stores/useSectionPersistenceStore';
 import { useUiStore } from '../../stores/useUiStore';
 
 export function Header() {
   const location = useLocation();
   const { toggleSidebar } = useUiStore();
+  const lastRoutes = useSectionPersistenceStore((state) => state.lastRoutes);
 
   const isExamDetailsRoute =
     location.pathname !== '/provas' &&
@@ -66,6 +68,39 @@ export function Header() {
           </h1>
         </div>
       </div>
+
+      {isSimulatorRoute && (
+        <nav
+          aria-label="Alternar entre seções"
+          className="flex shrink-0 items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1"
+        >
+          <Link
+            to={lastRoutes.exams}
+            className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-white hover:text-slate-900"
+          >
+            <BookOpen className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Provas</span>
+          </Link>
+          <Link
+            to={lastRoutes.contents}
+            className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-white hover:text-slate-900"
+          >
+            <Layers className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Conteúdos</span>
+          </Link>
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-white px-2.5 py-1.5 text-xs font-semibold text-indigo-700 shadow-xs">
+            <ClipboardCheck className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Simulado</span>
+          </span>
+          <Link
+            to={lastRoutes.performance}
+            className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium text-slate-600 transition-colors hover:bg-white hover:text-slate-900"
+          >
+            <BarChart3 className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Desempenho</span>
+          </Link>
+        </nav>
+      )}
     </header>
   );
 }
