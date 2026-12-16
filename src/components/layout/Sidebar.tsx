@@ -1,9 +1,26 @@
 import { ChevronLeft, ChevronRight, Terminal, X } from 'lucide-react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { NAVIGATION_ITEMS } from '../../config/navigation';
+import {
+  getSectionForPathname,
+  type PersistentSectionId,
+  useSectionPersistenceStore,
+} from '../../stores/useSectionPersistenceStore';
 import { useUiStore } from '../../stores/useUiStore';
 
+function isPersistentSectionId(id: string): id is PersistentSectionId {
+  return (
+    id === 'exams' ||
+    id === 'contents' ||
+    id === 'simulator' ||
+    id === 'performance'
+  );
+}
+
 export function Sidebar() {
+  const { pathname } = useLocation();
+  const lastRoutes = useSectionPersistenceStore((state) => state.lastRoutes);
+  const activeSection = getSectionForPathname(pathname);
   const {
     isSidebarOpen,
     isSidebarCollapsed,
@@ -74,19 +91,30 @@ export function Sidebar() {
         >
           {NAVIGATION_ITEMS.map((item) => {
             const Icon = item.icon;
+            const persistentId = isPersistentSectionId(item.id)
+              ? item.id
+              : null;
+            const targetPath = persistentId
+              ? lastRoutes[persistentId]
+              : item.path;
+
             return (
               <NavLink
                 key={item.id}
-                to={item.path}
+                to={targetPath}
                 end={item.path === '/'}
                 onClick={() => setSidebarOpen(false)}
-                className={({ isActive }) =>
-                  `flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
-                    isActive
+                className={({ isActive }) => {
+                  const isSectionActive = persistentId
+                    ? activeSection === persistentId
+                    : isActive;
+
+                  return `flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
+                    isSectionActive
                       ? 'bg-indigo-50 text-indigo-700'
                       : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                  } ${isSidebarCollapsed ? 'lg:justify-center lg:px-2' : ''}`
-                }
+                  } ${isSidebarCollapsed ? 'lg:justify-center lg:px-2' : ''}`;
+                }}
                 title={isSidebarCollapsed ? item.label : undefined}
               >
                 <Icon className="h-5 w-5 shrink-0" />
