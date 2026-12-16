@@ -1,0 +1,1082 @@
+{
+  "examId": "cesgranrio-cefet-rj-11-2014-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O extrato do texto que justifica a afirmativa do autor \"É, em todos os sentidos, uma passagem.\" (l. 10-11) é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O dia: 28 de novembro de 1995.\" (l. 1)" },
+        { "letter": "B", "text": "\"A hora: aproximadamente vinte, talvez quinze para a uma da tarde\" (l. 1-2)" },
+        { "letter": "C", "text": "\"O local: a recepção do Hotel Novo Mundo, aqui ao lado, no Flamengo.\" (l. 3-4)" },
+        { "letter": "D", "text": "\"descêramos a escada em curva que leva do restaurante ao hall\" (l. 6-7)" },
+        { "letter": "E", "text": "\"Pelo menos uma ou duas vezes por semana cumpro esse itinerário\" (l. 7-9)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra que substitui passável no trecho \"hipótese passável\" (l. 20), mantendo o mesmo sentido, é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "medíocre" },
+        { "letter": "B", "text": "moderado" },
+        { "letter": "C", "text": "razoável" },
+        { "letter": "D", "text": "sofrível" },
+        { "letter": "E", "text": "incontestável" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O Texto apresenta duas partes distintas, sendo a primeira a apresentação do narrador no contexto espaço-temporal da trama e a segunda, as considerações e desconfianças em relação ao embrulho.\nO trecho que marca a mudança é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Não cheguei a ouvir o meu nome\" (l. 12)" },
+        { "letter": "B", "text": "\"Aproximei-me do balcão, duvidando que realmente me tivessem chamado.\" (l. 18-19)" },
+        { "letter": "C", "text": "\"- Um hóspede esteve aqui no último fim de semana, perguntou se nós o conhecíamos, pediu que lhe entregássemos este envelope\" (l. 27-29)" },
+        { "letter": "D", "text": "\"Foi então que olhei bem o embrulho.\" (l. 43)" },
+        { "letter": "E", "text": "\"Recente, feito e amarrado há pouco, tudo no envelope o revelava\" (l. 60-61)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Quando o narrador diz \"A princípio apenas suspeitei\" (l. 43-44), essa suspeita é a de que o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pacote fora embrulhado pelo pai dele." },
+        { "letter": "B", "text": "destinatário do embrulho fosse ele próprio." },
+        { "letter": "C", "text": "envelope continha os originais de uma obra escrita." },
+        { "letter": "D", "text": "emissor deveria ter, mais tarde, seu agradecimento." },
+        { "letter": "E", "text": "remetente só poderia ser um jornalista, já que enviara originais." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A informação contida no trecho \"só ele destacaria o fato de alguém ter se prestado a me trazer aquele embrulho\" (l. 54-55) é corroborada por que passagem?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Está certo\" (l. 41)" },
+        { "letter": "B", "text": "\"Uma das faces estava subscritada\" (l. 45)" },
+        { "letter": "C", "text": "\"Para o jornalista Carlos Heitor Cony\" (l. 47-48)" },
+        { "letter": "D", "text": "\"Em mão\" (l. 48)" },
+        { "letter": "E", "text": "\"Recente, feito e amarrado há pouco\" (l. 60)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O período em que o vocábulo logo apresenta a mesma classe do destacado em \"Ele detestava o correio normal, mas se alguém o avisava que ia a algum lugar, logo encontrava um motivo para mandar alguma coisa a alguém\" (l. 55-58) é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Não tive pressa em abrir o pacote, logo não estava muito curioso em relação a seu conteúdo." },
+        { "letter": "B", "text": "Só logo mais tarde, sozinho em minha sala, comecei a celebrar a cerimônia estranha, absurda e, pela lógica, das coisas ilógicas, que era receber aquele presente." },
+        { "letter": "C", "text": "Afastei papéis, embuti o teclado do micro no seu estojo, limpei toda a mesa para pôr o embrulho; logo, eu estava tratando o pacote com cuidado." },
+        { "letter": "D", "text": "Depois de passado o susto, já que o pai tinha aquele seu jeito de dar o nó, concluí que, logo, o pacote só podia vir dele." },
+        { "letter": "E", "text": "Escrevi uma carta ao pai contando-lhe dos últimos acontecimentos, mas ele não respondeu; logo, não se importou com as notícias." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O acento indicativo de crase está usado de acordo com a norma-padrão em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O pai não gostava de que à ceia fosse feita antes das dez horas da noite." },
+        { "letter": "B", "text": "À bem dizer, o pai era um sujeito bastante esquisito." },
+        { "letter": "C", "text": "Às famílias desprovidas de recursos na vizinhança, o pai sempre dava um presente." },
+        { "letter": "D", "text": "Daqui à duas horas, tentarei começar o ritual de abrir o pacote para desvendar o segredo." },
+        { "letter": "E", "text": "O nome da estrada era Arca porque à região, entre Itaipava e Teresópolis, era assim conhecida." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Considerem-se os tempos verbais empregados no trecho \"não haveria uma hipótese passável para que soubessem meu nome\" (l. 20-21).\nA oração em destaque pode ser reescrita, mantendo-se a conjugação verbal de acordo com a norma-padrão, assim:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "para que intervissem nos negócios." },
+        { "letter": "B", "text": "para que propossem um novo plano." },
+        { "letter": "C", "text": "para que reouvessem a correspondência." },
+        { "letter": "D", "text": "para que requisessem as fichas." },
+        { "letter": "E", "text": "para que revessem os procedimentos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em qual trecho a vírgula pode ser retirada mantendo-se os preceitos às regras de pontuação da norma-padrão?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"e alguns amigos, descêramos a escada\" (l. 5-6)" },
+        { "letter": "B", "text": "\"Aproximei-me do balcão, duvidando\" (l. 18)" },
+        { "letter": "C", "text": "\"O porteiro tirou os óculos, abriu uma gaveta\" (l. 23)" },
+        { "letter": "D", "text": "\"os originais de um livro, contos\" (l. 38-39)" },
+        { "letter": "E", "text": "\"Recente, feito e amarrado\" (l. 60)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A concordância nominal está de acordo com a norma-padrão na seguinte frase:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Anexo ao pacote, encontrei várias cartas antigas." },
+        { "letter": "B", "text": "O porteiro tirou os óculos e o colocou sobre a mesa." },
+        { "letter": "C", "text": "A secretária e eu terminamos o almoço meio-dia e meio." },
+        { "letter": "D", "text": "Leio qualquer manuscritos que me cheguem às mãos." },
+        { "letter": "E", "text": "Formulei hipóteses o mais improváveis possível sobre o caso." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "O elevador de um condomínio passará por três serviços de manutenção no semestre que vem. Apenas duas empresas prestam tais serviços: a empresa A e a empresa B. Na ocasião da realização de cada um dos serviços, o condomínio escolherá qual das duas empresas irá realizá-lo. Sabe-se que a probabilidade de a empresa A ser escolhida para realizar um serviço é quatro vezes maior do que a probabilidade de a empresa B ser escolhida para realizar o mesmo serviço.\nA probabilidade de todos os três serviços de manutenção, previstos para o semestre que vem, serem realizados por uma mesma empresa é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "25%" },
+        { "letter": "B", "text": "50%" },
+        { "letter": "C", "text": "52%" },
+        { "letter": "D", "text": "66%" },
+        { "letter": "E", "text": "75%" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Em um escritório há três caixas, cada uma delas contendo dois documentos. Em uma caixa, ambos os documentos são do ano de 2010. Tal caixa deveria estar com a etiqueta \"Documentos 2010\". Em uma outra caixa, ambos os documentos são de 2011 e, nela, deveria estar colada a etiqueta \"Documentos 2011\". Na caixa restante, um documento é do ano de 2010, e o outro é de 2011. Essa caixa deveria estar com a etiqueta \"Documentos 2010/2011\". Infelizmente, por conta de equívocos no ato da colagem das etiquetas, nenhuma delas foi fixada em sua caixa correta. A Figura mostra as caixas etiquetadas de forma equivocada.\n\n{{img:0}}\n\nSe, ao se retirar um documento da caixa com etiqueta \"documentos 2010/2011\", fosse observado que se tratava de um documento de 2011, então a ordem correta de colagem das etiquetas, da esquerda para a direita, seria",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q12-caixas.png",
+          "alt": "Três caixas etiquetadas da esquerda para a direita como Documentos 2010, Documentos 2011 e Documentos 2010/2011.",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "\"Documentos 2010/2011\", \"Documentos 2010\" e \"Documentos 2011\"" },
+        { "letter": "B", "text": "\"Documentos 2010\", \"Documentos 2010/2011\" e \"Documentos 2011\"" },
+        { "letter": "C", "text": "\"Documentos 2010/2011\", \"Documentos 2011\" e \"Documentos 2010\"" },
+        { "letter": "D", "text": "\"Documentos 2011\", \"Documentos 2010/2011\" e \"Documentos 2010\"" },
+        { "letter": "E", "text": "\"Documentos 2011\", \"Documentos 2010\" e \"Documentos 2010/2011\"" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Há um único número real, x₀, tal que:\n- x₀ ∉ ℤ\n- (x₀)² = 2^(x₀)\nO número x₀ pertence ao intervalo real",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "]-∞, -1[" },
+        { "letter": "B", "text": "]-1, 0[" },
+        { "letter": "C", "text": "]0, 1[" },
+        { "letter": "D", "text": "]1, 2[" },
+        { "letter": "E", "text": "]2, +∞[" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Um jovem aplicou R$ 500,00 em um fundo de investimento que, ao final de um mês, proporcionará um ganho bruto de 0,9%. No entanto, o banco comunicou ao jovem que 4% do ganho bruto deverá ser descontado por conta dos impostos.\nAo final de um mês, feito o desconto relativo aos impostos, o saldo do fundo de investimento será de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "R$ 484,32" },
+        { "letter": "B", "text": "R$ 484,50" },
+        { "letter": "C", "text": "R$ 500,50" },
+        { "letter": "D", "text": "R$ 504,32" },
+        { "letter": "E", "text": "R$ 504,50" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Um shopping possui dezenas de lojas. Se, em algum dia da semana, no máximo uma loja estiver aberta, então tal dia é um sábado ou um domingo.\nSe hoje for terça-feira, então",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "alguma loja estará fechada." },
+        { "letter": "B", "text": "todas as lojas estarão abertas." },
+        { "letter": "C", "text": "apenas uma loja estará aberta." },
+        { "letter": "D", "text": "nenhuma loja estará aberta." },
+        { "letter": "E", "text": "mais de uma loja estará aberta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Uma das principais funções do Sistema Operacional é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "controlar e coordenar o uso do hardware entre várias aplicações e usuários, alocando e gerenciando recursos." },
+        { "letter": "B", "text": "controlar o armazenamento das informações das aplicações dos usuários na CPU com segurança." },
+        { "letter": "C", "text": "garantir a execução das instruções de computador na sequência correta, interpretando a linguagem de máquina." },
+        { "letter": "D", "text": "armazenar e organizar os dados mais requisitados pelo processador, agilizando o acesso aos dados armazenados na memória RAM." },
+        { "letter": "E", "text": "realizar as operações lógicas e aritméticas de um computador, garantindo a precisão dos resultados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "{{img:0}}\n\nNa célula C1 do trecho da planilha do Excel representada acima, encontra-se a seguinte fórmula:\n\n=SE(MÉDIA(A$1:A$5)>3;MÉDIA(A1:A5);MÁXIMO(A1:A5))\n\nConsidere a seguinte sequência de ações:\n- a célula C1 foi copiada com CTRL-C\n- C1 foi colada na célula C2 com CTRL-V\n- C1 também foi colada na célula D1 com CTRL-V\n\nApós essas ações, os valores presentes nas células C2 e D1 são, respectivamente,",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q17-excel.png",
+          "alt": "Trecho de planilha do Excel com os valores 1, 2, 3, 4, 5 na coluna A e 10, 20, 30, 40, 50 na coluna B.",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "3 e 30" },
+        { "letter": "B", "text": "5 e 5" },
+        { "letter": "C", "text": "5 e 30" },
+        { "letter": "D", "text": "2 e 20" },
+        { "letter": "E", "text": "3 e 20" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "No Windows 7, o tipo de usuário que pode alterar configurações de segurança, instalar software e hardware, acessar todos os arquivos do computador e fazer alterações nas contas de outros usuários é chamado de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "suporte" },
+        { "letter": "B", "text": "gerente" },
+        { "letter": "C", "text": "super usuário" },
+        { "letter": "D", "text": "administrador" },
+        { "letter": "E", "text": "usuário com privilégios" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Qual é o protocolo de internet para transferência segura, com uso de certificado digital, utilizado em sites de compras eletrônicas?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "IMAP" },
+        { "letter": "B", "text": "HTTPS" },
+        { "letter": "C", "text": "TOKEN RING" },
+        { "letter": "D", "text": "POP3" },
+        { "letter": "E", "text": "SNMP" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Qual é o máximo de tentativas que devem ser feitas para quebrar uma senha numérica de 4 algarismos?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2⁴" },
+        { "letter": "B", "text": "2¹⁰" },
+        { "letter": "C", "text": "4²" },
+        { "letter": "D", "text": "10²" },
+        { "letter": "E", "text": "10⁴" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com as regras deontológicas constantes do Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, toda ausência injustificada do servidor de seu local de trabalho é fator de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atitude individual sem ressonância coletiva" },
+        { "letter": "B", "text": "desconforto momentâneo para o administrado" },
+        { "letter": "C", "text": "desmoralização do serviço público" },
+        { "letter": "D", "text": "reparação justa por parte do cidadão" },
+        { "letter": "E", "text": "desinformação do servidor faltoso" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Lei nº 11.892/2008, dentre as abaixo relacionadas, qual a instituição que participa da Rede Federal de Educação Profissional, Científica e Tecnológica, vinculada ao Ministério da Educação?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Colégio Tecnológico da Universidade de São Paulo" },
+        { "letter": "B", "text": "Colégio Federal de Brasília" },
+        { "letter": "C", "text": "Colégio de Aplicação da UFRJ" },
+        { "letter": "D", "text": "Colégio Militar do Rio de Janeiro" },
+        { "letter": "E", "text": "Colégio Pedro II" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 8.429/1992 dispõe sobre os atos relacionados à improbidade administrativa na Administração Pública.\nAssim, nos termos da Lei nº 8.429/1992, são considerados atos de improbidade administrativa que causam prejuízo ao erário:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público." },
+        { "letter": "B", "text": "perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas entidades da administração direta da União por preço superior ao valor de mercado." },
+        { "letter": "C", "text": "perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza." },
+        { "letter": "D", "text": "permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores integrantes do acervo patrimonial de entidades da administração direta da União sem a observância das formalidades legais ou regulamentares aplicáveis à espécie." },
+        { "letter": "E", "text": "utilizar, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza, de propriedade ou à disposição de qualquer das entidades da administração direta da União, bem como o trabalho de servidores públicos, empregados ou terceiros contratados por essas entidades." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um dos grandes avanços das sucessivas reformas constitucionais foi o estabelecimento de um teto constitucional para pagamento dos servidores dos três poderes da República.\nNos termos da Constituição Federal, os Defensores Públicos Estaduais estão limitados ao percebido pelo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Presidente da República" },
+        { "letter": "B", "text": "Governador do Estado" },
+        { "letter": "C", "text": "Ministro do Supremo Tribunal Federal" },
+        { "letter": "D", "text": "Desembargador do Tribunal de Justiça" },
+        { "letter": "E", "text": "Defensor Público Geral" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um famoso cantor realiza recitais por todo o país. Sua remuneração normalmente surge de pagamentos realizados nos locais onde ocorrem os eventos e, habitualmente, em espécie. Em um dos locais em que se apresentou, o cantor é surpreendido pelo recebimento de duas notas de R$ 100,00 que verificou serem falsas, após consulta a estabelecimento bancário local. O caso descrito caracteriza crime de moeda falsa.\nO crime de moeda falsa considerado pelo Código Penal brasileiro caracteriza-se por ser",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "realizado contra a fé pública." },
+        { "letter": "B", "text": "crime culposo contra a administração." },
+        { "letter": "C", "text": "idêntico ao de sinal público." },
+        { "letter": "D", "text": "semelhante ao de falsificação de selo." },
+        { "letter": "E", "text": "de falsidade de título público." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No contexto de um Web Service, o formato padrão para troca de informações e o protocolo utilizado como infraestrutura de transmissão são, respectivamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "WSDL e HTTP" },
+        { "letter": "B", "text": "WSDL E UDDI" },
+        { "letter": "C", "text": "XML e UDDI" },
+        { "letter": "D", "text": "XML e HTTP" },
+        { "letter": "E", "text": "WSIL e UDDI" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das características do Modelo de Entidade e Relacionamentos é que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cada domínio de possíveis valores possui um atributo." },
+        { "letter": "B", "text": "dois conjuntos de entidades são sempre disjuntos." },
+        { "letter": "C", "text": "toda chave candidata é uma chave primária." },
+        { "letter": "D", "text": "todos os atributos em determinado conjunto de atributos têm o mesmo conjunto de entidades." },
+        { "letter": "E", "text": "um conjunto de relacionamentos pode ser considerado um conjunto de n-tuplas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para criar um login para o usuário francisco com a senha vaticano em um SGBD SQLServer e obrigando a troca de senha, o comando correto em Transact-SQL é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ADD ACCOUNT francisco WITH PASSWORD = 'vaticano' MUST_CHANGE;" },
+        { "letter": "B", "text": "ADD LOGIN francisco WITH PASSWORD = 'vaticano' CHANGE_PASSWORD;" },
+        { "letter": "C", "text": "CREATE ACCOUNT francisco WITH PASSWORD = 'vaticano' MUST_CHANGE;" },
+        { "letter": "D", "text": "CREATE LOGIN francisco WITH PASSWORD = 'vaticano' MUST_CHANGE;" },
+        { "letter": "E", "text": "CREATE LOGIN francisco WITH TEMPORARY PASSWORD = 'vaticano';" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O alinhamento estratégico é uma das áreas focadas na Governança de TI, pois busca principalmente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "acompanhar e monitorar a implementação da estratégia, término do projeto, uso dos recursos, processo de performance e entrega dos serviços." },
+        { "letter": "B", "text": "assegurar a melhor utilização possível dos investimentos e o apropriado gerenciamento dos recursos críticos de TI." },
+        { "letter": "C", "text": "garantir a ligação entre os planos de negócios e de TI, definindo a proposta de valor de TI." },
+        { "letter": "D", "text": "ter um entendimento claro do apetite de risco da empresa e dos requerimentos de conformidade." },
+        { "letter": "E", "text": "usar os \"balanced scorecards\" que traduzem a estratégia em ações para atingir os objetivos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um dos principais protocolos de transporte da internet é o TCP. São características do protocolo TCP:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "controle de congestionamento e serviço confiável de transporte." },
+        { "letter": "B", "text": "entrega não ordenada de pacotes e fase de apresentação (handshake)." },
+        { "letter": "C", "text": "entrega sem perda de bytes e conexão half duplex entre as partes." },
+        { "letter": "D", "text": "entrega sujeita a bytes duplicados e controle de vazão." },
+        { "letter": "E", "text": "privacidade dos dados e orientação à conexão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ciclo de vida de um projeto pode ser moldado de acordo com aspectos exclusivos da organização, mas tem algumas características comuns, entre as quais se inclui o fato de que o(a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nível de alocação de recursos e de pessoal é mais alto no final do projeto." },
+        { "letter": "B", "text": "nível de influência das partes interessadas é maior durante a implementação do projeto." },
+        { "letter": "C", "text": "custo de uma mudança aumenta quando o projeto se aproxima do seu término." },
+        { "letter": "D", "text": "capacidade dos interessados de alterar características finais do produto do projeto é maior no fim do projeto." },
+        { "letter": "E", "text": "incerteza de um projeto atinge um ponto máximo enquanto ele é executado, e se mantém nivelada conforme o projeto é finalizado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "{{img:0}}\n\nA Figura acima apresenta o gráfico de Gantt de um projeto. Tal gráfico consiste em uma representação de informações concernentes ao cronograma. Através dele, é possível comunicar rapidamente várias informações importantes, como a duração, início e término esperados de cada atividade. Esse gráfico mostra, também, dependências entre atividades e pertinências ao caminho crítico.\nNo gráfico da Figura, quantas atividades estão contidas no caminho crítico desse projeto?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q32-gantt.png",
+          "alt": "Gráfico de Gantt com atividades A a K distribuídas ao longo dos meses 1 a 7 e suas dependências.",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "2" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "4" },
+        { "letter": "E", "text": "5" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O programa Java a seguir foi testado e funciona perfeitamente.\n\n{{code:0}}\n\nQue número será impresso pelo programa quando o método main da classe Prova for executado?",
+      "images": [],
+      "codeBlock": {
+        "language": "java",
+        "content": "public class Prova {\n    int a=2;\n    public static void main(String[] args) {\n        Prova b=new Questao();\n        Prova c=new Prova();\n        b.a=1;\n        System.out.println(c.a+b.segredo(2));\n    }\n    public int segredo(int a) {\n        return -a+this.a;\n    }\n}\nclass Questao extends Prova {\n    public int segredo(int a) {\n        return a*this.a;\n    }\n}",
+        "placement": "block",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "2" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "4" },
+        { "letter": "E", "text": "5" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo (alterado em 09/06/2014)."
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-analista",
+      "statement": "Para reconstruir a representação em DER dos dados do subsistema NOTAS de acordo com um Diagrama de Classes de UML, como deve ser representada a associação entre uma classe Nota e uma classe Turma, de forma a manter significado equivalente ao do relacionamento entre as entidades de mesmo nome?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q34-op-a.png",
+            "alt": "Diagrama UML entre Turma e Nota com seta de navegabilidade para Turma e X em Nota.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q34-op-b.png",
+            "alt": "Diagrama UML entre Turma e Nota com composição (losango preenchido) ligada a Turma.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q34-op-c.png",
+            "alt": "Diagrama UML entre Turma e Nota com composição (losango preenchido) ligada a Nota.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q34-op-d.png",
+            "alt": "Diagrama UML entre Turma e Nota com seta de generalização apontando para Nota.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/q34-op-e.png",
+            "alt": "Diagrama UML entre Turma e Nota com seta de generalização apontando para Turma.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-analista",
+      "statement": "Que fragmento de código XML o sistema NOTAS pode usar para representar corretamente uma linha da tabela Turma?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "</TURMA></IDTURMA>1<IDTURMA></NOMETURMA>Cálculo<NOMETURMA><TURMA>" },
+        { "letter": "B", "text": "<TURMA><IDTURMA><NOMETURMA>1</IDTURMA>Cálculo</NOMETURMA></TURMA>" },
+        { "letter": "C", "text": "<TURMA><IDTURMA>1</IDTURMA><NOMETURMA>Cálculo</NOMETURMA></TURMA>" },
+        { "letter": "D", "text": "<TURMA><IDTURMA>1<IDTURMA><NOMETURMA>Cálculo<NOMETURMA><TURMA>" },
+        { "letter": "E", "text": "<TURMA/><IDTURMA/>Cálculo</IDTURMA><NOMETURMA/>1</NOMETURMA></TURMA>" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-analista",
+      "statement": "Que comando SQL em MySQL resulta na lista contendo o nome dos alunos que tiraram alguma nota maior ou igual a 8, sem repetições?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SELECT DISTINCT nomeAluno FROM Aluno ,Nota WHERE Nota.nota>=8 and Aluno.idAluno<>Nota.idAluno;" },
+        { "letter": "B", "text": "SELECT DISTINCT nomeAluno FROM Aluno NATURAL JOIN Nota WHERE Nota.nota>=8;" },
+        { "letter": "C", "text": "SELECT nomeAluno FROM Aluno NATURAL JOIN Nota WHERE Nota.nota>=8;" },
+        { "letter": "D", "text": "SELECT nomeAluno FROM Aluno NATURAL JOIN Nota WHERE Nota.nota>=8 HAVING Aluno.nomeAluno;" },
+        { "letter": "E", "text": "SELECT UNIQUE nomeAluno FROM Aluno NATURAL JOIN Nota WHERE Nota.nota>=8;" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-analista",
+      "statement": "Que comando cria uma base de dados NOTAS em PostgreSQL para o usuário DEVEL?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "CREATE DATABASE DEVEL.NOTAS" },
+        { "letter": "B", "text": "CREATE DATABASE NOTAS GRANT OWNER DEVEL" },
+        { "letter": "C", "text": "CREATE DATABASE NOTAS OWNER DEVEL" },
+        { "letter": "D", "text": "CREATE DATABASE NOTAS SET OWNER DEVEL" },
+        { "letter": "E", "text": "CREATE NOTAS DATABASE OWNER DEVEL" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Que comando pode ser usado para listar todos os arquivos com terminação .java no diretório /usr/devel1/home e em qualquer diretório abaixo dele em um computador com o sistema operacional Linux?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ls /usr/devel1/home/*.java" },
+        { "letter": "B", "text": "ls -R /usr/devel1/home/* | grep \\.java$" },
+        { "letter": "C", "text": "ls -r /usr/devel1/home/* | grep \\.java$" },
+        { "letter": "D", "text": "ls -r /usr/devel1/home/*.java" },
+        { "letter": "E", "text": "ls -R /usr/devel1/home/*.java" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os padrões Singleton, Proxy e Memento são classificados, respectivamente, como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de criação, estrutural e comportamental" },
+        { "letter": "B", "text": "de criação, estrutural e estrutural" },
+        { "letter": "C", "text": "de criação, comportamental e estrutural" },
+        { "letter": "D", "text": "estrutural, comportamental e comportamental" },
+        { "letter": "E", "text": "estrutural, comportamental e de criação" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Entre as características esperadas do Web Services NÃO se encontra a de ser",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "autocontido, não necessitando de dependências externas para prover funcionalidade." },
+        { "letter": "B", "text": "autodescrito, usando uma linguagem de descrição para descrever suas interfaces." },
+        { "letter": "C", "text": "independente de linguagem de programação, permitindo interoperabilidade entre linguagens." },
+        { "letter": "D", "text": "independente de plataforma, não precisando de um ambiente operacional específico." },
+        { "letter": "E", "text": "livre de XML, diminuindo a sobrecarga de dados na rede." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Apache Tomcat Web Server implementa que tecnologias?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Apenas Java Message Services" },
+        { "letter": "B", "text": "Apenas Java Servlets" },
+        { "letter": "C", "text": "Apenas JavaServer Pages" },
+        { "letter": "D", "text": "Apenas JavaServer Pages e Java Servlets" },
+        { "letter": "E", "text": "Java Message Services, JavaServer Pages e Java Servlets" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Scrum, segundo o guia 2013, o responsável pelo trabalho de expressar claramente os itens do Backlog do Produto é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Product Master" },
+        { "letter": "B", "text": "Product Owner" },
+        { "letter": "C", "text": "Scrum Master" },
+        { "letter": "D", "text": "Scrum Owner" },
+        { "letter": "E", "text": "Time de Desenvolvimento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das principais tarefas da administração de um SGBD é o gerenciamento de backups. A literatura descreve várias formas de backup, como backup completo, backup parcial, backup incremental e backup diferencial. Porém os SGBDs do mercado implementam visões particulares dessas operações.\nNo MS SQL Server, um backup diferencial é baseado no backup",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "diferencial prévio e mais recente de todos os dados da base" },
+        { "letter": "B", "text": "diferencial prévio e mais recente dos dados incluídos no backup diferencial" },
+        { "letter": "C", "text": "completo prévio e mais recente de todos os dados da base excluídos do backup diferencial" },
+        { "letter": "D", "text": "completo prévio e mais recente dos dados incluídos no backup diferencial" },
+        { "letter": "E", "text": "completo prévio e mais recente e em todos os backups diferenciais desde esse backup completo de todos os dados incluídos no backup diferencial" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A pilha de protocolos TCP/IP possui um protocolo conhecido como UDP, que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fornece correção de erros e eliminação de duplicatas, mas não fornece sequenciamento." },
+        { "letter": "B", "text": "fornece correção de erros e sequenciamento, mas não fornece eliminação de duplicatas." },
+        { "letter": "C", "text": "fornece sequenciamento, eliminação de duplicatas e correção de erros." },
+        { "letter": "D", "text": "não fornece correção de erros, mas fornece sequenciamento e eliminação de duplicatas." },
+        { "letter": "E", "text": "não fornece correção de erros, sequenciamento e eliminação de duplicatas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo TCP/IP tem várias camadas nas quais são utilizados diversos protocolos. Os protocolos SMTP e TCP são usados, respectivamente, nas camadas de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aplicação e enlace" },
+        { "letter": "B", "text": "rede e transporte" },
+        { "letter": "C", "text": "transporte e aplicação" },
+        { "letter": "D", "text": "aplicação e transporte" },
+        { "letter": "E", "text": "rede e enlace" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo OSI tem várias camadas. Uma dessas camadas provê serviços que permitem que as aplicações de comunicações interpretem o significado dos dados trocados, como, por exemplo, converter código ACSCII para o código EBCDIC.\nEssa camada é a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aplicação" },
+        { "letter": "B", "text": "rede" },
+        { "letter": "C", "text": "apresentação" },
+        { "letter": "D", "text": "física" },
+        { "letter": "E", "text": "sessão" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nas melhores práticas de Governança de TI, a transparência é atingida primariamente através de qual área de foco?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alinhamento estratégico" },
+        { "letter": "B", "text": "Entrega de valor" },
+        { "letter": "C", "text": "Gestão de Risco" },
+        { "letter": "D", "text": "Gestão de Recursos" },
+        { "letter": "E", "text": "Mensuração de Desempenho" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na Instrução Normativa nº 04 de 2010, da SLTI, Ministério do Planejamento, Orçamento e Gestão (MPOG), o gestor do contrato de soluções de tecnologia da informação deve ser um",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "requisitante da solução" },
+        { "letter": "B", "text": "preposto da contratada" },
+        { "letter": "C", "text": "fiscal administrativo e/ou técnico da solução" },
+        { "letter": "D", "text": "colaborador com atribuições administrativas" },
+        { "letter": "E", "text": "servidor com atribuições gerenciais e técnicas" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Conforme as normas e melhores práticas de Segurança da Informação, uma ou mais pessoas podem ter responsabilidades definidas pela Segurança da Informação e elas podem delegar a outros usuários as tarefas dessa segurança.\nEm relação a essa situação, as normas e melhores práticas de Segurança da Informação recomendam que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o responsável gestor de segurança da informação não pode utilizar equipamentos de informação privados nos processos que envolvem segurança." },
+        { "letter": "B", "text": "o responsável geral pela segurança da informação também permanece responsável pela implementação dos controles." },
+        { "letter": "C", "text": "o responsável gestor de um ativo permanece responsável por todas as questões relativas a um ativo." },
+        { "letter": "D", "text": "os responsáveis originais permanecem com a responsabilidade sobre as tarefas e devem verificar a execução delas." },
+        { "letter": "E", "text": "as responsabilidades sobre os ativos são definidas e válidas da forma equivalente para todas as áreas onde está o ativo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na Instrução Normativa nº 04 de 2010, da SLTI/MPOG, que dispõe sobre o processo de contratação de Soluções de Tecnologia da Informação pelos órgãos integrantes do Sistema de Administração dos Recursos de Informação e Informática (SISP) do Poder Executivo Federal, há algumas restrições quanto ao objeto de contratação.\nEssa Instrução Normativa prevê, para o objeto da contratação, a seguinte restrição:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um conjunto de hardware e software de TI." },
+        { "letter": "B", "text": "mais de uma solução de TI em um único contrato." },
+        { "letter": "C", "text": "software não homologado pelo Portal do Software Público." },
+        { "letter": "D", "text": "o conjunto dos serviços de TI de um órgão em vários contratos." },
+        { "letter": "E", "text": "a gestão de processos de TI separada da gestão de segurança da informação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

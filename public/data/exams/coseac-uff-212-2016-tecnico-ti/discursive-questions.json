@@ -1,0 +1,26 @@
+{
+  "examId": "coseac-uff-212-2016-tecnico-ti",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "redacao",
+      "subjectName": "Redação",
+      "statement": "Instruções: ao desenvolver o seu texto é indispensável inter-relacionar ideias e argumentos; expressar-se com vocabulário apropriado e em modalidade padrão da língua portuguesa escrita; escrever com letra legível; produzir um texto em prosa com, no mínimo, 20 e, no máximo, 25 linhas.\n\nA. Leia os textos a seguir como material de reflexão para seu próprio texto.\n\nTexto 1: O CANGURU BRANCO\nComo todos aqui têm suas raridades eu, para não me sentir diferente, peguei minha fortuna e comprei uma raridade. Fui comprá-la longe, na Austrália. E agora sou igual a todos, também tenho a minha raridade. Comprei um canguru branco. Não serve para nada, não faz nada, mas é uma raridade. É um canguru branco. E muitos me invejam e admiram.\n(França Jr., Oswaldo. As laranjas iguais. Rio de Janeiro: Nova Fronteira, 1985.)\n\nTexto 2\n{{img:0}}\nDisponível em: www.realidadedeccristo.com.br/2015/03/a-confissaoonline-e-valida.html. Acesso em: 02 fev. 2017.\n\nB. A partir da leitura dos textos, desenvolva o seguinte tema:\n\nO consumismo na sociedade da exibição.",
+      "images": [
+        {
+          "src": "/data/exams/coseac-uff-212-2016-tecnico-ti/assets/d01-texto-2.png",
+          "alt": "Charge de confessionário com computador exibindo Facebook",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "minLines": 20,
+      "maxLines": 25,
+      "maxScore": 100,
+      "expectedAnswer": null
+    }
+  ]
+}

@@ -1,0 +1,1586 @@
+{
+  "examId": "cpii-26-2023-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Ao inserir uma nota de rodapé a partir da palavra \"silêncio\" (linha 1), o autor tenciona, principalmente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "defender a importância do silêncio." },
+        { "letter": "B", "text": "introduzir o leitor em debate religioso." },
+        { "letter": "C", "text": "apresentar ao leitor a tese do texto." },
+        { "letter": "D", "text": "explicar os significados da palavra." },
+        { "letter": "E", "text": "contradizer uma interpretação da palavra." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "No texto, o termo \"homens\" (linha 1) denota indivíduos",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "chefes de família." },
+        { "letter": "B", "text": "humanos em geral." },
+        { "letter": "C", "text": "de gênero masculino." },
+        { "letter": "D", "text": "falantes do português." },
+        { "letter": "E", "text": "da sociedade brasileira." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Ao destacar a preposição \"para\" no segundo parágrafo (linha 5), o autor enfatiza o valor semântico de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modo." },
+        { "letter": "B", "text": "negação." },
+        { "letter": "C", "text": "finalidade." },
+        { "letter": "D", "text": "destinação." },
+        { "letter": "E", "text": "companhia." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "\"Precisamente por isto [...]\" (linha 5)\nO termo destacado pode ser substituído, sem alterar a significação geral do período, por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "além disto." },
+        { "letter": "B", "text": "apesar disto." },
+        { "letter": "C", "text": "devido a isto." },
+        { "letter": "D", "text": "posto que isto." },
+        { "letter": "E", "text": "no entanto isto." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A partir da leitura do quarto parágrafo do texto, é coerente afirmar que o diálogo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inclui todas as formas de expressão." },
+        { "letter": "B", "text": "obriga a expressar o pensamento." },
+        { "letter": "C", "text": "depende das iniciativas individuais." },
+        { "letter": "D", "text": "combate a censura contra as ideias." },
+        { "letter": "E", "text": "implica igualdade de condições." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "\"Por meio da leitura reforçamos o significado das palavras que julgamos entender e aprendemos palavras novas.\" (linhas 10-12)\nO fragmento destacado exerce função sintática equivalente a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sujeito." },
+        { "letter": "B", "text": "predicado." },
+        { "letter": "C", "text": "adjunto adverbial." },
+        { "letter": "D", "text": "adjunto adnominal." },
+        { "letter": "E", "text": "predicativo do sujeito." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Ao afirmar que \"todos somos narradores\" (linha 5), a autora defende o argumento de que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a leitura é importante para a socialização das pessoas." },
+        { "letter": "B", "text": "todas as pessoas podem se tornar escritoras." },
+        { "letter": "C", "text": "todas as pessoas dialogam contando histórias." },
+        { "letter": "D", "text": "a leitura é importante para a formação do vocabulário." },
+        { "letter": "E", "text": "a leitura pode ser uma atividade terapêutica." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Considerando o estilo do texto de Irene Vallejo, os verbos ou os pronomes usados na primeira pessoa do discurso fazem referência a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pessoas conhecidas pela autora." },
+        { "letter": "B", "text": "profissionais da leitura." },
+        { "letter": "C", "text": "profissionais da educação." },
+        { "letter": "D", "text": "estudantes de escolas públicas." },
+        { "letter": "E", "text": "pessoas em geral." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "De acordo com a opinião do filósofo Gregorio Luri, compreende-se que o fracasso escolar é linguístico, pois",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o hábito de leitura está diminuindo entre a população infantil." },
+        { "letter": "B", "text": "a compreensão do mundo depende do conhecimento linguístico." },
+        { "letter": "C", "text": "o vocabulário matemático é necessário para aprender matemática." },
+        { "letter": "D", "text": "as regras gramaticais não são ensinadas corretamente nas escolas." },
+        { "letter": "E", "text": "saberes matemáticos independem do conhecimento linguístico." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Na citação do mestre da retórica Quintiliano, o termo \"lábios\" (linha 1) é usado em sentido figurado e, por isso, apresenta a figura de linguagem denominada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "hipérbole." },
+        { "letter": "B", "text": "paradoxo." },
+        { "letter": "C", "text": "metonímia." },
+        { "letter": "D", "text": "pleonasmo." },
+        { "letter": "E", "text": "personificação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "No texto, a entrevistada refere-se a si usando o gênero feminino, marcado em palavras que são gramaticalmente classificadas como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modalizadores." },
+        { "letter": "B", "text": "conectivos." },
+        { "letter": "C", "text": "pronomes." },
+        { "letter": "D", "text": "verbos." },
+        { "letter": "E", "text": "nomes." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "O termo \"reeduco\" (linha 14) é exemplo de palavra formada pelo processo de formação de palavras denominado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "afixação." },
+        { "letter": "B", "text": "derivação." },
+        { "letter": "C", "text": "aglutinação." },
+        { "letter": "D", "text": "composição." },
+        { "letter": "E", "text": "justaposição." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Sobre a trajetória de formação como poeta, é coerente afirmar que a entrevistada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "deseja publicar poemas em blogs." },
+        { "letter": "B", "text": "baseia a obra em clássicos da literatura." },
+        { "letter": "C", "text": "deseja escrever clássicos da literatura." },
+        { "letter": "D", "text": "baseia a obra em prosas e contos." },
+        { "letter": "E", "text": "baseia a obra na poesia contemporânea." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "\"[...] esse livro foi um grande companheiro durante meu Ensino Médio.\" (linha 4)\nO termo grifado no fragmento selecionado (\"meu\") pode ser substituído, sem alterar o sentido geral do período, por \"O Ensino Médio...",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "... que é meu.\"" },
+        { "letter": "B", "text": "... que tenho.\"" },
+        { "letter": "C", "text": "... para mim.\"" },
+        { "letter": "D", "text": "... que cursei.\"" },
+        { "letter": "E", "text": "... de mim.\"" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "No trecho \"esse livro foi um grande companheiro\" (linha 4), a palavra usada em sentido figurado é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"foi\"." },
+        { "letter": "B", "text": "\"livro\"." },
+        { "letter": "C", "text": "\"esse\"." },
+        { "letter": "D", "text": "\"grande\"." },
+        { "letter": "E", "text": "\"companheiro\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No Hino dos Alunos do Colégio Pedro II, o verso que apresenta todas as suas palavras no sentido denotativo é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O livro é nosso escudo e arma a inteligência.\"" },
+        { "letter": "B", "text": "\"Estudaram aqui brasileiros de um enorme e subido valor.\"" },
+        { "letter": "C", "text": "\"Nós sentimos, no peito, o desejo de crescer, de lutar, de subir.\"" },
+        { "letter": "D", "text": "\"Nós levamos nas mãos o futuro de uma grande e brilhante Nação.\"" },
+        { "letter": "E", "text": "\"Nosso passo constante e seguro rasga estradas de luz na amplidão.\"" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No verso \"O livro é nosso escudo e arma a inteligência\" (verso 6), há a presença da figura de linguagem denominada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "elipse." },
+        { "letter": "B", "text": "silepse." },
+        { "letter": "C", "text": "anáfora." },
+        { "letter": "D", "text": "paradoxo." },
+        { "letter": "E", "text": "pleonasmo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No verso \"Seu exemplo segui, companheiros\" (verso 10), o verbo sublinhado (\"segui\") expressa",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dúvida." },
+        { "letter": "B", "text": "alegria." },
+        { "letter": "C", "text": "certeza." },
+        { "letter": "D", "text": "sugestão." },
+        { "letter": "E", "text": "contrariedade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "Na passagem \"Nós levamos nas mãos o futuro de uma grande e brilhante Nação\" (verso 1), o verbo está flexionado na voz ativa.\nAo reescrever a passagem, flexionando o verbo na voz passiva de acordo com a norma padrão, tem-se \"O futuro de uma grande e brilhante Nação...",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "...é levado por nós.\"" },
+        { "letter": "B", "text": "...será levado por nós.\"" },
+        { "letter": "C", "text": "...seria levado por nós.\"" },
+        { "letter": "D", "text": "...foi levado por nós.\"" },
+        { "letter": "E", "text": "...teria sido levado por nós.\"" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No verso \"Seu exemplo segui, companheiros, não deixemos o antigo esplendor\" (verso 10), o termo em destaque (\"companheiros\") é um",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aposto." },
+        { "letter": "B", "text": "sujeito." },
+        { "letter": "C", "text": "vocativo." },
+        { "letter": "D", "text": "predicativo do objeto." },
+        { "letter": "E", "text": "predicativo do sujeito." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O bit é uma unidade binária que serve para o armazenamento e processamento de informações em um computador. O byte é uma unidade de medida representada por um conjunto de bits.\nO valor preciso de um byte é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 bits." },
+        { "letter": "B", "text": "4 bits." },
+        { "letter": "C", "text": "8 bits." },
+        { "letter": "D", "text": "16 bits." },
+        { "letter": "E", "text": "32 bits." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Com o advento da interconexão de computadores, surgiu também um amplo cenário de possibilidades em termos de redes, internet e serviços de comunicação.\nA Intranet é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um serviço de streaming de vídeo online." },
+        { "letter": "B", "text": "uma rede pública de internet de alta velocidade." },
+        { "letter": "C", "text": "um sistema de comunicação via satélite para uso governamental." },
+        { "letter": "D", "text": "uma rede privada de computadores usada internamente por uma organização." },
+        { "letter": "E", "text": "uma rede de computadores com conexões Wi-Fi exclusivas em locais públicos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Normalmente, quando excluímos arquivos ou pastas no sistema operacional Windows, eles são automaticamente enviados para a Lixeira, possibilitando sua recuperação posterior. O procedimento a seguir, por meio de combinação de teclas, descreve corretamente o processo para a exclusão instantânea e permanente desses itens, sem enviá-los diretamente para a Lixeira e sem a necessidade de limpar a Lixeira posteriormente:\n• Passo (1): Selecione a pasta ou o grupo de arquivos a serem excluídos\n• Passo (2): Mantenha a tecla _______ pressionada enquanto pressiona a tecla Delete\nO termo que completa corretamente a frase descrita no passo 2 é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alt." },
+        { "letter": "B", "text": "Tab." },
+        { "letter": "C", "text": "Ctrl." },
+        { "letter": "D", "text": "Alt Gr." },
+        { "letter": "E", "text": "Shift." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em relação aos recursos do sistema operacional Windows 11 foram feitas as seguintes afirmativas:\nI. É possível criar diversas áreas de trabalho para manter projetos não relacionados e em andamento organizados.\nII. Ao ativar o modo Suspender, o computador permanece ligado, mas com baixo consumo de energia e os aplicativos permanecem abertos.\nIII. O sistema de arquivos utilizado por esse sistema operacional é o EXT4, oferecendo mais configurações de segurança em comparação com o antigo sistema de arquivos NTFS.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: V, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Acessibilidade no Windows 11 engloba um conjunto de recursos e configurações que visam tornar o sistema operacional mais acessível e confortável para pessoas com diversas necessidades e preferências.\nNÃO é um recurso ou configuração de acessibilidade no sistema operacional Windows 11",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o acesso por voz." },
+        { "letter": "B", "text": "o controle com os olhos." },
+        { "letter": "C", "text": "as legendas ao vivo." },
+        { "letter": "D", "text": "os filtros de cores." },
+        { "letter": "E", "text": "a conversão de linguagem de Sinais." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O Microsoft Excel oferece uma ampla variedade de fórmulas, funções e recursos fundamentais para realizar operações matemáticas, estatísticas e financeiras com rapidez e precisão.\nA alternativa que apresenta o uso de uma fórmula INCORRETA no Excel é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "=SOMA(A1+B1)+C2" },
+        { "letter": "B", "text": "=SOMA(A1;B1;A2;B2)" },
+        { "letter": "C", "text": "=SOMA(A1:A5+B1:B6)" },
+        { "letter": "D", "text": "=SOMA(A1;B1)+(A2)+B2" },
+        { "letter": "E", "text": "=SOMA(A1:B2; C1:D2)+(E1)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O conhecimento técnico e a utilização adequada do Microsoft Word permitem economizar tempo e produzir documentos de alta qualidade.\nOs \"Estilos Rápidos\" são",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "recursos que possibilitam a edição simultânea de vários documentos." },
+        { "letter": "B", "text": "conjuntos reutilizáveis de opções de formatação para aplicar rapidamente ao texto." },
+        { "letter": "C", "text": "arquivos que auxiliam na criação de documentos atraentes e com aparência profissional." },
+        { "letter": "D", "text": "recursos que reduzem o tamanho do arquivo do documento, permitindo sua rápida compressão." },
+        { "letter": "E", "text": "modelos de layout utilizados para dar uma aparência com qualidade de design ao documento." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Um usuário precisou formatar o número \"2\" na fórmula da molécula de água H2O no Microsoft Word, para que esse número fosse exibido abaixo da linha de texto normal.\nO botão usado para essa formatação específica é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Relevo." },
+        { "letter": "B", "text": "Capitular." },
+        { "letter": "C", "text": "Tachado." },
+        { "letter": "D", "text": "Realce." },
+        { "letter": "E", "text": "Subscrito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Um pequeno arquivo de texto enviado por sites da web ao navegador para guardar informações sobre preferências do usuário, no qual é armazenado no computador deste usuário, sempre que visita esses sites, é chamado de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "página da web." },
+        { "letter": "B", "text": "servidor de rede." },
+        { "letter": "C", "text": "cookie da internet." },
+        { "letter": "D", "text": "cache de navegador." },
+        { "letter": "E", "text": "arquivo de download." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O Google Meet é uma plataforma de videoconferência do Google que permite reuniões e colaboração em tempo real pela internet.\nSobre os recursos do Google Meet, analise as sentenças:\nI. Não permite adicionar legenda a uma transmissão ao vivo.\nII. É possível compartilhar uma tela inteira do computador, uma janela ou guia do navegador Google Chrome.\nIII. Permite ao organizador da reunião desativar o som dos microfones dos participantes; no entanto, os mesmos participantes que desejarem falar poderão reativar o som por conta própria após terem sido silenciados.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: V, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "No diagrama a seguir, encontram-se representados os conjuntos A, B e C:\n\nAs relações corretas entre eles são",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-tecnico-ti/assets/q31-diagrama-venn.png",
+          "alt": "Diagrama de Venn com conjuntos A, B e C",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "A ⊂ B, B ⊂ A, C ⊄ A e C ⊂ B" },
+        { "letter": "B", "text": "A ⊂ B, B ⊂ A, C ⊂ A e C ⊄ B" },
+        { "letter": "C", "text": "A ⊄ B, B ⊄ A, C ⊂ A e C ⊂ B" },
+        { "letter": "D", "text": "A ⊄ B, B ⊄ A, C ⊂ A e C ⊄ B" },
+        { "letter": "E", "text": "A ⊄ B, B ⊄ A, C ⊄ A e C ⊂ B" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um grupo de 500 estudantes de determinado Campus do Colégio Pedro II observou-se que:\n• 300 participam de atividades do NEABI,\n• 180 participam de atividades do NAPNE e\n• 90 não participam de nenhuma das atividades desses núcleos.\nO número de estudantes que participam exclusivamente das atividades do NEABI é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "230." },
+        { "letter": "B", "text": "110." },
+        { "letter": "C", "text": "120." },
+        { "letter": "D", "text": "200." },
+        { "letter": "E", "text": "70." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Suponha que você seja responsável por planejar a reforma de uma sala de aula. A sala de aula tem as seguintes dimensões reais:\n\nVocê deseja criar um modelo em escala da sala de aula para ajudar na visualização do projeto de reforma.\nSe a escala escolhida para o modelo é de 1:20, as dimensões do comprimento, da largura e da altura serão, respectivamente,",
+      "images": [],
+      "tables": [
+        {
+          "headers": ["Comprimento", "Largura", "Altura"],
+          "rows": [
+            ["10 metros", "8 metros", "3 metros"]
+          ],
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "0,5 cm, 0,4 cm e 0,15 cm." },
+        { "letter": "B", "text": "5 cm, 4 cm e 1,5 cm." },
+        { "letter": "C", "text": "10 cm, 8 cm e 3 cm." },
+        { "letter": "D", "text": "50 cm, 40 cm e 15 cm." },
+        { "letter": "E", "text": "100 cm, 80 cm e 30 cm." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "No Colégio Pedro II, um grupo de 10 servidores pode processar um conjunto de documentos em 8 dias trabalhando 6 horas por dia.\nSe o prazo para processar os mesmos documentos for reduzido para 4 dias e a jornada de trabalho diária aumentada para 8 horas, então serão necessários para cumprir o novo prazo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "20 servidores." },
+        { "letter": "B", "text": "15 servidores." },
+        { "letter": "C", "text": "12 servidores." },
+        { "letter": "D", "text": "8 servidores." },
+        { "letter": "E", "text": "6 servidores." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em uma escola com um total de 600 estudantes, 40% deles se identificaram com o gênero masculino e 150 com o gênero feminino. Também houve estudantes que não responderam ou não se identificam com nenhum dos gêneros.\nMunido dessas informações, o número absoluto de estudantes que se identificam com o gênero masculino e o percentual que se identifica com o gênero feminino em relação ao total de estudantes são, respectivamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "150 estudantes; 25%." },
+        { "letter": "B", "text": "150 estudantes; 40%." },
+        { "letter": "C", "text": "240 estudantes; 25%." },
+        { "letter": "D", "text": "240 estudantes; 40%." },
+        { "letter": "E", "text": "360 estudantes; 60%." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "A contrapositiva da frase \"Se educação é um ato de amor, então é um ato de coragem\" é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Se educação não é um ato de coragem, então não é um ato de amor\"." },
+        { "letter": "B", "text": "\"Se educação é um ato de amor, então não é um ato de coragem\"." },
+        { "letter": "C", "text": "\"Se educação é um ato de coragem, então não é um ato de amor\"." },
+        { "letter": "D", "text": "\"A educação não é um ato de amor, nem de coragem\"." },
+        { "letter": "E", "text": "\"Educação ou Amor, então temos um ato de coragem\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Observe a tabela-verdade incompleta abaixo onde P, Q e R são proposições simples e as letras x e y representam valores lógicos V (verdadeiro) ou F (falso).\n\nOs valores lógicos de x e y são, respectivamente,",
+      "images": [],
+      "tables": [
+        {
+          "headers": ["P", "Q", "R", "(P ⇒ ~Q) ∨ (Q ∧ R)"],
+          "rows": [
+            ["V", "F", "V", "x"],
+            ["V", "F", "F", "y"]
+          ],
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Impossível determinar." },
+        { "letter": "B", "text": "V e F." },
+        { "letter": "C", "text": "F e V." },
+        { "letter": "D", "text": "F e F." },
+        { "letter": "E", "text": "V e V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Sejam P e Q proposições.\nAo avaliarmos, com uma tabela verdade, a proposição composta (P ∧ Q) ⇒ (P ∨ Q) é correto afirmar que esta é uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "negação." },
+        { "letter": "B", "text": "tautologia." },
+        { "letter": "C", "text": "conjunção." },
+        { "letter": "D", "text": "contradição." },
+        { "letter": "E", "text": "aglutinação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Considere válidas as seguintes premissas:\n• Todo técnico é engajado;\n• Todo membro da comunidade, se não for docente, ou é técnico ou é discente;\n• Não há docente e não há discente que não seja engajado.\nA partir dessas premissas, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "existe técnico que é discente." },
+        { "letter": "B", "text": "algum discente é técnico." },
+        { "letter": "C", "text": "não existe docente que é discente." },
+        { "letter": "D", "text": "existe docente que não é engajado." },
+        { "letter": "E", "text": "todo membro da comunidade é engajado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "As proposições a seguir constituem as premissas de um argumento:\n• Gabriela é professora;\n• Se Davi é engenheiro, então Gabriela não é professora;\n• Se Márcia não trabalha com educação, então Davi é engenheiro;\n• Eduardo é cientista, ou Márcia não trabalha com educação, ou Gabriela não é professora.\nA conclusão que torna esse argumento um argumento válido é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Gabriela é professora e Davi é engenheiro." },
+        { "letter": "B", "text": "Eduardo não é cientista e Davi não é engenheiro." },
+        { "letter": "C", "text": "Eduardo é cientista e Márcia trabalha com educação." },
+        { "letter": "D", "text": "Márcia não trabalha com educação e Davi é engenheiro." },
+        { "letter": "E", "text": "Davi não é engenheiro e Márcia não trabalha com educação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre o que dispõe o Art. 5º da Constituição Federal, no que se refere aos Direitos e Garantias Fundamentais, analise as seguintes afirmativas:\nI. As associações só poderão ter suas atividades suspensas ou ser compulsoriamente dissolvidas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado.\nII. É assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional.\nIII. As entidades associativas, independente de autorização, têm legitimidade para representar seus filiados judicial ou extrajudicialmente.\nIV. Aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar.\nEstão corretas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e IV." },
+        { "letter": "C", "text": "II e III." },
+        { "letter": "D", "text": "II e IV." },
+        { "letter": "E", "text": "III e IV." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Os Direitos Sociais, previstos no art. 6º da Constituição Federal de 1988, visam resguardar direitos mínimos de qualidade de vida dos indivíduos.\nNÃO estão previstos no respectivo artigo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "proteção à maternidade, proteção à infância, assistência aos desamparados." },
+        { "letter": "B", "text": "seguro-desemprego, licença à gestante, licença-paternidade." },
+        { "letter": "C", "text": "lazer, segurança, previdência social." },
+        { "letter": "D", "text": "educação, saúde, alimentação." },
+        { "letter": "E", "text": "trabalho, moradia, transporte." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.429/1992, os atos de improbidade administrativa que causam prejuízo ao erário podem ser corretamente identificados como sendo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no art. 1º desta lei, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essas entidades." },
+        { "letter": "B", "text": "receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração ou a prática de jogos de azar, de lenocínio, de narcotráfico, de contrabando, de usura ou de qualquer outra atividade ilícita, ou aceitar promessa de tal vantagem." },
+        { "letter": "C", "text": "receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias." },
+        { "letter": "D", "text": "doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no art. 1º desta lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie." },
+        { "letter": "E", "text": "receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais no que se refere aos adicionais de insalubridade, periculosidade ou atividades penosas, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "na concessão dos adicionais de atividades penosas, de insalubridade e de periculosidade, serão observadas as situações estabelecidas em legislação específica." },
+        { "letter": "B", "text": "o direito ao adicional de insalubridade ou periculosidade permanece mesmo com a eliminação das condições ou dos riscos que deram causa a sua concessão por ser direito do servidor." },
+        { "letter": "C", "text": "a servidora gestante ou lactante não será afastada, enquanto durar a gestação e a lactação, das operações e locais penosos, de insalubridade e de periculosidade." },
+        { "letter": "D", "text": "os servidores que trabalhem esporadicamente em locais insalubres ou em contato permanente com substâncias tóxicas, radioativas ou com risco de vida, fazem jus a um adicional sobre o vencimento do cargo efetivo." },
+        { "letter": "E", "text": "os locais de trabalho e os servidores que operam com raios x ou substâncias radioativas serão mantidos sob controle a cada seis meses, de modo que as doses de radiação ionizante não ultrapassem o nível básico previsto na legislação própria." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Constituição Federal de 1988, sobre o tema Organização Administrativa, o art. 38 afirma que \"ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se determinadas disposições\".\nEm relação às disposições presentes na lei, é INCORRETO afirmar que o servidor,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento." },
+        { "letter": "B", "text": "investido no mandato de prefeito, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo." },
+        { "letter": "C", "text": "investido no mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo." },
+        { "letter": "D", "text": "na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem." },
+        { "letter": "E", "text": "tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O bullying é caracterizado por atos de violência física ou psicológica, através de intimidação, humilhação ou discriminação, capazes de gerar graves consequências para a vítima, não apenas no momento do ato, mas para toda sua vida. Com o objetivo de combater essa prática, a Lei nº 13.185, de 6 de novembro de 2015, criou o Programa de Combate à Intimidação Sistemática (bullying). A intimidação sistemática (bullying) pode ser classificada conforme determinados tipos de ações, elencadas no art. 3° da Lei nº 13.185/15.\nConsidere três conceitos de ações, assim como suas definições, dispostos nas colunas a seguir:\nColuna I:\n1. Físico\n2. Material\n3. Sexual\n\nColuna II:\n( ) furtar, roubar, destruir pertences de outrem;\n( ) assediar, induzir e/ou abusar;\n( ) socar, chutar, bater.\nA associação correta dos conceitos e definições de acordo com a lei citada é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3." },
+        { "letter": "B", "text": "1, 3, 2." },
+        { "letter": "C", "text": "2, 1, 3." },
+        { "letter": "D", "text": "2, 3, 1." },
+        { "letter": "E", "text": "3, 1, 2." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A respeito das férias do servidor público federal, à luz da Lei nº 8.112, de 11 de dezembro de 1990, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as férias poderão ser interrompidas por motivo de convocação para júri, sendo o restante do período gozado de uma só vez." },
+        { "letter": "B", "text": "a vantagem decorrente da função de direção, chefia, ou assessoramento não é considerada no cálculo do adicional de férias." },
+        { "letter": "C", "text": "as férias poderão ser parceladas em até duas etapas, no interesse da administração pública, independente de requerimento pelo servidor." },
+        { "letter": "D", "text": "é facultado ao servidor converter 1/3 (um terço) das férias em abono pecuniário, desde que o requeira com pelo menos 60 (sessenta) dias de antecedência." },
+        { "letter": "E", "text": "para o primeiro período aquisitivo de férias serão exigidos 12 (doze) meses de efetivo exercício, levando-se em conta os dias de falta ao serviço, proporcionalmente." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição Federal, em seu art. 7º, dispõe sobre os direitos dos trabalhadores.\nAcerca de tais direitos, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é assegurada assistência gratuita aos filhos e dependentes desde o nascimento até seis anos de idade em creches e pré-escolas." },
+        { "letter": "B", "text": "uma convenção coletiva de trabalho pode prever a redução de salários para trabalhadores de determinada categoria." },
+        { "letter": "C", "text": "é assegurado aviso prévio mínimo de trinta dias aos trabalhadores, proporcional ao tempo de serviço, nos termos da lei." },
+        { "letter": "D", "text": "é devida remuneração acrescida em 50% em decorrência de serviço extraordinário em relação ao valor da hora normal." },
+        { "letter": "E", "text": "a remuneração do trabalho noturno deve ser superior ao diurno para trabalhadores urbanos e rurais." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base na Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das Autarquias e das Fundações Públicas Federais, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a posse poderá dar-se mediante procuração específica." },
+        { "letter": "B", "text": "a posse é o efetivo desempenho das atribuições do cargo público ou da função de confiança." },
+        { "letter": "C", "text": "a autoridade competente do órgão ou entidade para onde for nomeado ou designado o servidor compete dar-lhe exercício." },
+        { "letter": "D", "text": "o início, a suspensão, a interrupção e o reinício do exercício serão registrados no assentamento individual do servidor." },
+        { "letter": "E", "text": "o servidor estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou de processo administrativo disciplinar no qual lhe seja assegurado contraditório e a ampla defesa." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Constituição Federal de 1988, a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, em seu artigo 37, obedecerá aos princípios da legalidade, e também da",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "conveniência do interesse público, moralidade, publicidade e eficiência." },
+        { "letter": "B", "text": "impessoalidade, conveniência do interesse público e eficiência." },
+        { "letter": "C", "text": "impessoalidade, moralidade, publicidade e eficiência." },
+        { "letter": "D", "text": "legitimidade, economicidade, moralidade e eficiência." },
+        { "letter": "E", "text": "impessoalidade, legitimidade, publicidade e eficiência." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Levando em consideração que a memória é uma parte importante do computador e que ela permite armazenar programas e dados, foram feitas as seguintes afirmativas:\nI. A unidade mais básica da memória é um dígito binário, podendo ser 0 ou 1, chamado de Bit.\nII. Em relação ao tempo de acesso gasto pela CPU a um componente de memória, os registradores possuem um tempo de acesso menor se comparado ao tempo de acesso usado pela memória cache.\nIII. O dispositivo SSD (Solid State Disks) é um tipo de memória flash volátil e possui desempenho superior na velocidade de gravação e leitura em relação aos discos magnéticos.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: V, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um profissional de informática recebeu um e-mail de alerta do sistema de monitoramento. O e-mail informava que umas das máquinas virtuais Linux apresentava pouco espaço de armazenamento disponível. O comando que apresentará como retorno o espaço em disco disponível e o espaço de disco usado nas partições existentes é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ls." },
+        { "letter": "B", "text": "df." },
+        { "letter": "C", "text": "du." },
+        { "letter": "D", "text": "find." },
+        { "letter": "E", "text": "lsblk." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Utilizando o sistema operacional Windows 10 Professional, um profissional de TI precisa obter no computador o nome da máquina e o nome do domínio no qual o computador está inserido.\nA partir da abertura do Painel de Controle do Windows, o caminho necessário que o técnico deve percorrer para obter essas informações será",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Painel de Controle\\Rede e Internet\\Central de Rede e Compartilhamento." },
+        { "letter": "B", "text": "Painel de Controle\\Contas de Usuário\\Gerenciador de Credenciais." },
+        { "letter": "C", "text": "Painel de Controle\\Hardware e Sons\\Dispositivos e Impressoras." },
+        { "letter": "D", "text": "Painel de Controle\\Programas\\Programas e Recursos." },
+        { "letter": "E", "text": "Painel de Controle\\Sistema e Segurança\\Sistema." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à segurança de informação, existe um tipo de malware que pode infectar os computadores por exemplo através de e-mails com anexos maliciosos ou explorar vulnerabilidade de sistemas que não estão devidamente atualizados.\nEsse malware possui o seguinte comportamento: ao entrar na rede alvo, criptografa os dados do hospedeiro tornando os seus dados inacessíveis e logo após pede um valor de resgate para fornecer seus dados de volta, normalmente através de criptomoedas para dificultar o seu rastreio.\nO malware que se encaixa nessa descrição é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ransomware." },
+        { "letter": "B", "text": "Spyware." },
+        { "letter": "C", "text": "Hoaxing." },
+        { "letter": "D", "text": "Trojan." },
+        { "letter": "E", "text": "Worm." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Linux possui uma interface leve e intuitiva permitindo que através de comandos customizados seus usuários consigam manipular arquivos e diretórios.\nOs comandos básicos de manipulação usados no Linux estão apresentados na coluna I e suas funções na coluna II a seguir:\nColuna I:\n1. ls\n2. mkdir\n3. rm\n4. mv\n5. cp\n\nColuna II:\n( ) copiar arquivos ou diretórios de um caminho de origem para um caminho de destino.\n( ) criar um novo diretório.\n( ) renomear ou mover arquivos ou diretórios de um caminho de origem para um caminho de destino.\n( ) excluir um arquivo ou diretório\n( ) listar arquivos ou diretórios\nRelacionando-se as colunas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 4, 3, 5." },
+        { "letter": "B", "text": "1, 4, 2, 3, 5." },
+        { "letter": "C", "text": "5, 2, 4, 3, 1." },
+        { "letter": "D", "text": "5, 3, 4, 2, 1." },
+        { "letter": "E", "text": "5, 4, 2, 3, 1." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Umas das estruturas de dados clássicas usadas por algoritmos de computação é o conceito de árvore: trata-se de uma estrutura de dados não linear que organiza os dados de maneira hierárquica. A árvore possui como componentes básicos os seus nós e suas arestas, que interconectam os nós.\nAnalise as afirmativas abaixo:\nI. Profundidade de um nó é a distância desse nó até o nó folha.\nII. Nós Folhas são nós da árvore que não possuem filhos.\nIII. Árvore Binária é um tipo de árvore em que os nós podem ter no máximo 2 (dois) filhos, denominados sub-árvore a esquerda e sub-árvore a direita.\nEstá(ão) correta(s)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "I e II." },
+        { "letter": "C", "text": "I e III." },
+        { "letter": "D", "text": "I, II e III." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A virtualização de servidor é uma técnica que permite executar, a partir de um servidor físico, diversas máquinas virtuais por meio de um software de virtualização.\nSobre virtualização de servidores, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Hypervisor é o software de virtualização responsável por gerenciar os recursos das máquinas virtuais, ele possibilita a criação e execução de máquinas virtuais." },
+        { "letter": "B", "text": "Hypervisor do tipo Bare-Metal são instalados diretamente no Sistema Operacional do servidor, a instalação fica na camada entre o Sistema Operacional e as aplicações." },
+        { "letter": "C", "text": "quanto aos benefícios da virtualização, a solução ajuda no balanço de cargas e a reduzir os custos, aumentando a confiança e disponibilidade dos serviços." },
+        { "letter": "D", "text": "a virtualização completa utiliza um hypervisor, um software que monitora os recursos físicos e mantém cada máquina virtual de forma independente." },
+        { "letter": "E", "text": "a paravirtualização é uma alternativa à virtualização completa, pois modifica o sistema operacional para otimizar o desempenho." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo de entidade e relacionamento foi concebido para facilitar o projeto de banco de dados, buscando através da percepção do mundo real representar o significado dos dados. O modelo de entidade e relacionamento possui como conceitos básicos:\n• o conjunto de entidades,\n• o conjunto de relacionamento e\n• atributos.\nAssinale a alternativa que apresenta um conceito correto sobre o modelo de entidade e relacionamento.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A associação de uma ou várias entidades é o conjunto de chaves candidatas." },
+        { "letter": "B", "text": "Uma superchave é um conjunto de um ou mais tuplas que podem identificar de maneira única uma entidade de um conjunto de relacionamentos." },
+        { "letter": "C", "text": "Chave primária é a chave referencial escolhida pelo projetista do banco de dados para identificação de tuplas dentro de um conjunto de entidades." },
+        { "letter": "D", "text": "Atributos compostos são atributos que podem ser divididos em outros atributos, como por exemplo um atributo nome pode ser divido em prenome e sobrenome." },
+        { "letter": "E", "text": "Em um diagrama de entidade e relacionamento os losangos representam os conjuntos de entidades e os retângulos representam os conjuntos de relacionamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em aplicativos de edição de textos e planilhas eletrônicas, um comando muito comum é o \"Salvar como\".\nUma de suas funções é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "salvar o documento com um novo formato." },
+        { "letter": "B", "text": "realizar verificação ortográfica no documento." },
+        { "letter": "C", "text": "aplicar ao documento formatação pré-definida." },
+        { "letter": "D", "text": "mudar a fonte do documento para o tamanho 10." },
+        { "letter": "E", "text": "salvar o documento com permissão de leitura apenas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nas páginas Web a transferência de páginas ocorre tanto do lado cliente como do lado servidor. As linguagens de programação usadas para criação de páginas Web e sua arquitetura estão apresentados nas colunas I e II a seguir:\nColuna I:\n1. Geração de Página Estática\n2. Geração de Página Dinâmica do Lado Cliente\n3. Geração de Página Dinâmica do Lado Servidor\n\nColuna II:\n( ) O JavaScript é linguagem de alto nível, que é executada direto no navegador e consegue interagir com as ações do usuário.\n( ) O HTML é uma linguagem de marcação de texto, permitindo a inserção de vídeos, imagens, hiperlink, entre outros elementos em uma página web.\n( ) O PHP é uma linguagem de código aberto, indicada para manipulação de formulários. É uma linguagem interpretada e o seu script é incorporado a página web.\nRelacionando-se as colunas, a sequência correta é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3." },
+        { "letter": "B", "text": "2, 1, 3." },
+        { "letter": "C", "text": "2, 3, 1." },
+        { "letter": "D", "text": "3, 1, 2." },
+        { "letter": "E", "text": "3, 2, 1." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo OSI (Open System Interconnection) contém 7 (sete) camadas para a comunicação entre sistemas de computadores com a rede. Cada camada tem funções específicas e interage com as camadas adjacentes.\nEm relação as camadas do modelo OSI, é correto afirmar que a camada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de rede é a camada de mais alto nível e mais próxima do usuário final, ela permite que o software se comunique na rede, sendo exemplos HTTP, FTP e SMTP." },
+        { "letter": "B", "text": "de enlace é responsável pela transmissão de bits de um computador, lida com os aspectos físicos da transmissão e codificação de bit; define como o sinal será transmitido, como por exemplo, por meio de cabos ou fibras optica." },
+        { "letter": "C", "text": "de transporte é responsável pelo roteamento dos dados. Lida com o congestionamento e tráfego de pacotes; determina a rota que os pacotes irão seguir: um exemplo de protocolo comum nesta camada é o IP (Internet Protocol)." },
+        { "letter": "D", "text": "de aplicação mantém e estabelece conexão entre aplicativos que estão rodando em computadores diferentes, trata o sincronismo da conexão, gerencia a autenticação e autorização, garantindo que a comunicação seja confiável." },
+        { "letter": "E", "text": "de apresentação define o padrão de codificação de dados a ser utilizado, para que a mensagem possa ser decodificada e traduzida para a próxima camada; usa criptografia caso necessário, e preocupa-se com a parte sintática e semântica da informação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre as camadas de OSI, a camada de sessão tem como uma de suas atribuições",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "estabelecer conexão entre aplicativos que estão rodando em computadores diferentes." },
+        { "letter": "B", "text": "lidar com os aspectos físicos da transmissão e codificação de bit." },
+        { "letter": "C", "text": "ser a responsável pela transmissão de bits de um computador." },
+        { "letter": "D", "text": "ser o ponto de partida da transmissão dos dados brutos." },
+        { "letter": "E", "text": "definir como o sinal será transmitido." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Excel para Microsoft 365, dentre muitos outros programas de planilhas eletrônicas, um comando muito utilizado é o SOMASE.\nObserve os dados a seguir:\n\nUtilizando como base esse conjunto de dados, ao escrever a fórmula =SOMASE(A2:A5;\">2\";B2:B5) na célula D3 o resultado será",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-tecnico-ti/assets/q63-planilha-excel.png",
+          "alt": "Planilha Excel com colunas A e B para função SOMASE",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "6" },
+        { "letter": "B", "text": "7" },
+        { "letter": "C", "text": "16" },
+        { "letter": "D", "text": "19" },
+        { "letter": "E", "text": "20" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os dispositivos de segurança de rede ajudam a manter a comunicação de dados que trafegam na rede de forma segura e confiável.\nSobre segurança de rede, foram feitas as seguintes afirmativas:\nI. A rede privada virtual é uma rede privada sobreposta a uma rede pública. Através do uso de software de VPN, é possível interligar um computador de um funcionário trabalhando remoto a rede do Colégio Pedro II. Isto permite criar um ambiente mais seguro para troca de informações e facilita o acesso aos recursos da rede.\nII. O IDS é uma ferramenta passiva usada para monitorar e identificar atividades maliciosas na rede, entretanto o IPS é um sistema de prevenção de intrusão, agindo ativamente tomando medidas protetivas a rede.\nIII. O Firewall pode ser implementado via software ou hardware e tem como função controlar o tráfego de entrada e saída de acordo com as regras e políticas de segurança.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: V, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Python é uma linguagem de programação de alto nível utilizada em diversas aplicações como por exemplo, para automação de tarefas.\nAnalise o algoritmo a seguir, implementado em Python 3:\n\nO resultado que será impresso na tela ao final da execução do algoritmo acima será",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "def calculo(z):\n    if z==1:\n        return 1\n    else:\n        return z * calculo(z-1)\nz = 5\nprint(calculo(z))",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "5" },
+        { "letter": "C", "text": "6" },
+        { "letter": "D", "text": "60" },
+        { "letter": "E", "text": "120" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os protocolos são um conjunto de regras e convenções que definem a comunicação entre dispositivos de rede.\nSão exemplos de protocolos da camada de transporte:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "UDP e TCP." },
+        { "letter": "B", "text": "IPv4, Ipv6 e ICMP." },
+        { "letter": "C", "text": "IPSec, AES e RSA." },
+        { "letter": "D", "text": "HDLC, SLIP e PPP." },
+        { "letter": "E", "text": "WWW, STMP e HTML." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ITIL v3 possui como um dos seus ciclos de vida a Operação de Serviços. Dentro de Operações de Serviço são descritos os processos chaves.\nNÃO corresponde a um processo de Operação de Serviços",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a Gestão de Eventos." },
+        { "letter": "B", "text": "o Gerenciamento de Acesso." },
+        { "letter": "C", "text": "o Gerenciamento de Requisitos." },
+        { "letter": "D", "text": "o Cumprimento de Requisição." },
+        { "letter": "E", "text": "os Incidentes e Gestão de Problemas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Pedro, técnico de informática, ao chegar em seu escritório foi notificado que os professores da instituição onde trabalha não estão conseguindo acessar o sistema de lançamento de notas. Ao fazer uma análise técnica, Pedro notou que os recursos relacionados à disponibilidade do serviço estão esgotados em função de um volume muito grande de requisições sendo realizadas. Não somente, Pedro identificou que essas requisições não são legítimas e detectou que houve um ataque.\nDentro deste contexto, o ataque detectado foi responsabilidade do",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Scan." },
+        { "letter": "B", "text": "DoS." },
+        { "letter": "C", "text": "Sniffing." },
+        { "letter": "D", "text": "Defacement." },
+        { "letter": "E", "text": "E-mail spoofing." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa de TI decide, à luz do modelo de referência ITIL v3, organizar e decidir onde alocar uma Central de Serviço. De acordo com o que é apresentado no modelo, para atender às necessidades do negócio, uma empresa pode adotar uma ou mais opções, sendo elas: Central de Serviço Local, Central de Serviço Centralizada e Central de Serviço Virtual.\nRelacione os tipos de Central de Serviço, presentes na coluna I com suas respectivas funções, presentes na coluna II, a seguir:\nColuna I:\n1. Local\n2. Centralizada\n3. Virtual\n\nColuna II:\n( ) Mantém a equipe dispersa ou localizada em diferentes regiões geográficas ao fazer uso do avanço das tecnologias de telecomunicações\n( ) Costuma facilitar a comunicação, estando fisicamente próximo ao usuário\n( ) Pode ser mais eficiente em termos de custos visto que reduz despesas operacionais, permitindo que times menores lidem com um volume maior de chamados\nRelacionando-se as colunas, a sequência correta é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3." },
+        { "letter": "B", "text": "2, 1, 3." },
+        { "letter": "C", "text": "2, 3, 1." },
+        { "letter": "D", "text": "3, 1, 2." },
+        { "letter": "E", "text": "3, 2, 1." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os softwares de computador podem ser classificados como básico, utilitário e aplicativo.\nOs softwares e suas funções estão apresentados nas colunas I e II a seguir:\nColuna I (Software):\n1. Básico\n2. Utilitário\n3. Aplicativo\n\nColuna II (Função):\n( ) Softwares voltados para prover funcionalidades ao usuário. Não é essencial ao funcionamento do computador. Alguns exemplos são, Planilhas Eletrônicas, Navegador e Editores de Texto\n( ) Programas necessários e indispensáveis para o funcionamento do computador. Por exemplo, sistemas operacionais, compiladores e interpretadores\n( ) Software que podem ser usados para manutenção e otimização do sistema. Exemplo antivírus, desfragmentador de disco e compressão de arquivos\nRelacionando-se as colunas, a sequência correta é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3." },
+        { "letter": "B", "text": "2, 1, 3." },
+        { "letter": "C", "text": "2, 3, 1." },
+        { "letter": "D", "text": "3, 1, 2." },
+        { "letter": "E", "text": "3, 2, 1." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q71",
+      "number": 71,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando as liberdades essenciais dentro do contexto de softwares livres, assinale a alternativa que apresenta a correlação correta entre o tipo de liberdade e suas características.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Liberdade 0: A liberdade de executar o programa como você desejar apenas para propósitos acadêmicos." },
+        { "letter": "B", "text": "Liberdade 1: A liberdade de estudar como o programa funciona, sem poder adaptá-lo às suas necessidades. Com este propósito, o acesso ao código é indispensável." },
+        { "letter": "C", "text": "Liberdade 2: A liberdade de redistribuir cópias de modo que você possa ajudar ao próximo." },
+        { "letter": "D", "text": "Liberdade 3: A liberdade de distribuir cópias, mas não suas versões modificadas a outros." },
+        { "letter": "E", "text": "Liberdade 4: A liberdade de aperfeiçoar o programa e redistribuí-lo apenas dentro do contexto acadêmico." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q72",
+      "number": 72,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Firewall e antivírus têm o objetivo de impedir atividades e acessos indevidos em seu sistema, mas cada uma executa isso de maneiras bem diferentes.\nSobre esses tipos de proteção, foram feitas as seguintes afirmativas:\nI. O firewall atua como uma barreira inicial, determinando quais transferências de dados são autorizadas ou não dentro da rede que o computador está acessando.\nII. O firewall lida principalmente com ameaças geradas por softwares e linhas de código que fazem parte de programas aparentemente inofensivos.\nIII. Com o firewall devidamente instalado e configurado, a máquina não está completamente protegida de mensagens de spam, links maliciosos e arquivos suspeitos.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: F, II: F, III: F." },
+        { "letter": "B", "text": "I: F, II: V, III: V." },
+        { "letter": "C", "text": "I: V, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: F, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q73",
+      "number": 73,
+      "sourcePages": [21, 22],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O algoritmo que efetua a leitura de uma matriz quadrada com N linhas e colunas é dado a seguir. A matriz é constituída por números inteiros:\n\nSuponha que a matriz foi preenchida com os valores:\n\nLevando em consideração que as vírgulas e os espaços nas alternativas foram utilizados para separar os números, será escrito na tela",
+      "images": [],
+      "codeBlocks": [
+        {
+          "language": "text",
+          "content": "Inicio\n  Escreva (\"Qual o tamanho da matriz quadrada\");\n  Ler (N);\n  I=0;\n  Enquanto (I<N)\n    J=0;\n    Enquanto (J<N)\n      Ler (M[I,J]);\n      J=J+1;\n    Fim do Enquanto\n    I=I+1;\n  Fim do Enquanto\n  x = 0;\n  y = M[0,0];\n  z = M[0,0];\n  I=0;\n  Enquanto (I< N)\n    x = x + M[I,I];\n    Se M[I,I] < y então y = M[I,I];\n    Se M[I,I] > z então z = M[I,I];\n    I=I+1;\n  Fim do Enquanto\n  Escreva(x);\n  Escreva(y);\n  Escreva(z);\nFim",
+          "placement": "inline",
+          "inlineIndex": 0
+        },
+        {
+          "language": "text",
+          "content": "M[0,0]=1;\nM[0,1]=2;\nM[0,2]=3;\nM[1,0]=4;\nM[1,1]=5;\nM[1,2]=6;\nM[2,0]=7;\nM[2,1]=8;\nM[2,2]=9;",
+          "placement": "inline",
+          "inlineIndex": 1
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "1, 5, 9" },
+        { "letter": "B", "text": "9, 0, 0" },
+        { "letter": "C", "text": "9, 1, 1" },
+        { "letter": "D", "text": "15, 1, 1" },
+        { "letter": "E", "text": "15, 1, 9" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q74",
+      "number": 74,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Linux é uma família de sistemas operacionais Unix de código aberto, baseados no kernel Linux. A família inclui versões muito famosas, como Ubuntu, Fedora, Mint, Debian e outros. No universo do Linux, cada uma dessas versões é chamada de distribuição.\nRelacione as colunas, onde comandos básicos estão presentes na coluna I e suas funções estão presentes na coluna II, a seguir:\nColuna I:\n1. pwd\n2. cd\n3. ls\n4. grep\n5. mkdir\n6. touch\n\nColuna II:\n( ) Utilizado para visualizar conteúdo em um diretório\n( ) Utilizado para navegar pelos arquivos e diretórios Linux\n( ) Utilizado para criar um ou vários diretórios de uma só vez e definir permissões para cada um deles.\n( ) Utilizado para encontrar o caminho para o diretório atual (da pasta) em que você está\n( ) Permite criar um arquivo vazio ou gerar e modificar um registro de data e hora na linha de comando do Linux\n( ) Permite que se encontre uma palavra pesquisando todo o conteúdo de um arquivo específico\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3, 5, 2, 1, 6, 4." },
+        { "letter": "B", "text": "1, 5, 2, 1, 6, 4." },
+        { "letter": "C", "text": "2, 6, 4, 5, 1, 3." },
+        { "letter": "D", "text": "3, 2, 5, 1, 6, 4." },
+        { "letter": "E", "text": "4, 6, 2, 1, 5, 3." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q75",
+      "number": 75,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado o algoritmo:\n\nLevando em consideração que as vírgulas e os espaços nas alternativas foram utilizados para separar os números, será escrito na tela",
+      "images": [],
+      "codeBlock": {
+        "language": "text",
+        "content": "Inicio\n  Var\n    a=5, b=8, auxilia=0, i=2, n=8;\n    enquanto (i<n)\n      auxiliar = a + b;\n      a = b;\n      b = auxiliar;\n      escreva (auxiliar);\n      i=i+1;\n    Fim do enquanto;\nFim",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "13" },
+        { "letter": "B", "text": "13, 21" },
+        { "letter": "C", "text": "2, 3, 4, 5, 6, 7" },
+        { "letter": "D", "text": "13, 21, 34, 55, 89, 144" },
+        { "letter": "E", "text": "13, 21, 34, 55, 89, 144, 233" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

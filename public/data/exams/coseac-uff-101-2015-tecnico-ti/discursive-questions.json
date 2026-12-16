@@ -1,0 +1,19 @@
+{
+  "examId": "coseac-uff-101-2015-tecnico-ti",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "redacao",
+      "subjectName": "Redação",
+      "statement": "Há, no Brasil, alguns movimentos de inclusão social que oferecem aos necessitados oportunidades de acesso aos bens e serviços usufruídos pela maioria dos integrantes da sociedade.\n\nPara dar prosseguimento a esse assunto, são apresentados os textos abaixo, que devem ser usados como motivadores para produção de uma redação. Não os copie. Leia-os com atenção e reflita sobre o tema.\n\n\"A pobreza não é relacionada somente à falta de recursos, mas engloba diversos elementos como a desigualdade na distribuição de renda, a vulnerabilidade, a exclusão social, a violência, a discriminação, a ausência de dignidade.\"\nInclusão Social no Brasil. Disponível em: www.unesco.org/new/pt/brasilia/social-and-hullman-sciences/social-inclusion. Acesso em 19 abril 2015.\n\n\"A exclusão social traz graves consequências tanto para o indivíduo excluído quanto para a própria sociedade. Essa é uma realidade que acontece desde a Antiguidade, tendo como maior consequência o sofrimento e a privação.\"\nPARRA, Ana Carolina e FERIM, Bruna. O desafio de inclusão social no Brasil. In: Mal-Estar e Sociedade. v. 5, n. 9, 2012. Disponível em http://www.uemg.br/openjournal/index.php/malestar/article/view/204/225. Acesso em 19 abril 2015.\n\n\"A inclusão social traz no seu bojo a equiparação de oportunidades (...) A inclusão social é, na verdade, uma medida de ordem econômica, uma vez que o portador de deficiência e outras minorias tornam-se cidadãos produtivos, participantes, conscientes de seus direitos e deveres, diminuindo, assim, os custos sociais. Dessa forma, lutar a favor da inclusão social deve ser responsabilidade de cada um e de todos coletivamente.\"\nMACIEL, Maria Regina Cazzaniga. Portadores de deficiência: a questão da inclusão social. São Paulo, Perspectiva, v. 14, n. 2, abril-junho 2000. Disponível em: http://www.scielo.br/scielo.php?pid=S0102-88392000000200008&script=sci_arttext\n\nPartindo das ideias motivadoras expressas acima, elabore um texto dissertativo, abordando o seguinte tema:\n\nA inclusão social pela arte e pelo esporte\n\nNo desenvolvimento do tema, o candidato deverá:\n- demonstrar domínio da escrita-padrão;\n- manter a abordagem nos limites da proposta;\n- redigir um texto dissertativo (não serão aceitos textos narrativos nem poemas);\n- demonstrar capacidade de seleção, organização e relação de argumentos, fatos e opiniões para defender seu ponto de vista.\n\nCritérios de avaliação (100 pontos):\n- Aspectos formais da Língua Portuguesa (até 30 pontos)\n- Aspectos textuais (até 30 pontos)\n- Aspectos discursivos (até 40 pontos)",
+      "images": [],
+      "minLines": 20,
+      "maxLines": 25,
+      "maxScore": 100,
+      "expectedAnswer": null
+    }
+  ]
+}

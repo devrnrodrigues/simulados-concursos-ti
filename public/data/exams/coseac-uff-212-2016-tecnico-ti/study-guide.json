@@ -1,0 +1,180 @@
+{
+  "examId": "coseac-uff-212-2016-tecnico-ti",
+  "roleCode": "D-267",
+  "notice": "212/2016",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático do Edital nº 212/2016, Níveis D e E, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão e estruturação de textos; coesão e coerência textual"
+            },
+            {
+              "id": "lp-2",
+              "title": "Semântica: sinônimos, antônimos, polissemia; vocábulos homônimos e parônimos; denotação, conotação e sentido figurado"
+            },
+            {
+              "id": "lp-3",
+              "title": "Sistema ortográfico em vigor: emprego das letras e acentuação gráfica; formação de palavras (prefixos e sufixos)"
+            },
+            {
+              "id": "lp-4",
+              "title": "Morfologia e flexão: flexão nominal de gênero e número; flexão verbal (verbos regulares e irregulares); vozes verbais; emprego dos modos e tempos verbais; pronomes pessoais, formas de tratamento e pronome relativo; emprego das conjunções e preposições"
+            },
+            {
+              "id": "lp-5",
+              "title": "Sintaxe e pontuação: sintaxe de colocação e colocação pronominal; concordância nominal e verbal; regência nominal e verbal; emprego do acento da crase; nexos semânticos e sintáticos entre as orações; emprego dos sinais de pontuação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções Básicas de Administração Pública",
+      "sourceReference": "Conteúdo Programático do Edital nº 212/2016 (Comunicado Oficial nº 1), pp. 1-2",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "Planejamento, Orçamento e Finanças Públicas",
+              "subtopics": [
+                "PPA, LDO, LOA e LRF; princípios orçamentários; proposta e dotação orçamentária; créditos adicionais.",
+                "Receitas e despesas públicas; racionalização do gasto público; diárias, passagens e ajuda de custo; execução orçamentária."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "Processo Administrativo, Licitações, Contratos e Convênios",
+              "subtopics": [
+                "Processo Administrativo (Lei nº 9.784/99 e Decreto nº 8.539/2015).",
+                "Licitações e Contratos (Lei nº 8.666/93 e Lei nº 10.520/02).",
+                "Convênios e transferências (IN STN nº 001/97, Decreto nº 6.170/07 e Decreto nº 7.641/11).",
+                "Normas financeiras e orçamentárias (Lei nº 4.320/64, Decreto-Lei nº 93.872/86, Lei nº 13.249/16, Decreto nº 8.540/15, Decreto nº 5.992/06 e Portaria MPOG nº 98/03)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Conteúdo Programático do Edital nº 212/2016, Técnico de Tecnologia da Informação, pp. 17-18",
+      "groups": [
+        {
+          "id": "esp-hw-so",
+          "title": "Hardware, Software e Sistemas Operacionais",
+          "items": [
+            {
+              "id": "esp-hw-1",
+              "title": "Hardware e Software",
+              "subtopics": [
+                "Hardware: conceitos, processadores, memórias, placa-mãe, barramentos, interfaces, chipset, impressoras e periféricos.",
+                "Software: conceitos, utilização, configurações, software livre, software básico, software utilitário, software aplicativo e interfaces.",
+                "Tecnologias de computação móvel e aplicativos móveis."
+              ]
+            },
+            {
+              "id": "esp-so-1",
+              "title": "Sistemas Operacionais e Gerenciamento de Arquivos",
+              "subtopics": [
+                "Conceitos dos sistemas operacionais, segurança de computadores e sistemas operacionais multimídia.",
+                "Principais sistemas operacionais em uso: Linux, Unix e Windows (conceitos, comandos e operações).",
+                "Gerenciamento de arquivos: organização, métodos de acesso, alocação de espaço em disco, proteção de acesso, ACL e tipos de sistemas de arquivo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-dev",
+          "title": "Orientação a Objetos, Estruturas de Dados e Programação",
+          "items": [
+            {
+              "id": "esp-oo-1",
+              "title": "Orientação a Objetos e UML 2.0",
+              "subtopics": [
+                "Objetos, classes, interfaces, métodos, assinatura, abstração, herança, encapsulamento, polimorfismo e sobrecarga.",
+                "Identificação e utilização da UML 2.0."
+              ]
+            },
+            {
+              "id": "esp-ed-1",
+              "title": "Estrutura de Dados e Algoritmos",
+              "subtopics": [
+                "Reconhecimento das estruturas de dados e dos mecanismos de busca e pesquisa, interpretação e escrita de algoritmos.",
+                "Conhecimento dos algoritmos gráficos e narrativos."
+              ]
+            },
+            {
+              "id": "esp-prog-1",
+              "title": "Linguagens de Programação Java, PHP e Tecnologias Web",
+              "subtopics": [
+                "Linguagens compiladas x interpretadas; linguagens de 1ª, 2ª, 3ª e 4ª gerações.",
+                "Java e PHP: variáveis, operadores, métodos, expressões, estruturas de controle, manipulação de dados, funções e orientação a objetos, pacotes, modificadores, coleções, principais APIs, criação de sites, formulários com HTML e CSS, ODBC e JDBC.",
+                "Aplicativos web JSF; arquitetura Java J2EE, J2SE, J2SDK e J2ME; desenvolvimento de aplicações e interfaces gráficas; servlets, JSP, RichFaces, JBoss, Eclipse, SOAP, CVS, EJB, Apache e Tomcat, WTP, Facelets, JPA e deploy em ambiente web/java.",
+                "Linguagens da web de marcação, transformação e apresentação; tecnologia web, intranets e extranets; mecanismos de busca na internet."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-bd",
+          "title": "Banco de Dados e Linguagem SQL",
+          "items": [
+            {
+              "id": "esp-bd-1",
+              "title": "Banco de Dados, SQL e BI",
+              "subtopics": [
+                "Padrão ANSI para arquitetura de SGBD; modelos relacional, de rede e hierárquico; álgebra e cálculo relacional; normalização, desnormalização e transações.",
+                "Modelagem E-R, entidades, atributos, relacionamentos, cardinalidade, generalização e especialização, mapeamentos no modelo relacional.",
+                "DDL e DML; Data Warehouse, Data Mining e Data Marts.",
+                "SQL/SQL*Plus: constraints, índices, criação de tabelas, visões, controle de acesso, consultas hierárquicas e analíticas, operadores de conjuntos, junções, subqueries, ETL, triggers, stored procedures, concorrência, segurança, otimização e bancos centralizados x distribuídos.",
+                "Bancos de dados: MySQL, PostgreSQL, SQLite, Oracle, SQL Server, Firebird e DBX."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-ti-seg-redes",
+          "title": "Tecnologia da Informação, Segurança e Redes",
+          "items": [
+            {
+              "id": "esp-ti-1",
+              "title": "Tecnologia da Informação e Governança",
+              "subtopics": [
+                "Sistemas de informação, infraestrutura de TI, sistemas de suporte, planejamento e controle operacionais, Web 2.0 e mídia social.",
+                "Sistemas corporativos, Business Intelligence, suporte à decisão, planejamento estratégico de TI, gestão de processos de negócio, desenvolvimento de sistemas, ecologia global, ética e responsabilidade social."
+              ]
+            },
+            {
+              "id": "esp-seg-1",
+              "title": "Segurança da Informação",
+              "subtopics": [
+                "Segurança em redes de computadores, vulnerabilidades, mecanismos de ataques e defesa, políticas de segurança, criptografia e assinatura eletrônica."
+              ]
+            },
+            {
+              "id": "esp-redes-1",
+              "title": "Redes de Computadores",
+              "subtopics": [
+                "Conceitos, estrutura, arquitetura, transmissão e comunicação, tipos de redes, topologias, conectividade, endereçamento IP, firewall, redes sem fio, protocolos, ferramentas e serviços.",
+                "Modelo de referência OSI e modelo TCP/IP."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

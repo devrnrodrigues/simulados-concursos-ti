@@ -1,0 +1,165 @@
+{
+  "id": "aocp-unirio-190-2025-tecnico-ti",
+  "title": "UNIRIO - Técnico de Tecnologia da Informação",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "Instituto AOCP",
+  "boardAcronym": "AOCP",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "303",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 3.029,90",
+  "totalVacancies": 6,
+  "vacanciesSource": "Edital UNIRIO nº 190/2025 (Retificado em 05/11/2025 e 5º Termo de Retificação de 13/05/2026), Tabela 2.1.1, p. 2",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 6,
+      "details": "Reserva global para cargos de Nível Médio (Tabela 2.1.1.1 retificada): 5 PcD, 22 PPP, 3 Indígenas e 2 Quilombolas dentre 88 vagas totais.",
+      "modalities": {
+        "broadCompetition": null,
+        "ppp": null,
+        "pcdAndOthers": null,
+        "notes": "O Edital nº 190/2025 define reserva global por nível de escolaridade (Tabela 2.1.1.1) com convocação por alternância (Anexo IV), sem detalhamento de cotas por cargo na Tabela 2.1.1."
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UNIRIO nº 190/2025, Anexo I (Retificado em 25/11/2025), Cargo 303, p. 1",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "190/2025",
+  "noticeYear": 2025,
+  "examYear": 2026,
+  "noticePublishedAt": "2025-10-13",
+  "examAppliedAt": "2026-02-01",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "annulledQuestions": [5],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 41,
+      "endQuestion": 45,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 46,
+      "endQuestion": 70,
+      "questionCount": 25,
+      "weight": 3,
+      "pointsPerQuestion": 3,
+      "minimumScore": 45,
+      "minimumPercentage": 60
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "Texto 1 (questões 1 a 15): Bons motivos para não se levar tão a sério e fazer sua criança interior aflorar",
+      "text": "Jogos de mesa, mímica, queimada, palavras-cruzadas: brincar pode ser qualquer atividade de lazer sem compromisso com a performance, só pela diversão. Na infância, a gente se sente livre para explorar esse lado lúdico sem medo do julgamento.\n\nÀ medida que a vida adulta se aproxima, cresce a pressão para abandonar esse tipo de prazer e adotar uma postura mais séria. Além disso, em meio a rotinas aceleradas, reservar um tempo para a brincadeira não só é difícil, como muitas vezes parece uma perda de tempo.\n\nEstudos recentes indicam que esse hábito pode trazer vários benefícios para a saúde, além de tornar a vida mais leve e plena.\n\nRaiz do problema\n\nSegundo o psiquiatra norte-americano Stuart Brown, autor de \"Play: How it Shapes the Brain, Opens the Imagination, and Invigorates the Soul\" (Como brincar molda o cérebro, abre a imaginação e revigora a alma), os altos índices de melancolia de hoje - refletidos no aumento de transtornos como depressão e ansiedade - estão ligados à supressão do instinto natural de brincar.\n\n\"O oposto de brincar não é o trabalho, é a depressão. O déficit de brincadeiras entre adultos está se tornando uma crise de saúde pública\", disse em entrevista à revista National Geographic.\n\nDe acordo com um relatório publicado pela Lego em 2022, 93% dos adultos afirmam se sentir estressados regularmente. Entre eles, 86% dizem que brincar ou interagir com brinquedos ajuda a aliviar a tensão. Durante esses momentos, as preocupações do trabalho e da rotina ficam em segundo plano, e exercitamos algo cada vez mais raro: a atenção plena. Ao nos conectarmos com o presente, também conseguimos escutar melhor nós mesmos - com mais calma, leveza e presença.\n\nQuando feito em grupo, o ato de brincar pode ser um antídoto contra a solidão. E mais: fortalece os laços sociais. Afinal, muitas vezes, durante essas atividades lúdicas, aprendemos a compartilhar, negociar, lidar com regras, respeitar o espaço do outro e mediar conflitos - habilidades sociais essenciais para a convivência.\n\nSegundo Brown, brincar ainda é uma forma eficiente de desenvolver a adaptabilidade, a inteligência, a criatividade e a capacidade de resolução de problemas. Para ele, em tempos difíceis, precisamos disso mais do que nunca, pois reforça nossa aptidão de lidar com o inesperado.\n\nOs 'kidults'\n\nJunção das palavras \"kid\" (criança) e \"adult\" (adulto), o termo \"kidult\" é usado hoje para definir os adultos que compram, colecionam e se envolvem com brinquedos, personagens e itens que normalmente seriam voltados para o público infantil.\n\nEsse universo está cada vez mais longe de ser um nicho pequeno. De acordo com dados da empresa de pesquisa WGSN, o mercado dos brinquedos colecionáveis foi estimado em US$ 12,5 bilhões em 2021 (R$ 6,6 bilhões, sem correção da inflação) e pode chegar a US$ 35,3 bilhões até 2032 (R$ 18,8 bilhões).\n\nSó nos Estados Unidos, pessoas entre 19 e 99 anos representaram 17,3% das vendas de brinquedos em 2023, segundo a Business Insider.\n\nMais do que passatempo, os brinquedos oferecem refúgio. Em tempos de burnout e sobrecarga emocional, funcionam como uma ponte de volta aos momentos leves da infância - e, por isso, têm ganhado espaço em um mercado cada vez mais guiado pela nostalgia. Filmes como Barbie e Lilo & Stitch são apenas alguns exemplos dessa tendência.\n\nEntre os favoritos dos kidults, estão clássicos como os bonecos Funko, as peças de Lego e as famosas action figures. E também os hypados monstrinhos Labubu e os bebês reborn.\n\nHora de brincar\n\nEm entrevista ao The New York Times, a professora Meredith Sinclair, autora do livro \"Well Played: The Ultimate Guide to Awakening Your Family's Playful Spirit\" (Bem jogado: o guia para acordar o espírito brincalhão da sua família), sugere um jeito simples de reencontrar o prazer de brincar: lembrar do que fazia você feliz na infância. Pode ser algo tão simples quanto massinha de modelar, jogar stop com amigos ou correr atrás de uma bola no parque. O importante é deixar de lado a preocupação com o olhar alheio.\n\nBrincar também passa por fazer algo sem a intenção de postar ou de gerar engajamento - algo que, convenhamos, anda cada vez mais raro. Embora compartilhar nas redes o que tem feito você se divertir seja legal, inclusive para inspirar outras pessoas, viver uma experiência só para si pode ser um exercício bem poderoso.\n\nNa vida adulta, brincar raramente acontece por acaso. Por isso, vale reservar um tempo na agenda. Dedicar alguns minutos do dia a algo leve, só por prazer, pode ser justamente o que falta para sua rotina ficar um pouco mais solar.\n\nAdaptado de: https://www1.folha.uol.com.br/equilibrio/2025/11/bons-motivos-para-nao-se-levar-tao-a-serio-e-fazer-sua-crianca-interior-aflorar.shtml. Acesso em: 23 dez. 2025.",
+      "images": [],
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    },
+    {
+      "id": "texto-2",
+      "title": "Texto 2 (questões 16 a 18): Tirinha Níquel Náusea",
+      "text": "Disponível em: https://cartum.folha.uol.com.br/quadrinhos/2025/11/19/niquel-nausea-fernando-gonsales.shtml. Acesso em: 23 dez. 2025.",
+      "images": [
+        {
+          "src": "/data/exams/aocp-unirio-190-2025-tecnico-ti/assets/texto2-tirinha.png",
+          "alt": "Tirinha Níquel Náusea em três quadros sobre uma coxinha que embrulhou o estômago",
+          "placement": "block"
+        }
+      ],
+      "questionNumbers": [16, 17, 18]
+    },
+    {
+      "id": "texto-3",
+      "title": "Texto 3 (questões 19 e 20): Tirinha Níquel Náusea",
+      "text": "Disponível em: https://cartum.folha.uol.com.br/quadrinhos/2025/11/11/niquel-nausea-fernando-gonsales.shtml. Acesso em: 23 dez. 2025.",
+      "images": [
+        {
+          "src": "/data/exams/aocp-unirio-190-2025-tecnico-ti/assets/texto3-tirinha.png",
+          "alt": "Tirinha Níquel Náusea em cinco quadros sobre autoestima",
+          "placement": "block"
+        }
+      ],
+      "questionNumbers": [19, 20]
+    }
+  ],
+  "sources": {
+    "examFile": "aocp-2026-unirio-tecnico-ti-prova.pdf",
+    "answerKeyFile": "aocp-2026-unirio-tecnico-ti-gabarito.pdf",
+    "noticeFile": "edital-unirio-190-2025-retificado.pdf",
+    "answerKeyRoleIdentifier": "CARGO 303 - TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO (PROVA 01)",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 140,
+    "passingScore": 84,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (Estatuto do Idoso)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Raciocínio Lógico",
+      "Maior pontuação em Legislação",
+      "Maior pontuação em Informática",
+      "Maior idade (considerando dia, mês, ano e, se necessário, hora e minuto do nascimento)"
+    ],
+    "notes": "Habilitação exige concomitantemente: não zerar em nenhuma área de Conhecimentos Básicos, obter >= 60% do total de pontos de Conhecimentos Básicos (39 de 65 pts) e obter >= 60% do total de pontos de Conhecimentos Específicos (45 de 75 pts).",
+    "sourcePages": "Edital pp. 13-14, 16-17"
+  }
+}

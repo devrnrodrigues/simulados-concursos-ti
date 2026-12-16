@@ -1,0 +1,2205 @@
+{
+  "examId": "cesgranrio-unirio-42-2019-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Segundo o Texto I, a Zona Portuária, até o início do século XXI, era vista como",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "uma área desvalorizada social e urbanisticamente."
+        },
+        {
+          "letter": "B",
+          "text": "uma mancha no cenário carioca de belezas naturais."
+        },
+        {
+          "letter": "C",
+          "text": "uma região cercada de arranha-céus."
+        },
+        {
+          "letter": "D",
+          "text": "um reduto dominado pelo crime organizado."
+        },
+        {
+          "letter": "E",
+          "text": "um bairro histórico com poucas áreas habitáveis."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto I: “não era mais associada apenas à prostituição” (. 11-12) O valor contextual da palavra mais, empregada nesse trecho, está presente na seguinte reescritura:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ainda não era associada"
+        },
+        {
+          "letter": "B",
+          "text": "também não era associada"
+        },
+        {
+          "letter": "C",
+          "text": "já não era associada"
+        },
+        {
+          "letter": "D",
+          "text": "não era mesmo associada"
+        },
+        {
+          "letter": "E",
+          "text": "não era bem associada"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "No Texto I, no trecho “concentrou diferentes projetos” (. 3-4), o verbo concentrar apresenta a mesma regência do verbo destacado em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "O cenário atual mostra um cenário bem diferente."
+        },
+        {
+          "letter": "B",
+          "text": "Hoje, os bairros portuários do Rio parecem um cartão postal."
+        },
+        {
+          "letter": "C",
+          "text": "Agora os comerciantes confiam nesse bairro."
+        },
+        {
+          "letter": "D",
+          "text": "Nas lojas para turistas, sobressaem anéis e pulseiras."
+        },
+        {
+          "letter": "E",
+          "text": "A Zona Portuária necessitava de muitas benfeitorias."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto I: “a avenida Rio Branco, via do Centro da cidade ocupada por estabelecimentos financeiros e comerciais.” (. 20-22) A palavra que tem mesmo sentido e classe gramatical de via no trecho original está destacada em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Esta estrada é a melhor via para chegar a São Paulo."
+        },
+        {
+          "letter": "B",
+          "text": "Eu te aviso via e-mail."
+        },
+        {
+          "letter": "C",
+          "text": "Antigamente você via muita TV em minha casa."
+        },
+        {
+          "letter": "D",
+          "text": "A segunda via do documento é sua."
+        },
+        {
+          "letter": "E",
+          "text": "O jogo será transmitido via satélite."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto I: “Dentro do amplo território portuário, os planejadores urbanos que idealizaram o Plano Porto do Rio haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá, situada na convergência do bairro da Saúde com a avenida Rio Branco” (. 16-21) A reescritura que mantém os aspectos informacionais do trecho e respeita as normas de emprego dos sinais de pontuação é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os planejadores urbanos, que idealizaram dentro do amplo território portuário o Plano Porto do Rio haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá, situada na convergência do bairro da Saúde com a avenida Rio Branco."
+        },
+        {
+          "letter": "B",
+          "text": "Dentro do amplo território portuário, os planejadores urbanos que idealizaram o Plano Porto do Rio, haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá, situada na convergência do bairro da Saúde com a avenida Rio Branco."
+        },
+        {
+          "letter": "C",
+          "text": "Os planejadores urbanos que idealizaram, dentro do amplo território portuário, o Plano Porto do Rio haviam concentrado, investimentos simbólicos e materiais nos arredores da praça Mauá, situada na convergência do bairro da Saúde com a avenida Rio Branco."
+        },
+        {
+          "letter": "D",
+          "text": "Os planejadores urbanos que idealizaram, dentro do amplo território portuário, o Plano Porto do Rio haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá, situada na convergência do bairro da Saúde com a avenida Rio Branco."
+        },
+        {
+          "letter": "E",
+          "text": "Dentro do amplo, território portuário, os planejadores urbanos que idealizaram o Plano Porto do Rio haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá situada na convergência do bairro da Saúde com a avenida Rio Branco."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "O Texto II diz que o principal motivo do sucesso da vendagem no estabelecimento de Diolino Damasceno foi",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "a receita secreta de sua batida de limão."
+        },
+        {
+          "letter": "B",
+          "text": "seu jeito peculiar de combinar os ingredientes."
+        },
+        {
+          "letter": "C",
+          "text": "a clientela de grandes nomes da cultura e do esporte."
+        },
+        {
+          "letter": "D",
+          "text": "fazer uma bebida que podia ser ingerida por diabéticos."
+        },
+        {
+          "letter": "E",
+          "text": "o sistema original de atendimento direto aos veículos."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto II: “O líquido resultante é coado com uma peneira de palha e recolocado no aparelho, onde é batido com açúcar e leite condensado” (. 2-4) Analisando-se valores contextuais do pronome relativo onde e do substantivo aparelho, conclui-se que ambos têm, entre si, o mesmo valor semântico, já que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "retomam a informação do substantivo líquido."
+        },
+        {
+          "letter": "B",
+          "text": "confirmam o sentido do adjetivo coado."
+        },
+        {
+          "letter": "C",
+          "text": "retomam o significado do substantivo liquidificador."
+        },
+        {
+          "letter": "D",
+          "text": "preveem o emprego do substantivo açúcar."
+        },
+        {
+          "letter": "E",
+          "text": "reiteram o valor do particípio batido."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A expressão em destaque na passagem do Texto II “segundo o escritor Ubaldo Marques Porto Filho” (. 21-22) pode ser substituída, sem prejuízo do sentido original, por:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "diante da opinião do escritor"
+        },
+        {
+          "letter": "B",
+          "text": "ao passo que diz o escritor"
+        },
+        {
+          "letter": "C",
+          "text": "em vista do escritor"
+        },
+        {
+          "letter": "D",
+          "text": "não obstante o informe do escritor"
+        },
+        {
+          "letter": "E",
+          "text": "consoante o escritor"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A substituição da expressão destacada pelo que se encontra entre colchetes está de acordo com a norma-padrão em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Jorge Amado tomava a bebida sem açúcar. [tomava-lhe]"
+        },
+        {
+          "letter": "B",
+          "text": "Diolino gostava de mostrar a receita. [mostrá-la]"
+        },
+        {
+          "letter": "C",
+          "text": "Pelé bebia no carro porque era discreto. [bebia-lhe]"
+        },
+        {
+          "letter": "D",
+          "text": "Wando e Rô Rô também frequentavam o bar. [frequentavam-nos]"
+        },
+        {
+          "letter": "E",
+          "text": "O MiniBar produzia 6.000 litros por mês. [produzia-se]"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A concordância do verbo destacado está de acordo com a norma-padrão em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A reclamação dos clientes de Diolino chegaram aos seus ouvidos."
+        },
+        {
+          "letter": "B",
+          "text": "Surgiu vários motivos para que as pessoas confraternizassem com Diolino."
+        },
+        {
+          "letter": "C",
+          "text": "Eram os fregueses de Diolino privilegiados porque usufruíam de uma bebida especial."
+        },
+        {
+          "letter": "D",
+          "text": "Consumia-se bebidas dentro dos automóveis, sobretudo quando se queria o anonimato."
+        },
+        {
+          "letter": "E",
+          "text": "Diolino foi, em 1968, um pioneiro na arte de produzirem batidas de coco e de limão."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto II: “Diolino bolou então o sistema de atendimento direto aos veículos” (. 27-28). Caso fosse necessário reescrevê-lo empregando alguma vírgula e mantendo o sentido original, o resultado, de acordo com as normas pontuação, seria:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diolino, bolou então o sistema de atendimento direto, aos veículos."
+        },
+        {
+          "letter": "B",
+          "text": "Diolino bolou então, o sistema, de atendimento direto aos veículos."
+        },
+        {
+          "letter": "C",
+          "text": "Diolino bolou então o sistema, de atendimento direto aos veículos."
+        },
+        {
+          "letter": "D",
+          "text": "Diolino bolou, então, o sistema de atendimento direto aos veículos."
+        },
+        {
+          "letter": "E",
+          "text": "Diolino bolou, então o sistema de atendimento direto aos veículos."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A palavra saíam (. 29) contém hiato acentuado. Deve também ser acentuado o hiato de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "juizes"
+        },
+        {
+          "letter": "B",
+          "text": "rainha"
+        },
+        {
+          "letter": "C",
+          "text": "coroo"
+        },
+        {
+          "letter": "D",
+          "text": "veem"
+        },
+        {
+          "letter": "E",
+          "text": "suada"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A leitura atenta do Texto III mostra que Ricardo",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "trabalhava no setor de financiamento de material de pesca."
+        },
+        {
+          "letter": "B",
+          "text": "dava pouca importância aos pescadores simples do quebra-mar."
+        },
+        {
+          "letter": "C",
+          "text": "praticava a pesca por diletantismo nas horas de folga ou de lazer."
+        },
+        {
+          "letter": "D",
+          "text": "era um assíduo frequentador da beira do mar no Aterro do Flamengo."
+        },
+        {
+          "letter": "E",
+          "text": "dava mais importância ao ritual de preparação para a pescaria do que ao esporte."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "No seguinte trecho do Texto III, a inversão das palavras, proposta entre colchetes, acarreta alteração semântica:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "longa tarde de verão (. 1) [tarde longa de verão]"
+        },
+        {
+          "letter": "B",
+          "text": "trajes simples ou ordinários (. 8) [trajes ordinários ou simples]"
+        },
+        {
+          "letter": "C",
+          "text": "maior sensibilidade à fisgada (. 19) [sensibilidade maior à fisgada]"
+        },
+        {
+          "letter": "D",
+          "text": "sempre preocupados e tensos (. 26-27) [preocupados e sempre tensos]"
+        },
+        {
+          "letter": "E",
+          "text": "costuma confessar Ricardo (. 31) [Ricardo costuma confessar.]"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto III: “Com preguiça, o sol começava a esconder-se atrás dos edifícios” (. 3-4) A reescritura que obedece à norma-padrão quanto à colocação pronominal é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atrás dos edifícios, com preguiça, o sol tinha escondido-se."
+        },
+        {
+          "letter": "B",
+          "text": "O sol se a esconder começou com preguiça atrás dos edifícios."
+        },
+        {
+          "letter": "C",
+          "text": "Começaria o sol se a esconder atrás dos edifícios com preguiça."
+        },
+        {
+          "letter": "D",
+          "text": "Se começava o sol, com preguiça, a esconder atrás dos edifícios."
+        },
+        {
+          "letter": "E",
+          "text": "Com preguiça, começava o sol a se esconder atrás dos edifícios."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Considere a seguinte passagem do Texto III: “A uma dezena de metros, olhos curiosos viam o intruso montar o caniço” (. 21-22) A reescritura na qual a regência do verbo destacada NÃO está de acordo com a norma-padrão é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A uma dezena de metros, olhos curiosos espiavam o intruso, que montava seu caniço."
+        },
+        {
+          "letter": "B",
+          "text": "A uma dezena de metros, olhos curiosos observavam o intruso a montar o caniço."
+        },
+        {
+          "letter": "C",
+          "text": "A uma dezena de metros, olhos curiosos assistiam o intruso montar o caniço."
+        },
+        {
+          "letter": "D",
+          "text": "A uma dezena de metros, olhos curiosos espreitavam o intruso montando o caniço."
+        },
+        {
+          "letter": "E",
+          "text": "A uma dezena de metros, olhos curiosos deleitavam-se com o intruso a montar seu caniço."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A concordância estabelecida com o verbo destacado está de acordo com as exigências da norma-padrão da língua portuguesa em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os caniços de pesca pode ser comprado pela internet."
+        },
+        {
+          "letter": "B",
+          "text": "Já não se fazem mais caniços de pesca como antigamente."
+        },
+        {
+          "letter": "C",
+          "text": "Haviam muitos anos que eu não levava caniços de pesca para o quebra-mar."
+        },
+        {
+          "letter": "D",
+          "text": "Bastava apenas dois caniços de pesca para Ricardo."
+        },
+        {
+          "letter": "E",
+          "text": "O caniço dos pescadores eram os melhores da praia."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Em qual das alterações feitas em “ainda fiel à boa técnica” (. 25 do Texto III) o emprego do acento de crase NÃO está de acordo com a norma-padrão?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ainda fiel àquela técnica"
+        },
+        {
+          "letter": "B",
+          "text": "ainda fiel à toda técnica"
+        },
+        {
+          "letter": "C",
+          "text": "ainda fiel à sua técnica"
+        },
+        {
+          "letter": "D",
+          "text": "ainda fiel à velha técnica"
+        },
+        {
+          "letter": "E",
+          "text": "ainda fiel à técnica de sempre"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "Assim como ocorre com a palavra quebra-mar (. 5 do Texto III), emprega-se obrigatoriamente o hífen, de acordo com o sistema ortográfico vigente, em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "casa-comercial"
+        },
+        {
+          "letter": "B",
+          "text": "linha-de-passe"
+        },
+        {
+          "letter": "C",
+          "text": "peixe-espada"
+        },
+        {
+          "letter": "D",
+          "text": "pedra-fundamental"
+        },
+        {
+          "letter": "E",
+          "text": "sala-de-jantar"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa I",
+      "statement": "A presença ou ausência de acento gráfico nem sempre se repete quando uma palavra está no singular ou no plural. Quanto ao emprego do acento gráfico, a seguinte palavra se altera quando vai para o plural:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "item"
+        },
+        {
+          "letter": "B",
+          "text": "viúva"
+        },
+        {
+          "letter": "C",
+          "text": "açúcar"
+        },
+        {
+          "letter": "D",
+          "text": "fiel"
+        },
+        {
+          "letter": "E",
+          "text": "técnica"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-3-pt"
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica I",
+      "statement": "O certificado digital, emitido por uma Autoridade Certificadora (AC), visa a prover uma identidade virtual que permite a identificação segura e inequívoca do ator de uma mensagem ou transação feita em meios eletrônicos. Dentre as informações presentes no certificado digital, emitido por uma AC para um indivíduo, existe a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "chave privada da AC"
+        },
+        {
+          "letter": "B",
+          "text": "chave pública da AC"
+        },
+        {
+          "letter": "C",
+          "text": "chave privada do indivíduo"
+        },
+        {
+          "letter": "D",
+          "text": "chave pública do indivíduo"
+        },
+        {
+          "letter": "E",
+          "text": "assinatura digital do indivíduo"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica I",
+      "statement": "Uma das opções para manipular arquivos no Windows 8 é usar o mouse para arrastar e copiar ou mover pastas. Quando o mouse está na sua configuração normal (click com o botão esquerdo), para copiar um arquivo entre duas pastas no mesmo disco, sem apagá-lo na pasta original, é possível:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "arrastar o arquivo com o botão direito, soltá-lo na pasta destino e escolher a opção “Copiar aqui”."
+        },
+        {
+          "letter": "B",
+          "text": "arrastar o arquivo com o botão esquerdo, soltá-lo na pasta destino e escolher a opção “Copiar aqui”."
+        },
+        {
+          "letter": "C",
+          "text": "arrastar o arquivo com o botão esquerdo, apertando também a tecla Shift."
+        },
+        {
+          "letter": "D",
+          "text": "arrastar o arquivo com o botão esquerdo, apertando também a tecla Alt."
+        },
+        {
+          "letter": "E",
+          "text": "selecionar o arquivo, apertar Ctrl-X, clicar na pasta destino e teclar Ctrl-V."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica I",
+      "statement": "A Figura abaixo apresenta parte de uma planilha Excel composta de duas tabelas. A tabela à esquerda (A1:C4) descreve uma compra de alguns produtos. A tabela à direita (E1:F5) descreve os preços unitários dos produtos em estoque, pelo seu código. Na tabela à esquerda, a coluna Preço Total representa o preço unitário do produto comprado, encontrado na outra tabela, multiplicado pela quantidade do produto comprado. Que fórmula pode ser usada, na posição C2, para calcular o preço total da compra daquele produto?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q23-excel.png",
+          "alt": "Planilha Excel com duas tabelas de produtos, quantidades e preços unitários.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "=VLOOKUP($E$2:$F$5;A2;2;FALSE)*B2"
+        },
+        {
+          "letter": "B",
+          "text": "=VLOOKUP(A2;$E$2:$F$5;2;FALSE)*B2"
+        },
+        {
+          "letter": "C",
+          "text": "=HLOOKUP(A2;$E$2:$F$5;2;FALSE)*B2"
+        },
+        {
+          "letter": "D",
+          "text": "=HLOOKUP($E$2:$F$5;A2;2;TRUE)*B2"
+        },
+        {
+          "letter": "E",
+          "text": "=HLOOKUP(A2;$E$2:$F$5;2;TRUE)*B2"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica I",
+      "statement": "Uma das características interessantes de uma URL é poder conter o nome de um usuário e uma senha ao acessar um recurso. Qual a URL correta para usar o endereço http://testes. cesgranrio.org.br com o usuário candidato e a senha segredo?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "http://candidato:segredo@testes.cesgranrio.org.br"
+        },
+        {
+          "letter": "B",
+          "text": "http://candidato$segredo!testes.cesgranrio.org.br"
+        },
+        {
+          "letter": "C",
+          "text": "http://candidato!segredo:testes.cesgranrio.org.br"
+        },
+        {
+          "letter": "D",
+          "text": "http://candidato&segredo/testes.cesgranrio.org.br"
+        },
+        {
+          "letter": "E",
+          "text": "http://candidato@segredo//testes.cesgranrio.org.br"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica I",
+      "statement": "Um navegador Chrome permite que seja utilizado o modo incógnito. O que é garantido nesse modo?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "O empregador não poderá ver o que o seu funcionário está fazendo."
+        },
+        {
+          "letter": "B",
+          "text": "Os sites que um usuário visita não detectam seu endereço IP."
+        },
+        {
+          "letter": "C",
+          "text": "Os cookies de um usuário serão salvos com uma senha de acesso privada."
+        },
+        {
+          "letter": "D",
+          "text": "A história de navegação de um usuário não será salva."
+        },
+        {
+          "letter": "E",
+          "text": "Toda a comunicação será feita pelo protocolo seguro https."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação I",
+      "statement": "J é portador de necessidades especiais e pretende ingreso sar no serviço público. Nos termos da Lei n 8.112/1990, às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras. Para tais pessoas, serão reservadas, das vagas oferecidas no concurso, até",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "5%"
+        },
+        {
+          "letter": "B",
+          "text": "10%"
+        },
+        {
+          "letter": "C",
+          "text": "15%"
+        },
+        {
+          "letter": "D",
+          "text": "20%"
+        },
+        {
+          "letter": "E",
+          "text": "30%"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação I",
+      "statement": "W é docente da UNIRIO e propõe a criação de entes que possam incrementar a atuação da Universidade. Havendo necessidade de incrementar e operacionalizar a consecução de sua missão, princípios e objetivos, a UNIRIO, nos termos do seu Estatuto, poderá criar",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Organizações Sociais"
+        },
+        {
+          "letter": "B",
+          "text": "Fundações de Apoio"
+        },
+        {
+          "letter": "C",
+          "text": "Parcerias privadas"
+        },
+        {
+          "letter": "D",
+          "text": "Órgãos descentralizados"
+        },
+        {
+          "letter": "E",
+          "text": "Institutos de Pesquisa"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação I",
+      "statement": "As regras de acumulação de cargos previstas no sistema jurídico pátrio são rígidas. Nos casos em que não é possível a acumulação de cargos ou quando o limite de acumulação já foi atingido, como no caso de médico que acumula dois cargos públicos de médico, para evitar ileo galidade, a Lei n 8.112/1990 estabelece que no ato da posse, o empossando apresente declaração de não exercício de outra(o)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "inserção comunitária"
+        },
+        {
+          "letter": "B",
+          "text": "atividade filantrópica"
+        },
+        {
+          "letter": "C",
+          "text": "função social"
+        },
+        {
+          "letter": "D",
+          "text": "emprego privado"
+        },
+        {
+          "letter": "E",
+          "text": "cargo público"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação I",
+      "statement": "J é servidor público federal e busca praticar os seus atos obediente às regras de conduta estabelecidas pelo Deo creto n 1.171/1994. Nos termos do referido Código de Ética Profissional, a moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. Nesse contexto, o que poderá consolidar a moralidade do ato administrativo será o equilíbrio entre a legalidade na conduta do servidor público e a sua",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "finalidade"
+        },
+        {
+          "letter": "B",
+          "text": "ideologia"
+        },
+        {
+          "letter": "C",
+          "text": "capacitação"
+        },
+        {
+          "letter": "D",
+          "text": "articulação"
+        },
+        {
+          "letter": "E",
+          "text": "perspectiva"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação I",
+      "statement": "T ingressa nos quadros de nível médio da UNIRIO, após concorrido concurso público. Sendo cidadão interessado na participação política, ele busca saber das condições de atuação interna para contribuir com o crescimento de sua categoria e melhoria das condições de trabalho. Nessa pesquisa, defronta-se com a organização do Conselho Universitário (CONSUNI), órgão máximo de deliberação coletiva da UNIRIO que, de acordo com o Estatuto da Universidade Federal do Estado do Rio de Janeiro, dentre outros integrantes, tem representantes técnico- -administrativos do quadro permanente, eleitos por seus pares, sendo no número total de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "três"
+        },
+        {
+          "letter": "B",
+          "text": "quatro"
+        },
+        {
+          "letter": "C",
+          "text": "cinco"
+        },
+        {
+          "letter": "D",
+          "text": "seis"
+        },
+        {
+          "letter": "E",
+          "text": "sete"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A UML (Unified Modeling Language) é uma linguagem de especificação de software orientado a objetos. Em uma modelagem orientada a objetos, os três relacionamentos mais importantes são as dependências, as generalizações e as associações. O analista Antônio começou a fazer um projeto usando a UML, e a primeira ação foi modelar a empresa e seus departamentos, numa forma simples de agregação “Todo/Parte”, conforme está ilustrado na Figura abaixo: Todo Parte Empresa Departamento Agregação A agregação que a Figura ilustra é um tipo especial de",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q31-agregacao.png",
+          "alt": "Diagrama UML de agregação Todo/Parte entre Empresa e Departamento.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "dependência"
+        },
+        {
+          "letter": "B",
+          "text": "generalização"
+        },
+        {
+          "letter": "C",
+          "text": "associação"
+        },
+        {
+          "letter": "D",
+          "text": "classe"
+        },
+        {
+          "letter": "E",
+          "text": "método"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere-se o código Python abaixo.\ndef checa_lista( list ):\nelem = list[ 0 ]\nfor a in list:\nif a > elem:\nelem = a\nreturn elem\nprint(checa_lista([4, 4, 8, -3]))\nO que será impresso?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "8"
+        },
+        {
+          "letter": "C",
+          "text": "13"
+        },
+        {
+          "letter": "D",
+          "text": "16"
+        },
+        {
+          "letter": "E",
+          "text": "-3"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Alguns comandos importantes do Sistema Operacional Windows podem ser acionados por meio de um atalho (tecla(s) pressionada(s) em conjunto). Um desses atalhos é o Ctrl + Z, que tem a seguinte função:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "alterna aplicativos abertos."
+        },
+        {
+          "letter": "B",
+          "text": "atualiza a janela ativa (refresh)."
+        },
+        {
+          "letter": "C",
+          "text": "copia o item selecionado (copy)."
+        },
+        {
+          "letter": "D",
+          "text": "cola o item selecionado (paste)."
+        },
+        {
+          "letter": "E",
+          "text": "desfaz uma ação realizada."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Linux foi criado tendo por base o padrão POSIX (Portable Operating System Interface Unix), desenvolvido pelo IEEE (Instituto de Engenheiros Elétrico Eletrônicos) para uniformizar as características dos sistemas baseados em Unix. Quanto a esse Sistema Operacional Linux, tem-se que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "usa letras (como C: ou D:) para mostrar as partições do seu PC, como no Windows."
+        },
+        {
+          "letter": "B",
+          "text": "usuários comuns podem receber privilégios de root, digitando “su” e a senha do superusuário."
+        },
+        {
+          "letter": "C",
+          "text": "um usuário pode permitir que outro usuário edite seus arquivos e pastas, dando-lhe permissões de leitura (r) e escrita (w), mas não pode dar permissão de execução."
+        },
+        {
+          "letter": "D",
+          "text": "o Filesystem, ou sistema de arquivos, não é o padrão que o Linux usa para ler e guardar dados nos diversos dispositivos de armazenamento."
+        },
+        {
+          "letter": "E",
+          "text": "ele é um Sistema multiusuário, mas não é um Sistema multitarefa."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um sistema operacional deve ter o completo domínio sobre os recursos da máquina. O escalonamento de recursos, o controle de entrada e saída (E/S), a gerência da memória, a gerência do processador, o escalonamento de processos e a segurança são funções que o sistema operacional deve exercer. Um conceito fundamental em todos os sistemas operacionais é o processo, que significa",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "basicamente um programa em execução"
+        },
+        {
+          "letter": "B",
+          "text": "atividades para gerenciar a memória"
+        },
+        {
+          "letter": "C",
+          "text": "chamadas ao sistema (system calls)"
+        },
+        {
+          "letter": "D",
+          "text": "um serviço oferecido pelo sistema operacional"
+        },
+        {
+          "letter": "E",
+          "text": "um controlador das entradas e saídas"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um sistema operacional permite que o usuário manipule vários tipos de arquivos e efetue operações que são realizadas sobre eles ou sobre seu conteúdo. Assim sendo, um arquivo do tipo",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "bloco é utilizado para modelar impressoras, modems e outros dispositivos que aceitam ou dão como saída um fluxo de caracteres."
+        },
+        {
+          "letter": "B",
+          "text": "binário, em geral, é usado nas operações de entrada e saída realizadas caractere a caractere de modo sequencial."
+        },
+        {
+          "letter": "C",
+          "text": "socket faz referência a outro arquivo ou diretório em outra localização do sistema de arquivos."
+        },
+        {
+          "letter": "D",
+          "text": "pipe é um canal de comunicação, ou um redirecionamento de dados entre dois processos."
+        },
+        {
+          "letter": "E",
+          "text": "caractere é utilizado para definir e configurar discos rígidos e fitas magnéticas."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma rede local foi configurada com um hub simples (que opera como um repetidor) com as interfaces 100BaseT operando em modo half-duplex. As informações apresentadas acima permitem afirmar que a topologia física, a topologia lógica, a taxa de transmissão utilizada e o meio de transmissão usado para ligar as estações ao hub são, respectivamente,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "barra, estrela, 10 Mbps, par trançado"
+        },
+        {
+          "letter": "B",
+          "text": "barra, estrela, 10 Gbps, fibra óptica"
+        },
+        {
+          "letter": "C",
+          "text": "estrela, barra, 10 Mbps, par trançado"
+        },
+        {
+          "letter": "D",
+          "text": "estrela, barra, 100 Mbps, cabo coaxial"
+        },
+        {
+          "letter": "E",
+          "text": "estrela, barra, 100 Mbps, par trançado"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Tanto no Modelo OSI quanto na arquitetura do IETF (referência para a Internet), há uma camada responsável pela comunicação fim a fim, que pode, entre outros serviços, garantir a entrega de unidades de informação de uma ponta à outra da rede, oferecendo um serviço confiável. A camada responsável por essa funcionalidade, com o protocolo que oferece um serviço confiável operando nessa camada no modelo do IETF, é a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Camada de MAC com CSMA/CD"
+        },
+        {
+          "letter": "B",
+          "text": "Camada de Rede com IP"
+        },
+        {
+          "letter": "C",
+          "text": "Camada de Rede com TCP/IP"
+        },
+        {
+          "letter": "D",
+          "text": "Camada de Transporte com TCP"
+        },
+        {
+          "letter": "E",
+          "text": "Camada de Transporte com UDP"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura da internet, também conhecida como Arquitetura do IETF, há uma camada conhecida como “Camada Inter-redes”, na qual se utiliza o protocolo",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "IP, que fornece um serviço de datagrama"
+        },
+        {
+          "letter": "B",
+          "text": "IP, que fornece um serviço de circuito virtual"
+        },
+        {
+          "letter": "C",
+          "text": "HTTP, que fornece um serviço de datagrama"
+        },
+        {
+          "letter": "D",
+          "text": "TCP, que fornece um serviço de circuito virtual"
+        },
+        {
+          "letter": "E",
+          "text": "UDP, que fornece um serviço de datagrama"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para poder executar uma instrução, o processador usa uma pequena memória interna, conhecida como registradores, para armazenar as instruções e dados temporariamente. Dentre os principais registradores de controle e estado, aquele que é dedicado para conter o endereço da próxima instrução a ser lida é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ponteiro de Pilha (SP - Stack Pointer)"
+        },
+        {
+          "letter": "B",
+          "text": "Contador de Programa (PC - Program Counter)"
+        },
+        {
+          "letter": "C",
+          "text": "Registrador de Instrução (IR - Instruction Register)"
+        },
+        {
+          "letter": "D",
+          "text": "Registrador de Endereço de Memória (MAR - Memory Address Register)"
+        },
+        {
+          "letter": "E",
+          "text": "Registrador de Buffer de Memória (MBR - Memory Buffer Register)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A memória flash é uma memória semicondutora usada nas aplicações, tanto como memória interna como externa. O tipo de memória flash que proporciona acesso aleatório de alta velocidade e pode ler e escrever dados para locais específicos e recuperar um único byte é a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "OR"
+        },
+        {
+          "letter": "B",
+          "text": "AND"
+        },
+        {
+          "letter": "C",
+          "text": "NOR"
+        },
+        {
+          "letter": "D",
+          "text": "NAND"
+        },
+        {
+          "letter": "E",
+          "text": "XOR"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O processador é responsável por obter e armazenar os dados na memória principal quando usa os modos de E/S (Entrada/Saída) programada e por interrupção. A alternativa a esses modos, na qual o módulo de E/S e a memória principal trocam dados diretamente, sem envolvimento do processador, é conhecida como",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "E/S Balanceada"
+        },
+        {
+          "letter": "B",
+          "text": "E/S Mapeada na Memória"
+        },
+        {
+          "letter": "C",
+          "text": "E/S Multiplexada"
+        },
+        {
+          "letter": "D",
+          "text": "Arbitração de Barramento"
+        },
+        {
+          "letter": "E",
+          "text": "Acesso Direto à Memória"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma empresa utiliza a técnica de defesa em profundidade e tem um perímetro de segurança composto por elementos independentes que visam a proteger a rede interna. Diante de um ataque provocado por um verme (worm) que produz uma inundação, o componente do perímetro capaz de alertar os administradores da rede sobre esse ataque é a(o)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "DMZ"
+        },
+        {
+          "letter": "B",
+          "text": "IDS"
+        },
+        {
+          "letter": "C",
+          "text": "Firewall Proxy"
+        },
+        {
+          "letter": "D",
+          "text": "Firewall com estado"
+        },
+        {
+          "letter": "E",
+          "text": "Firewall sem estado"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um montador de computadores quer testar uma fonte ATX12V v2.x que possui o conector da placa-mãe de 24 pinos. Para colocar essa fonte em operação sobre a bancada, o montador deve interligar dois pinos do conector de 24 pinos antes de ela ser energizada. Os pinos que devem ser interligados são os seguintes:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "PS_ON# e COM"
+        },
+        {
+          "letter": "B",
+          "text": "PS_ON# e +5VDC"
+        },
+        {
+          "letter": "C",
+          "text": "PS_ON# e +12VDC"
+        },
+        {
+          "letter": "D",
+          "text": "PWR_OK e COM"
+        },
+        {
+          "letter": "E",
+          "text": "PWR_OK e +12VDC"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O desenvolvimento de sistemas Web deve incorporar as\npráticas de segurança da informação para evitar o com-\nprometimento de informações sensíveis. Considere-se\nque uma aplicação recebe um dado não confiável do pa-\nrâmetro id de uma URL através da execução do método\nrequest.getParameter(\"id\") e o usa na construção\nda consulta SQL a seguir.\nString query = \"SELECT * FROM clientes WHERE\nclienteID='\" + request.getParameter(\"id\") +\n\"'\";\nEssa aplicação está vulnerável e sujeita ao ataque de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "XML External Entity (XXE)"
+        },
+        {
+          "letter": "B",
+          "text": "Cross-Site Scripting (XXS)"
+        },
+        {
+          "letter": "C",
+          "text": "Cross-Site Request Forgery (CSRF)"
+        },
+        {
+          "letter": "D",
+          "text": "Injection"
+        },
+        {
+          "letter": "E",
+          "text": "Phishing"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os serviços de segurança oferecem um tipo específico de proteção aos recursos do sistema e visam a satisfazer os requisitos da política de segurança ou do usuário. O serviço de segurança que visa a confirmar que a origem dos dados recebidos ou a entidade associada em uma comunicação são exatamente quem reivindicam ser é o de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "autenticação"
+        },
+        {
+          "letter": "B",
+          "text": "irretratabilidade"
+        },
+        {
+          "letter": "C",
+          "text": "controle de acesso"
+        },
+        {
+          "letter": "D",
+          "text": "integridade dos dados"
+        },
+        {
+          "letter": "E",
+          "text": "confidencialidade dos dados"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O resumo de mensagem é um mecanismo de segurança utilizado no controle de integridade de dados. Os algoritmos que produzem digests são as opções mais comuns para esse controle, embora estejam sujeitos ao efeito da colisão. Dentre os algoritmos listados abaixo, aquele que tem menos chance de gerar uma colisão é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "MD5"
+        },
+        {
+          "letter": "B",
+          "text": "SHA1"
+        },
+        {
+          "letter": "C",
+          "text": "SHA256"
+        },
+        {
+          "letter": "D",
+          "text": "SHA384"
+        },
+        {
+          "letter": "E",
+          "text": "SHA512"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma comunicação segura deve adotar controles de integridade, autenticidade e sigilo para proteger os dados que trafegam na rede. Uma Virtual Private Network (VPN) possibilita o estabelecimento de uma comunicação segura entre um host e um gateway. Um exemplo de um protocolo de comunicação seguro utilizado em uma VPN é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "UDP"
+        },
+        {
+          "letter": "B",
+          "text": "TCP"
+        },
+        {
+          "letter": "C",
+          "text": "ESP"
+        },
+        {
+          "letter": "D",
+          "text": "FTP"
+        },
+        {
+          "letter": "E",
+          "text": "HTTP"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja o seguinte programa Python, armazenado no arquivo P2.py: v1='Rio de Janeiro' v2=v1.split('o') v3=[v2[0]+v2[1][::1]+v2[2][::]] print(v3) O que será exibido pelo comando print(v3) quando esse programa for executado por meio do IDLE?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "['Ri de Janeir']"
+        },
+        {
+          "letter": "B",
+          "text": "[\"]"
+        },
+        {
+          "letter": "C",
+          "text": "['rienaJ ed ']"
+        },
+        {
+          "letter": "D",
+          "text": "['Rio de Janeiro']"
+        },
+        {
+          "letter": "E",
+          "text": "['orienaJ ed oiR']"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A UML possui vários tipos de diagramas de interação, entre os quais está o diagrama de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "transição de estados"
+        },
+        {
+          "letter": "B",
+          "text": "casos de uso"
+        },
+        {
+          "letter": "C",
+          "text": "atividades"
+        },
+        {
+          "letter": "D",
+          "text": "objetos"
+        },
+        {
+          "letter": "E",
+          "text": "comunicação"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em orientação a objetos, uma classe abstrata é uma classe que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "possui apenas métodos estáticos."
+        },
+        {
+          "letter": "B",
+          "text": "não pode ser instanciada."
+        },
+        {
+          "letter": "C",
+          "text": "não possui métodos."
+        },
+        {
+          "letter": "D",
+          "text": "não possui variáveis de instância."
+        },
+        {
+          "letter": "E",
+          "text": "não pode ter subclasses."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um diagrama de contexto mostra as interações existentes entre um sistema em análise e as entidades externas a esse sistema. Na análise orientada a objetos com UML, o contexto de um sistema é adequadamente descrito por meio de um diagrama de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "classes conceituais"
+        },
+        {
+          "letter": "B",
+          "text": "classes de design"
+        },
+        {
+          "letter": "C",
+          "text": "casos de uso"
+        },
+        {
+          "letter": "D",
+          "text": "atividades"
+        },
+        {
+          "letter": "E",
+          "text": "entidades e relacionamentos"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O administrador de um SGBDR deseja retirar todos os privilégios que o usuário USR005 possui sobre a tabela TBLK3. Isso deve ser feito por meio do comando SQL",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "DROP FROM USR005 ALL PRIVILEGES ON TBLK3"
+        },
+        {
+          "letter": "B",
+          "text": "REVOKE FROM USR005 ALL ON TBLK3"
+        },
+        {
+          "letter": "C",
+          "text": "DELETE * ON TBLK3 FROM USR005"
+        },
+        {
+          "letter": "D",
+          "text": "REVOKE ALL ON TBLK3 FROM USR005"
+        },
+        {
+          "letter": "E",
+          "text": "DROP ALL ON TBLK3 FROM USR005"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere que CLY e CLZ sejam classes, e que ITX seja uma interface. Sejam as seguintes relações entre esses elementos de modelagem: • CLZ é uma subclasse de CLY • CLZ realiza ITX Qual diagrama de classes UML representa de forma correta essas relações?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q54-a.png",
+            "alt": "Diagrama UML da alternativa A com ITX, CLY e CLZ.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q54-b.png",
+            "alt": "Diagrama UML da alternativa B com ITX, CLY e CLZ.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q54-c.png",
+            "alt": "Diagrama UML da alternativa C com ITX, CLY e CLZ.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q54-d.png",
+            "alt": "Diagrama UML da alternativa D com ITX, CLY e CLZ.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q54-e.png",
+            "alt": "Diagrama UML da alternativa E com ITX, CLY e CLZ.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 11,
+      "sourcePages": [
+        11,
+        12
+      ],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O código a seguir exibe parte de um programa Python que tem por objetivo retirar um elemento de uma pilha (variável stack) de strings e exibir no console o valor do elemento retirado. def empty(s): if len(s)==0: return True else: return False def pop(s): #falta a implementação #desta função stack=['calça','meias','paletó','gravata','camisa'] if not empty(stack): print(pop(stack)) else: print('Pilha vazia') A pilha foi concebida de modo que o seu topo é o primeiro elemento de uma lista (variável stack). Qual versão da função pop(s) fará com que o programa acima alcance o seu objetivo?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "def pop(s): return s.pop()"
+        },
+        {
+          "letter": "B",
+          "text": "def pop(s): temp=s[0] s.remove(s[0]) return temp"
+        },
+        {
+          "letter": "C",
+          "text": "def pop(s): return s.pop(-1)"
+        },
+        {
+          "letter": "D",
+          "text": "def pop(s): temp=s[0] s=s[1:] return temp"
+        },
+        {
+          "letter": "E",
+          "text": "def pop(s): temp=s[-1] s=s[-1:1:-1] return temp os"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Deseja-se conhecer os nomes dos nadadores brasileiros (PAIS='BRA') que conquistaram medalhas de ouro (COLOCACAO=1), juntamente com a quantidade de medalhas de ouro que cada um conquistou. Os dados devem estar ordenados em ordem decrescente de número de medalhas conquistadas. Qual consulta SQL executa o que foi pedido?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "SELECT A.NOME, COUNT(*)\nFROM ATLETA A, RESULTADO R\nWHERE A.NUMERO=R.NUM_ATL AND R.COLOCACAO=1 AND A.PAIS='BRA'\nGROUP BY A.NUMERO\nORDER BY COUNT(*) DESC"
+        },
+        {
+          "letter": "B",
+          "text": "SELECT A.NOME, COUNT(*)\nFROM RESULTADO R, ATLETA A\nWHERE A.NUMERO=R.NUM_ATL AND R.COLOCACAO=1 AND A.PAIS='BRA'\nORDER BY COUNT(R.COLOCACAO) DESC"
+        },
+        {
+          "letter": "C",
+          "text": "SELECT NOME, COUNT(*)\nFROM RESULTADO, ATLETA\nWHERE NUMERO=NUM_ATL AND COLOCACAO=1 AND PAIS='BRA'\nGROUP BY NOME\nORDER BY COUNT(*) DESC"
+        },
+        {
+          "letter": "D",
+          "text": "SELECT A.NOME, COUNT(*)\nFROM ATLETA A, RESULTADO R\nHAVING A.NUMERO=NUM_ATL AND R.COLOCACAO=1 AND A.PAIS='BRA'\nGROUP BY A.NOME\nORDER BY COUNT(*) DESC"
+        },
+        {
+          "letter": "E",
+          "text": "SELECT A.NOME, COUNT(*)\nFROM ATLETA A, RESULTADO R\nWHERE A.NUMERO=NUM_ATL AND R.COLOCACAO=1\nGROUP BY A.NOME\nHAVING A.PAIS='BRA'\nORDER BY COUNT(*) DESC"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "ctx-natacao-sql"
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Figura a seguir exibe uma possível configuração das tabelas do banco de dados de provas de natação em que os dados armazenados são consistentes com as restrições definidas para essas tabelas. Qual comando SQL irá produzir um erro quando for executado?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q57-tabelas.png",
+          "alt": "Tabelas ATLETA, PROVA e RESULTADO preenchidas com registros de provas de natação.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "INSERT INTO RESULTADO VALUES(1022,'HL5',4,'22,01')"
+        },
+        {
+          "letter": "B",
+          "text": "DELETE FROM ATLETA WHERE PAIS='MEX'"
+        },
+        {
+          "letter": "C",
+          "text": "UPDATE PROVA SET DESCRICAO='200 MTS LIVRES - MASC' WHERE CODIGO='HL10'"
+        },
+        {
+          "letter": "D",
+          "text": "UPDATE RESULTADO SET NUM_ATL=1009 WHERE NUM_ATL=1021 AND COD_PRV='HL5'"
+        },
+        {
+          "letter": "E",
+          "text": "DELETE FROM PROVA WHERE CODIGO='HL10'"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "ctx-natacao-sql"
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 14,
+      "sourcePages": [
+        14,
+        15
+      ],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A empresa que irá administrar o estacionamento de um clube decidiu desenvolver um sistema de informação específico para isso. Apenas os sócios poderão ter acesso ao estacionamento. Assim sendo, o sócio que tiver interesse em usar o estacionamento terá de procurar o balcão da empresa para se registrar no sistema. No ato do registro, serão informados o nome do sócio e a sua matrícula no clube, além de ser gerado, automaticamente, o número do cartão de acesso ao estacionamento e a data de validade desse cartão. Cada cartão só poderá ser usado por um único sócio. Após ser cadastrado no sistema, um sócio poderá registrar os dados (placa, modelo e cor) dos veículos que ele irá estacionar. Um veículo só pode ser registrado por um único sócio. O cadastramento dos veículos é obrigatório, pois uma câmera de vídeo irá capturar os caracteres das placas para verificar se eles estão devidamente cadastrados. Caso não o estejam, a cancela que dá acesso ao estacionamento não será aberta. Após a saída de um veículo, o sistema irá registrar o período em que ele ficou no estacionamento. Esse registro irá conter a data e a hora de entrada, a data e a hora de saída, e o valor a ser pago pela estadia. No final do mês, será gerado um boleto para cada sócio que utilizou o estacionamento durante o mês em questão. O boleto terá um número de código de barra, a data de vencimento e o valor a ser pago. Quando o boleto for pago, será inserido no sistema um registro de pagamento, que irá informar o número do banco em que o boleto foi pago e a data do pagamento. Qual diagrama de classes conceituais representa adequadamente os conceitos envolvidos no negócio descrito acima e as relações entre esses conceitos?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q58-a.png",
+            "alt": "Diagrama de classes conceituais da alternativa A para o sistema de estacionamento.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q58-b.png",
+            "alt": "Diagrama de classes conceituais da alternativa B para o sistema de estacionamento.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q58-c.png",
+            "alt": "Diagrama de classes conceituais da alternativa C para o sistema de estacionamento.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q58-d.png",
+            "alt": "Diagrama de classes conceituais da alternativa D para o sistema de estacionamento.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q58-e.png",
+            "alt": "Diagrama de classes conceituais da alternativa E para o sistema de estacionamento.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Figura abaixo exibe uma tabela pertencente a um banco de dados Relacional. Essa tabela é composta por 5 colunas (A, B, C, D e E), todas contendo cadeias de caracteres. Os campos em branco contêm o valor nulo (NULL). Tomando por base apenas os valores presentes na tabela acima, qual conjunto de colunas é uma chave primária válida para essa tabela?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q59-tabela.png",
+          "alt": "Tabela relacional com 5 colunas A, B, C, D e E e valores de exemplo.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "(A)"
+        },
+        {
+          "letter": "B",
+          "text": "(A, B)"
+        },
+        {
+          "letter": "C",
+          "text": "(C, E)"
+        },
+        {
+          "letter": "D",
+          "text": "(B, E, C)"
+        },
+        {
+          "letter": "E",
+          "text": "(E, D, C)"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Figura a seguir representa um diagrama E-R. Seja x uma instância de K, y uma instância de L e z uma instância de M. A cardinalidade máxima exibida logo abaixo da entidade L significa que",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-tecnico-ti/assets/q60-er.png",
+          "alt": "Diagrama E-R com entidades K, L e M ligadas ao relacionamento R.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um par (x,z) pode estar associado a muitas instâncias de L."
+        },
+        {
+          "letter": "B",
+          "text": "a entidade L possui muitas instâncias que participam de R."
+        },
+        {
+          "letter": "C",
+          "text": "uma instância de K pode estar associada a muitas instâncias L."
+        },
+        {
+          "letter": "D",
+          "text": "uma instância de M pode estar associada a, no máximo, uma instância de L."
+        },
+        {
+          "letter": "E",
+          "text": "a relação R possui muitas instâncias de L."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

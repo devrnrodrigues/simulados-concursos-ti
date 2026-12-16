@@ -1,0 +1,160 @@
+{
+  "id": "cesgranrio-unirio-42-2019-analista-ti",
+  "title": "UNIRIO - Edital nº 42/2019 - Analista de Tecnologia da Informação",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "Fundação Cesgranrio",
+  "boardAcronym": "CESGRANRIO",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "Prova 9",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital nº 42/2019 - UNIRIO, Anexo I (página 17).",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 1,
+      "details": "1 vaga de ampla concorrência; sem reserva imediata para PcD e PPP devido ao quantitativo, mantido cadastro de reserva",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital nº 42/2019 - UNIRIO, Anexo II (página 19).",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados dimensionando requisitos e funcionalidade do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados, prestar suporte técnico ao usuário e o treinamento, elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos e oferecer soluções para ambientes informatizados e pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "42/2019",
+  "noticeYear": 2019,
+  "examYear": 2019,
+  "noticePublishedAt": "2019-07-04",
+  "examAppliedAt": "2019-11-17",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "discursiveMaxScore": 0,
+  "annulledQuestions": [
+    16
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa II",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "informatica-basica",
+      "name": "Informática Básica II",
+      "startQuestion": 21,
+      "endQuestion": 25,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação II",
+      "startQuestion": 26,
+      "endQuestion": 30,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 70,
+      "questionCount": 40,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 24,
+      "minimumPercentage": 60
+    }
+  ],
+  "sources": {
+    "examFile": "cesgranrio-2019-unirio-analista-de-tecnologia-da-informacao-prova.pdf",
+    "answerKeyFile": "cesgranrio-2019-unirio-enfermeiro-gabarito.pdf",
+    "noticeFile": "unirio-2019-edital-n-42-completo.pdf",
+    "rectificationFile": "unirio-2019-edital-n-42-retificacao.pdf",
+    "answerKeyRoleIdentifier": "PROVA 9 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 2
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "discursiveMaxScore": 0,
+    "passingScore": 42,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos completos até o último dia de inscrição (Estatuto do Idoso, Lei nº 10.741/2003, art. 27, parágrafo único).",
+      "Maior pontuação na prova de Conhecimentos Específicos.",
+      "Maior pontuação na prova de Língua Portuguesa II.",
+      "Maior pontuação na prova de Legislação II.",
+      "Maior idade."
+    ],
+    "notes": "Prova objetiva com 70 questões de 1,0 ponto cada (30 de Conhecimentos Básicos e 40 de Conhecimentos Específicos). É eliminado o candidato que não acertar pelo menos uma questão de cada disciplina de Conhecimentos Básicos, ou obtiver aproveitamento inferior a 60% em Conhecimentos Básicos (18 pontos) ou inferior a 60% em Conhecimentos Específicos (24 pontos).",
+    "sourcePages": "Edital nº 42/2019, subitens 8.3.1 a 8.3.1.4.1 e 9.1 (página 11)."
+  },
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto I",
+      "text": "Obsolescência programada: inimiga ou parceira do consumidor? Obsolescência programada é exercida quando um produto tem vida útil menor do que a tecnologia permitiria, motivando a compra de um novo modelo - eletrônicos, eletrodomésticos e automóveis são 5 exemplos evidentes dessa prática. Uma câmera com uma resolução melhor pode motivar a compra de um novo celular, ainda que o modelo anterior funcione perfeitamente bem. Essa estratégia da indústria pode ser vista como inimiga do consumidor, uma vez que 10 o incentiva a adquirir mais produtos sem realmente necessitar deles. No entanto, traz benefícios, como o acesso às novidades. Planejar inovação é extremamente importante para melhoria e aumento da capacidade técnica de 15 um produto num mercado altamente competitivo. Já imaginou se um carro de hoje fosse igual a um carro dos anos 1970? O desafio é buscar um equilíbrio entre a inovação e a durabilidade. Do ponto de vista técnico, quando as empresas planejam um produto, 20 já tem equipes trabalhando na sucessão dele, pois se trata de uma necessidade de sobrevivência no mercado. Sintomas de obsolescência são facilmente percebidos quando um novo produto oferece caracterís- 25 ticas que os anteriores não tinham, como o uso de reconhecimento facial; ou a queda de desempenho do produto com relação ao atual padrão de mercado, como um smartphone que não roda bem os aplicativos atualizados. Outro sinal é detectado quando 30 não é possível repor acessórios, como carregadores compatíveis, ou mesmo novos padrões, como tipo de bateria, conector de carregamento ou tipos de cartão de um celular, por exemplo. Isso não significa que o consumidor está refém de 35 trocas constantes de equipamento: é possível adiar a substituição de um produto, por meio de upgrades de hardware, como inclusão de mais memória, baterias e acessórios de expansão, pelo menos até o momento em que essa troca não compense financeiramente. 40 Quanto à legalidade, o que se deve garantir é que os produtos mais modernos mantenham a compatibilidade com os anteriores, a fim de que o antigo usuário não seja forçado constantemente à compra de um produto mais novo se não quiser. É importante 45 diferenciá-la da obsolescência perceptiva, que ocorre quando atualizações cosméticas, como um novo design, fazem o produto parecer sem condições de uso, quando não está. É preciso lembrar também que a obsolescência 50 programada se dá de forma diferente em cada tipo de equipamento. Um controle eletrônico de portão tem uma única função e pode ser usado por anos e anos sem alterações ou troca. Já um celular tem maior taxa de obsolescência e pode ter de ser substituído 55 em um ano ou dois, dependendo das necessidades do usuário, que pode desejar fotos de maior resolução ou tela mais brilhante. Essa estratégia traz desafios, como geração do lixo eletrônico. Ao mesmo tempo, a obsolescência 60 deve ser combatida na restrição que possa causar ao usuário, como, por exemplo, uma empresa não mais disponibilizar determinada função que era disponível pelo simples upgrade do sistema operacional, forçando a compra de um aparelho novo. O saldo geral é 65 que as atualizações trazidas pela obsolescência programada trazem benefícios à sociedade, como itens de segurança mais eficientes em carros e conectabilidade imediata e de alta qualidade entre pessoas. É por conta disso que membros de uma mesma família 70 que moram em países diferentes podem conversar diariamente, com um custo relativamente baixo, por voz ou vídeo. Além disso, funcionários podem trabalhar remotamente, com mais qualidade de vida, com ajuda de dispositivos móveis. RAMALHO, N. Obsolescência programada: inimiga ou parceira do consumidor? Disponível em: <https://www. gazetadopovo.com.br/opiniao/artigos/obsolescencia-programada- -inimiga-ou-parceira-do-consumidor-5z4zm6km1pndkokxsbt4v6o96/>. Acesso em: 23 jul. 2019. Adaptado.",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto II",
+      "text": "Estojo escolar Noite dessas, ciscando num desses canais a cabo, vi uns caras oferecendo maravilhas eletrônicas, bastava telefonar e eu receberia um notebook capaz de me ajudar a fabricar um navio, uma estação 5 espacial. Minhas necessidades são mais modestas: tenho um PC mastodôntico, contemporâneo das cavernas da informática. E um laptop da mesma época que começa a me deixar na mão. Como pretendo viajar es- 10 ses dias, habilitei-me a comprar aquilo que os caras anunciavam como o top do top em matéria de computador portátil. No sábado, recebi um embrulho complicado que necessitava de um manual de instruções para ser 15 aberto. Depois de mil operações sofisticadas para minhas limitações, retirei das entranhas de isopor o novo notebook e coloquei-o em cima da mesa. De repente, como vem acontecendo nos últimos tempos, houve um corte na memória e vi diante de mim o meu 20 primeiro estojo escolar. Tinha 5 anos e ia para o jardim de infância. Era uma caixinha comprida, envernizada, com uma tampa que corria nas bordas do corpo principal. Dentro, arrumados em divisões, havia lápis coloridos, 25 um apontador, uma lapiseira cromada, uma régua de 20 cm e uma borracha para apagar meus erros. Da caixinha vinha um cheiro gostoso, cheiro que nunca esqueci e que me tonteava de prazer. Fechei o estojo para proteger aquele cheiro, que ele ficasse ali 30 para sempre, prometi-me economizá-lo. Com avareza, só o cheirava em momentos especiais. Na tampa que protegia estojo e cheiro havia gravado um ramo de rosas muito vermelhas que se destacavam do fundo creme. Amei aquele ramalhete 35 - olhava aquelas rosas e achava que nada podia ser mais bonito. O notebook que agora abro é negro, não tem rosas na tampa e, em matéria de cheiro, é abominável. Cheira vilmente a telefone celular, a cabine de avião, 40 ao aparelho de ultrassonografia onde outro dia uma moça veio ver como sou por dentro. Acho que piorei de estojo e de vida. CONY, C. H. Crônicas para ler na escola. São Paulo: Objetiva, 2009. Disponível em: <https://www1.folha.uol.com.br/fsp/opiniao /fz12039806.htm>. Acesso em: 23 jul. 2019.",
+      "questionNumbers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ]
+}

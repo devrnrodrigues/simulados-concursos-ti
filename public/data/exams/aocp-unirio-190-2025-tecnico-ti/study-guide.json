@@ -1,0 +1,184 @@
+{
+  "examId": "aocp-unirio-190-2025-tecnico-ti",
+  "roleCode": "303",
+  "notice": "190/2025",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo II (Conteúdos Programáticos), p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conhecimentos Básicos: Cargos de Nível Médio",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de texto" },
+            { "id": "lp-2", "title": "2. Tipologia e gêneros textuais" },
+            { "id": "lp-3", "title": "3. Figuras de linguagem" },
+            { "id": "lp-4", "title": "4. Significação de palavras e expressões" },
+            { "id": "lp-5", "title": "5. Relações de sinonímia e de antonímia" },
+            { "id": "lp-6", "title": "6. Ortografia" },
+            { "id": "lp-7", "title": "7. Acentuação gráfica" },
+            { "id": "lp-8", "title": "8. Uso da crase" },
+            { "id": "lp-9", "title": "9. Morfologia: classes de palavras variáveis e invariáveis e seus empregos no texto" },
+            { "id": "lp-10", "title": "10. Locuções verbais (perífrases verbais)" },
+            { "id": "lp-11", "title": "11. Funções do \"que\" e do \"se\"" },
+            { "id": "lp-12", "title": "12. Formação de palavras" },
+            { "id": "lp-13", "title": "13. Elementos de comunicação" },
+            { "id": "lp-14", "title": "14. Sintaxe: relações sintático-semânticas estabelecidas entre orações, períodos ou parágrafos (período simples e período composto por coordenação e subordinação)" },
+            { "id": "lp-15", "title": "15. Concordância verbal e nominal" },
+            { "id": "lp-16", "title": "16. Regência verbal e nominal" },
+            { "id": "lp-17", "title": "17. Colocação pronominal" },
+            { "id": "lp-18", "title": "18. Emprego dos sinais de pontuação e sua função no texto" },
+            { "id": "lp-19", "title": "19. Elementos de coesão" },
+            { "id": "lp-20", "title": "20. Função textual dos vocábulos" },
+            { "id": "lp-21", "title": "21. Variação linguística" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico",
+      "discipline": "Raciocínio Lógico",
+      "sourceReference": "Anexo II (Conteúdos Programáticos), p. 1",
+      "groups": [
+        {
+          "id": "rlm-geral",
+          "title": "Raciocínio Lógico e Matemático",
+          "items": [
+            { "id": "rlm-1", "title": "1. Raciocínio Lógico e matemático: resolução de problemas envolvendo frações" },
+            { "id": "rlm-2", "title": "2. Conjuntos" },
+            { "id": "rlm-3", "title": "3. Porcentagens" },
+            { "id": "rlm-4", "title": "4. Raciocínio sequencial (com números, com figuras, de palavras)" },
+            { "id": "rlm-5", "title": "5. Conjuntos numéricos" },
+            { "id": "rlm-6", "title": "6. Relações entre conjuntos" },
+            { "id": "rlm-7", "title": "7. Equações de 1º grau" },
+            { "id": "rlm-8", "title": "8. Razão" },
+            { "id": "rlm-9", "title": "9. Proporção" },
+            { "id": "rlm-10", "title": "10. Regra de três simples" },
+            { "id": "rlm-11", "title": "11. Análise combinatória: permutação, arranjo, combinação" },
+            { "id": "rlm-12", "title": "12. Probabilidade" },
+            { "id": "rlm-13", "title": "13. Juros simples" },
+            { "id": "rlm-14", "title": "14. Juros compostos" },
+            { "id": "rlm-15", "title": "15. Proposições" },
+            { "id": "rlm-16", "title": "16. Conectivos" },
+            { "id": "rlm-17", "title": "17. Equivalência e implicação lógica" },
+            { "id": "rlm-18", "title": "18. Lógica argumentativa" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Anexo II (Conteúdos Programáticos), p. 1",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conhecimentos Básicos Comuns para Todos os Cargos",
+          "items": [
+            { "id": "leg-1", "title": "1. Regime Jurídico dos Servidores Públicos Civis da União - Lei nº 8.112/1990" },
+            { "id": "leg-2", "title": "2. Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)" },
+            {
+              "id": "leg-3",
+              "title": "3. Constituição Federal do Brasil",
+              "subtopics": [
+                "Dos Princípios Fundamentais.",
+                "Dos Direitos e Garantias Fundamentais.",
+                "Dos Direitos e Deveres Individuais e Coletivos.",
+                "Da Administração Pública.",
+                "Dos Servidores Públicos."
+              ]
+            },
+            { "id": "leg-4", "title": "4. Lei de Acesso à Informação - Lei nº 12.527/2011" },
+            { "id": "leg-5", "title": "5. Ética no Serviço Público: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal - Decreto nº 1.171/1994" },
+            { "id": "leg-6", "title": "6. Processo administrativo no âmbito da Administração Pública Federal - Lei nº 9.784/1999" },
+            { "id": "leg-7", "title": "7. Sanções aplicáveis em virtude da prática de atos de improbidade administrativa - Lei nº 8.429/1992" },
+            { "id": "leg-8", "title": "8. Forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal - Decreto nº 9.758/2019" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Anexo II (Conteúdos Programáticos), p. 1",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conhecimentos Básicos: Cargos de Nível Médio",
+          "items": [
+            { "id": "inf-1", "title": "1. Conceitos e fundamentos básicos" },
+            { "id": "inf-2", "title": "2. Conhecimento e utilização dos principais softwares utilitários (compactadores de arquivos, chat, clientes de e-mails, reprodutores de vídeo, visualizadores de imagem, antivírus)" },
+            { "id": "inf-3", "title": "3. Utilização de ferramentas de inteligência artificial: aspectos legais, éticos e técnicos" },
+            { "id": "inf-4", "title": "4. Periféricos de computadores" },
+            { "id": "inf-5", "title": "5. Ambientes operacionais: utilização básica dos sistemas operacionais Windows 10 e 11" },
+            { "id": "inf-6", "title": "6. Utilização de ferramentas de texto, planilha e apresentação do pacote Microsoft Office (Word, Excel e PowerPoint) - versões 2013, 2016 e 365" },
+            { "id": "inf-7", "title": "7. Conceitos de tecnologias relacionadas à Internet, busca e pesquisa na Web" },
+            { "id": "inf-8", "title": "8. Navegadores de internet: Microsoft Edge, Mozilla Firefox, Google Chrome" },
+            { "id": "inf-9", "title": "9. Conceitos básicos de segurança na Internet e vírus de computadores" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo II (Conteúdos Programáticos), Cargo 303, p. 4",
+      "groups": [
+        {
+          "id": "esp-org",
+          "title": "1. Organização de Computadores",
+          "items": [
+            { "id": "esp-1-1", "title": "1.1. Definição de hardware e software" },
+            { "id": "esp-1-2", "title": "1.2. Tipos de componentes e periféricos de um computador" },
+            { "id": "esp-1-3", "title": "1.3. Montagem e configuração de hardware e periféricos" },
+            { "id": "esp-1-4", "title": "1.4. Memória Interna, Memória Externa, Barramento do Sistema, Interfaces e dispositivos de Entrada e Saída" },
+            { "id": "esp-1-5", "title": "1.5. Operações de Entrada e Saída, Estrutura e Funcionamento da CPU" },
+            { "id": "esp-1-6", "title": "1.6. Computadores com um Conjunto Reduzido de Instruções (RISC)" }
+          ]
+        },
+        {
+          "id": "esp-prog",
+          "title": "2. Lógica e Linguagem de Programação e 3. Web",
+          "items": [
+            { "id": "esp-2-1", "title": "2.1. Fundamentos de lógica de programação e estruturação de código" },
+            { "id": "esp-2-2", "title": "2.2. Tipo de dados, operadores aritméticos, lógicos e relacionais, entrada e saída, expressões, estrutura de controles" },
+            { "id": "esp-2-3", "title": "2.3. Manipulação de arquivos" },
+            { "id": "esp-2-4", "title": "2.4. Programação orientada a objetos" },
+            { "id": "esp-2-5", "title": "2.5. Linguagens de programação (Python)" },
+            { "id": "esp-3-1", "title": "3.1. Desenvolvimento de páginas WEB (HTML, CSS, JavaScript), layouts com estilos, formulários e frameworks" }
+          ]
+        },
+        {
+          "id": "esp-dev",
+          "title": "4. Desenvolvimento de Sistemas e Aplicações",
+          "items": [
+            { "id": "esp-4-1", "title": "4.1. Orientação a Objetos, plataformas web, aplicações dinâmicas, MVC, ORM" },
+            { "id": "esp-4-2", "title": "4.2. Engenharia de software, processos, engenharia de requisitos, implantação, testes e documentação" },
+            { "id": "esp-4-3", "title": "4.3. Metodologias ágeis: Scrum, XP e Kanban" },
+            { "id": "esp-4-4", "title": "4.4. Desenvolvimento e consumo de APIs REST, Git e noções de DevOps (CI/CD)" }
+          ]
+        },
+        {
+          "id": "esp-bd",
+          "title": "5. Banco de Dados",
+          "items": [
+            { "id": "esp-5-1", "title": "5.1. Gerenciamento de banco de dados e integridade" },
+            { "id": "esp-5-2", "title": "5.2. Modelo entidade relacionamento (conceitual e lógico) e projeto de banco de dados" },
+            { "id": "esp-5-3", "title": "5.3. Linguagem SQL: consultas, funções agregadas, agrupamento, ordenação, junção, união/intersecção e subconsultas" }
+          ]
+        },
+        {
+          "id": "esp-redes-seg",
+          "title": "6. Redes e Servidores e 7. Segurança da Informação",
+          "items": [
+            { "id": "esp-6-1", "title": "6.1. Redes de computadores: cabeamento, conectores, topologias, equipamentos, Modelo OSI e TCP/IP" },
+            { "id": "esp-6-2", "title": "6.2. Servidores (DHCP, DNS, Web, FTP, Firewall, Proxy), IPv4 e máscaras, LDAP, SNMP, redes sem fio" },
+            { "id": "esp-7-1", "title": "7.1. Segurança da Informação: malwares, riscos, políticas, LGPD, ISO/IEC 27001 e 27002, assinatura e certificação digital, Firewall, IPS, IDS, VPN" }
+          ]
+        }
+      ]
+    }
+  ]
+}

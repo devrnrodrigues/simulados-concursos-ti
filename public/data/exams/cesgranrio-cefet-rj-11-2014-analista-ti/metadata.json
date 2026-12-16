@@ -1,0 +1,151 @@
+{
+  "id": "cesgranrio-cefet-rj-11-2014-analista-ti",
+  "title": "CEFET/RJ - Edital nº 0011/2014 - Analista de Tecnologia da Informação",
+  "institution": "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)",
+  "institutionAcronym": "CEFET/RJ",
+  "board": "Fundação Cesgranrio",
+  "boardAcronym": "CESGRANRIO",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "Prova 14",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 3.318,70",
+  "totalVacancies": 5,
+  "vacanciesSource": "Edital nº 0011/2014, itens 2.1 e 2.2 (páginas 2 e 3).",
+  "vacanciesByLocation": [
+    {
+      "location": "Maracanã",
+      "vacancies": 5,
+      "details": "4 ampla concorrência + 1 PcD",
+      "modalities": {
+        "broadCompetition": 4,
+        "ppp": 0,
+        "pcdAndOthers": 1
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital nº 0011/2014, Anexo II - Descrição Sumária do Cargo (página 32).",
+  "roleDuties": [
+    "Desenvolver, implantar e manter sistemas informatizados, dimensionando requisitos e funcionalidade do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento e codificando aplicativos.",
+    "Administrar ambientes informatizados, prestar suporte técnico ao cliente e elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos e oferecer soluções para ambientes informatizados, além de pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "0011/2014",
+  "noticeYear": 2014,
+  "examYear": 2014,
+  "noticePublishedAt": "2014-03-27",
+  "examAppliedAt": "2014-06-01",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "discursiveMaxScore": 0,
+  "annulledQuestions": [33],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (12,5 pts)"
+    },
+    {
+      "id": "matematica-raciocinio-logico",
+      "name": "Matemática e Raciocínio Lógico",
+      "startQuestion": 11,
+      "endQuestion": 15,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (12,5 pts)"
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (12,5 pts)"
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 25,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (12,5 pts)"
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 26,
+      "endQuestion": 50,
+      "questionCount": 25,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 12.5,
+      "minimumPercentage": 50
+    }
+  ],
+  "sources": {
+    "examFile": "31230-cesgranrio-2014-cefet-rj-analista-de-tecnologia-da-informacao-prova.pdf",
+    "basicExamFile": "31210-cesgranrio-2014-cefet-rj-conhecimentos-basicos-cargos-13-a-33-prova.pdf",
+    "answerKeyFile": "cefet-rj-2014-gabarito-definitivo.pdf",
+    "noticeFile": "cefet-rj-2014-tecnico-administrativo-edital.pdf",
+    "answerKeyRoleIdentifier": "CLASSE E - PROVA 14 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 6
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 50,
+    "discursiveMaxScore": 0,
+    "passingScore": 25,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos até o último dia de inscrição (Estatuto do Idoso, Lei nº 10.741/2003).",
+      "Maior número de pontos na prova de Conhecimentos Específicos.",
+      "Maior número de pontos na prova de Conhecimentos Básicos.",
+      "Maior número de pontos na prova de Língua Portuguesa.",
+      "Maior número de pontos na prova de Matemática e Raciocínio Lógico.",
+      "Maior idade."
+    ],
+    "notes": "Prova objetiva com 50 questões de 1,0 ponto cada (25 de Conhecimentos Básicos e 25 de Conhecimentos Específicos). É eliminado o candidato que obtiver aproveitamento inferior a 50% em Conhecimentos Básicos (12,5 pontos) ou inferior a 50% em Conhecimentos Específicos (12,5 pontos). Questões anuladas têm seus pontos atribuídos a todos os candidatos.",
+    "sourcePages": "Edital nº 0011/2014, itens 7.1 a 7.6 e 9.1.3 (páginas 8 a 10)."
+  },
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto para as questões de 1 a 10",
+      "text": "O dia: 28 de novembro de 1995. A hora: aproximadamente vinte, talvez quinze para a uma da tarde. O local: a recepção do Hotel Novo Mundo, aqui ao lado, no Flamengo.\nAcabara de almoçar com minha secretária e alguns amigos, descêramos a escada em curva que leva do restaurante ao hall da recepção. Pelo menos uma ou duas vezes por semana cumpro esse itinerário e, pelo que me lembre, nada de especial me acontece nessa hora e nesse lugar. É, em todos os sentidos, uma passagem.\nNão cheguei a ouvir o meu nome. Foi a secretária que me avisou: um dos porteiros, de cabelos brancos, óculos de aros grossos, queria falar comigo. E sabia o meu nome - eu que nunca fora hóspede do hotel, apenas um frequentador mais ou menos regular do restaurante que é aberto a todos.\nAproximei-me do balcão, duvidando que realmente me tivessem chamado. Ainda mais pelo nome: não haveria uma hipótese passável para que soubessem meu nome.\n- Sim ...\nO porteiro tirou os óculos, abriu uma gaveta embaixo do balcão e de lá retirou o embrulho, que parecia um envelope médio, gordo, amarrado por barbante ordinário.\n- Um hóspede esteve aqui no último fim de semana, perguntou se nós o conhecíamos, pediu que lhe entregássemos este envelope ...\n- Sim ... sim ...\nEu não sabia se examinava o envelope ou a cara do porteiro. Nada fizera para que ele soubesse meu nome, para que pudesse dizer a alguém que me conhecia. O fato de duas ou três vezes por semana eu almoçar no restaurante do hotel não lhe daria esse direito. [...]\nPassou-me o envelope, que era, à primeira vista e ao primeiro contato, aquilo que eu desconfiava: os originais de um livro, contos, romance ou poesias, talvez história ou ensaio.\n- Está certo ... não terei de agradecer... a menos que o nome e o endereço do interessado estejam...\nFoi então que olhei bem o embrulho. A princípio apenas suspeitei. E ficaria na suspeita se não houvesse certeza. Uma das faces estava subscritada, meu nome em letras grandes e a informação logo embaixo, sublinhada pelo traço inconfundível: \"Para o jornalista Carlos Heitor Cony. Em mão\".\nEra a letra do meu pai. A letra e o modo. Tudo no embrulho o revelava, inteiro, total. Só ele faria aquelas dobras no papel, só ele daria aquele nó no barbante ordinário, só ele escreveria meu nome daquela maneira, acrescentando a função que também fora a sua. Sobretudo, só ele destacaria o fato de alguém ter se prestado a me trazer aquele embrulho. Ele detestava o correio normal, mas se alguém o avisava que ia a algum lugar, logo encontrava um motivo para mandar alguma coisa a alguém por intermédio do portador. [...]\nRecente, feito e amarrado há pouco, tudo no envelope o revelava: ele, o pai inteiro, com suas manias e cheiros. Apenas uma coisa não fazia sentido. Estávamos - como já disse - em novembro de 1995. E o pai morrera, aos noventa e um anos, no dia 14 de janeiro de 1985.\n\nCONY, C. H. Quase Memória: quase-romance. São Paulo: Companhia das Letras. 2001. p. 9-11.",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": "ctx-notas-analista",
+      "title": "Considere as informações a seguir para responder às questões de nºs 34 a 37.",
+      "text": "Uma universidade decidiu alterar seu sistema acadêmico, atualmente escrito em Delphi, para aceitar uma interface Web. Para isso, decidiu adotar as tecnologias Ajax e PHP.\nA primeira parte do trabalho será alterar o subsistema de avaliação, chamado de NOTAS. O modelo de dados atual desse subsistema é bastante simples, e é descrito pelo modelo diagrama a seguir, que usa a notação da Engenharia da Informação.",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-analista-ti/assets/ctx-notas-der.png",
+          "alt": "Diagrama de Entidade e Relacionamento do subsistema NOTAS na notação da Engenharia da Informação com as entidades Aluno, Turma, Prova e Nota.",
+          "placement": "block"
+        }
+      ],
+      "questionNumbers": [34, 35, 36, 37]
+    }
+  ]
+}

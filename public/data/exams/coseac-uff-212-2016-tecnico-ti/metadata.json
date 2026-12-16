@@ -1,0 +1,136 @@
+{
+  "id": "coseac-uff-212-2016-tecnico-ti",
+  "title": "UFF - Técnico de Tecnologia da Informação (D-267)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "D-267",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.294,81",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFF nº 212/2016, Subitem 2.2.1",
+  "vacanciesByLocation": [
+    {
+      "location": "Angra dos Reis",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência · 0 PcD · 0 Negros",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 212/2016, Subitem 3.2, Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; gerar aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para mídias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos e metas de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: identificar demanda de mercado; coletar dados; desenvolver leiaute de telas e relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas em CNC; projetar dispositivos, ferramentas e posicionamento de peças em máquinas; dimensionar vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "212/2016",
+  "noticeYear": 2016,
+  "examYear": null,
+  "noticePublishedAt": "2016-08-25",
+  "examAppliedAt": "2017-04-02",
+  "durationMinutes": 270,
+  "objectiveCount": 65,
+  "discursiveCount": 1,
+  "discursiveMaxScore": 100,
+  "annulledQuestions": [
+    36
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 16,
+      "endQuestion": 30,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 65,
+      "questionCount": 35,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto de Língua Portuguesa: Aqui Sozinho (Millôr Fernandes)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "text": "AQUI SOZINHO\n\nAqui sozinho, nesta calma, toda a história da humanidade e da vida rolam diante de mim. Respiro o ar inaugural do mundo, o perfume das rosas do Éden ainda recendentes de originalidade. A primeira mulher colhe o primeiro botão. Vejo as pirâmides subindo; o rosto da esfinge pela primeira vez iluminado pela lua cheia que sobe no oriente; ouço os gritos dos conquistadores avançando. Observo o matemático inca no orgasmo de criar a mais simples e fantástica invenção humana, o zero. Entro na banheira em Siracusa e percebo, emocionado, meu corpo sofrendo um impulso de baixo para cima igual ao peso do líquido por ele deslocado. Reabro feridas de traições, horrores do poder, rios de sangue correm pela história, justos são condenados, injustos devidamente glorificados. Sinto as frustrações neuróticas de tantos seres ansiosos, e a tentativa de superá-las com o exercício de supostas santidades. Com a emoção a que nenhum sexo se compara, começo, pouco a pouco, a decifrar, numa pedra com uma tríplice inscrição, o que pensaram seres como eu em dias assustadoramente remotos. Acompanho um homem, num desses raros instantes de competência que embelezam e justificam a humanidade, pintando e repintando o teto de uma capela; ouço o som divino que outro tira de um instrumento que ele próprio é incapaz de ouvir. Componho em minha imaginação o retrato de maravilhosas sedutoras, espiãs, cortesãs e barregãs, que possivelmente nem foram tão belas, nem seduziram tanto. Sento e sinto e vejo, numa criação única, pessoal e intensa, porque ninguém materializou nada num teatro, numa televisão, num filme. Estou só com a minha imaginação. E um livro.\n\n(Fernandes, M. JB, 01.02.92)"
+    }
+  ],
+  "sources": {
+    "examFile": "UFF-Edital-212-2016-TecnicodeTecnologiadaInformacao.pdf",
+    "answerKeyFile": "UFF-Edital-212-2016-GabaritoAlterado_TecnicodeTecnologiadaInformacao.pdf",
+    "noticeFile": "Edital de Abertura 212, de 25 de agosto de 2016.pdf",
+    "answerKeyRoleIdentifier": "Cargo: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 100,
+    "discursiveCorrectionRule": "A Parte IV (Redação, 100 pontos, mínimo maior que zero) é corrigida para os candidatos habilitados nas Partes I, II e III classificados na proporção de 8 candidatos por vaga de cada cargo/área por município (considerando empates na última colocação). Nota Final: NF = (3 * (P1 + P2 + P3) + 2 * PR) / 5.",
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos completos até o último dia de inscrição (Lei nº 10.741/2003, art. 27, parágrafo único)",
+      "Maior número de pontos na Parte III (Conhecimentos Específicos)",
+      "Maior número de pontos na Parte IV (Redação)",
+      "Maior número de pontos na Parte I (Língua Portuguesa)",
+      "Maior número de pontos na Parte II (Noções Básicas de Administração Pública)",
+      "Candidato de mais idade"
+    ],
+    "notes": "Pontuação das Partes I, II e III totaliza 100 pontos: Língua Portuguesa (15 questões x 1 pt, mínimo 8), Noções Básicas de Administração Pública (15 questões x 1 pt, mínimo 8) e Conhecimentos Específicos (35 questões x 2 pts, mínimo 40). Questão 34 alterada de A para C e questão 36 anulada conforme gabarito oficial definitivo.",
+    "sourcePages": "Edital pp. 2, 23-24, 27, 33, 35-38, 51; Gabarito Definitivo p. 1"
+  }
+}

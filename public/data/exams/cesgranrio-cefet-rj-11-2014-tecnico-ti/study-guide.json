@@ -1,0 +1,164 @@
+{
+  "examId": "cesgranrio-cefet-rj-11-2014-tecnico-ti",
+  "roleCode": "Prova 12",
+  "notice": "0011/2014",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe D (p. 24)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de textos de diferentes gêneros textuais" },
+            { "id": "lp-2", "title": "2. Coerência e coesão textual" },
+            { "id": "lp-3", "title": "3. Significação contextual das palavras" },
+            { "id": "lp-4", "title": "4. Denotação e conotação" },
+            { "id": "lp-5", "title": "5. Ortografia" },
+            { "id": "lp-6", "title": "6. Acentuação gráfica" },
+            { "id": "lp-7", "title": "7. Pontuação" },
+            { "id": "lp-8", "title": "8. Verbos regulares e irregulares: emprego de tempos e modos verbais" },
+            { "id": "lp-9", "title": "9. Concordância verbal e nominal" },
+            { "id": "lp-10", "title": "10. Regência verbal e nominal" },
+            { "id": "lp-11", "title": "11. Emprego do acento indicativo de crase" },
+            { "id": "lp-12", "title": "12. Emprego das classes das palavras" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematica-raciocinio-logico",
+      "discipline": "Matemática e Raciocínio Lógico",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe D (pp. 24-25)",
+      "groups": [
+        {
+          "id": "mrl-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "mrl-1", "title": "1. Números reais: operações e problemas" },
+            { "id": "mrl-2", "title": "2. Números e grandezas proporcionais: razão e proporção" },
+            { "id": "mrl-3", "title": "3. Regra de três simples e composta" },
+            { "id": "mrl-4", "title": "4. Porcentagem" },
+            { "id": "mrl-5", "title": "5. Juros simples e compostos" },
+            { "id": "mrl-6", "title": "6. Equação e problemas do 1º e do 2º graus" },
+            { "id": "mrl-7", "title": "7. Relação entre grandezas: tabelas e gráficos (colunas, barras, linhas e setores)" },
+            { "id": "mrl-8", "title": "8. Medidas: problemas envolvendo o cálculo de comprimento, área, volume, massa, tempo e velocidade" },
+            { "id": "mrl-9", "title": "9. Geometria: semelhança e congruência de triângulos, teorema de Pitágoras" },
+            { "id": "mrl-10", "title": "10. Estrutura lógica de relações entre pessoas, lugares, objetos ou eventos" },
+            { "id": "mrl-11", "title": "11. Deduções de novas informações a partir de outras apresentadas" },
+            { "id": "mrl-12", "title": "12. Orientação espacial e temporal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe D (p. 25)",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "inf-1", "title": "1. Conceitos básicos de computação" },
+            { "id": "inf-2", "title": "2. Componentes de hardware e software de computadores" },
+            { "id": "inf-3", "title": "3. Suítes Microsoft Office 2007 e Libre Office 3 - conceitos básicos e aplicativos" },
+            { "id": "inf-4", "title": "4. Sistemas operacionais Windows (XP e Windows 7)" },
+            { "id": "inf-5", "title": "5. Uso de Internet (navegação web, correio eletrônico)" },
+            { "id": "inf-6", "title": "6. Noções de segurança (proteção de informação, vírus e assemelhados)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe D (p. 25)",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Constituição Federal: Da Administração Pública (artigos 37 a 41)" },
+            { "id": "leg-2", "title": "2. Regime Jurídico Único (Lei nº 8.112/1990) e suas alterações" },
+            { "id": "leg-3", "title": "3. Processo Administrativo no âmbito da Administração Pública Federal (Lei nº 9.784/1999)" },
+            { "id": "leg-4", "title": "4. Crimes contra a fé pública e contra a administração pública no Código Penal" },
+            { "id": "leg-5", "title": "5. Código de Ética do Servidor Público Federal" },
+            { "id": "leg-6", "title": "6. Lei nº 11.892 de 29 de dezembro de 2008 - Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos - Técnico de Tecnologia da Informação",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Específicos dos Cargos de Classe D (p. 27)",
+      "groups": [
+        {
+          "id": "esp-infra-redes",
+          "title": "Infraestrutura, Sistemas Operacionais e Redes",
+          "items": [
+            { "id": "esp-1", "title": "1. Montagem e Manutenção" },
+            { "id": "esp-2", "title": "2. Cabeamento Estruturado" },
+            { "id": "esp-3", "title": "3. Sistemas Operacionais: Windows (Workstation e Noções de Server) / Linux (Workstation Ubuntu e Noções de Server Debian)" },
+            { "id": "esp-4", "title": "4. TCP/IP" },
+            { "id": "esp-5", "title": "5. Camada OSI" },
+            { "id": "esp-6", "title": "6. Correio Eletrônico (POP / IMAP)" },
+            { "id": "esp-7", "title": "7. Backup (Integral / Incremental)" },
+            { "id": "esp-8", "title": "8. Active Directory" },
+            { "id": "esp-9", "title": "9. Proxy" },
+            { "id": "esp-10", "title": "10. Firewall" },
+            { "id": "esp-11", "title": "11. Protocolo Wireless 802.11" },
+            { "id": "esp-12", "title": "12. DNS" }
+          ]
+        },
+        {
+          "id": "esp-redes-detalhes",
+          "title": "Redes de Computadores",
+          "items": [
+            { "id": "esp-red-1", "title": "I. Modelo OSI/ISO" },
+            { "id": "esp-red-2", "title": "II. Protocolo TCP/IP" },
+            { "id": "esp-red-3", "title": "III. Arquitetura Cliente/Servidor" },
+            { "id": "esp-red-4", "title": "IV. Intranet/Internet (Serviços e Aplicações: correio, web, DNS, etc.)" },
+            { "id": "esp-red-5", "title": "V. Noções de SOA/SOAP" }
+          ]
+        },
+        {
+          "id": "esp-algoritmos",
+          "title": "Construção de Algoritmos e Estrutura de Dados",
+          "items": [
+            { "id": "esp-alg-1", "title": "1. Programação Estruturada" },
+            { "id": "esp-alg-2", "title": "2. Programação Orientada a Objetos" },
+            { "id": "esp-alg-3", "title": "3. Estrutura de Dados (vetor, matriz, listas, pilhas, filas, árvores)" },
+            { "id": "esp-alg-4", "title": "4. Algoritmos Básicos de Pesquisa e Ordenação (pesquisa sequencial e binária; árvore binária de busca; busca em cadeia de caracteres)" },
+            { "id": "esp-alg-5", "title": "5. Organização de Arquivos (organização física; métodos de acesso e pesquisa)" },
+            { "id": "esp-alg-6", "title": "6. Noções de Design Pattern" }
+          ]
+        },
+        {
+          "id": "esp-programacao",
+          "title": "Linguagens de Programação",
+          "items": [
+            { "id": "esp-prog-1", "title": "I. Delphi" },
+            { "id": "esp-prog-2", "title": "II. PHP (e Symfony)" },
+            { "id": "esp-prog-3", "title": "III. ASP" },
+            { "id": "esp-prog-4", "title": "IV. Java (Eclipse / J2EE / MVC / Hibernate)" },
+            { "id": "esp-prog-5", "title": "V. HTML / XHTML" },
+            { "id": "esp-prog-6", "title": "VI. CSS" },
+            { "id": "esp-prog-7", "title": "VII. JavaScript / Ajax / Shell Script" }
+          ]
+        },
+        {
+          "id": "esp-modelagem-bd",
+          "title": "Modelagem e Banco de Dados",
+          "items": [
+            { "id": "esp-mod-1", "title": "Modelagem: I. UML 2.0; II. Modelagem de Dados (DER / IDEF1X)" },
+            { "id": "esp-bd-1", "title": "Banco de Dados: 1. Linguagem SQL; 2. SGBD MySQL; 3. SGBD SQL Server; 4. PostgreSQL" }
+          ]
+        }
+      ]
+    }
+  ]
+}

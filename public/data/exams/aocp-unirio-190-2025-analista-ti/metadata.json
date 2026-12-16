@@ -1,0 +1,139 @@
+{
+  "id": "aocp-unirio-190-2025-analista-ti",
+  "title": "UNIRIO - Analista de Tecnologia da Informação",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "Instituto AOCP",
+  "boardAcronym": "AOCP",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "402",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.967,04",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital UNIRIO nº 190/2025 (Retificado em 05/11/2025), Tabela 2.1.2, p. 3",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 3,
+      "details": "Reserva global para cargos de Nível Superior (Tabela 2.1.2.1): 2 PcD, 10 PPP, 1 Indígena e 1 Quilombola dentre 39 vagas totais.",
+      "modalities": {
+        "broadCompetition": null,
+        "ppp": null,
+        "pcdAndOthers": null,
+        "notes": "O Edital nº 190/2025 define reserva global por nível de escolaridade (Tabela 2.1.2.1) com convocação por alternância (Anexo IV), sem detalhamento de cotas por cargo na Tabela 2.1.2."
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UNIRIO nº 190/2025, Anexo I (Retificado em 25/11/2025), Cargo 402, p. 2",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados dimensionando requisitos e funcionalidade do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados, prestar suporte técnico ao usuário e o treinamento, elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos e oferecer soluções para ambientes informatizados e pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "190/2025",
+  "noticeYear": 2025,
+  "examYear": 2026,
+  "noticePublishedAt": "2025-10-13",
+  "examAppliedAt": "2026-02-01",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 41,
+      "endQuestion": 45,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 46,
+      "endQuestion": 70,
+      "questionCount": 25,
+      "weight": 3,
+      "pointsPerQuestion": 3,
+      "minimumScore": 45,
+      "minimumPercentage": 60
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "Texto de apoio (questões 1 a 20): \"O Agente Secreto\" abarca imensidão e atualidade da violência brasileira",
+      "text": "É tão vasto o horizonte aberto por \"O Agente Secreto\" que mais justo será fatiá-lo para melhor compreensão. Ele é, entre outras coisas, um filme sobre cinema. Ele começa em 1977, quando \"Tubarão\", o longa de Steven Spielberg, estava na cabeça de todo mundo. Os tubarões estavam na cabeça de um menino de cinco ou seis anos, filho de Marcelo - Wagner Moura -, o protagonista do filme.\n\nO tubarão do \"Tubarão\" não era apenas um peixe. Ele matava suas vítimas. E, quanto mais é perseguido, maior, mais ameaçador, mais horrendo e furioso se torna.\n\nNaquele ano, também, o Brasil já estava saindo da fase mais difícil [...]. Nesse momento, Marcelo volta ao Recife para viver, bem discretamente, numa comunidade de \"refugiados\" e para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\n\nA mãe não é sua única perda. Foi criado pelo avô e perdeu a mulher. Sua pesquisa, do tempo em que era professor universitário, foi roubada. Foi difamado por um industrial paulista e é ameaçado de morte por ex-militares, hoje dedicados profissionalmente ao assassinato. O filme explicará tudo isso e por que esses fatos aconteceram.\n\nComo já se pode notar, estamos no território de \"Tubarão\", de uma boca cada vez mais imensa que se abre para apanhar o que vier. A diferença fundamental é que \"Tubarão\" se propõe como um longa de aventura e terror, enquanto \"O Agente Secreto\" é uma obra de mistério - e terror.\n\nHá mais cinemas na história - e atenção a partir daqui com os \"spoilers\".\n\nO sogro de Marcelo - papel de Carlos Francisco - é projecionista do Cine São Luiz, em Recife. É também no prédio onde no passado existiu um cinema que Fernando, o filho de Marcelo, pratica a medicina. Num banco de sangue, isto é, um lugar onde o sangue não existe como perda - jorro vindo de corpos mortos -, mas como regeneração e vida - \"O Agente Secreto\" não é, afinal, um filme sem esperança.\n\nO cinema, como se sabe, sempre foi um lugar de refúgio - tanto para fugitivos em geral como para namorados. E Marcelo, quando chega a Recife, logo no início do longa, vai para uma comunidade de pessoas que se dizem \"refugiadas\".\n\nA presença do cinema é, claro, apenas uma fatia - talvez minguada - da imensidade a que se abre o novo filme de Kleber Mendonça Filho. Ele trata da violência que ora é oficial, ora é particular, [...] da destruição de reputações e do roubo de ideias, do assassinato [...]. Essa máquina infernal existia no passado e não deixou de existir no presente.\n\n\"O Agente Secreto\" é o longa onde mais evidentes são as ressonâncias de \"O Som ao Redor\". Assim como a moderna Recife é o lugar onde sobrevive a antiga exploração dos engenhos em \"O Som ao Redor\", o Brasil é o lugar onde práticas iníquas vão se perpetuando sempre adaptadas às condições do presente.\n\nE tudo isso é o que temos a deglutir, pouco a pouco, neste filme realmente imenso, com um elenco admiravelmente equilibrado em torno de um Wagner Moura assombroso.\n\nMuito pessoalmente, devo dizer que nunca me comoveu muito o prêmio do júri que \"Bacurau\" ganhou alguns anos atrás. O prêmio foi dividido com \"Os Miseráveis\", de Ladj Ly, que me parecia muito superior. Desta vez, Kleber ganhou o prêmio de melhor direção, o mesmo que Glauber Rocha levou por \"O Dragão da Maldade Contra o Santo Guerreiro\". Não passa vergonha diante de seu predecessor.\n\nAdaptado de: https://www1.folha.uol.com.br/ilustrada/2025/11/o-agente-secreto-abarca-imensidao-e-atualidade-da-violencia-brasileira.shtml. Acesso em: 05 jan. 2026.",
+      "images": [],
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    }
+  ],
+  "sources": {
+    "examFile": "aocp-2026-unirio-analista-ti-prova.pdf",
+    "answerKeyFile": "aocp-2026-unirio-analista-ti-gabarito.pdf",
+    "noticeFile": "edital-unirio-190-2025-retificado.pdf",
+    "answerKeyRoleIdentifier": "CARGO 402 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO (PROVA 01)",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 140,
+    "passingScore": 84,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (Estatuto do Idoso)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Raciocínio Lógico",
+      "Maior pontuação em Legislação",
+      "Maior pontuação em Informática",
+      "Maior idade (considerando dia, mês, ano e, se necessário, hora e minuto do nascimento)"
+    ],
+    "notes": "Habilitação exige concomitantemente: não zerar em nenhuma área de Conhecimentos Básicos, obter >= 60% do total de pontos de Conhecimentos Básicos (39 de 65 pts) e obter >= 60% do total de pontos de Conhecimentos Específicos (45 de 75 pts).",
+    "sourcePages": "Edital pp. 13-14, 16-17"
+  }
+}

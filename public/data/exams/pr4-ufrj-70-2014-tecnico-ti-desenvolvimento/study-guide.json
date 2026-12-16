@@ -1,0 +1,168 @@
+{
+  "examId": "pr4-ufrj-70-2014-tecnico-ti-desenvolvimento",
+  "roleCode": "A-136 / A-137 / A-138",
+  "notice": "70/2014",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo V (26/05/2014), p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão e interpretação de textos. Tipologia textual. Coesão e coerência. Figuras de linguagem."
+            },
+            {
+              "id": "lp-2",
+              "title": "Ortografia. Acentuação gráfica. Emprego do sinal indicativo de crase."
+            },
+            {
+              "id": "lp-3",
+              "title": "Formação, classe e emprego de palavras. Pontuação."
+            },
+            {
+              "id": "lp-4",
+              "title": "Concordância nominal e verbal. Colocação pronominal. Regência nominal e verbal."
+            },
+            {
+              "id": "lp-5",
+              "title": "Equivalência e transformação de estruturas. Relações de sinonímia e antonímia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regime-juridico",
+      "discipline": "Regime Jurídico",
+      "sourceReference": "Anexo V (26/05/2014), p. 1",
+      "groups": [
+        {
+          "id": "rj-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "rj-1",
+              "title": "Lei Federal nº 8.112, de 11 de dezembro de 1990",
+              "subtopics": [
+                "Título I.",
+                "Título II - Capítulo I - Seções I a V.",
+                "Título III - Capítulo I.",
+                "Título IV.",
+                "Título VI - Capítulo I."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nocoes-informatica",
+      "discipline": "Noções de Informática",
+      "sourceReference": "Anexo V (26/05/2014), p. 1",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "Sistemas operacionais - Windows 7 e Linux: principais comandos e funções."
+            },
+            {
+              "id": "inf-2",
+              "title": "BrOffice 3.2 - Writer e Calc."
+            },
+            {
+              "id": "inf-3",
+              "title": "Serviços Internet e Intranet. Vírus e antivírus; Spam. Mozilla Firefox."
+            },
+            {
+              "id": "inf-4",
+              "title": "Ferramentas de Correio Eletrônico: MS Outlook e Mozilla Thunderbird."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo V (26/05/2014), p. 9",
+      "groups": [
+        {
+          "id": "esp-desenvolvimento",
+          "title": "Lógica, Programação, Banco de Dados e Tecnologias Web",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "Lógica de programação: algoritmos, fluxogramas, depuração."
+            },
+            {
+              "id": "esp-2",
+              "title": "Estrutura de dados e organização de arquivos."
+            },
+            {
+              "id": "esp-3",
+              "title": "Arquitetura cliente-servidor multicamadas."
+            },
+            {
+              "id": "esp-4",
+              "title": "Conceitos básicos sobre desenvolvimento e manutenção de sistemas e aplicações. Paradigma de Orientação a Objetos: conceitos e aplicações."
+            },
+            {
+              "id": "esp-5",
+              "title": "Banco de dados: conceitos básicos, características dos bancos relacionais (MS-SQLServer, PostGreSQL, MySQL) e a linguagem SQL."
+            },
+            {
+              "id": "esp-6",
+              "title": "Modelagem de dados: Diagramas Entidade-Relacionamento e mapeamento para modelo relacional."
+            },
+            {
+              "id": "esp-7",
+              "title": "Noções sobre Metodologias de Análise, Projeto e Desenvolvimento de Sistemas."
+            },
+            {
+              "id": "esp-8",
+              "title": "Tecnologias WEB: Webservices, JAVA, AJAX, XML, DHTML, HTML5, CSS. Linguagens de programação WEB: PHP, Javascript e HTML."
+            },
+            {
+              "id": "esp-9",
+              "title": "Interface de interação com usuário: interface gráfica, ergonomia e usabilidade."
+            }
+          ]
+        },
+        {
+          "id": "esp-infra-seg",
+          "title": "Arquitetura, Sistemas Operacionais, Segurança e Processos",
+          "items": [
+            {
+              "id": "esp-10",
+              "title": "Noções básicas de arquitetura de computadores: barramento, processador, memória, E/S."
+            },
+            {
+              "id": "esp-11",
+              "title": "Noções de sistemas operacionais: gerência de memória, sistema de E/S, sistemas de arquivos."
+            },
+            {
+              "id": "esp-12",
+              "title": "Instalação de software aplicativo, atualizações e manutenção de sistemas, configuração de ferramentas administrativas, máquinas virtuais, licença de software, software livre, código aberto."
+            },
+            {
+              "id": "esp-13",
+              "title": "Segurança da Informação: autenticação, certificação digital, chaves pública e privada, protocolos seguros, tipos de ataques, vírus, trojans, firewall, IDS, filtro de pacotes, proxy, malwares."
+            },
+            {
+              "id": "esp-14",
+              "title": "Noções de Análise de negócios. Noções de Análise de processos. Atendimento ao usuário. Técnicas de reuniões."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

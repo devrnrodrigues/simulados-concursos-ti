@@ -1,0 +1,1226 @@
+{
+  "examId": "ufrrj-53-2026-tecnico-ti-sistemas",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em relação ao texto, é correto afirmar que se trata de um/ uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "conto." },
+        { "letter": "B", "text": "diário." },
+        { "letter": "C", "text": "notícia." },
+        { "letter": "D", "text": "crônica." },
+        { "letter": "E", "text": "resenha." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O humor do texto é construído por meio da/do",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uso original e criativo da linguagem pelo ascensorista." },
+        { "letter": "B", "text": "comentário das falas do ascensorista feito pelo narrador." },
+        { "letter": "C", "text": "substituição do elevador antigo do prédio por um moderno." },
+        { "letter": "D", "text": "atividade rotineira e técnica desenvolvida pelo ascensorista." },
+        { "letter": "E", "text": "dificuldade dos interlocutores em compreender as instruções." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na oração, \"Nem todo o mundo compreendia, mas alguns o instigavam\", o termo em destaque (\"o\") classifica-se morfológica e sintaticamente como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "artigo definido masculino que exerce a função de predicativo." },
+        { "letter": "B", "text": "artigo definido masculino que exerce a função de aposto resumidor." },
+        { "letter": "C", "text": "pronome pessoal oblíquo átono que exerce a função de objeto direto." },
+        { "letter": "D", "text": "pronome pessoal oblíquo átono que exerce a função de sujeito da oração." },
+        { "letter": "E", "text": "pronome pessoal oblíquo átono que exerce a função de complemento nominal." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho \"Respondia, criticamente, que era melhor do que trabalhar em escada\", o uso das vírgulas, na passagem destacada (\"criticamente\"), justifica-se porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "marca a separação entre termos de mesma função sintática." },
+        { "letter": "B", "text": "isola um aposto que especifica o objeto direto do verbo responder." },
+        { "letter": "C", "text": "indica a omissão de um verbo transitivo anteriormente mencionado." },
+        { "letter": "D", "text": "separa um advérbio deslocado com valor de comentário do enunciador." },
+        { "letter": "E", "text": "isola um termo explicativo que detalha o sujeito de um período composto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Com base na intenção comunicativa presente no texto \"Outro de Elevador\", predomina a função da linguagem",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "referencial - o ascensorista informa objetivamente os passageiros da direção do elevador." },
+        { "letter": "B", "text": "conativa - o ascensorista busca convencer os passageiros a utilizarem o elevador." },
+        { "letter": "C", "text": "poética - o ascensorista valoriza a forma da mensagem, escolhe palavras e é criativo." },
+        { "letter": "D", "text": "fática - o ascensorista se dirige às pessoas apenas para estabelecer um canal de comunicação." },
+        { "letter": "E", "text": "emotiva - o ascensorista centra-se na expressão de sentimentos pessoais para estabelecer a interação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na oração \"Nem todo o mundo compreendia, MAS alguns o instigavam\", o termo destacado tem sentido de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "adição." },
+        { "letter": "C", "text": "oposição." },
+        { "letter": "D", "text": "condição." },
+        { "letter": "E", "text": "finalidade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A alternativa em que o uso do acento grave indicativo de crase está correto é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Respondia à todos que preferia elevador a escada." },
+        { "letter": "B", "text": "O ascensorista se referia à rotina do trabalho no elevador." },
+        { "letter": "C", "text": "Os passageiros chegaram à perguntar sobre o trabalho dele." },
+        { "letter": "D", "text": "À pedido, o funcionário do elevador poderia também cantar." },
+        { "letter": "E", "text": "O elevador subia à cada minuto levando muitos passageiros." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "A crítica da tirinha está centrada na/no",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "substituição das relações afetivas e interações reais entre seres pela inteligência artificial." },
+        { "letter": "B", "text": "fala da IA se colocando como uma amiga presente e confidente, visando resolver todos os problemas." },
+        { "letter": "C", "text": "utilização do dispositivo eletrônico para buscar informações confiáveis sobre os cuidados com os animais." },
+        { "letter": "D", "text": "frustração observada na fala de um dos animais por não se sentir incluído no mundo digital." },
+        { "letter": "E", "text": "fortalecimento da relação entre animais e humanos, na atualidade, a partir do uso terapêutico da tecnologia." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "No período \"Se esse negócio aprender a abanar o rabo e ser fofinho, até nós seremos substituídos\", a substituição da forma verbal \"aprender\" por \"aprendesse\" acarreta alteração na forma verbal \"seremos\", que passa a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somos." },
+        { "letter": "B", "text": "éramos." },
+        { "letter": "C", "text": "fôramos." },
+        { "letter": "D", "text": "seríamos." },
+        { "letter": "E", "text": "fôssemos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "No trecho, \"Nós seremos substituídos\", o termo em destaque (\"Nós\") classifica-se como sujeito",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "oculto." },
+        { "letter": "B", "text": "simples." },
+        { "letter": "C", "text": "composto." },
+        { "letter": "D", "text": "inexistente." },
+        { "letter": "E", "text": "indeterminado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "A tabela verdade é uma ferramenta fundamental em TI e lógica de programação para mapear todas as combinações possíveis de entrada (verdadeiro/falso ou 1/0) e determinar o resultado de expressões booleanas ou circuitos lógicos. Num contexto em que gerou uma tabela verdade de 128 linhas, o número de entradas é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5" },
+        { "letter": "B", "text": "6" },
+        { "letter": "C", "text": "7" },
+        { "letter": "D", "text": "8" },
+        { "letter": "E", "text": "9" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Assinale a alternativa que apresenta uma proposição composta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O número 9 é múltiplo de 3." },
+        { "letter": "B", "text": "Se chover amanhã, leve o guarda-chuva." },
+        { "letter": "C", "text": "Estude para a prova e revise o conteúdo." },
+        { "letter": "D", "text": "Qual é a capital da Argentina ou do Uruguai?" },
+        { "letter": "E", "text": "Se um número é par, então ele não é divisível por 2." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Numa proposição composta de 3 proposições simples, ao verificar se a proposição seria ou não uma Tautologia, após verificar na tabela verdade que em 3 de suas linhas a proposição é verdadeira, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "já estaria verificado." },
+        { "letter": "B", "text": "ainda precisaria verificar até 5 linhas." },
+        { "letter": "C", "text": "ainda precisaria verificar até 2 linhas." },
+        { "letter": "D", "text": "ainda precisaria verificar exatamente 5 linhas." },
+        { "letter": "E", "text": "ainda precisaria verificar exatamente 2 linhas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Um técnico de TI disse à sua equipe: \"Ou terminamos a manutenção hoje ou o setor irá parar amanhã.\", negar essa fala seria equivalente a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Terminamos a manutenção ou o setor irá parar amanhã.\"" },
+        { "letter": "B", "text": "\"Não terminamos a manutenção ou o setor não irá parar amanhã.\"" },
+        { "letter": "C", "text": "\"Terminamos a manutenção hoje se somente se o setor irá parar amanhã.\"" },
+        { "letter": "D", "text": "\"Não terminamos a manutenção hoje se somente se o setor irá parar amanhã.\"" },
+        { "letter": "E", "text": "\"Terminamos a manutenção hoje se somente se o setor não irá parar amanhã.\"" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "\"Vou me dedicar para o concurso de TI ou vou fazer vestibular para a Rural\". A equivalência dessa proposição é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Não vou me dedicar para o concurso de TI, então vou fazer vestibular para a Rural.\"" },
+        { "letter": "B", "text": "\"Não vou me dedicar para o concurso de TI ou não vou fazer vestibular para a Rural.\"" },
+        { "letter": "C", "text": "\"Não vou me dedicar para o concurso de TI e não vou fazer vestibular para a Rural.\"" },
+        { "letter": "D", "text": "\"Se vou me dedicar para o concurso de TI, então não vou fazer vestibular para a Rural.\"" },
+        { "letter": "E", "text": "\"Vou me dedicar para o concurso de TI e vou fazer vestibular para a Rural.\"" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no resultado definitivo dos recursos (Edital 53/2026)."
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Considere a sentença declarativa a seguir:\n\n\"Ele foi o melhor aluno da turma.\"\n\nCom base nos conceitos de Raciocínio Lógico, assinale a alternativa correta quanto à essa sentença.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Não é uma proposição lógica porque expressa uma opinião pessoal." },
+        { "letter": "B", "text": "Não é uma proposição lógica porque trata de uma situação passada." },
+        { "letter": "C", "text": "Não é uma proposição lógica porque não possui verbo de ligação explícito." },
+        { "letter": "D", "text": "Não é uma proposição lógica porque está escrita em língua portuguesa e não em linguagem simbólica formal." },
+        { "letter": "E", "text": "Não é uma proposição lógica porque contém termo vago e dependente de contexto (ele), impossibilitando a atribuição objetiva de valor lógico (verdadeiro ou falso)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Dadas as proposições p, q e r, e sabendo que a sentença: [q -> (~ p)] v [r ^ (~ q)] é falsa, podemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "q e r são ambas falsas." },
+        { "letter": "B", "text": "p é falsa e r é verdadeira." },
+        { "letter": "C", "text": "p, q e r são as três falsas." },
+        { "letter": "D", "text": "p e q são ambas verdadeiras." },
+        { "letter": "E", "text": "p, q e r são as três verdadeiras." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Um técnico em TI afirma a seguinte proposição:\n\n\"Se o backup foi realizado corretamente, então os dados podem ser restaurados.\"\n\nEm linguagem lógica, considere:\np: O backup foi realizado corretamente.\nq: Os dados podem ser restaurados.\n\nA proposição do técnico é representada por: p -> q. Assinale a alternativa que representa a negação dessa proposição.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O backup foi realizado corretamente, e os dados não podem ser restaurados.\"" },
+        { "letter": "B", "text": "\"O backup não foi realizado corretamente e os dados não podem ser restaurados.\"" },
+        { "letter": "C", "text": "\"Ou o backup não foi realizado corretamente, ou os dados podem ser restaurados.\"" },
+        { "letter": "D", "text": "\"Se o backup não foi realizado corretamente, então os dados não podem ser restaurados.\"" },
+        { "letter": "E", "text": "\"Não é verdade que, se o backup foi realizado corretamente, então os dados podem ser restaurados.\"" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no resultado definitivo dos recursos (Edital 53/2026)."
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Dadas as proposições p e q quaisquer, assinale a alternativa que representa uma contradição.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "(p ^ q) -> p" },
+        { "letter": "B", "text": "(p ^ q) ^ (~ p)" },
+        { "letter": "C", "text": "(p v q) ^ (~ p)" },
+        { "letter": "D", "text": "(p <-> q) v (~ p)" },
+        { "letter": "E", "text": "(p -> q) v (~ p)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Lógica",
+      "statement": "Um Técnico em TI de uma empresa está verificando o funcionamento do servidor principal. Após realizar alguns testes, ele afirma:\n\n\"Se o servidor está online, então os usuários conseguem acessar o sistema.\"\n\nSabendo que a sentença declarada pelo técnico é verdadeira e que os usuários não conseguem acessar o sistema, assinale a alternativa que apresenta uma conclusão logicamente correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O servidor está online." },
+        { "letter": "B", "text": "O servidor não está online." },
+        { "letter": "C", "text": "Os usuários conseguem acessar o sistema." },
+        { "letter": "D", "text": "O sistema está funcionando normalmente." },
+        { "letter": "E", "text": "O problema está na conexão de internet dos usuários." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Uma cidadã brasileira deseja exercer seu direito fundamental de acessar uma informação junto a uma repartição pública. Para melhor se informar sobre a abrangência desse direito, consultou a Lei nº 12.527/2011 e descobriu que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As autarquias e fundações públicas, integrantes da Administração Pública Indireta, também se subordinam às regras de acesso à informação." },
+        { "letter": "B", "text": "A divulgação de informações, mesmo que de interesse público, depende do requerimento prévio do interessado." },
+        { "letter": "C", "text": "A servidora deverá explicar o motivo da solicitação, para solicitar qualquer informação." },
+        { "letter": "D", "text": "As informações devem sempre estar disponíveis de forma imediata para consulta." },
+        { "letter": "E", "text": "As decisões que negarem acesso à informação são irrecorríveis." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 14.133/2021 estipula as regras para a licitação no âmbito da Administração Pública, a fim de assegurar contratações vantajosas, isonomia entre concorrentes e incentivar a inovação e o desenvolvimento sustentável. Acerca das licitações, marque a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os agentes públicos que atuam com licitações podem deixar de dar andamento aos processos licitatórios sem justificativa." },
+        { "letter": "B", "text": "O objetivo da licitação é a contratação pelo menor preço oferecido e por isso não há preocupação em evitar preços manifestamente inexequíveis." },
+        { "letter": "C", "text": "O agente público de uma entidade licitante poderá participar do certame mesmo quando houver conflito de interesses, considerando que a licitação é sigilosa." },
+        { "letter": "D", "text": "A Lei nº 14.133/2021 estabelece como modalidades de licitação a concorrência, o concurso, o pregão, o leilão e o diálogo competitivo e prevê outros procedimentos auxiliares." },
+        { "letter": "E", "text": "O concurso público é a modalidade de licitação apta a selecionar servidores efetivos para o quadro de pessoal de uma autarquia de forma impessoal e transparente." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Ao ingressar no serviço público, o servidor foi informado que receberia muitos documentos importantes, alguns deles contendo dados pessoais sensíveis sobre os usuários do serviço público. De acordo com o que dispõe a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), marque a alternativa que contém apenas dados sensíveis.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "CPF; data de nascimento; e-mail." },
+        { "letter": "B", "text": "CPF; nome; origem racial ou étnica." },
+        { "letter": "C", "text": "CPF; dados biométricos; filiação a sindicato." },
+        { "letter": "D", "text": "Filiação a sindicato; nome; origem racial ou étnica." },
+        { "letter": "E", "text": "Dados biométricos; filiação a sindicato; origem racial ou étnica." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição da República Federativa do Brasil de 1988 estabelece, entre seus princípios fundamentais, fundamentos que orientam toda a atuação do Estado brasileiro. Assinale a alternativa que indica um desses fundamentos.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O pluralismo político." },
+        { "letter": "B", "text": "A erradicação da pobreza." },
+        { "letter": "C", "text": "A cooperação entre os povos." },
+        { "letter": "D", "text": "A prevalência dos direitos humanos." },
+        { "letter": "E", "text": "A redução das desigualdades regionais." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "No que se refere aos direitos e garantias fundamentais previstos na Constituição Federal de 1988, é correto afirmar que os direitos",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "políticos não se aplicam aos servidores públicos." },
+        { "letter": "B", "text": "individuais podem ser suspensos por ato administrativo." },
+        { "letter": "C", "text": "fundamentais têm aplicação imediata, nos termos da Constituição." },
+        { "letter": "D", "text": "sociais possuem aplicação condicionada à edição de lei complementar." },
+        { "letter": "E", "text": "coletivos prevalecem sobre os direitos individuais em qualquer hipótese." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.112/1990, acerca da posse e do exercício em cargo público, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A ausência de inspeção médica oficial impede o exercício do cargo, mas não a posse." },
+        { "letter": "B", "text": "A posse é exigida em todas as formas de provimento de cargo público previstas na Lei nº 8.112/1990." },
+        { "letter": "C", "text": "A posse deverá ocorrer no prazo máximo de quinze dias contados da publicação do ato de provimento." },
+        { "letter": "D", "text": "A posse poderá ocorrer mediante procuração específica e depende de prévia inspeção médica oficial." },
+        { "letter": "E", "text": "O servidor empossado deverá entrar em exercício no prazo máximo de trinta dias contados da data da posse." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Constituição Federal de 1988, acerca da investidura em cargo ou emprego público na Administração Pública, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O acesso a cargos públicos depende exclusivamente de avaliação curricular realizada pela Administração Pública." },
+        { "letter": "B", "text": "A investidura em cargo público depende de aprovação em concurso público, inclusive nos casos de cargos em comissão." },
+        { "letter": "C", "text": "Os cargos, empregos e funções públicas são acessíveis exclusivamente aos brasileiros natos que atendam aos requisitos legais." },
+        { "letter": "D", "text": "A aprovação em concurso público garante ao candidato aprovado o direito imediato à nomeação, independentemente da existência de vaga." },
+        { "letter": "E", "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público, ressalvadas as nomeações para cargos em comissão declarados em lei." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A alternativa que indica corretamente o conceito da modalidade de licitação pregão é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Aquisição de bens e serviços comuns." },
+        { "letter": "B", "text": "Contratação de bens e serviços especiais." },
+        { "letter": "C", "text": "Escolha de trabalho técnico, científico ou artístico." },
+        { "letter": "D", "text": "Alienação de bens imóveis ou de bens móveis inservíveis." },
+        { "letter": "E", "text": "Contratação de obras mediante diálogo prévio com os licitantes." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito alterado para alternativa A no resultado definitivo dos recursos."
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base na Lei Geral de Proteção de Dados Pessoais, especialmente a respeito do tratamento de dados pessoais de crianças e adolescentes, assinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A coleta de dados pessoais de crianças pode ocorrer sem consentimento dos pais ou responsável legal quando necessária para contatá-los, desde que os dados sejam utilizados uma única vez, sem armazenamento." },
+        { "letter": "B", "text": "O tratamento de dados pessoais de crianças pode ocorrer mediante consentimento de pelo menos um dos pais ou do responsável legal, dispensando-se outras obrigações de transparência por parte do controlador." },
+        { "letter": "C", "text": "O controlador pode exigir o fornecimento de dados pessoais além dos estritamente necessários para permitir a participação de crianças em jogos ou aplicações de internet, desde que haja aviso prévio aos responsáveis." },
+        { "letter": "D", "text": "As informações sobre o tratamento de dados pessoais de crianças devem ser apresentadas exclusivamente aos pais ou responsáveis legais, não havendo necessidade de adequação ao entendimento da criança." },
+        { "letter": "E", "text": "O tratamento de dados pessoais de crianças depende do consentimento de pelo menos um dos pais ou do responsável legal, sendo dispensável a adoção de medidas para verificar a autenticidade desse consentimento." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor estável na UFRRJ tomou posse em outro cargo público federal por meio da vacância por posse em cargo inacumulável. Ocorre que, antes de adquirir a nova estabilidade, ele resolve voltar para a UFRRJ. O instituto da Lei 8.112/90 a ser adotado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Redistribuição." },
+        { "letter": "B", "text": "Reintegração." },
+        { "letter": "C", "text": "Recondução." },
+        { "letter": "D", "text": "Remoção." },
+        { "letter": "E", "text": "Reversão." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em sistemas de gerenciamento de banco de dados (SGBD), a execução de transações deve garantir a integridade dos dados mesmo em casos de falhas de hardware ou interrupções no sistema. A propriedade do acrônimo ACID que garante que, após a confirmação de uma transação, as alterações permaneçam gravadas no banco de dados de forma definitiva é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Disponibilidade." },
+        { "letter": "B", "text": "Durabilidade." },
+        { "letter": "C", "text": "Atomicidade." },
+        { "letter": "D", "text": "Consistência." },
+        { "letter": "E", "text": "Isolamento." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os modelos de ciclo de vida para o desenvolvimento de software definem a ordem das etapas de desenvolvimento e os critérios de transição entre elas, adaptando-se a diferentes tipos de projetos. Qual modelo de ciclo de vida é caracterizado por uma abordagem sequencial, onde cada fase deve ser concluída antes que a próxima se inicie?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Modelo Ágil." },
+        { "letter": "B", "text": "Modelo Espiral." },
+        { "letter": "C", "text": "Modelo Cascata." },
+        { "letter": "D", "text": "Modelo Incremental." },
+        { "letter": "E", "text": "Modelo Prototipagem." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os Design Patterns fornecem soluções reutilizáveis para problemas comuns encontrados no design de software orientado a objetos. Qual o padrão de projeto garante a existência de apenas uma instância de uma classe e fornece um ponto de acesso global para essa instância?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Factory Method." },
+        { "letter": "B", "text": "Observer." },
+        { "letter": "C", "text": "Strategy." },
+        { "letter": "D", "text": "Singleton." },
+        { "letter": "E", "text": "Adapter." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O encapsulamento é um dos pilares da Orientação a Objetos, sendo fundamental para proteger o estado interno de um objeto contra acessos indevidos e garantir a integridade dos dados. Qual técnica é comumente utilizada para implementar o encapsulamento em linguagens de programação orientadas a objetos?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Definição de todos os atributos como públicos para facilitar o acesso." },
+        { "letter": "B", "text": "Implementação de herança múltipla para compartilhar dados entre classes." },
+        { "letter": "C", "text": "Criação de variáveis globais para armazenar os estados de diversos objetos." },
+        { "letter": "D", "text": "Eliminação de construtores para evitar a inicialização de variáveis privadas." },
+        { "letter": "E", "text": "Uso de métodos assessores e modificadores para controlar o acesso aos atributos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Scrum é um framework do desenvolvimento ágil, amplamente utilizado para gerenciar a construção de produtos complexos, baseando-se em papéis bem definidos, ações colaborativas e processos iterativos. Qual o papel no Scrum é responsável por priorizar os itens do Backlog do Produto e garantir o valor do trabalho realizado pela equipe?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Developers." },
+        { "letter": "B", "text": "Stakeholders." },
+        { "letter": "C", "text": "Scrum Master." },
+        { "letter": "D", "text": "Product Owner." },
+        { "letter": "E", "text": "Project Manager." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na modelagem de sistemas é comum encontrar associações onde um objeto é composto por outros, estabelecendo uma relação de dependência de ciclo de vida entre eles. Na UML, qual relação representa um tipo de agregação forte onde a existência das partes depende obrigatoriamente da existência do todo?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Realização." },
+        { "letter": "B", "text": "Composição." },
+        { "letter": "C", "text": "Dependência." },
+        { "letter": "D", "text": "Generalização." },
+        { "letter": "E", "text": "Associação Simples." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Diagrama de Classes é o diagrama estrutural mais utilizado na UML, servindo de base para a geração de código em linguagens orientadas a objetos. A visibilidade de um atributo em um Diagrama de Classes quando este é definido como privado (private) é representada através do",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "símbolo de soma (+)." },
+        { "letter": "B", "text": "símbolo de hashtag (#)." },
+        { "letter": "C", "text": "símbolo de hífen (-)." },
+        { "letter": "D", "text": "símbolo de til (~)." },
+        { "letter": "E", "text": "símbolo de asterisco (*)." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As árvores binárias de busca são estruturas eficientes para armazenamento, permitindo operações de busca e inserção com complexidade logarítmica em casos médios. Em uma Árvore Binária de Busca, qual é a propriedade que define a organização dos nós em relação à chave de um nó pai (N)?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O nó pai contém o valor médio entre o filho esquerdo e o direito." },
+        { "letter": "B", "text": "A raiz da árvore deve conter o maior valor numérico presente na estrutura." },
+        { "letter": "C", "text": "Filhos à esquerda possuem chaves menores e à direita chaves maiores que N." },
+        { "letter": "D", "text": "O nível de profundidade de todas as folhas deve ser idêntico em toda a árvore." },
+        { "letter": "E", "text": "Cada nó pai deve possuir obrigatoriamente dois filhos para manter o equilíbrio." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Diagrama de Sequência detalha a troca de mensagens entre objetos, sendo crucial para entender o comportamento dinâmico e a ordem temporal das chamadas. Como é representada visualmente uma mensagem síncrona, onde o remetente espera pela resposta antes de prosseguir com sua execução?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Uma linha tracejada com uma seta aberta na ponta." },
+        { "letter": "B", "text": "Uma linha contínua terminando em uma seta vazia." },
+        { "letter": "C", "text": "Uma linha tracejada terminando em uma seta preenchida." },
+        { "letter": "D", "text": "Uma linha contínua terminando em uma seta preenchida." },
+        { "letter": "E", "text": "Uma linha curva conectando o objeto ao seu próprio foco." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual dos seguintes diagramas da UML 2 é recomendado para representar a troca de mensagens entre objetos ao longo do tempo?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Diagrama de classes." },
+        { "letter": "B", "text": "Diagrama de objetos." },
+        { "letter": "C", "text": "Diagrama de sequência." },
+        { "letter": "D", "text": "Diagrama de casos de uso." },
+        { "letter": "E", "text": "Diagrama de componentes." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual das afirmações abaixo consiste em uma característica da virtualização em servidores físicos?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A virtualização permite que os sistemas estejam imunes a ataques na rede." },
+        { "letter": "B", "text": "A virtualização permite que um único servidor físico execute várias máquinas virtuais." },
+        { "letter": "C", "text": "As máquinas virtuais de um servidor físico são dependentes entre si, facilitando o diagnóstico de defeitos." },
+        { "letter": "D", "text": "A virtualização aumenta o poder físico do hardware, especialmente em memória e processamento." },
+        { "letter": "E", "text": "A virtualização facilita a administração de ambientes, tornando a necessidade de monitoramento opcional." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual das afirmações a seguir consiste em uma característica do polimorfismo em sistemas de software orientados a objeto?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Promover a ligação dinâmica, que garante um melhor desempenho do programa em execução." },
+        { "letter": "B", "text": "Permitir a criação de métodos com o mesmo nome, mas com parâmetros diferentes." },
+        { "letter": "C", "text": "Impedir que métodos da classe filha redefinam comportamentos da classe pai." },
+        { "letter": "D", "text": "Permitir a reescrita de classes, incluindo a redefinição de atributos e métodos." },
+        { "letter": "E", "text": "Permitir a sobrecarga de atributos e de métodos entre classes distintas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para sanar um problema estrutural em um sistema, um analista extraiu um método de uma classe e o moveu para outra, sem afetar as funcionalidades do sistema. O cenário descrito está relacionado à prática de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Inspeção." },
+        { "letter": "B", "text": "Regressão." },
+        { "letter": "C", "text": "Debugging." },
+        { "letter": "D", "text": "Refatoração." },
+        { "letter": "E", "text": "Compilação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem de programação Python é conhecida por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ser uma linguagem de tipagem forte e estática." },
+        { "letter": "B", "text": "Utilizar indentação obrigatória para definir blocos de código." },
+        { "letter": "C", "text": "Exigir a declaração de um método main para iniciar programas." },
+        { "letter": "D", "text": "Requerer compilação explícita do código antes da sua execução." },
+        { "letter": "E", "text": "Exigir que o código fonte possua ao menos uma classe principal." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No contexto de testes de software, os casos de teste são elaborados para apoiar e sistematizar a execução dos testes em um sistema. Sobre a definição e composição de casos de teste, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um caso de teste consiste em um relatório final que apresenta os erros encontrados após a entrega do sistema." },
+        { "letter": "B", "text": "Um caso de teste corresponde a uma descrição geral das funcionalidades de um módulo específico do sistema." },
+        { "letter": "C", "text": "Um caso de teste representa o conjunto de cenários selecionados para automatizar a execução de testes de software." },
+        { "letter": "D", "text": "Um caso de teste corresponde a um evento de diagnóstico e correção de defeito identificado durante a execução dos testes." },
+        { "letter": "E", "text": "Um caso de teste descreve, entre outros, os passos necessários para executar determinada funcionalidade do sistema em determinado cenário." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma sprint de um projeto Scrum, um desenvolvedor encontra dificuldades para configurar um novo serviço. Visando agilizar a solução, impedimentos como este devem ser tipicamente reportados à equipe do projeto durante um/uma:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Reunião diária." },
+        { "letter": "B", "text": "Reunião de retrospectiva." },
+        { "letter": "C", "text": "Jogo do planejamento." },
+        { "letter": "D", "text": "Reunião de entrega." },
+        { "letter": "E", "text": "Reunião de backlog." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma auditoria identificou que um aplicativo móvel em produção captura automaticamente imagens da câmera frontal do dispositivo do usuário, sem necessidade funcional. À luz da Lei Geral de Proteção de Dados Pessoais (LGPD), esse comportamento caracteriza:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Técnica de coleta de dados para fins de monitoramento operacional." },
+        { "letter": "B", "text": "Procedimento de diagnóstico de software em tempo de execução da aplicação." },
+        { "letter": "C", "text": "Tratamento indevido de dado pessoal decorrente de coleta desnecessária e sem base legal adequada." },
+        { "letter": "D", "text": "Tratamento inadequado de dados corporativos associado ao descumprimento de diretrizes internas de governança." },
+        { "letter": "E", "text": "Tratamento atípico de dados que demanda correção quando houver impacto relevante no funcionamento do aplicativo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na definição do modelo de pagamento de contrato de desenvolvimento de software, a equipe de planejamento deve evitar a remuneração por simples alocação de mão de obra. O critério adequado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Vincular o pagamento às entregas efetivamente aceitas, dimensionadas por métrica objetiva prevista no termo de referência e aferidas pelos critérios de aceite." },
+        { "letter": "B", "text": "Remunerar por posto de trabalho alocado, com valor-hora por perfil profissional, aferida exclusivamente a disponibilidade da equipe, sem vinculação a entregas." },
+        { "letter": "C", "text": "Pagar segundo o percentual do cronograma físico previsto para o período, independentemente do aceite das funcionalidades submetidas à contratante." },
+        { "letter": "D", "text": "Remunerar conforme a quantidade de profissionais certificados alocados pela contratada, de modo a assegurar a qualidade técnica do produto entregue." },
+        { "letter": "E", "text": "Pagar pelo volume de código-fonte produzido, aferido pelas linhas incorporadas ao repositório, por constituir medida direta do esforço despendido." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na construção da imagem de uma aplicação Node.js em TypeScript destinada a ambiente de produção, a conduta adequada quanto às credenciais utilizadas pela aplicação em execução e aos privilégios do processo é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Copiar o arquivo de credenciais para a imagem e removê-lo em instrução posterior do mesmo estágio do arquivo de construção, antes da publicação no repositório." },
+        { "letter": "B", "text": "Injetar as credenciais apenas em tempo de execução, por variável de ambiente ou mecanismo de segredos, e declarar usuário sem privilégios administrativos para o processo." },
+        { "letter": "C", "text": "Informar as credenciais por argumento de construção, cujo valor é consumido durante o processo e deixa de estar acessível após a geração da imagem." },
+        { "letter": "D", "text": "Manter o processo em execução como superusuário do contêiner, de modo a evitar falhas de permissão no acesso a volumes montados pelo orquestrador." },
+        { "letter": "E", "text": "Incluir o arquivo de credenciais na imagem e restringir seu acesso por permissões de sistema de arquivos, limitando a leitura ao proprietário do arquivo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No pipeline analítico de um painel de transparência ativa, a rotina abaixo prepara os dados de contratos que serão publicados sem restrição de acesso.\n\nA falha que compromete a proteção dos dados pessoais no conjunto publicado é:",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "import hashlib\nimport pandas as pd\n\ncontratos = pd.read_sql(\"SELECT * FROM contratos\", conexao)\npublico = contratos.copy()\npublico = publico.drop(columns=[\"cpf_responsavel\", \"email_responsavel\"])\npublico[\"id_responsavel\"] = publico[\"nome_responsavel\"].apply(\n    lambda nome: hashlib.sha256(nome.encode(\"utf-8\")).hexdigest()\n)\npublico = publico.drop(columns=[\"nome_responsavel\"])\npublico.to_json(\"painel/contratos.json\", orient=\"records\")"
+      },
+      "options": [
+        { "letter": "A", "text": "O uso de leitura integral da tabela, que carrega em memória volume superior ao necessário e degrada o desempenho da rotina de publicação." },
+        { "letter": "B", "text": "A cópia do quadro de dados antes das transformações, que mantém em memória a estrutura original e permite a sua recuperação acidental na serialização." },
+        { "letter": "C", "text": "A serialização em formato JSON, inadequada à publicação de dados abertos por não preservar os tipos numéricos originalmente lidos do banco." },
+        { "letter": "D", "text": "A codificação do nome em UTF-8 antes do cálculo do resumo, que preserva no valor publicado os caracteres originais do responsável pelo contrato." },
+        { "letter": "E", "text": "A substituição do nome por valor derivado dele próprio, que permanece vinculado ao titular e não assegura anonimização, além das demais colunas não examinadas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O painel de monitoramento energético precisa exibir a última leitura registrada por medidor. Na tabela, medidor_id e data_hora são não nulos e não há duas leituras do mesmo medidor no mesmo instante. A consulta abaixo é rejeitada pelo PostgreSQL com erro de agrupamento.\n\nEntre as opções apresentadas, a correção que produz o resultado pretendido é:",
+      "images": [],
+      "codeBlock": {
+        "language": "sql",
+        "content": "-- leituras(medidor_id, data_hora, consumo_kwh)\nSELECT\n    l.medidor_id,\n    l.data_hora,\n    l.consumo_kwh\nFROM leituras AS l\nGROUP BY l.medidor_id;"
+      },
+      "options": [
+        { "letter": "A", "text": "Substituir o agrupamento por SELECT DISTINCT ON (l.medidor_id), ordenando por l.medidor_id e, em seguida, por l.data_hora em ordem decrescente." },
+        { "letter": "B", "text": "Acrescentar l.data_hora e l.consumo_kwh à cláusula de agrupamento, o que satisfaz a verificação e preserva o conjunto de linhas pretendido." },
+        { "letter": "C", "text": "Ajustar na sessão o parâmetro de configuração que flexibiliza a verificação de agrupamento, conforme praticado em outros gerenciadores de banco de dados." },
+        { "letter": "D", "text": "Aplicar a função MAX às colunas não agrupadas, obtendo para cada medidor a data mais recente e o consumo a ela correspondente." },
+        { "letter": "E", "text": "Preservar o agrupamento e acrescentar ordenação decrescente por l.data_hora seguida de LIMIT 1, retornando apenas a leitura mais recente." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um merge aprovado passou em todos os testes na branch de origem e na verificação do pull request, mas quebrou a build da branch principal logo após a integração. A apuração confirmou que outra alteração entrou na principal após a última validação do pull request e que o mesmo pipeline reproduz a falha sobre o resultado combinado. A medida que previne a recorrência é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Exigir revisão adicional por segundo desenvolvedor antes da aprovação, ampliando a chance de identificar manualmente a incompatibilidade entre as alterações concorrentes." },
+        { "letter": "B", "text": "Executar as verificações da branch principal em intervalos regulares, de modo que a quebra seja detectada logo após a integração e o conserto ocorra com rapidez." },
+        { "letter": "C", "text": "Aumentar a cobertura de testes automatizados da branch de origem, de modo que a suíte executada antes da integração passe a cobrir o caso que falhou." },
+        { "letter": "D", "text": "Condicionar a integração à atualização prévia da branch de origem com a principal e à execução da build e dos testes sobre o código já combinado, bloqueando o merge em caso de falha." },
+        { "letter": "E", "text": "Reverter automaticamente o commit de integração quando a build falhar, restaurando o estado anterior da branch principal sem intervenção do desenvolvedor." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Destacando os protocolos HTTP, SSH, IMAP, SMTP, TCP e UDP, ARP, DHCP E OSPF que fazem parte da pilha de protocolos do TCP/IP, qual conjunto destes representaria a melhor escolha respectivamente para acesso a e-mail, acesso seguro a um terminal e a descoberta do MAC de um computador da mesma rede?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SMTP, HTTP e IMAP" },
+        { "letter": "B", "text": "OSPF, ARP e DHCP" },
+        { "letter": "C", "text": "HTTP, TCP e UDP" },
+        { "letter": "D", "text": "IMAP, SSH e ARP" },
+        { "letter": "E", "text": "UDP, ARP e TCP" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O serviço VendaTicketService de um restaurante universitário coordena a validação da elegibilidade do estudante ao subsídio institucional, a cobrança junto ao provedor externo de pagamento, o crédito do ticket, a persistência do histórico em transação confirmada ao final e a publicação de um evento consumido de forma assíncrona pelo módulo de inventário.\n\nCada teste desse serviço instancia o contexto completo da aplicação, grava e lê os mesmos registros em uma instância de banco de dados compartilhada por todas as execuções do pipeline, aciona o provedor de pagamento em ambiente de testes do fornecedor e, após chamar o serviço, aguarda um intervalo fixo antes de verificar a atualização do inventário. Os testes passam na máquina do desenvolvedor e falham de forma intermitente no pipeline, onde várias execuções ocorrem em paralelo. Nesse contexto, a estratégia de testes adequada é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ampliar o intervalo de espera antes da verificação do inventário e reexecutar automaticamente os testes que falharem, estabilizando o pipeline sem alterar a estrutura da suíte." },
+        { "letter": "B", "text": "Manter a instância compartilhada e executar cada teste em transação desfeita ao final, o que elimina o resíduo de dados responsável pela interferência entre execuções paralelas." },
+        { "letter": "C", "text": "Verificar as regras do serviço com dublês de repositório e provedor, e a persistência e o evento em integração com provedor simulado, dados isolados por execução e espera por condição observável." },
+        { "letter": "D", "text": "Substituir o banco compartilhado por instância em memória criada a cada execução, preservando o restante da suíte e removendo a dependência de infraestrutura externa." },
+        { "letter": "E", "text": "Converter os testes em ponta a ponta executados contra o ambiente de homologação, onde o provedor de pagamento e o módulo de inventário respondem como em produção." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A equipe de desenvolvimento da universidade adotou Kanban e definiu limite de trabalho em progresso por coluna. As demandas entram pelo atendimento e por solicitações diretas das pró-reitorias, que costumam chegar com prioridade máxima. Na coluna de revisão, cujo limite é dois, acumulam-se seis itens à espera do único servidor autorizado a homologar; nas demais colunas o limite é respeitado, os desenvolvedores seguem produzindo e o tempo médio entre a entrada e a entrega triplicou no último trimestre. A medida adequada é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Elevar o limite da coluna de revisão para seis, ajustando-o à quantidade de itens que efetivamente aguardam homologação naquele ponto do fluxo." },
+        { "letter": "B", "text": "Interromper a produção de itens novos enquanto o limite de revisão estiver excedido e deslocar a capacidade disponível para desbloquear a homologação." },
+        { "letter": "C", "text": "Suspender a entrada de novas demandas até que a fila de revisão seja zerada, sem redistribuir a capacidade da equipe, retomando o fluxo depois disso." },
+        { "letter": "D", "text": "Substituir o Kanban por Scrum com sprints de duas semanas, de modo que o escopo do período seja fixado e as solicitações diretas passem a aguardar o ciclo seguinte." },
+        { "letter": "E", "text": "Medir o tempo de permanência por coluna e definir acordo de nível de serviço para a revisão, de modo a tornar visível o atraso acumulado naquela etapa." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em se tratando de fragmentação, os protocolos IPv4 e IPv6 trabalham de formas diferentes. Quando um pacote excede o tamanho máximo permitido pela rede física (MTU - Maximum Transmission Unit) podemos afirmar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O IPv4 realiza a fragmentação nos roteadores intermediários, se necessário, e o IPv6 elimina a fragmentação através do mecanismo de Path MTU Discovery." },
+        { "letter": "B", "text": "Ambos os protocolos delegam a fragmentação exclusivamente para a camada de transporte (TCP), não realizando nenhuma divisão na camada de rede." },
+        { "letter": "C", "text": "Ambos os protocolos delegam a fragmentação exclusivamente para a camada de rede (IP), não realizando nenhuma divisão na camada de transporte." },
+        { "letter": "D", "text": "O IPv6 suporta pacotes maiores que 1500 bytes, eliminando a necessidade de fragmentação por completo." },
+        { "letter": "E", "text": "O IPv6 permite que qualquer roteador intermediário fragmente o pacote, enquanto no IPv4 apenas o host de origem pode fazer isso." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 30,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Através da utilização das Redes Privadas Virtuais (VPNs); os dispositivos de interconexão desempenham papéis cruciais na segurança e na segmentação do tráfego. Marque a alternativa que descreve corretamente o funcionamento ou a característica de um desses elementos.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Uma VPN opera exclusivamente na Camada de Enlace ou Link de Dados (Camada 2), utilizando o protocolo IPsec; isto permite criar tuneis criptografados direcionados apenas a switches da rede local." },
+        { "letter": "B", "text": "Os roteadores são dispositivos da Camada de Rede (Camada 3) que encaminham pacotes com base em endereços físicos MAC de destino, isolando completamente os domínios de colisão, mas mantendo o mesmo domínio de broadcast." },
+        { "letter": "C", "text": "O processo de tunelamento em uma VPN encapsula um pacote de rede inteiro dentro de outro pacote, permitindo que dados de uma rede privada trafeguem de forma protegida através de uma infraestrutura pública de rede (como a Internet)." },
+        { "letter": "D", "text": "Os switches tradicionais (Camada 2) filtram e encaminham pacotes com base nos endereços IP de origem e destino, sendo incapazes de aprender a localização dos dispositivos conectados às suas portas físicas; isto aumenta a segurança." },
+        { "letter": "E", "text": "Uma VPN do tipo Acesso Remoto, podemos ligar permanentemente duas redes locais inteiras por meio de roteadores de borda dedicados, eliminando a necessidade de autenticação dos usuários finais." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 30,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na gestão do conhecimento, educação e publicação, a TI vem em nosso socorro com Repositórios Digitais (RD), Periódicos Eletrônicos (PE), Sistemas de Gestão de Aprendizagem (LMS) e Sistemas de Conteúdo Web (CMS).\n\nMarque a alternativa correta, que faz a associação entre os diversos softwares livres DSpace, Moodle, WP (WordPress), OJS (Open Journal Systems) com as categorias funcionais descritas acima.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "WP (CMS) | OJS (LMS) | DSpace (LMS) | Moodle (Repositório Digital)" },
+        { "letter": "B", "text": "WP (LMS) | OJS (CMS) | DSpace (Repositório Digital) | Moodle (PE)" },
+        { "letter": "C", "text": "WP (CMS) | OJS (PE) | DSpace (Repositório Digital) | Moodle (LMS)" },
+        { "letter": "D", "text": "WP (Repositório Digital) | OJS (CMS) | DSpace (LMS) | Moodle (CMS)" },
+        { "letter": "E", "text": "WP (LMS) | OJS (Repositório Digital) | DSpace (CMS) | Moodle (LMS)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 31,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque a única opção que melhor descreve a característica essencial destas estruturas de dados: Arrays, Listas, Pilhas, Filas e Árvores.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um Array é uma estrutura de dados dinâmica em seu tamanho por padrão, permitindo redimensionamento automático imediato na memória sem custo computacional, armazenando elementos exclusivamente de tipos variados e heterogêneos." },
+        { "letter": "B", "text": "Uma Lista encadeada simples armazena seus elementos de forma contígua e sequencial na memória física, garantindo acesso direto e aleatório a qualquer índice de forma instantânea em tempo O(1). (ou tempo constante)." },
+        { "letter": "C", "text": "Uma Pilha é uma estrutura de dados que opera sob a política FIFO (First In, First Out), onde o primeiro elemento a ser inserido na estrutura é obrigatoriamente o primeiro a ser removido dela." },
+        { "letter": "D", "text": "Uma Fila é uma estrutura de dados que opera sob a política LIFO (Last In, First Out), permitindo que o acesso, inserção e remoção de elementos ocorram unicamente em uma única extremidade denominada topo." },
+        { "letter": "E", "text": "Uma Árvore é uma estrutura de dados não linear caracterizada por uma hierarquia de nós, onde um nó raiz se conecta a subárvores por meio de ramificações, ideal para representar relações de ancestralidade e hierarquias." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 31,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em termos de Programação Orientada a Objetos, a alternativa a seguir que define corretamente um de seus pilares ou características estruturais é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Uma classe funciona como uma instância em memória de um objeto, possuindo valores específicos e únicos para seus atributos em tempo de execução. Corroborando para aumentar a complexidade no código." },
+        { "letter": "B", "text": "A herança permite que uma subclasse herde métodos e atributos de uma superclasse, sendo um mecanismo que visa promover o reuso de código e a extensão de funcionalidades." },
+        { "letter": "C", "text": "A abstração consiste em detalhar minuciosamente todas as características físicas e comportamentais de uma entidade do mundo real, evitando a ocultação de complexidade no código." },
+        { "letter": "D", "text": "O polimorfismo estabelece que uma classe filha deve obrigatoriamente manter o comportamento idêntico ao da classe mãe, impedindo que métodos herdados mudem de assinatura ou implementação." },
+        { "letter": "E", "text": "O encapsulamento garante que os atributos internos de um objeto fiquem sempre visíveis e acessíveis diretamente por qualquer outra classe do sistema, otimizando o tempo de execução." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

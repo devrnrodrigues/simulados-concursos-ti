@@ -1,0 +1,1224 @@
+{
+  "examId": "coseac-uff-101-2015-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Para persuadir o leitor a concluir como ele, vale-se o autor de todas as estratégias argumentativas a seguir, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "explicar o sentido de termo relativo à proposição que defende." },
+        { "letter": "B", "text": "fazer referência a fatos históricos." },
+        { "letter": "C", "text": "recorrer a raciocínio do tipo lógico-dedutivo." },
+        { "letter": "D", "text": "desautorizar ponto de vista divergente." },
+        { "letter": "E", "text": "apoiar-se em argumento de autoridade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em relação ao ponto de vista emitido no tópico do quarto parágrafo, o que se segue, no seu desenvolvimento, tem o seguinte papel na argumentação do autor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exemplificar." },
+        { "letter": "B", "text": "generalizar." },
+        { "letter": "C", "text": "refutar." },
+        { "letter": "D", "text": "justificar." },
+        { "letter": "E", "text": "conceder." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em: \"que poderia não existir\" (§ 1) e \"que deve ser amputado\" (§ 2), o autor emprega os auxiliares \"poder\" e \"dever\" para sinalizar que o leitor deve interpretar o conteúdo dos enunciados em apreço, respectivamente, como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "obrigatório / possível." },
+        { "letter": "B", "text": "possível / necessário." },
+        { "letter": "C", "text": "necessário / duvidoso." },
+        { "letter": "D", "text": "duvidoso / certo." },
+        { "letter": "E", "text": "certo / obrigatório." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Altera-se o sentido fundamental de: \"Ora, não é óbvio que sempre haja divergências, justificando candidaturas opostas. Mas é o que acontece\" (§ 1) com a seguinte reescrita dos dois períodos num período único:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ora, apesar de não ser óbvio que sempre haja divergências, justificando candidaturas opostas, é o que acontece." },
+        { "letter": "B", "text": "Ora, visto não ser óbvio que sempre haja divergências, justificando candidaturas opostas, é o que acontece." },
+        { "letter": "C", "text": "Ora, sem ser óbvio que sempre haja divergências, justificando candidaturas opostas, é o que acontece." },
+        { "letter": "D", "text": "Ora, conquanto não seja óbvio que sempre haja divergências, justificando candidaturas opostas, é o que acontece." },
+        { "letter": "E", "text": "Ora, ainda que não seja óbvio que sempre haja divergências, justificando candidaturas opostas, é o que acontece." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O pronome em destaque faz referência, não a elemento do próprio texto, mas a algo que se encontra fora dele, em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"obedecendo-LHE em todas as coisas\" (§ 3)." },
+        { "letter": "B", "text": "\"QUE também reduzem o teor dos confrontos\" (§ 3)." },
+        { "letter": "C", "text": "\"e geralmente não O é\" (§ 4)." },
+        { "letter": "D", "text": "\"não se quer SUA eliminação física\" (§ 4)." },
+        { "letter": "E", "text": "\"Expressamos NOSSO desejo em palavras\" (§ 4)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A alternativa em que a conjunção \"como\" tem, fundamentalmente, o mesmo valor relacional que em: \"assentado na ideia de que a sociedade se organiza COMO uma família\" (§ 2) é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Como fazia calor, entreabriu as janelas." },
+        { "letter": "B", "text": "Como todos devem saber, gosto de literatura." },
+        { "letter": "C", "text": "Mostrava-se tão estudiosa como inteligente." },
+        { "letter": "D", "text": "Era, como sempre lhe disse, um bom aluno." },
+        { "letter": "E", "text": "Como ele obteve essa nota ninguém sabe." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Com a mudança de posição do termo em destaque, altera-se o sentido fundamental do enunciado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"ENTÃO, a democracia não se limita a retratar divergências existentes na sociedade\" (§ 1) / A democracia não se limita, ENTÃO, a retratar divergências existentes na sociedade." },
+        { "letter": "B", "text": "\"Crítica parecida, POR SINAL, foi feita por sucessivos inimigos da 'democracia dos partidos'\" (§ 2) / POR SINAL, crítica parecida foi feita por sucessivos inimigos da \"democracia dos partidos\"." },
+        { "letter": "C", "text": "\"Mas o regime democrático TAMBÉM cumpre um papel mais reconhecido, mais alardeado\" (§ 2) / Mas TAMBÉM o regime democrático cumpre um papel mais reconhecido, mais alardeado." },
+        { "letter": "D", "text": "\"PELO MENOS não se quer sua eliminação física, como na guerra, como com o inimigo\" (§ 4) / Não se quer PELO MENOS sua eliminação física, como na guerra, como com o inimigo." },
+        { "letter": "E", "text": "\"ASSIM, a democracia representativa de partidos gera necessariamente conflitos\" (§ 5) / A democracia representativa de partidos gera, ASSIM, necessariamente conflitos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Nos enunciados: \"não é óbvio que sempre haja divergências\" (§ 1) e \"Haverá regras para dizer a discordância\" (§ 3), pode-se substituir o verbo \"haver\", sem infringir norma de concordância verbal, por, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tenha havido / Hão de existir." },
+        { "letter": "B", "text": "tenham existido / Hão de haver." },
+        { "letter": "C", "text": "tenha existido / Há de haver." },
+        { "letter": "D", "text": "tenham havido / Há de existir." },
+        { "letter": "E", "text": "tenha existido / Hão de haver." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Dentre as mudanças de colocação do pronome átono propostas a seguir, aquela que se mostra amparada por nossas gramáticas normativas encontra-se em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"a democracia não se limita a retratar divergências\" (§ 1) / limita-se." },
+        { "letter": "B", "text": "\"ela aprofunda algumas, acentua-as\" (§ 1) / as acentua." },
+        { "letter": "C", "text": "\"que é a menina dos olhos de quem o defende\" (§ 2) / defende-o." },
+        { "letter": "D", "text": "\"o significado deste termo se vê em 'votos de felicidade'\" (§ 4) / vê-se." },
+        { "letter": "E", "text": "\"mas não os deixa transbordar para a forma bélica\" (§ 5) / deixa-os." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em: \"o regime democrático também cumpre um papel mais reconhecido, mais alardeado, que é a menina dos olhos de quem o defende: ele aceita um teor de conflito na sociedade\" (§ 2), o sinal de dois-pontos anuncia uma:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "explicação." },
+        { "letter": "B", "text": "consequência." },
+        { "letter": "C", "text": "síntese." },
+        { "letter": "D", "text": "citação." },
+        { "letter": "E", "text": "conclusão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Sobre o processo administrativo regulado pela Lei nº 9.784/99:\n\nI - Não pode ter cobrança de despesas processuais, salvo as previstas em lei.\nII - Sua impulsão depende sempre de atuação dos interessados, vedada a impulsão de ofício.\nIII - Surgindo nova interpretação a respeito de determinada norma administrativa, esta pode retroagir para alcançar fatos pretéritos.\n\nDos itens acima, estão corretos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas I." },
+        { "letter": "B", "text": "apenas I e II." },
+        { "letter": "C", "text": "apenas I e III." },
+        { "letter": "D", "text": "apenas III." },
+        { "letter": "E", "text": "I, II e III." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Analise as seguintes condutas praticadas por servidores públicos.\n\nI - ANALICE, funcionária do setor de protocolo de Universidade Pública, foi ofendida por um aluno por ser negra. Mesmo assim, continuou sendo cortês e encaminhou adequadamente a solicitação do aluno ao setor competente.\nII - MÁRIO, professor de geologia, após permissão da chefia do departamento e de acordo com as normas existentes, retirou amostras de minerais para aula prática junto com alunos da disciplina no Colégio Universitário Geraldo Reis (COLUNI), devolvendo-as no mesmo dia e em perfeito estado.\nIII - PEDRO, chefe de departamento, prejudica deliberadamente a reputação de sua colega MARIANA, professora do mesmo departamento, pois ela não correspondeu a suas investidas amorosas.\n\nDe acordo com o Código de Ética do Servidor Público, atenta(m) contra o dever ético a(s) conduta(s) de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ANALICE e MÁRIO." },
+        { "letter": "B", "text": "MÁRIO." },
+        { "letter": "C", "text": "MÁRIO e PEDRO." },
+        { "letter": "D", "text": "PEDRO." },
+        { "letter": "E", "text": "ANALICE, MÁRIO e PEDRO." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Lei nº 8.666/93, as modalidades de licitação são determinadas de acordo com o valor estimado da contratação, nos limites previstos na mesma lei. Havendo, no entanto, consórcio público entre 5 (cinco) entes da federação, os limites previstos são multiplicados em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 (duas) vezes." },
+        { "letter": "B", "text": "3 (três) vezes." },
+        { "letter": "C", "text": "10 (dez) vezes." },
+        { "letter": "D", "text": "4 (quatro) vezes." },
+        { "letter": "E", "text": "5 (cinco) vezes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Constituição da República permite, em algumas hipóteses, a acumulação de proventos de aposentadoria com remuneração de outro cargo, emprego ou função, EXCETO a acumulação de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um cargo técnico e um cargo eletivo." },
+        { "letter": "B", "text": "dois cargos de professor." },
+        { "letter": "C", "text": "um cargo técnico e um cargo em comissão de livre nomeação e exoneração." },
+        { "letter": "D", "text": "dois cargos técnicos." },
+        { "letter": "E", "text": "dois cargos de profissionais de saúde, com profissões regulamentadas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Lei nº 8.666/93, o prazo mínimo para recebimento das propostas ou realização do evento, na modalidade convite, a contar da data de sua expedição, é de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "90 (noventa) dias." },
+        { "letter": "B", "text": "30 (trinta) dias." },
+        { "letter": "C", "text": "5 (cinco) dias." },
+        { "letter": "D", "text": "15 (quinze) dias." },
+        { "letter": "E", "text": "45 (quarenta e cinco) dias." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Constituição da República considera inafiançável o crime de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "furto." },
+        { "letter": "B", "text": "poluição." },
+        { "letter": "C", "text": "ameaça." },
+        { "letter": "D", "text": "homicídio culposo." },
+        { "letter": "E", "text": "racismo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Segundo a Lei nº 8.112/90, o servidor pode se ausentar do serviço, por motivo de falecimento de cônjuge ou companheiro, por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3 (três) dias úteis." },
+        { "letter": "B", "text": "8 (oito) dias consecutivos." },
+        { "letter": "C", "text": "15 (quinze) dias úteis." },
+        { "letter": "D", "text": "20 (vinte) dias consecutivos." },
+        { "letter": "E", "text": "10 (dez) dias consecutivos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Constituição da República, a União deverá aplicar anualmente, na manutenção e desenvolvimento do ensino, o percentual mínimo, da receita resultante de impostos, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vinte por cento." },
+        { "letter": "B", "text": "doze por cento." },
+        { "letter": "C", "text": "dezoito por cento." },
+        { "letter": "D", "text": "dez por cento." },
+        { "letter": "E", "text": "trinta por cento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Lei nº 9.784/99:\n\nI - Independem de motivação os atos administrativos que decorram de reexame de ofício.\nII - O recurso administrativo interposto perante órgão incompetente não será conhecido, indicando-se ao recorrente a autoridade competente e devolvendo-se a ele o prazo para recurso.\nIII - Da revisão de processo administrativo de que resulte sanção não poderá resultar agravamento da sanção.\n\nDos itens acima, estão corretos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas III." },
+        { "letter": "B", "text": "apenas I e II." },
+        { "letter": "C", "text": "apenas II e III." },
+        { "letter": "D", "text": "apenas I." },
+        { "letter": "E", "text": "I, II e III." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei nº 8.112/90 dispõe acerca da contagem como tempo de serviço dos afastamentos e licenças, indicando quais são contados como tempo de serviço para todos os fins e quais são contados para efeito de disponibilidade e aposentadoria, de acordo com a coluna I. Estabeleça a correta correlação com as licenças e afastamentos referidos na coluna II.\n\nColuna I\n1. Tempo de serviço para todos os fins.\n2. Apenas para disponibilidade e aposentadoria.\n\nColuna II\n( ) Licença à gestante.\n( ) Afastamento para exercício de cargo em comissão ou equivalente, em órgão ou entidade dos Poderes da União, dos Estados, Municípios e Distrito Federal.\n( ) Afastamento para servir em organismo internacional de que o Brasil participe ou com o qual coopere.\n( ) Licença para atividade política, na forma do art. 86, § 2º.\n( ) Licença para capacitação, conforme dispuser o regulamento.\n\nA numeração correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 1, 1, 2, 1." },
+        { "letter": "B", "text": "2, 1, 2, 2, 1." },
+        { "letter": "C", "text": "1, 2, 1, 2, 2." },
+        { "letter": "D", "text": "2, 2, 1, 1, 1." },
+        { "letter": "E", "text": "2, 1, 1, 2, 1." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo."
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma característica da memória cache as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "armazena instruções recentes." },
+        { "letter": "B", "text": "é constituída de memória tipo ROM." },
+        { "letter": "C", "text": "é uma memória intermediária." },
+        { "letter": "D", "text": "é utilizada em pouca quantidade." },
+        { "letter": "E", "text": "armazena informações frequentes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um barramento amplamente utilizado na conexão de discos rígidos à placa-mãe do microcomputador:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Firewire." },
+        { "letter": "B", "text": "USB." },
+        { "letter": "C", "text": "SATA." },
+        { "letter": "D", "text": "AGP." },
+        { "letter": "E", "text": "PS2." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A técnica que consiste em acelerar o desempenho dos processadores, reduzindo o tempo de execução das instruções para poucos ciclos e executando várias instruções quase que totalmente em paralelo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "memória virtual." },
+        { "letter": "B", "text": "DMA." },
+        { "letter": "C", "text": "pipelining." },
+        { "letter": "D", "text": "multiprogramação." },
+        { "letter": "E", "text": "hot swap." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na memória virtual por paginação, são políticas de alocação de páginas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "paginação por demanda e paginação antecipada." },
+        { "letter": "B", "text": "substituição local e substituição global." },
+        { "letter": "C", "text": "alocação fixa e alocação variável." },
+        { "letter": "D", "text": "FIFO e LRU." },
+        { "letter": "E", "text": "aleatório e FIFO." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um mecanismo, técnica ou dispositivo que possibilita a implementação da concorrência nos sistemas operacionais:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "interrupção e exceção." },
+        { "letter": "B", "text": "buffering." },
+        { "letter": "C", "text": "spooling." },
+        { "letter": "D", "text": "mapeamento." },
+        { "letter": "E", "text": "reentrância." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito alterado de D para A após análise de recursos."
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um sistema multiprogramável, um processo ativo pode encontrar-se em três diferentes estados. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "início, execução e término." },
+        { "letter": "B", "text": "pronto, gravação e execução." },
+        { "letter": "C", "text": "gravação, início e término." },
+        { "letter": "D", "text": "execução, pronto e espera." },
+        { "letter": "E", "text": "pronto, gravação e espera." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um exemplo típico de uma Application Program Interface (API) no sistema operacional Windows:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "código reentrante." },
+        { "letter": "B", "text": "system calls." },
+        { "letter": "C", "text": "técnica DMA." },
+        { "letter": "D", "text": "escalonamento não preemptivo." },
+        { "letter": "E", "text": "sistema de arquivos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na gerência de memória virtual, é uma característica pertinente ao algoritmo de substituição de página LRU (Least Recently Used):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "selecionar a página mais referenciada na memória principal." },
+        { "letter": "B", "text": "necessitar de um bit adicional conhecido como bit de referência." },
+        { "letter": "C", "text": "selecionar a primeira página que encontra na memória principal." },
+        { "letter": "D", "text": "escolher a página aleatoriamente." },
+        { "letter": "E", "text": "selecionar a página na memória principal que está mais tempo sem ser referenciada." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos métodos de acesso a arquivos, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as fitas magnéticas implementam o método de acesso indexado." },
+        { "letter": "B", "text": "o método de acesso direto possui uma restrição à ordem em que os registros são lidos ou gravados." },
+        { "letter": "C", "text": "o método de acesso direto trabalha com registros de tamanho variável." },
+        { "letter": "D", "text": "o método de acesso indexado tem por base o método de acesso sequencial." },
+        { "letter": "E", "text": "o método de acesso direto pode ser combinado com o método de acesso sequencial." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Alguns conceitos da orientação a objetos estão disponibilizados na coluna I. Estabeleça a correta correspondência com seus significados disponibilizados na coluna II.\n\nColuna I\n1. Abstração\n2. Classe\n3. Polimorfismo\n4. Herança\n5. Encapsulamento\n\nColuna II\n( ) Distingue a especificação e a implementação das operações de um objeto.\n( ) Conjunto de objetos que possuem o mesmo tipo.\n( ) Permite ao usuário definir tipos de forma incremental, a partir de tipos existentes.\n( ) Elucida apenas as propriedades comuns de um conjunto de objetos, omitindo os detalhes.\n( ) Define que uma determinada operação pode se comportar de diferentes formas em diferentes classes.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5, 2, 4, 1, 3." },
+        { "letter": "B", "text": "2, 1, 3, 4, 5." },
+        { "letter": "C", "text": "5, 2, 4, 3, 1." },
+        { "letter": "D", "text": "4, 1, 3, 2, 5." },
+        { "letter": "E", "text": "5, 4, 2, 1, 3." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No diagrama de classe da UML 2.0, o tipo de relacionamento especial que mistura características dos relacionamentos de generalização e dependência, sendo utilizado para identificar classes responsáveis por executar funções para classes que representam interfaces, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "agregação." },
+        { "letter": "B", "text": "realização." },
+        { "letter": "C", "text": "composição." },
+        { "letter": "D", "text": "restrição." },
+        { "letter": "E", "text": "estereótipo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos algoritmos de ordenação, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o quicksort é muito eficiente e adequado quando se tem uma quantidade pequena de elementos." },
+        { "letter": "B", "text": "a inserção direta possui um grande número de variáveis envolvidas no algoritmo, resultando em uma necessidade maior de memória." },
+        { "letter": "C", "text": "no quicksort o tamanho máximo da pilha pode ultrapassar o número de elementos do vetor." },
+        { "letter": "D", "text": "o bubble sort é pouco eficiente para ordenar grandes quantidades de informações." },
+        { "letter": "E", "text": "a seleção direta precisa de muito espaço adicional durante sua execução, e tem desempenho inferior ao bubble sort." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As características das estruturas de dados estão disponibilizadas na coluna I. Estabeleça a correta correspondência com as estruturas disponibilizadas na coluna II.\n\nColuna I\n1. Estáticas\n2. Dinâmicas\n\nColuna II\n( ) Registros\n( ) Filas\n( ) Pilhas\n( ) Vetores\n( ) Strings\n( ) Árvores\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 1, 1, 2, 1, 2." },
+        { "letter": "B", "text": "1, 2, 2, 1, 1, 2." },
+        { "letter": "C", "text": "2, 1, 2, 1, 2, 2." },
+        { "letter": "D", "text": "1, 1, 2, 1, 1, 2." },
+        { "letter": "E", "text": "1, 2, 2, 1, 2, 2." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação ao uso das variáveis na linguagem Java, avalie as afirmativas a seguir.\n\nI - Uma variável de tipo primitivo pode ser utilizada para invocar um método.\nII - As variáveis locais de tipo primitivo são sempre inicializadas por padrão.\nIII - As variáveis de instância de tipo por referência são inicializadas por padrão com o valor null.\n\nDas afirmativas acima, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I está correta." },
+        { "letter": "B", "text": "II está correta." },
+        { "letter": "C", "text": "III está correta." },
+        { "letter": "D", "text": "II e III estão corretas." },
+        { "letter": "E", "text": "I e III estão corretas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem Java, considere a seguinte instrução:\n\nfor (int counter = 1; counter <= 10; counter ++)\n\nA condição de continuação do loop nessa instrução está representada por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "counter = 1" },
+        { "letter": "B", "text": "int counter = 1 e counter <=10" },
+        { "letter": "C", "text": "counter <=10" },
+        { "letter": "D", "text": "counter <=10 e counter ++" },
+        { "letter": "E", "text": "counter ++" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação ao uso de arrays na linguagem Java, avalie as afirmativas a seguir.\n\nI - Um array é um grupo de variáveis que contém valores todos do mesmo tipo.\nII - O primeiro elemento em cada array tem um índice um.\nIII - Um arraylist é semelhante a um array, mas pode ser dinamicamente redimensionado.\n\nDas afirmativas acima, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I está correta." },
+        { "letter": "B", "text": "II está correta." },
+        { "letter": "C", "text": "III está correta." },
+        { "letter": "D", "text": "I e II estão corretas." },
+        { "letter": "E", "text": "I e III estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem Java, são modificadores para controle de acesso às variáveis e aos métodos de uma classe:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "public e private." },
+        { "letter": "B", "text": "private e static." },
+        { "letter": "C", "text": "static e public." },
+        { "letter": "D", "text": "final e static." },
+        { "letter": "E", "text": "protected e static." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos métodos e classes declarados como \"final\", é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um método declarado final em uma superclasse pode ser sobrescrito em uma subclasse." },
+        { "letter": "B", "text": "os métodos que são declarados static são implicitamente final." },
+        { "letter": "C", "text": "uma classe que é declarada final pode ser uma superclasse." },
+        { "letter": "D", "text": "os métodos declarados private não são implicitamente final." },
+        { "letter": "E", "text": "nenhum método em uma classe final é implicitamente final." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem Java, uma thread executável pode entrar em um determinado estado por um intervalo de tempo especificado, retornando ao estado executável quando for notificada por outra thread ou quando esse intervalo expirar. Essa situação caracteriza o estado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cancelado." },
+        { "letter": "B", "text": "bloqueado." },
+        { "letter": "C", "text": "espera sincronizada." },
+        { "letter": "D", "text": "novo." },
+        { "letter": "E", "text": "terminado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a seguinte estrutura de dados em árvore.\n{{img:0}}\nEm uma pesquisa binária, o percurso na pré-ordem é:",
+      "images": [
+        {
+          "src": "/data/exams/coseac-uff-101-2015-analista-ti/assets/q40-arvore.png",
+          "alt": "Árvore binária de busca com raiz 49",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "11, 18, 19, 28, 32, 40, 44, 49, 69, 71, 72, 83, 92, 97, 99." },
+        { "letter": "B", "text": "49, 28, 18, 11, 19, 40, 32, 44, 83, 71, 69, 72, 97, 92, 99." },
+        { "letter": "C", "text": "11, 19, 18, 32, 44, 40, 28, 69, 72, 71, 92, 99, 97, 83, 49." },
+        { "letter": "D", "text": "49, 28, 18, 11, 71, 32, 69, 92, 19, 83, 40, 44, 97, 72, 99." },
+        { "letter": "E", "text": "99, 72, 44, 19, 83, 49, 28, 18, 11, 32, 40, 69, 71, 92, 97." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Pesquisar um valor que corresponda a um valor-chave em uma árvore de pesquisa binária empacotada (equilibrada) com 128 elementos requer no máximo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "oito comparações." },
+        { "letter": "B", "text": "quatro comparações." },
+        { "letter": "C", "text": "cinco comparações." },
+        { "letter": "D", "text": "seis comparações." },
+        { "letter": "E", "text": "sete comparações." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem Java, o pacote que contém as classes e interfaces para acessar bancos de dados relacionais, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "java.sql" },
+        { "letter": "B", "text": "java.net" },
+        { "letter": "C", "text": "java.beans" },
+        { "letter": "D", "text": "java.io" },
+        { "letter": "E", "text": "java.util" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características do padrão de tecnologia web AJAX, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permitir desenvolver aplicativos web altamente responsivos e dinâmicos." },
+        { "letter": "B", "text": "criar uma separação entre a parte da interação com o usuário de um aplicativo e sua interação com o servidor." },
+        { "letter": "C", "text": "apresentar chamadas assíncronas ao servidor para trocar pequena quantidade de dados a cada chamada." },
+        { "letter": "D", "text": "utilizar tecnologia de scripting do lado do servidor." },
+        { "letter": "E", "text": "recarregar apenas as partes necessárias da página, poupando tempo e recursos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos web services, o elemento que define o formato da mensagem e o protocolo de comunicação a ser utilizado dentro da estrutura de um documento WSDL é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "types." },
+        { "letter": "B", "text": "operation." },
+        { "letter": "C", "text": "message." },
+        { "letter": "D", "text": "binding." },
+        { "letter": "E", "text": "port type." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para publicação do serviço no web service, há um componente responsável por armazenar diferentes tipos de informações sobre o web service, incluindo o seu responsável, os serviços disponíveis registrados, a localização dos serviços e como o cliente deve executar os serviços. Esse componente é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "UDDI." },
+        { "letter": "B", "text": "WSDL." },
+        { "letter": "C", "text": "SOAP." },
+        { "letter": "D", "text": "XML." },
+        { "letter": "E", "text": "HTTP." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem para a descrição dos serviços e operações que compõem o web service é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "HTTP." },
+        { "letter": "B", "text": "WSDL." },
+        { "letter": "C", "text": "SOAP." },
+        { "letter": "D", "text": "UDDI." },
+        { "letter": "E", "text": "PERL." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O consórcio responsável pelo desenvolvimento de um padrão de interoperabilidade utilizado em SOA é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "W3C." },
+        { "letter": "B", "text": "MVC." },
+        { "letter": "C", "text": "IEEE." },
+        { "letter": "D", "text": "CEFACT." },
+        { "letter": "E", "text": "IETF." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São alguns dos componentes da camada de mensagens de uma pilha de padrões utilizada em web services de segunda geração:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "WS-NOTIFICATION e WS-SERVICE GROUP." },
+        { "letter": "B", "text": "WS-SECURITY e WS-TRANSACTION." },
+        { "letter": "C", "text": "WSDL e XSD." },
+        { "letter": "D", "text": "JMS e SMTP." },
+        { "letter": "E", "text": "XML e SOAP." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os padrões de projeto podem ser classificados em padrões de criação, padrões estruturais e padrões comportamentais. São exemplos de padrões de projetos comportamentais:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Abstract Factory e Builder." },
+        { "letter": "B", "text": "Adapter e Bridge." },
+        { "letter": "C", "text": "Facade e Composite." },
+        { "letter": "D", "text": "Decorator e Singleton." },
+        { "letter": "E", "text": "Observer e Strategy." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura de software MVC, é um recurso utilizado na camada de persistência:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "JSP." },
+        { "letter": "B", "text": "JSF." },
+        { "letter": "C", "text": "Servlets." },
+        { "letter": "D", "text": "Structs." },
+        { "letter": "E", "text": "MySQL." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na Web 2.0, o recurso em que as aplicações ou serviços são vistos como resultado da agregação de outras aplicações ou da composição de outros serviços, independentemente do tipo de tecnologia, provedores ou modelos de negócios utilizados, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "widgets." },
+        { "letter": "B", "text": "portlets." },
+        { "letter": "C", "text": "web feeds." },
+        { "letter": "D", "text": "mashups." },
+        { "letter": "E", "text": "correio eletrônico." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos bancos de dados, é uma função do administrador de dados:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "elaborar o projeto físico do banco de dados." },
+        { "letter": "B", "text": "definir normas de descarga e recarga." },
+        { "letter": "C", "text": "assegurar que o sistema operará com desempenho adequado." },
+        { "letter": "D", "text": "decidir que dados serão armazenados no banco de dados." },
+        { "letter": "E", "text": "escrever os esquemas externos necessários." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos bancos de dados, as regras de negócio são efetivamente asseguradas por meio:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "das restrições de integridade." },
+        { "letter": "B", "text": "do compartilhamento de dados." },
+        { "letter": "C", "text": "do suporte a transações." },
+        { "letter": "D", "text": "da propagação de atualizações." },
+        { "letter": "E", "text": "das restrições de segurança." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma rede metropolitana sem fio baseada no padrão 802.16 capaz de fornecer voz e dados a uma distância em torno de 48 km sem uso de cabos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Wi-fi." },
+        { "letter": "B", "text": "RFID." },
+        { "letter": "C", "text": "WiMAX." },
+        { "letter": "D", "text": "Blutooth." },
+        { "letter": "E", "text": "Web-EDI." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os datawarehouses possuem falhas relacionadas ao projeto, à implementação e à operação. É uma falha relacionada à operação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "falta de integração." },
+        { "letter": "B", "text": "arquitetura inapropriada." },
+        { "letter": "C", "text": "expectativas irreais." },
+        { "letter": "D", "text": "pouco treinamento de usuário." },
+        { "letter": "E", "text": "políticas corporativas desatualizadas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A capacidade de os dados não permanecerem atualizados nos datawarehouses indica uma característica conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atomicidade." },
+        { "letter": "B", "text": "volatilidade." },
+        { "letter": "C", "text": "consistência." },
+        { "letter": "D", "text": "integração." },
+        { "letter": "E", "text": "organização." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características de um Sistema de Processamento de Transações (SPT), EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "grande volume de processamento de dados." },
+        { "letter": "B", "text": "alta confiabilidade." },
+        { "letter": "C", "text": "pequena velocidade de processamento de dados." },
+        { "letter": "D", "text": "alto nível de detalhamento de dados brutos." },
+        { "letter": "E", "text": "baixa complexidade de computação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São modelos específicos para utilização na governança de TI:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "GRC e COBIT." },
+        { "letter": "B", "text": "PMBOK e GRC." },
+        { "letter": "C", "text": "COBIT e PMBOK." },
+        { "letter": "D", "text": "Prince2 e CMMI." },
+        { "letter": "E", "text": "CMMI e SCRUM." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A segurança pode ser implementada por meio de um controle de acesso à rede em três camadas: camada de segurança de perímetro, camada de autenticação e camada de autorização. São controles da camada de autenticação e da camada de segurança de perímetro, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "IDS e Biometria." },
+        { "letter": "B", "text": "Controle de acesso baseado em regras e PKI." },
+        { "letter": "C", "text": "Single-sign-on e permissão de usuários/grupos." },
+        { "letter": "D", "text": "Firewalls e sincronização de senha." },
+        { "letter": "E", "text": "Tokens e Rede Privada Virtual (VPN)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na gerência de projetos, é uma ferramenta que mostra o interrelacionamento de atividades do projeto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "estrutura analítica do projeto." },
+        { "letter": "B", "text": "lista de atividades." },
+        { "letter": "C", "text": "matriz de responsabilidades." },
+        { "letter": "D", "text": "diagrama de rede." },
+        { "letter": "E", "text": "histograma de recursos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

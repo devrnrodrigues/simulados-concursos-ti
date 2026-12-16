@@ -1,0 +1,130 @@
+{
+  "id": "selecon-ifrj-03-2022-tecnico-ti",
+  "title": "IFRJ - Técnico de Tecnologia da Informação",
+  "institution": "Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ)",
+  "institutionAcronym": "IFRJ",
+  "board": "SELECON - Instituto Nacional de Seleções e Concursos",
+  "boardAcronym": "SELECON",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "ND-02",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 4,
+  "vacanciesSource": "Edital IFRJ nº 03/2022, Anexo II",
+  "vacanciesByLocation": [
+    {
+      "location": "Baixada Fluminense e Metropolitana",
+      "vacancies": 4,
+      "details": "3 Ampla Concorrência e 1 Negros (Pretos ou Pardos)",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital IFRJ nº 03/2022, Anexo V e item 2.2, Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Elaborar, testar, implantar e documentar programas, sob orientação do analista.",
+    "Executar atividades técnicas especializadas de manutenção e de rede de teleprocessamento.",
+    "Operar computadores para processar os programas.",
+    "Planejar, organizar, executar ou avaliar as atividades inerentes ao apoio técnico-administrativo ao ensino, à pesquisa e à extensão no IFRJ.",
+    "Executar tarefas específicas, utilizando-se de recursos materiais, financeiros e outros de que o IFRJ disponha, a fim de assegurar a eficiência, a eficácia e a efetividade das atividades de ensino, pesquisa e extensão.",
+    "Atuar como gestor ou fiscal de contratos administrativos inerentes à sua área de atuação, quando designado."
+  ],
+  "notice": "03/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "noticePublishedAt": "2022-01-06",
+  "examAppliedAt": "2022-04-10",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 8,
+      "questionCount": 8,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 3,
+      "minimumPercentage": 40
+    },
+    {
+      "id": "legislacao-e-etica",
+      "name": "Legislação e Ética",
+      "startQuestion": 9,
+      "endQuestion": 15,
+      "questionCount": 7,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 3,
+      "minimumPercentage": 40
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 2,
+      "minimumPercentage": 40
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 50,
+      "questionCount": 30,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 12,
+      "minimumPercentage": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto para responder às questões de 1 a 8: A guerra das marcas",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8],
+      "text": "Texto \"A guerra das marcas\" (Carlos Coelho, adaptado de Diários de Notícias, Lisboa, 03/03/2022), disponível na página 2 do Caderno de Prova oficial."
+    }
+  ],
+  "sources": {
+    "examFile": "ifrj-03-2022-tecnico-ti-prova.pdf",
+    "answerKeyFile": "ifrj-03-2022-tecnico-ti-gabarito.pdf",
+    "noticeFile": "ifrj-edital-03-2022-completo.pdf",
+    "answerKeyRoleIdentifier": "TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 50,
+    "discursiveMaxScore": 0,
+    "passingScore": 30,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade dentre os de idade igual ou superior a 60 anos",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Legislação e Ética",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior idade"
+    ],
+    "notes": "Nota Final igual à Nota da Prova Objetiva (Nível D). Exige mínimo de 40% dos pontos previstos por disciplina (Anexo IV: 3 pts em LP, 3 pts em LE, 2 pts em INF e 12 pts em CE) e 60% do total da prova (30 pontos).",
+    "sourcePages": "p. 16 (itens 9.1 a 9.6), p. 20 (item 11.1.b), p. 21 (item 11.3.b), p. 22 (item 12.8) e p. 31 (Anexo IV)"
+  }
+}

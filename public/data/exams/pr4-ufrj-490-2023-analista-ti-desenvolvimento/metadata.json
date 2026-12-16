@@ -1,0 +1,141 @@
+{
+  "id": "pr4-ufrj-490-2023-analista-ti-desenvolvimento",
+  "title": "UFRJ - Analista de Tecnologia da Informação (Desenvolvimento)",
+  "institution": "Universidade Federal do Rio de Janeiro",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Analista de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "E-002",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.556,92",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital nº 490/2023 - Anexo I",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "total": 3,
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 1,
+        "pcdAndOthers": 1
+      }
+    }
+  ],
+  "notice": "490/2023",
+  "noticeYear": 2023,
+  "examYear": 2023,
+  "noticePublishedAt": "2023-05-16",
+  "examAppliedAt": "2023-09-10",
+  "durationMinutes": 240,
+  "objectiveCount": 48,
+  "discursiveCount": 0,
+  "annulledQuestions": [10],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 6
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 16,
+      "endQuestion": 23,
+      "questionCount": 8,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 3
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 24,
+      "endQuestion": 48,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1",
+      "sourcePage": 2,
+      "questionRange": "1 a 10",
+      "caption": "(O GLOBO, 2023, adaptado)",
+      "paragraphs": [
+        "Estudo conduzido por pesquisadores da Universidade Federal do Rio de Janeiro (UFRJ), publicado pela revista Nature, pode mudar os rumos do que se sabia sobre um dos conceitos mais importantes da Astronomia, o Limite de Roche, e alterar o cotidiano do fazer pesquisas astronômicas. Ao redor do astro Quaoar, candidato a planeta-anão, foi encontrado um anel, considerado “fora dos padrões” que trouxe novos questionamentos sobre a formação de satélites naturais.",
+        "O ponto principal da descoberta é que a existência do anel coloca em prova o que era compreendido até agora pela Astronomia como Limite de Roche, um conceito elaborado no século XIX, que define a distância que um objeto pode estar do astro principal no qual ele orbita sem ser despedaçado.",
+        "Conforme o estabelecido pelo cálculo do Limite, sendo de 1.750 km, o anel ao redor do ‘primo de Plutão’, localizado a 4.100 km de distância de Quaoar, deveria ser uma lua. Mas, inesperadamente, esse não é o caso. Essa formação não aconteceu, rebatendo o que se sabia a partir da teoria.",
+        "— Isso tudo está relacionado com formação, em como a gente espera que os satélites naturais, chamados de luas, sejam formados. Tendo esse caso de um astro que não entra nesses requisitos do Limite de Roche significa que não conhecíamos tão bem essa formação como imaginávamos — pontua Bruno Morgado, pesquisador do Observatório do Valongo, da UFRJ, responsável pelo artigo.",
+        "Em um primeiro momento, o questionamento levantado pelos cientistas foi caso eles estivessem presenciando um satélite natural (ou lua) sendo formado. Então, esse fenômeno corresponderia a um “meio do caminho”, até o anel sofrer a transformação.",
+        "— É verdade que isso é uma possibilidade, mas isso é improvável. Porque esse tipo de ocorrência de transformação acontece em um período muito pequeno de tempo, entre 10 a 20 anos. Então, é muito improvável, considerando a história do Sistema Solar — o pesquisador esclarece.",
+        "Outras hipóteses, abrangidas pelo estudo, tentam responder à pergunta levantada pela descoberta. Uma delas seria a da influência gravitacional direta da lua já existente de Quaoar, chamada de Weywot, prejudicando o processo. Numa outra abordagem, seria possível existirem irregularidades geográficas, como crateras muito fundas ou montanhas muito altas no candidato a planeta-anão.",
+        "A observação foi feita através do método chamado de ocultação estelar, na qual é medida a sombra do corpo celeste, como em um eclipse. Esta técnica também foi utilizada em outras descobertas de anel, como o de Saturno e do asteroide Chariklo. O astrônomo pontua que, para a captação do anel, cientistas de quatro partes do mundo colaboraram com imagens.",
+        "— Eu faço parte de um grupo colaborativo com pesquisadores do Brasil e de outros países. Nós usamos essas observações de diversos locais para conseguir fazer esses estudos. Nesse trabalho específico contamos com colegas da Namíbia, da Austrália, da Ilha La Palma e com um telescópio espacial especializado em planetas de fora do Sistema Solar — conta.",
+        "Considerada mais uma conquista para a ciência brasileira, a pesquisa abriu caminho para uma possível revolução do conceito, criado pelo astrônomo francês Édouard Roche dois séculos atrás. Agora, surgem novos questionamentos sobre não ter sido formado um satélite natural.",
+        "— Aqui no Brasil nós conseguimos realizar pesquisas de ponta. É muito importante valorizar a ciência e as nossas instituições. Isso é algo que eu acredito, porque eu não estaria nessa posição de pesquisador sem a educação pública de qualidade — completa Morgado. O depoimento do pesquisador nos lembra que professores e estudantes brasileiros fazem esforço diário, semanal, mensal... para que a pesquisa feita nos milhares de laboratórios brasileiros ganhe atenção da sociedade."
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2",
+      "sourcePage": 4,
+      "questionRange": "11 a 14",
+      "caption": "(Hino da UFRJ. - Letra: Eva Shirlene da Silva Pinto. Música: Thalita Oliveira da Silva Gama. 2010)",
+      "paragraphs": [
+        "I.\nOh, deusa da sabedoria!\nTu és a minha inspiração!\nNesta jornada, a estrela-guia,\nE deste hino, a emoção.\nSou UFRJ! A educação é a minha rota.\nSem temor ou preconceito,\nAbro o coração ao mundo inteiro!",
+        "Refrão\nUniversidade Federal\nDo Rio de Janeiro,\nO sonho encantado, do povo brasileiro.\nA chave da vitória,\nUniverso em evolução;\nDa sociedade, a glória;\nDo país, a solução.",
+        "II.\nUniversidade do Brasil,\nNa vanguarda desta nação,\nConsciência, cultura ou arte brasileira,\nAbrindo fronteira à globalização.\nEm pesquisa, pioneira,\nFormação do cidadão,\nIncansável e mais forte a cada geração!"
+      ]
+    },
+    {
+      "id": "textos-1-e-2",
+      "title": "TEXTOS 1 e 2",
+      "sourcePage": 5,
+      "questionRange": "15",
+      "paragraphs": [
+        "Esta questão compara a tipologia do TEXTO 1 (reportagem sobre descoberta astronômica conduzida por pesquisadores da UFRJ, publicada originalmente em O GLOBO, 2023) e o gênero do TEXTO 2 (letra do Hino da UFRJ, de Eva Shirlene da Silva Pinto)."
+      ]
+    }
+  ],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/images/490/130523-upload-edital-ufrj-nivel-superior-490-2023.pdf",
+    "examUrl": "https://concursos.pr4.ufrj.br/",
+    "answerKeyUrl": "https://concursos.pr4.ufrj.br/",
+    "noticeFile": "pr4-ufrj-edital-490-2023-completo.pdf",
+    "examFile": "pr4-ufrj-490-2023-analista-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-490-2023-analista-ti-desenvolvimento-gabarito.pdf"
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 73,
+    "discursiveMaxScore": 0,
+    "passingScore": 39,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação na Prova de Títulos",
+      "Maior idade"
+    ],
+    "notes": "Prova Objetiva com 48 questões (73 pontos, mínimo de 39 pontos e mínimos por disciplina: 6 em LP, 3 em Legislação e 30 em Específicos). Nota Final com Prova de Títulos: NFI = (3 × NPO) + (2 × NPT). Gabarito Definitivo: questão 10 anulada e questão 21 alterada para C.",
+    "sourcePages": "Edital nº 490/2023 (Anexo IV e itens 12.3/12.4)"
+  }
+}

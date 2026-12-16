@@ -1,0 +1,2516 @@
+{
+  "examId": "cosea-unirio-002-2014-tecnico-ti",
+  "sharedContexts": [
+    {
+      "id": "texto-demarcacao-terras-indigenas",
+      "title": "Demarcação das Terras Indígenas (Márcio Santilli)",
+      "text": "O Instituto Socioambiental (ISA) vem alertando para a lentidão na demarcação das terras indígenas e para o baixo grau de efetividade nos processos de consulta aos grupos cujas terras estão sujeitas ao impacto de grandes obras públicas.\n\nNos governos eleitos sob a égide da Constituição de 1988, foram identificados e demarcados cerca de dois terços das terras indígenas. Grandes batalhas foram travadas e o reconhecimento das terras avançou de forma desigual.\n\nHoje, a maior parte dos conflitos está no Sul, Sudeste, Nordeste e em Mato Grosso do Sul, na metade não amazônica do país, onde vivem 40% da população indígena em 1,5% da extensão total das terras dos índios. Nessa metade se concentrou o processo de colonização e é onde estão 85% da população brasileira. A aplicação do artigo 231 da Constituição resultaria no reconhecimento de terras indígenas em extensão suficiente para garantir a reprodução física e cultural de seus ocupantes. Já há e ainda haverá situações em que sua aplicação não será suficiente para prover terras em extensão mínima que garanta a sobrevivência e a reprodução cultural de grupos específicos. Não faz sentido desprover de direitos as pessoas que dispõem de títulos legítimos e às quais não se pode atribuir responsabilidades por políticas impostas aos índios no passado pela União ou pelos estados.\n\nAssim como na Amazônia, também é maior a extensão das propriedades, dos assentamentos, das unidades de conservação ou de áreas destinadas à defesa nacional.\n\nNo resto do país, diante do denso processo de ocupação econômica e demográfica, o reconhecimento de terras indígenas enfrentou mais dificuldades, assim como tende a afetar mais pessoas e interesses econômicos. Pior ficou a situação de povos, como os Guarani-Kaiowá do Mato Grosso do Sul, que permaneceram invisíveis ao Estado brasileiro por longo tempo, sendo que hoje se sabe tratar-se da mais populosa etnia no Brasil, mas que não dispõe de terras nem sequer na dimensão destinada aos assentados da reforma agrária.\n\nHá equívoco quando é advogada a revisão pela Embrapa dos laudos antropológicos que embasam as demarcações. O critério de \"produtividade\", evocado para excluir áreas com potencial produtivo dos limites das terras a serem demarcados, além de inconstitucional e discriminatório, deixaria a Embrapa na situação de ter que responder, judicialmente, por prejuízos causados aos índios.\n\nPior ainda é a iniciativa da bancada ruralista, que pretende emendar a Constituição para exigir a homologação das terras pelo Congresso, que tem exercido com dificuldade a sua função legislativa e não teria como produzir juízo técnico sobre a destinação de terras, tarefa típica do Executivo. O resultado seria a paralisação das demarcações e a transferência das decisões para o Congresso.\n\nNos casos em que a aplicação do artigo 231 forem insuficientes, como é o caso dos Guarani-Kayowá, uma solução justa e legal é a desapropriação de áreas, indenizando-se os proprietários pelo valor das terras, o que poderá representar um custo menor do que suportar processos conflitivos, com recurso à violência ou à justiça e com resultados menos efetivos para todos.\n\nNão é preciso burocratizar o procedimento administrativo para a demarcação, que já foi juridicamente saneado em 1996. É preciso dotar a Funai de instrumentos para desapropriar e indenizar com presteza com títulos de efetivo valor (como os títulos da dívida agrária), para enfrentar situações específicas que geram conflitos e perpetuam injustiças.\n\nO bater de cabeças entre ministros e parlamentares não resolve a questão. Cabe ao ministro da Justiça a responsabilidade de retomar o processo demarcatório, provendo os instrumentos para que a União conclua, de forma ágil e justa, o resgate de direitos que se espera há 25 anos.\n\nMárcio Santilli. O Globo Amanhã. P.29 28-05-2013. (Adaptado)",
+      "questionNumbers": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em projetos de desenvolvimento de sistemas, os métodos de teste devem ser empregados visando à qualidade do produto. Os métodos que garantam que todos os caminhos independentes dentro de um módulo tenham sido exercitados, pelo menos uma vez, e que exercitam todas as estruturas de dados internos de um módulo, para garantir a sua validade, são conhecidos como métodos de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "integração."
+        },
+        {
+          "letter": "B",
+          "text": "caixa branca."
+        },
+        {
+          "letter": "C",
+          "text": "comparação."
+        },
+        {
+          "letter": "D",
+          "text": "grafo de causa e efeito."
+        },
+        {
+          "letter": "E",
+          "text": "partição em classes de equivalência."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Todos os sistemas devem possuir atributos de qualidade que dependem diretamente da aplicação para que foram desenvolvidos. Por exemplo, sistemas que envolvem o envio de informações confidenciais devem ser seguros e sistemas para decisão em tempo real devem ser eficientes. Entretanto, na literatura sobre desenvolvimento de sistemas, existe um consenso sobre quais atributos são essenciais a um sistema de software bem planejado. Estes atributos são os seguintes:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "eficiência, facilidade de testes, facilidade de manutenção e facilidade de uso."
+        },
+        {
+          "letter": "B",
+          "text": "facilidade de especificação, confiança, eficiência e facilidade de manutenção."
+        },
+        {
+          "letter": "C",
+          "text": "facilidade de especificação, facilidade de implementação, confiança e eficiência."
+        },
+        {
+          "letter": "D",
+          "text": "confiança, facilidade de especificação, facilidade de codificação e facilidade de implantação."
+        },
+        {
+          "letter": "E",
+          "text": "facilidade de manutenção, confiança, eficiência e facilidade de uso."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Linux oferece interação com o usuário através do modo gráfico, no qual os recursos deste sistema operacional são acessados por meio do mouse ou pelo modo texto, no qual os comandos são digitados. Em relação aos comandos em modo texto, o utilizado para listar todos os arquivos, inclusive os arquivos ocultos, do diretório atual é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ls -t."
+        },
+        {
+          "letter": "B",
+          "text": "ls -l."
+        },
+        {
+          "letter": "C",
+          "text": "ls -i."
+        },
+        {
+          "letter": "D",
+          "text": "ls -a."
+        },
+        {
+          "letter": "E",
+          "text": "ls -c."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O sistema operacional Windows fornece um ambiente com um conjunto de ferramentas administrativas que podem ser utilizadas na configuração do próprio sistema operacional, aplicativos e ambiente de serviços. A denominação deste ambiente é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Barra de Tarefas."
+        },
+        {
+          "letter": "B",
+          "text": "Programas Padrão."
+        },
+        {
+          "letter": "C",
+          "text": "Painel de Controle."
+        },
+        {
+          "letter": "D",
+          "text": "Barra de Navegação."
+        },
+        {
+          "letter": "E",
+          "text": "Painel de Visualização."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um funcionário, ao ler um relatório para conferência dos dados, percebeu que os conteúdos de duas seções estão trocados. Para resolver o problema, ele irá cortar e colar os conteúdos e colocá-los na posição correta. No Microsoft Word, a combinação de teclas a ser utilizada para cortar e colar o texto é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "CTRL+X e CTRL+V"
+        },
+        {
+          "letter": "B",
+          "text": "CTRL+X e CTRL+C"
+        },
+        {
+          "letter": "C",
+          "text": "CTRL+C e CTRL+V"
+        },
+        {
+          "letter": "D",
+          "text": "CTRL+Z e CTRL+V"
+        },
+        {
+          "letter": "E",
+          "text": "CTRL+X e CTRL+Z"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um empresário prepara uma apresentação sobre um produto, utilizando um editor de apresentações e deseja proteger este documento contra a leitura de pessoas não autorizadas. Em relação aos aplicativos pertencentes ao pacote do LibreOffice ou da Microsoft Office, a solução mais apropriada para edição e proteção da apresentação é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Após a edição da apresentação, utilizando a ferramenta Word do Microsoft Office, clicar na aba Revisão e, em seguida, clicar na opção Criptografar Documento. Na caixa de diálogo Criptografar Documento, no campo Senha, digite a senha escolhida, e no campo Confirme a senha, redigite a mesma senha digitada anteriormente. Para finalizar, clique em OK."
+        },
+        {
+          "letter": "B",
+          "text": "Após a edição da apresentação, utilizando a ferramenta PowerPoint do Microsoft Office, clicar na aba Revisão e, em seguida, clicar na opção Criptografar Documento. Na caixa de diálogo Criptografar Documento, no campo Senha, digite a senha escolhida, e no campo Confirme a senha, redigite a mesma senha digitada anteriormente. Para finalizar, clique em OK."
+        },
+        {
+          "letter": "C",
+          "text": "Após a edição da apresentação, utilizando a ferramenta Impress do LibreOffice, clicar no menu Arquivo e, em seguida, clicar na opção Salvar Como. Na caixa de diálogo Salvar Como, selecione a opção Salvar com senha e, na sequência, clique em Salvar. Na caixa de diálogo Definir Senha, no campo Digite a senha de abertura, digite a senha escolhida, e no campo Confirme a senha, redigite a mesma senha digitada anteriormente. Para finalizar, clique em OK."
+        },
+        {
+          "letter": "D",
+          "text": "Após a edição da apresentação, utilizando a ferramenta Writer do LibreOffice, clicar no menu Arquivo e, em seguida, clicar na opção Salvar Como. Na caixa de diálogo Salvar Como, selecione a opção Salvar com senha e, na sequência, clique em Salvar. Na caixa de diálogo Definir Senha, no campo Digite a senha de abertura, digite a senha escolhida. Para finalizar, clique em OK."
+        },
+        {
+          "letter": "E",
+          "text": "Após a edição da apresentação, utilizando a ferramenta Impress do Microsoft Office, clicar no menu Arquivo e, em seguida, clicar na opção Salvar Como. Na caixa de diálogo Salvar Como, selecione a opção Salvar com senha e, na sequência, clique em Salvar. Na caixa de diálogo Definir Senha, no campo Digite a senha de abertura, digite a senha escolhida. Para finalizar, clique em OK."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um empresário decidiu trocar parte do mobiliário do seu escritório. Antes de realizar a compra, ele pediu o orçamento de várias lojas. No orçamento, constam os produtos, os seus preços e o valor total a ser pago, se a compra for à vista ou parcelada. O empresário irá comprar parcelado somente se o valor parcelado for até 20 % maior que o valor à vista, senão o pagamento será à vista. Para facilitar a visualização das informações, ele pediu que um funcionário montasse uma planilha com os nomes das lojas, os valores da compra à vista e a prazo presentes nos orçamentos e a decisão se o pagamento seria parcelado ou à vista. Na planilha, o funcionário colocou os nomes das lojas listados na coluna A, os valores do pagamento à vista na coluna B e os valores do pagamento parcelado na coluna C. Deseja-se que as palavras \"À Vista\" e \"Parcelado\" sejam colocadas, automaticamente, na coluna D em função dos valores presentes na coluna B e C. A célula D2 seria",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "=SE(C2<=( B2*1,2); ENTÃO =\" Parcelado\"; SENÃO=\" À Vista \")."
+        },
+        {
+          "letter": "B",
+          "text": "=CASO(C2<=( B2*1,2); \"Parcelado\"; \"À Vista \")"
+        },
+        {
+          "letter": "C",
+          "text": "=CASO(C2<=( B2*1,2); ENTÃO =\"Parcelado\"; SENÃO= \"À Vista \")."
+        },
+        {
+          "letter": "D",
+          "text": "=CONDIÇÃO(SE(C2<=( B2*1,2);\"Parcelado\"; \"À Vista\"))."
+        },
+        {
+          "letter": "E",
+          "text": "=SE(C2<=(B2*1,2); \"Parcelado\"; \"À Vista\")."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre as ferramentas Iptables e Snort, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "tanto o Iptables quanto o Snort funcionam como firewall."
+        },
+        {
+          "letter": "B",
+          "text": "o Iptables funciona como IDS e o Snort funciona como IPS."
+        },
+        {
+          "letter": "C",
+          "text": "o Iptables funciona como web cache e o Snort funciona como firewall."
+        },
+        {
+          "letter": "D",
+          "text": "o Iptables funciona como proxy web e o Snort funciona como firewall."
+        },
+        {
+          "letter": "E",
+          "text": "o Iptables funciona como firewall e o Snort funciona como IDS/IPS."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando que o símbolo ':=' denota atribuição do valor que está à direita deste símbolo a uma variável que está à esquerda do mesmo, analise o pseudocódigo abaixo:\n\nApós o término do laço acima, o valor de x será",
+      "images": [],
+      "codeBlock": {
+        "language": "text",
+        "content": "i :=0\nx: =0\nEnquanto (i < 6)\n  Se ( x >0)\n    x := x *(-1)\n  Fim Se\n  Se x < i então\n    x := x+i\n  Fim se\n  i := i + 1\nFim Enquanto"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "text": "1"
+        },
+        {
+          "letter": "B",
+          "text": "2"
+        },
+        {
+          "letter": "C",
+          "text": "3"
+        },
+        {
+          "letter": "D",
+          "text": "4"
+        },
+        {
+          "letter": "E",
+          "text": "-1"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando-se o código Python abaixo\n\nA saída resultante da execução do código é",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "Lista = [1,2,3]\nLista.extend([\"A\", \"B\"])\nLista.reverse()\nLista.append (4)\nLista.sort()\nLista.reverse()\nprint (Lista)"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "text": "[4, 3, 2, 1, 'B', 'A']"
+        },
+        {
+          "letter": "B",
+          "text": "['B', 'A', 4, 3, 2, 1]"
+        },
+        {
+          "letter": "C",
+          "text": "[1, 2, 3, 4, 'A', 'B']"
+        },
+        {
+          "letter": "D",
+          "text": "['A', 'B', 1, 2, 3, 4]"
+        },
+        {
+          "letter": "E",
+          "text": "[4, 'A', 'B, 3, 2, 1]"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre endereçamento IP, o endereço IP que pertence a sub-rede 10.10.10.128 é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "10.10.10.10"
+        },
+        {
+          "letter": "B",
+          "text": "10.10.10.100"
+        },
+        {
+          "letter": "C",
+          "text": "10.10.100.100"
+        },
+        {
+          "letter": "D",
+          "text": "10.10.10.150"
+        },
+        {
+          "letter": "E",
+          "text": "10.100.10.100"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um computador, existem diferentes tipos de memória. Aquela que NÃO constitui um tipo de memória é conhecida como",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Proxy."
+        },
+        {
+          "letter": "B",
+          "text": "RAM."
+        },
+        {
+          "letter": "C",
+          "text": "Cache."
+        },
+        {
+          "letter": "D",
+          "text": "ROM."
+        },
+        {
+          "letter": "E",
+          "text": "Registradores."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador escreveu o código abaixo na Linguagem de Programação Python:\n\nA saída resultante da execução do código é",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "import pickle\nclass conta:\n    def __init__(self, identificador, saldo):\n        self.identificador = identificador\n        self.saldo = saldo\n    def deposito(self, valor):\n        self.saldo += valor\n    def retirada(self, valor):\n        self.saldo -= valor\n\nminhaconta= conta('321', 100)\nminhaconta.deposito(800)\nminhaconta.retirada(500)\nfd = open( \"arquivo\", \"w\" )\npickle.dump( minhaconta, fd)\nfd.close()\nminhaconta.deposito(200)\nprint minhaconta.saldo\nfd = open( \"arquivo\", \"r\" )\nminhaconta = pickle.load( fd )\nfd.close()\nprint minhaconta.saldo"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "text": "600 400"
+        },
+        {
+          "letter": "B",
+          "text": "300 500"
+        },
+        {
+          "letter": "C",
+          "text": "500 300"
+        },
+        {
+          "letter": "D",
+          "text": "500 500"
+        },
+        {
+          "letter": "E",
+          "text": "600 600"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma empresa, o desenvolvimento dos sistemas é realizado por equipes de desenvolvedores que utilizam ferramentas de versionamento de código em todos os projetos. Neste contexto, analise as assertivas abaixo:\n\nI) Uma das possíveis políticas adotadas no versionamento de código permite que dois ou mais desenvolvedores alterem o mesmo conteúdo versionado simultaneamente e, em um momento futuro, estes são unificados de forma automatizada ou semiautomatizada, a partir de uma ferramenta de unificação.\nII) Nas ferramentas de versionamento de código, ao salvar uma nova versão do projeto, a versão anterior é sobrescrita, economizando espaço de memória.\nIII) As ferramentas de versionamento de código possuem um repositório que armazena todo o histórico de evolução do projeto. Para alterar o conteúdo versionado, o desenvolvedor deve copiar os arquivos do repositório para sua área de trabalho, efetuar as modificações desejadas e salvar os arquivos novamente no repositório.\n\nConsiderando as assertivas é(são) CORRETA(S), apenas,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e III."
+        },
+        {
+          "letter": "B",
+          "text": "I e II."
+        },
+        {
+          "letter": "C",
+          "text": "I."
+        },
+        {
+          "letter": "D",
+          "text": "II."
+        },
+        {
+          "letter": "E",
+          "text": "II e III."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador listou os seguintes passos abaixo para extrair os dados de um banco de dados MySQL, utilizando a linguagem de programação PHP:\n\n(1) Abrir uma conexão com o servidor MySQL.\n(2) Executar a consulta SQL.\n(3) Obter os dados da consulta.\n(4) Selecionar o banco de dados.\n(5) Encerrar a conexão.\n\nA ordem CORRETA dos passos para extração dos dados é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "1, 2, 4, 3, 5."
+        },
+        {
+          "letter": "B",
+          "text": "4, 1, 3, 2, 5."
+        },
+        {
+          "letter": "C",
+          "text": "1, 4, 2, 3, 5."
+        },
+        {
+          "letter": "D",
+          "text": "4, 1, 2, 3, 5."
+        },
+        {
+          "letter": "E",
+          "text": "2, 3, 1, 4, 5."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o contexto de gerenciamento dos dispositivos E/S, realizado pelo sistema operacional. Sobre driver de dispositivos E/S, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ele pode gerenciar requisitos de energia e manipular dispositivos Plug in Play."
+        },
+        {
+          "letter": "B",
+          "text": "ele faz parte do hardware do componente eletrônico dos dispositivos E/S."
+        },
+        {
+          "letter": "C",
+          "text": "ele tem a função de tratar requisições de leitura e de gravação em um dispositivo E/S."
+        },
+        {
+          "letter": "D",
+          "text": "geralmente seu código é escrito pelo fabricante do dispositivo e distribuído junto com ele em um CD-ROM."
+        },
+        {
+          "letter": "E",
+          "text": "cada sistema operacional precisa de seus próprios drivers. Assim os fabricantes fornecem seus drivers para vários sistemas operacionais."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a arquitetura TCP/IP, a camada responsável pelo endereçamento IP é denominada",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "rede."
+        },
+        {
+          "letter": "B",
+          "text": "transporte."
+        },
+        {
+          "letter": "C",
+          "text": "aplicação."
+        },
+        {
+          "letter": "D",
+          "text": "física."
+        },
+        {
+          "letter": "E",
+          "text": "enlace."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A porta lógica é o identificador de uma aplicação da Internet. Sendo assim, o número de porta lógica de um servidor Web é igual a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "8000."
+        },
+        {
+          "letter": "B",
+          "text": "80."
+        },
+        {
+          "letter": "C",
+          "text": "53."
+        },
+        {
+          "letter": "D",
+          "text": "21."
+        },
+        {
+          "letter": "E",
+          "text": "8."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A aplicação SSH é uma solução segura para a realização de conexões remotas. A porta lógica usada para esta aplicação é a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "20."
+        },
+        {
+          "letter": "B",
+          "text": "22."
+        },
+        {
+          "letter": "C",
+          "text": "21."
+        },
+        {
+          "letter": "D",
+          "text": "23."
+        },
+        {
+          "letter": "E",
+          "text": "25."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O sistema operacional tem várias funções de gerenciamento de recursos. O gerenciamento relacionado aos programas do usuário é o gerenciamento de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "dos."
+        },
+        {
+          "letter": "B",
+          "text": "arquivos."
+        },
+        {
+          "letter": "C",
+          "text": "memória."
+        },
+        {
+          "letter": "D",
+          "text": "dispositivos E/S."
+        },
+        {
+          "letter": "E",
+          "text": "processos."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No sistema Linux, o comando usado para alterar as permissões de um arquivo é o seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ls"
+        },
+        {
+          "letter": "B",
+          "text": "chdir"
+        },
+        {
+          "letter": "C",
+          "text": "chper"
+        },
+        {
+          "letter": "D",
+          "text": "rmdir"
+        },
+        {
+          "letter": "E",
+          "text": "chmod"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a topologia de rede: o componente ativo de rede que interliga todas as estações de trabalho, se desligar, a rede inteira para de funcionar, recebe o nome de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Barramento."
+        },
+        {
+          "letter": "B",
+          "text": "Estrela."
+        },
+        {
+          "letter": "C",
+          "text": "Árvore."
+        },
+        {
+          "letter": "D",
+          "text": "Malha."
+        },
+        {
+          "letter": "E",
+          "text": "Anel."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A respeito dos equipamentos de interconexão, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o hub realiza broadcasting para cada quadro a ser enviado."
+        },
+        {
+          "letter": "B",
+          "text": "a ponte (bridge) permite a interligação de dispositivos de diferentes tecnologias."
+        },
+        {
+          "letter": "C",
+          "text": "o ponto de acesso (access point) faz a interligação de uma rede com fio e uma sem fio."
+        },
+        {
+          "letter": "D",
+          "text": "a ponte (bridge) aumenta o domínio de colisão para todas as interfaces físicas do dispositivo."
+        },
+        {
+          "letter": "E",
+          "text": "o comutador (switch) restringe o domínio de colisão em cada interface física do dispositivo."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O protocolo responsável, por fazer a configuração automática do endereçamento IP de uma rede TCP/IP para uma estação de trabalho, é denominado",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "IP."
+        },
+        {
+          "letter": "B",
+          "text": "ARP."
+        },
+        {
+          "letter": "C",
+          "text": "SNMP."
+        },
+        {
+          "letter": "D",
+          "text": "DHCP."
+        },
+        {
+          "letter": "E",
+          "text": "HDLC."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre exemplos de protocolos da camada de aplicação usados pelos aplicativos de VoIP, são CORRETOS os seguintes:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "RS-232 e SIP"
+        },
+        {
+          "letter": "B",
+          "text": "SIP e H.323"
+        },
+        {
+          "letter": "C",
+          "text": "RIP e H.323"
+        },
+        {
+          "letter": "D",
+          "text": "H.323 e SIP"
+        },
+        {
+          "letter": "E",
+          "text": "RIP e RS-232"
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": true
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de sistemas de arquivos utilizados pelo Linux, EXCETO:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ext2"
+        },
+        {
+          "letter": "B",
+          "text": "ZFS"
+        },
+        {
+          "letter": "C",
+          "text": "HFS"
+        },
+        {
+          "letter": "D",
+          "text": "Ext3"
+        },
+        {
+          "letter": "E",
+          "text": "ReiserFS"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre exemplos de melhores práticas para a transmissão de aplicações multimídia na Internet, EXCETO:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Fazer o uso de redes de distribuição de conteúdo."
+        },
+        {
+          "letter": "B",
+          "text": "Atrasar a reprodução da aplicação no receptor."
+        },
+        {
+          "letter": "C",
+          "text": "Utilizar o protocolo UDP na camada de transporte."
+        },
+        {
+          "letter": "D",
+          "text": "Fazer o uso de um mecanismo de segurança."
+        },
+        {
+          "letter": "E",
+          "text": "Usar esquemas de recuperação de perdas de pacotes."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Numa arquitetura com barramento de endereços de 24 bits e células de memória de 16 bits, o tamanho máximo que uma memória pode ter é de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "2^16 bytes."
+        },
+        {
+          "letter": "B",
+          "text": "2^25 bytes."
+        },
+        {
+          "letter": "C",
+          "text": "2^24 bytes."
+        },
+        {
+          "letter": "D",
+          "text": "2^32 bytes."
+        },
+        {
+          "letter": "E",
+          "text": "2^40 bytes."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos tipos de virtualização e de soluções de mercado, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "No VirtualPC, o hipervisor é instalado diretamente sobre o hardware; já, no Xen, o hipervisor é uma aplicação instalada sobre um SO Linux."
+        },
+        {
+          "letter": "B",
+          "text": "No VirtualBox, o hipervisor é instalado diretamente sobre o hardware; já, no VMware ESXi, o hipervisor é uma aplicação instalada sobre o SO residente."
+        },
+        {
+          "letter": "C",
+          "text": "No VMware Server, o hipervisor é instalado diretamente sobre o hardware; já, no VMware ESXi, o hipervisor é uma aplicação instalada sobre o SO residente."
+        },
+        {
+          "letter": "D",
+          "text": "No VirtualBox, o hipervisor é instalado diretamente sobre o hardware; já, no Xen, o hipervisor é uma aplicação instalada sobre o SO residente."
+        },
+        {
+          "letter": "E",
+          "text": "No VMware ESXi, o hipervisor é instalado diretamente sobre o hardware; já, no VirtualBox, o hipervisor é uma aplicação instalada sobre o SO residente."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma máquina virtual pode ser descrita como",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um modelo matemático de um computador físico através do qual é possível simular e avaliar o comportamento de diversas aplicações."
+        },
+        {
+          "letter": "B",
+          "text": "qualquer serviço ou portal, que possa ser acessado na Internet e onde se possa rodar programas."
+        },
+        {
+          "letter": "C",
+          "text": "um software que se comporta como um computador isolado, rodando seu próprio sistema operacional e suas próprias aplicações."
+        },
+        {
+          "letter": "D",
+          "text": "uma representação conceitual de um computador e de suas aplicações usada na descrição de sistemas distribuídos de informação."
+        },
+        {
+          "letter": "E",
+          "text": "uma imagem de sistema operacional que pode ser baixada da Internet para fins de inicialização de computadores via rede."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos protocolos de transporte, é CORRETO afirmar que o protocolo",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "UDP é usado por aplicações que precisam ter garantias na entrega de mensagens."
+        },
+        {
+          "letter": "B",
+          "text": "UDP é usado para confirmar as mensagens recebidas das aplicações rodando TCP."
+        },
+        {
+          "letter": "C",
+          "text": "TCP é usado para confirmar as mensagens recebidas das aplicações rodando UDP."
+        },
+        {
+          "letter": "D",
+          "text": "UDP é usado junto com o ACK para confirmar as mensagens recebidas das aplicações rodando TCP."
+        },
+        {
+          "letter": "E",
+          "text": "TCP é usado por aplicações que precisam ter garantias na entrega de mensagens."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um roteador possui uma interface de rede configurada com IP 100.0.0.34 e máscara de 27 bits. A faixa de IPs da respectiva sub-rede é igual a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "100.0.0.0 a 100.0.0.255."
+        },
+        {
+          "letter": "B",
+          "text": "100.0.0.8 a 100.0.0.34."
+        },
+        {
+          "letter": "C",
+          "text": "100.0.0.34 a 100.0.0.60."
+        },
+        {
+          "letter": "D",
+          "text": "100.0.0.32 a 100.0.0.63."
+        },
+        {
+          "letter": "E",
+          "text": "100.0.0.34 a 100.0.0.65."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos IPs e MACs de um pacote que atravessa um enlace de rede ethernet entre dois roteadores, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o MAC de origem relaciona-se com o computador que originou o pacote e o IP de origem relaciona-se com a interface de rede que transmitiu o pacote no enlace."
+        },
+        {
+          "letter": "B",
+          "text": "o IP de origem relaciona-se com o computador que originou o pacote e o MAC de origem relaciona-se com a interface de rede que transmitiu o pacote no enlace."
+        },
+        {
+          "letter": "C",
+          "text": "tanto o IP de origem quanto o MAC de origem relacionam-se com o computador que originou o pacote, assim como o IP de destino e o MAC de destino relacionam-se com o computador que receberá o pacote."
+        },
+        {
+          "letter": "D",
+          "text": "tanto o IP de origem quanto o MAC de origem relacionam-se com a interface de rede que transmitiu o pacote no enlace, assim como o IP de destino e o MAC de destino relacionam-se com a interface de rede que receberá o pacote no enlace."
+        },
+        {
+          "letter": "E",
+          "text": "tanto o IP de origem quanto o MAC de origem relacionam-se com a interface de rede que transmitiu o pacote no enlace, porém o IP de destino e o MAC de destino relacionam-se com o computador que receberá o pacote."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O NAT permite que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "IPs privados da rede interna sejam mapeados no IP público da interface externa do gateway default através da alteração dos valores do IP e da porta de origem dos pacotes que saem para a Internet."
+        },
+        {
+          "letter": "B",
+          "text": "IPs privados da rede interna sejam mapeados no IP público da interface externa do gateway default através da alteração exclusivamente do valor do IP de origem dos pacotes que saem para a Internet."
+        },
+        {
+          "letter": "C",
+          "text": "IPs privados da rede interna sejam mapeados no IP público da interface externa do gateway default através da alteração dos valores do IP e da porta de destino dos pacotes que saem para a Internet."
+        },
+        {
+          "letter": "D",
+          "text": "IPs privados da rede interna sejam mapeados no IP público da interface externa do gateway default através da alteração dos valores das portas de origem e destino dos pacotes que saem para a Internet."
+        },
+        {
+          "letter": "E",
+          "text": "IPs privados da rede interna sejam mapeados no IP público da interface externa do gateway default através da alteração exclusivamente dos valores da porta de destino dos pacotes que saem para a Internet."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para se descobrir o endereço MAC de uma interface de rede configurada com um dado IP, executa-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um DHCP discover, contendo o IP da interface e verifica-se o MAC de origem do DHCP reply."
+        },
+        {
+          "letter": "B",
+          "text": "um ARP broadcast, contendo o IP da interface e verifica-se o MAC de origem do ARP reply."
+        },
+        {
+          "letter": "C",
+          "text": "um ECHO request, contendo o IP da interface e verifica-se o MAC de origem do ECHO reply."
+        },
+        {
+          "letter": "D",
+          "text": "um MAC discover, contendo o IP da interface e verifica-se o MAC de origem do MAC reply."
+        },
+        {
+          "letter": "E",
+          "text": "um ICMP broadcast, contendo o IP da interface e verifica-se o MAC de origem do ICMP reply."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para que seja possível isolar duas sub-redes diferentes num mesmo switch, de maneira que os quadros de broadcast de uma sub-rede não passem para a outra, é necessário",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "habilitar o Spanning Tree Protocol (STP) no switch."
+        },
+        {
+          "letter": "B",
+          "text": "criar duas VLANs diferentes e associar uma VLAN para cada sub-rede."
+        },
+        {
+          "letter": "C",
+          "text": "habilitar o multicast no switch através do Internet Group Message Protocol (IGMP)."
+        },
+        {
+          "letter": "D",
+          "text": "habilitar o IP forwarding no switch para que este se comporte como switch de camada 3."
+        },
+        {
+          "letter": "E",
+          "text": "configurar listas de acesso no switch para impedir que o tráfego de uma sub-rede passe para a outra."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para se obter confidencialidade no envio de mensagens, usando o algoritmo de chaves públicas, é necessário criptografar a mensagem com a chave",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "pública do destinatário, para que este a descriptografe com sua própria chave privada."
+        },
+        {
+          "letter": "B",
+          "text": "privada do destinatário, para que este a descriptografe com sua própria chave pública."
+        },
+        {
+          "letter": "C",
+          "text": "pública do emissor, para que o destinatário a descriptografe com sua própria chave privada."
+        },
+        {
+          "letter": "D",
+          "text": "privada do emissor, para que destinatário a descriptografe com a chave pública do emissor."
+        },
+        {
+          "letter": "E",
+          "text": "pública do emissor, para que o destinatário a descriptografe com a chave privada do emissor."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os certificados digitais servem para",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "vincular e garantir que uma dada chave pública pertence a uma certa entidade."
+        },
+        {
+          "letter": "B",
+          "text": "vincular e garantir que uma dada chave privada pertence a uma certa entidade."
+        },
+        {
+          "letter": "C",
+          "text": "vincular e garantir que uma chave simétrica e privada pertence temporariamente a uma certa entidade."
+        },
+        {
+          "letter": "D",
+          "text": "obter a chave simétrica vinculada a uma certa entidade para a troca de mensagens criptografadas com esta entidade."
+        },
+        {
+          "letter": "E",
+          "text": "obter uma chave simétrica temporária vinculada a uma certa entidade para a troca de mensagens criptografadas com esta entidade durante um período limitado."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos diferentes tipos de backup, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o backup diferencial armazena todos os arquivos e pastas independente de data; o backup incremental armazena somente os arquivos e pastas novos ou que foram modificados desde o último backup diferencial; e o backup de referência armazena todos os arquivos e pastas novos ou que tenham sido modificados desde o último backup incremental."
+        },
+        {
+          "letter": "B",
+          "text": "o backup de referência armazena todos os arquivos e pastas independente de data; o backup diferencial armazena somente os arquivos e pastas novos ou que foram modificados desde o último backup de referência; e o backup incremental armazena todos os arquivos e pastas novos ou que tenham sido modificados desde o último backup incremental, comportando-se como um backup de referência na sua primeira execução."
+        },
+        {
+          "letter": "C",
+          "text": "o backup incremental armazena todos os arquivos e pastas independente de data; o backup diferencial armazena somente os arquivos e pastas novos ou que foram modificados desde o último backup incremental; e o backup de referência armazena todos os arquivos e pastas novos ou que tenham sido modificados desde o último backup diferencial."
+        },
+        {
+          "letter": "D",
+          "text": "o backup de referência armazena todos os arquivos e pastas independente de data; o backup incremental armazena somente os arquivos e pastas novos ou que foram modificados desde o último backup completo; e o backup diferencial armazena todos os arquivos e pastas novos ou que tenham sido modificados desde o último backup incremental."
+        },
+        {
+          "letter": "E",
+          "text": "o backup incremental armazena todos os arquivos e pastas independente de data; o backup de referência armazena somente os arquivos e pastas novos ou que foram modificados desde o último backup incremental; e o backup diferencial armazena todos os arquivos e pastas novos ou que tenham sido modificados desde o último backup de referência."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para que um usuário se conecte à VPN segura de sua instituição, a partir de um computador externo ligado à Internet, é necessário que seja",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "estabelecido um túnel IPSEC com a VPN da instituição."
+        },
+        {
+          "letter": "B",
+          "text": "estabelecido um circuito PPP com a VPN da instituição."
+        },
+        {
+          "letter": "C",
+          "text": "configurado um roteamento assimétrico em direção à VPN da instituição."
+        },
+        {
+          "letter": "D",
+          "text": "configurado o browser do usuário, para que este use o proxy web da VPN da instituição."
+        },
+        {
+          "letter": "E",
+          "text": "instalado um hipervisor seguro, contendo a configuração de rede da VPN da instituição."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O uso de aspas no sintagma critério de \"produtividade\", 6º parágrafo, denota quanto à intenção comunicativa do enunciador,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "fixação repetitiva."
+        },
+        {
+          "letter": "B",
+          "text": "associação enfática."
+        },
+        {
+          "letter": "C",
+          "text": "posicionamento crítico."
+        },
+        {
+          "letter": "D",
+          "text": "marca de coloquialidade."
+        },
+        {
+          "letter": "E",
+          "text": "relativização do ponto de vista."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "No 2º parágrafo, a expressão \"Já há e ainda haverá...\" implica, semanticamente, em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "pressuposição."
+        },
+        {
+          "letter": "B",
+          "text": "experienciação."
+        },
+        {
+          "letter": "C",
+          "text": "atribuição persuasiva."
+        },
+        {
+          "letter": "D",
+          "text": "certeza do enunciador."
+        },
+        {
+          "letter": "E",
+          "text": "simplificação factual."
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": true
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O trecho do 5º parágrafo \"Pior ficou a situação de povos, como os Guarani-Kaiowá, do Mato Grosso do Sul, que permaneceram invisíveis ao Estado brasileiro, por longo tempo, sendo que hoje se sabe tratar-se da mais populosa etnia no Brasil, mas não dispõe de terras, nem sequer na dimensão destinada aos assentados da reforma agrária.\" é longo, apresentando repetição do conectivo que, desnecessária para sua estruturação. A reescrita mais adequada, sem alteração de sentidos, é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pior ficou a situação de povos como os Guarani-Kaiowá, do Mato Grosso do Sul, cuja invisibilidade permanece ao Estado brasileiro, ainda por longo tempo, mesmo sabendo tratar-se da mais populosa etnia no Brasil, todavia indispondo de terras, em sequer na dimensão destinada aos assentados da reforma agrária."
+        },
+        {
+          "letter": "B",
+          "text": "Pior ficou a situação de povos como os Guarani-Kaiowá, do Mato Grosso do Sul, para os quais permaneceram invisíveis ao Estado brasileiro, por longo tempo, como hoje se sabe tratar-se da mais populosa etnia do Brasil, na qual não dispõe de terras nem sequer na dimensão destinada aos assentados da reforma agrária."
+        },
+        {
+          "letter": "C",
+          "text": "Pior ficou a situação de povos como os Guarani-Kaiowá, do Mato Grosso do Sul, os quais permaneceram invisíveis ao Estado brasileiro, por longo tempo. Hoje, trata-se da mais populosa etnia no Brasil, cuja disposição de terras nem sequer na dimensão destinada aos assentamentos da reforma agrária."
+        },
+        {
+          "letter": "D",
+          "text": "Pior ficou a situação de povos como os Guarani-Kaiowá, do Mato Grasso do Sul, permanentemente invisíveis ao Estado brasileiro por longo tempo, sendo que hoje se sabe tratar-se da mais populosa etnia no Brasil. Entretanto, não dispõe de terras, nem sequer na dimensão destinada aos assentados da reforma agrária."
+        },
+        {
+          "letter": "E",
+          "text": "Pior ficou a situação de povos como os Guarani-Kaiowá, do Mato Grosso do Sul, caso permaneçam invisíveis ao Estado brasileiro, por longo tempo, tratando-se da mais populosa etnia no Brasil, porém que não dispõe de terras nem sequer na dimensão destinada aos assentados da reforma agrária."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "A finalidade do 1º parágrafo é contextualizar o leitor acerca da",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "função do Instituto Socioambiental sobre a questão da demarcação de terras."
+        },
+        {
+          "letter": "B",
+          "text": "lentidão na demarcação das terras a pedido da Embrapa ao Instituto Socioambiental."
+        },
+        {
+          "letter": "C",
+          "text": "transferência da responsabilidade governamental ao Instituto Socioambiental."
+        },
+        {
+          "letter": "D",
+          "text": "preocupação dos sujeitos indígenas sobre a problemática das terras caracterizada pelo Instituto Socioambiental."
+        },
+        {
+          "letter": "E",
+          "text": "responsabilidade das obras públicas frente às necessidades de diferentes grupos de assentamento de terras."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "No 2º parágrafo, há um uso da língua que não atende ao exigido pela norma culta, embora aceito como uso informal. Este uso está identificado em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) avançou de forma desigual.\""
+        },
+        {
+          "letter": "B",
+          "text": "\"cerca de dois terços das terras indígenas.\""
+        },
+        {
+          "letter": "C",
+          "text": "\"Nos governos eleitos sob a égide da Constituição de 1988, (...)\""
+        },
+        {
+          "letter": "D",
+          "text": "\"Grandes batalhas foram travadas e o reconhecimento das terras (...)\""
+        },
+        {
+          "letter": "E",
+          "text": "\"garanta a sobrevivência e a reprodução cultural de grupos específicos (...)\""
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": true
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O trecho em que o ponto de vista do enunciador acerca do tema central do texto está apresentado é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) vem alertando para a lentidão na demarcação das terras indígenas (...)\" (1º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) não faz sentido desprover de direitos as pessoas que dispõem de títulos legítimos e às quais (...)\" (3º §)."
+        },
+        {
+          "letter": "C",
+          "text": "\"Hoje, a maior parte dos conflitos está no Sul, Sudeste, Nordeste e em Mato Grosso dos Sul, na metade da Amazônia do país, (...)\" (3º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) também é maior a extensão das propriedades, dos assentamentos, das unidades de conservação ou de áreas destinadas à defesa nacional.\" (4º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"Nos casos em que aplicação do artigo 231 forem insuficientes, como é o caso dos Guarani-Kayoná (...)\" (8º §)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "Na organização do texto, o enunciador utiliza recursos para enfatizar as ideias expressas. Do ponto de vista semântico, há gradação das ideias entre",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o 2º e o 4º parágrafos, ao comparar a extensão de propriedades e áreas destinadas a que denominam \"defesa nacional\"."
+        },
+        {
+          "letter": "B",
+          "text": "o 1º e o 2º parágrafos, ao intensificar o alerta feito pelo Instituto Socioambiental."
+        },
+        {
+          "letter": "C",
+          "text": "o 3º e o 5º parágrafos, ao descrever as situações de \"conflitos\" nos diferentes Estados brasileiros."
+        },
+        {
+          "letter": "D",
+          "text": "o 5º e o 7º parágrafos, ao apresentar, de forma discursiva, as situações a que denomina \"Pior\"."
+        },
+        {
+          "letter": "E",
+          "text": "o 8º e o 9º parágrafos, ao se referir à insuficiência de aplicação do artigo 231, apontando uma solução para o problema."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "No trecho, \"(...) às quais não se pode atribuir responsabilidade\", (3º parágrafo), o uso do acento indicativo de crase está justificado devido à",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "relação nominal entre títulos legítimos e políticas impostas."
+        },
+        {
+          "letter": "B",
+          "text": "exigência do sintagma nominal responsabilidade."
+        },
+        {
+          "letter": "C",
+          "text": "subordinação do relativo \"quais\" e a preposição por."
+        },
+        {
+          "letter": "D",
+          "text": "regência do verbo atribuir."
+        },
+        {
+          "letter": "E",
+          "text": "expressão \"desprover de direitos as pessoas\"."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O emprego do futuro do pretérito em \"seria\", 7º parágrafo, aponta para o fato",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "permanente, dogmático."
+        },
+        {
+          "letter": "B",
+          "text": "simultâneo, hipotético."
+        },
+        {
+          "letter": "C",
+          "text": "limitado, pontual."
+        },
+        {
+          "letter": "D",
+          "text": "restritivo, asseverativo."
+        },
+        {
+          "letter": "E",
+          "text": "não realizado, categórico."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O trecho em que o enunciador evidencia caráter sugestivo sobre o tema desenvolvido é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"É preciso dotar a Funai de instrumentos para desapropriar e indenizar com presteza com títulos (...)\" (9º §)."
+        },
+        {
+          "letter": "B",
+          "text": "\"A aplicação do artigo 231 da Constituição resultaria no reconhecimento de terras indígenas (...)\" (3º §)."
+        },
+        {
+          "letter": "C",
+          "text": "\"Assim como na Amazônia, também é maior a extensão das propriedades, dos assentamentos, das unidades de conservação (...)\" (4º §)."
+        },
+        {
+          "letter": "D",
+          "text": "\"O critério de 'produtividade', evocado para excluir áreas com potencial produtivo dos limites (...)\" (6º §)."
+        },
+        {
+          "letter": "E",
+          "text": "\"Cabe ao Ministro da Justiça a responsabilidade de retomar o processo demarcatório, (...)\" (10º §)."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "A estratégia argumentativa utilizada no terceiro parágrafo se sustenta, além da introdução de dados estatísticos, pela presença de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "analogia."
+        },
+        {
+          "letter": "B",
+          "text": "comparação."
+        },
+        {
+          "letter": "C",
+          "text": "contradição."
+        },
+        {
+          "letter": "D",
+          "text": "exemplo histórico."
+        },
+        {
+          "letter": "E",
+          "text": "argumento de autoridade."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "A palavra \"públicas\" recebe acentuação pela mesma razão de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "agrária / ágil."
+        },
+        {
+          "letter": "B",
+          "text": "invisíveis / há."
+        },
+        {
+          "letter": "C",
+          "text": "juízo / técnico."
+        },
+        {
+          "letter": "D",
+          "text": "Amazônia / país."
+        },
+        {
+          "letter": "E",
+          "text": "indígenas / demográficas."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "No trecho, \"(como os títulos da dívida agrária)\", nono parágrafo, o uso dos parênteses é justificado para",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "indicação de pausa ascendente, marcada na referência anterior."
+        },
+        {
+          "letter": "B",
+          "text": "delimitação de trecho citado textualmente."
+        },
+        {
+          "letter": "C",
+          "text": "esclarecimento à referência anterior."
+        },
+        {
+          "letter": "D",
+          "text": "transcrição de citação alheia para reforçar a argumentação."
+        },
+        {
+          "letter": "E",
+          "text": "separação de duas orações subordinadas expressas anteriormente."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O trecho cujo uso da vírgula é justificado pela mesma razão de uso desse sinal de pontuação, no 2º parágrafo, é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "O critério de \"produtividade\", evocado para excluir páreas com potencial produtivo dos limites das terras (...) (6º §)"
+        },
+        {
+          "letter": "B",
+          "text": "No resto do país, diante do denso processo de ocupação econômica de demográfica, o reconhecimento das terras indígenas enfrentou (...) (2º §)"
+        },
+        {
+          "letter": "C",
+          "text": "Pior ainda é a iniciativa da banca ruralista, que pretende emendar a Constituição para exigir (...) (7º §)"
+        },
+        {
+          "letter": "D",
+          "text": "(...) no Sul, Sudeste, Nordeste e em Mato Grosso do Sul, na metade não amazônica do país, onde vivem 40% da população indígena (...) (3º §)"
+        },
+        {
+          "letter": "E",
+          "text": "(...) também é maior a extensão das propriedades, dos assentamentos, das unidades de conservação (...) (4º §)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "Em \"É preciso dotar a Funai\", a palavra sublinhada pode ser substituída, sem alteração de sentidos, por",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "indicar."
+        },
+        {
+          "letter": "B",
+          "text": "induzir."
+        },
+        {
+          "letter": "C",
+          "text": "prover."
+        },
+        {
+          "letter": "D",
+          "text": "obliterar."
+        },
+        {
+          "letter": "E",
+          "text": "gerar."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "O par de palavras que apresenta oposição semântica é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Constituição/ Inconstitucional."
+        },
+        {
+          "letter": "B",
+          "text": "lento/ lentidão."
+        },
+        {
+          "letter": "C",
+          "text": "demarcado/ marcado."
+        },
+        {
+          "letter": "D",
+          "text": "produto/ produtividade."
+        },
+        {
+          "letter": "E",
+          "text": "judicialmente/ juridicamente."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "A estrutura oracional que indica a existência de sujeito indeterminado é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) sendo que hoje se sabe tratar-se da mais popular (...)\" (5º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) foram identificados e demarcados cerca de dois terços (...)\" (2º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"Nessa metade se concentrou o processo de colonização (...)\" (3º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) indenizando-se os proprietários pelo valor da terra, (...)\" (8º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"(...) e não teria como produzir juízo técnico sobre destinação de terras, (...)\" (7º §)"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "A estrutura verbal sublinhada que denota aspecto semântico de continuidade é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) nos processos de consulta aos grupos cujas terras estão sujeitas ao impacto de grandes obras públicas.\" (1º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"O Instituto Socioambiental (ISA) vem alertando para a lentidão na demarcação das terras indígenas (...)\" (1º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"(...), o reconhecimento de terras indígenas enfrentou mais dificuldades, assim como tende a afetar mais pessoas (...)\" (5º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) o que poderá representar um custo menor do que suportar processos conflitivos, (...)\" (8º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"(...) deixaria a Embrapa na situação de ter que responder, judicialmente, por prejuízos causados aos índios.\" (6º §)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "No 3º Parágrafo, a função da linguagem predominante é a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "emotiva, porque apresenta claramente o ponto de vista defendido."
+        },
+        {
+          "letter": "B",
+          "text": "poética, porque organiza as palavras conotativamente, ao descrever os indígenas."
+        },
+        {
+          "letter": "C",
+          "text": "referencial, porque informa com números percentuais a relação extensão de terras / população."
+        },
+        {
+          "letter": "D",
+          "text": "metalinguística, porque explica, por indicação numérica, os conflitos existentes no país."
+        },
+        {
+          "letter": "E",
+          "text": "conativa, porque visa ao convencimento do leitor sobre as garantias de reprodução cultural dos sem terras."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-demarcacao-terras-indigenas",
+      "statement": "Considere a relação sintático-semântica na expressão \"demarcação das terras indígenas\", marcada pelo uso da preposição. A palavra em destaque que mantém a mesma relação com a palavra a que se refere é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cabe ao Ministro da Justiça a responsabilidade (...)"
+        },
+        {
+          "letter": "B",
+          "text": "(...) tratar-se da mais populosa etnia no Brasil (...)"
+        },
+        {
+          "letter": "C",
+          "text": "(...) e é onde estão 85% da população brasileira."
+        },
+        {
+          "letter": "D",
+          "text": "(...) o reconhecimento das terras avançou de forma igual (...)"
+        },
+        {
+          "letter": "E",
+          "text": "A aplicação do artigo 231 da Constituição resultaria (...)"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O servidor público, segundo a Lei nº 8.112/90 e atualizações, responde civil, penal e administrativamente pelo exercício irregular de suas atribuições funcionais, EXCETO:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública."
+        },
+        {
+          "letter": "B",
+          "text": "a responsabilidade civil decorre de ato comissivo, doloso ou culposo, que resulte em prejuízo ao erário público ou a terceiros."
+        },
+        {
+          "letter": "C",
+          "text": "a indenização de prejuízo dolosamente causado ao erário somente será liquidada em única parcela em trinta dias, não se admitindo parcelamento aos servidores aposentados ou que se encontre preso."
+        },
+        {
+          "letter": "D",
+          "text": "a obrigação de reparar o dano estende-se aos sucessores e contra eles será executada, até o limite do valor da herança recebida."
+        },
+        {
+          "letter": "E",
+          "text": "as sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si, mas a responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "No ano de 2012, a UNIRIO realizou concurso público para o cargo de Professor Adjunto I, sendo aprovado no certame Marcus Silva, que nomeado em portaria pelo Reitor, tomou posse e, no prazo legal, entrou em exercício. Na avaliação para o desempenho do cargo decorrente do estágio probatório, verificou-se sua justa adequação a quase todos os fatores descrito na lei 8.112/90, exceto o dever de produtividade científica. Considerando essa situação hipotética, analise a questão do estágio probatório e os deveres funcionais do servidor Marcus Silva, conforme a lei regente.",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A ética no serviço público, assiduidade, responsabilidade, comportamento e a higiene pessoal são causas que podem levar o servidor à reprovação no estágio probatório, enquanto o dever da produtividade é relativizado por ser um fator subjetivo, não passível de exoneração."
+        },
+        {
+          "letter": "B",
+          "text": "Caso adquirisse estabilidade no cargo de professor, só mediante sentença judicial poderia perdê-lo, em virtude de, após estágio probatório em que se afere a capacidade para o desempenho do cargo, pois o servidor Marcus Silva violou apenas um fator, o da produtividade, cumprindo os demais de forma integral. Nesse caso, o servidor Marcus Silva, apenas, foi reprovado parcialmente no estágio probatório e assim não será exonerado."
+        },
+        {
+          "letter": "C",
+          "text": "Durante o estágio probatório se afere apenas a aptidão para o desempenho do cargo, Marcus Silva não poderá ser exonerado, apenas, em razão da infringência de, apenas, um dever funcional, o da produtividade, que deveria se somar a todos os outros fatores, para somente levar à reprovação no estágio probatório. Assim o servidor Marcus Silva não será exonerado."
+        },
+        {
+          "letter": "D",
+          "text": "No estágio probatório se afere a aptidão e a capacidade para o desempenho do cargo de professor, em que entre outros fatores, exige-se o de produtividade científica que não foi comprovada. Assim o servidor Marcus Silva não foi aprovado no estágio probatório e será exonerado, independentemente do cumprimento dos outros fatores indicados em lei."
+        },
+        {
+          "letter": "E",
+          "text": "Mesmo que Marcus Silva fosse servidor estável da UNIRIO, somente seria afastado do serviço público devido à reprovação no estágio probatório sob o fundamento da baixa produtividade aliado à baixa assiduidade, já que no estágio probatório se afere, apenas, a capacidade para o desempenho do cargo."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "A reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão judicial, com ressarcimento de todas as vantagens, conforme a Lei 8.112/90, denomina-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aproveitamento."
+        },
+        {
+          "letter": "B",
+          "text": "readaptação."
+        },
+        {
+          "letter": "C",
+          "text": "recondução."
+        },
+        {
+          "letter": "D",
+          "text": "disponibilidade."
+        },
+        {
+          "letter": "E",
+          "text": "reintegração."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Na reintegração de servidor e encontrando-se provido o cargo, o seu eventual ocupante será reconduzido ao cargo de origem, sem direito à indenização ou aproveitado em outro cargo. Quando o cargo público foi extinto, por decorrência no campo do avanço tecnológico, o servidor não será demitido, mas colocado em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aproveitamento."
+        },
+        {
+          "letter": "B",
+          "text": "readaptação."
+        },
+        {
+          "letter": "C",
+          "text": "disponibilidade."
+        },
+        {
+          "letter": "D",
+          "text": "recondução."
+        },
+        {
+          "letter": "E",
+          "text": "na reserva."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "No caso de deslocamento de cargo de provimento efetivo, por interesse da administração, ocupado ou vago no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC), denomina-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ajustamento de lotação e da força de trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "redistribuição."
+        },
+        {
+          "letter": "C",
+          "text": "reserva renumerada."
+        },
+        {
+          "letter": "D",
+          "text": "reorganização de órgão ou entidade."
+        },
+        {
+          "letter": "E",
+          "text": "disponibilidade ou aproveitamento."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O servidor que opera direta e permanentemente com Raios X ou substâncias radioativas gozará férias, proibida em qualquer hipótese à acumulação, devido às características da atividade laboral, de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "20 (vinte) dias consecutivos de férias em cada semestre de atividade profissional."
+        },
+        {
+          "letter": "B",
+          "text": "30 (trinta) dias consecutivos de férias no ano da atividade profissional."
+        },
+        {
+          "letter": "C",
+          "text": "15 (quinze) dias consecutivos de férias em cada semestre."
+        },
+        {
+          "letter": "D",
+          "text": "60 (sessenta) dias consecutivos ou não de férias no ano da atividade profissional."
+        },
+        {
+          "letter": "E",
+          "text": "30 (vinte) dias não consecutivos de férias em cada semestre de atividade profissional."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias que o servidor percebe mensalmente. Contudo essa remuneração não poderá ser superior à soma dos valores percebidos como remuneração a dos Ministros de Estado. A Lei 8.122/90 exclui do teto de remuneração a seguinte vantagem:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "adicional diurno e vespertino relativo ao local ou à natureza do trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "gratificação por encargo de curso ou concurso."
+        },
+        {
+          "letter": "C",
+          "text": "adicional por tempo de serviço militar."
+        },
+        {
+          "letter": "D",
+          "text": "adicional pelo exercício de atividades insalubres, perigosas ou penosas."
+        },
+        {
+          "letter": "E",
+          "text": "prestação de serviço continuado e ordinário."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Constituem indenizações ao servidor, segundo a Lei nº 8.112/90 e atualizações,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "gratificações e adicionais."
+        },
+        {
+          "letter": "B",
+          "text": "as indenizações sempre se incorporam ao vencimento para qualquer efeito."
+        },
+        {
+          "letter": "C",
+          "text": "adicional de férias e noturno."
+        },
+        {
+          "letter": "D",
+          "text": "diárias, transporte, auxílio-moradia e ajuda de custo."
+        },
+        {
+          "letter": "E",
+          "text": "retribuição por exercício de função de direção e chefia."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "As concessões, direitos e vantagens do servidor público, permitem que o mesmo se ausente do serviço, sem qualquer prejuízo,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "dois dias para doação de sangue."
+        },
+        {
+          "letter": "B",
+          "text": "oito dias para alistamento ou recadastramento eleitoral."
+        },
+        {
+          "letter": "C",
+          "text": "oito dias consecutivos em razão de falecimento do cônjuge, pais, madrasta ou padrasto e filhos."
+        },
+        {
+          "letter": "D",
+          "text": "para todos os dias de provas ao servidor estudante."
+        },
+        {
+          "letter": "E",
+          "text": "pelo menos uma vez por semana, ao servidor portador de deficiência."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O processo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, instaurada da seguinte forma:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "poderá participar de comissão de sindicância ou de inquérito, cônjuge, companheiro ou parente do acusado, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau."
+        },
+        {
+          "letter": "B",
+          "text": "na fase final do processo disciplinar denomina-se julgamento judicial, que poderá ser remetido ao Ministério Público."
+        },
+        {
+          "letter": "C",
+          "text": "por comissão composta de três servidores estáveis designados pela autoridade competente, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado."
+        },
+        {
+          "letter": "D",
+          "text": "por comissão composta de cinco servidores estáveis designados pela autoridade competente, sendo que seu presidente será indicado pela autoridade nomeante, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado."
+        },
+        {
+          "letter": "E",
+          "text": "o secretário da comissão será servidor designado pelo seu presidente, não podendo a indicação recair em um de seus membros."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

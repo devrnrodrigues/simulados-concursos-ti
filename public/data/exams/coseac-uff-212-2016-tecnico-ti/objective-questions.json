@@ -1,0 +1,1336 @@
+{
+  "examId": "coseac-uff-212-2016-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra \"repintando\" traz em seu início o prefixo \"re-\", que nos dá a noção de algo que se repete. Então, \"repintando\" significa \"pintar outra vez\". A palavra abaixo formada com esse mesmo prefixo, com ideia de repetição, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "retrato." },
+        { "letter": "B", "text": "reabro." },
+        { "letter": "C", "text": "respirar." },
+        { "letter": "D", "text": "remotos." },
+        { "letter": "E", "text": "recendentes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"Sento e sinto e vejo\", temos, respectivamente, verbos de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "primeira, segunda e terceira conjugações." },
+        { "letter": "B", "text": "primeira, terceira e segunda conjugações." },
+        { "letter": "C", "text": "segunda, terceira e primeira conjugações." },
+        { "letter": "D", "text": "terceira, primeira e segunda conjugações." },
+        { "letter": "E", "text": "terceira, segunda e primeira conjugações." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Verbos regulares são aqueles cujos radicais se mantêm inalterados em todas as suas flexões e cujas desinências seguem estritamente os paradigmas de cada conjugação. Desse modo, afirma-se que são regulares todas as formas verbais da seguinte opção:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "justificam - sobe - sinto." },
+        { "letter": "B", "text": "foram - estou - compara." },
+        { "letter": "C", "text": "estou - justificam - sento." },
+        { "letter": "D", "text": "sobe - compara - percebo." },
+        { "letter": "E", "text": "sento - percebo - compara." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na expressão \"o que pensaram seres como eu em dias assustadoramente remotos\", o advérbio \"assustadoramente\" tem a função de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "traduzir a negatividade do pensamento dos seres do passado." },
+        { "letter": "B", "text": "atribuir uma atmosfera de medo típica da antiguidade." },
+        { "letter": "C", "text": "intensificar a distância temporal entre o autor e os seres de antigamente." },
+        { "letter": "D", "text": "apresentar a uniformidade do pensamento humano." },
+        { "letter": "E", "text": "atrair a atenção de leitores admiradores de textos de terror." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho \"Sinto as frustrações neuróticas de tantos seres ansiosos, e a tentativa de superá-las com o exercício de supostas santidades\", o pronome \"las\" se refere a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exercício." },
+        { "letter": "B", "text": "tentativa." },
+        { "letter": "C", "text": "supostas santidades." },
+        { "letter": "D", "text": "tantos seres ansiosos." },
+        { "letter": "E", "text": "frustrações neuróticas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A opção em que todas as palavras recebem acento gráfico pela mesma regra é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ninguém - próprio - tríplice." },
+        { "letter": "B", "text": "pirâmides - Éden - ninguém." },
+        { "letter": "C", "text": "história - matemático - Éden." },
+        { "letter": "D", "text": "tríplice - pirâmides - matemático." },
+        { "letter": "E", "text": "próprio - história - superá-las." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O corpo humano é dotado de cinco sentidos que lhe possibilita interagir com o mundo exterior (pessoas, objetos, luzes, fenômenos climáticos, cheiros, sabores, etc.). Na frase abaixo, a palavra em destaque diz respeito a um dos nossos cinco sentidos, a visão.\n\n\"VEJO as pirâmides subindo; o rosto da esfinge pela primeira vez iluminado pela lua cheia que sobe no oriente;...\"\n\nA palavra em destaque que também se refere a um dos nossos cinco sentidos é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"SINTO as frustrações neuróticas de tantos seres ansiosos\"." },
+        { "letter": "B", "text": "\"OUÇO os gritos dos conquistadores avançando\"." },
+        { "letter": "C", "text": "\"ENTRO na banheira em Siracusa e percebo, emocionado, meu corpo sofrendo um impulso de baixo para cima\"." },
+        { "letter": "D", "text": "\"COMPONHO em minha imaginação o retrato de maravilhosas sedutoras, espiãs, cortesãs e barregãs\"." },
+        { "letter": "E", "text": "\"ACOMPANHO um homem - num desses raros instantes de competência que embelezam e justificam a humanidade\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Sento e sinto e vejo, numa criação única, pessoal e intensa, PORQUE ninguém materializou nada num teatro, numa televisão, num filme.\"\n\nO conectivo destacado no período acima produz um efeito de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tempo." },
+        { "letter": "B", "text": "causa." },
+        { "letter": "C", "text": "concessão." },
+        { "letter": "D", "text": "finalidade." },
+        { "letter": "E", "text": "proporção." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "De acordo com a Gramática de Cunha e Cintra, \"Aposto é o termo de caráter nominal que se junta a um substantivo, a um pronome, ou a um equivalente destes, a título de explicação ou de apreciação.\" Com base nisso, a expressão que apresenta um exemplo de aposto é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Observo o matemático inca no orgasmo de criar a mais simples e fantástica invenção humana - o zero\"." },
+        { "letter": "B", "text": "\"Sinto as frustrações neuróticas de tantos seres ansiosos, e a tentativa de superá-las com o exercício de supostas santidades\"." },
+        { "letter": "C", "text": "\"Reabro feridas de traições, horrores do poder, rios de sangue correm pela história, justos são condenados, injustos devidamente glorificados\"." },
+        { "letter": "D", "text": "\"Com a emoção a que nenhum sexo se compara, começo, pouco a pouco, a decifrar, numa pedra com uma tríplice inscrição, o que pensaram seres como eu em dias assustadoramente remotos\"." },
+        { "letter": "E", "text": "\"Componho em minha imaginação o retrato de maravilhosas sedutoras, espiãs, cortesãs e barregãs, que possivelmente nem foram tão belas, nem seduziram tanto\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O pronome relativo destacado no trecho \"Sinto as frustrações neuróticas de tantos seres ansiosos, e a tentativa de superá-las com o exercício de supostas santidades. Com a emoção a QUE nenhum sexo se compara,...\" estabelece a coesão textual, retomando o seguinte antecedente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "frustrações." },
+        { "letter": "B", "text": "sexo." },
+        { "letter": "C", "text": "seres." },
+        { "letter": "D", "text": "emoção." },
+        { "letter": "E", "text": "santidades." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A justificativa gramaticalmente correta para o uso da preposição \"a\" no trecho \"Com a emoção a que nenhum sexo se compara...\" é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "trata-se de um fato de regência verbal." },
+        { "letter": "B", "text": "representa um caso de concordância verbal." },
+        { "letter": "C", "text": "exemplifica um uso expletivo da preposição." },
+        { "letter": "D", "text": "participa de uma construção artificial da sintaxe da língua portuguesa." },
+        { "letter": "E", "text": "justifica-se por ser parte integrante do verbo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Pode-se afirmar que o narrador está ciente de toda a narrativa com base no seguinte aspecto gramatical:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uso constante da forma de sujeito indeterminado." },
+        { "letter": "B", "text": "realização da concordância nominal (gênero e número)." },
+        { "letter": "C", "text": "desenvolvimento da coerência no uso dos adjetivos." },
+        { "letter": "D", "text": "predominância das desinências modo-temporais do presente do indicativo." },
+        { "letter": "E", "text": "prevalência da desinência número-pessoal de primeira pessoa do singular." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Sinto as frustrações neuróticas de tantos seres ansiosos, e a tentativa de superá-las COM O EXERCÍCIO DE SUPOSTAS SANTIDADES.\"\n\nA expressão em destaque na frase acima apresenta um valor de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modo." },
+        { "letter": "B", "text": "tempo." },
+        { "letter": "C", "text": "condição." },
+        { "letter": "D", "text": "finalidade." },
+        { "letter": "E", "text": "concessão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A construção linguística do texto nos mostra que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o narrador lamenta estar só com sua imaginação e um livro para rever toda a história da humanidade." },
+        { "letter": "B", "text": "o narrador ressalta a importância dos meios audiovisuais para a composição das imagens dos fatos históricos." },
+        { "letter": "C", "text": "sem o teatro, a televisão e o filme, o narrador não consegue imaginar nem ouvir os fatos marcantes da história da humanidade." },
+        { "letter": "D", "text": "o narrador refaz a trajetória da história da humanidade, descrevendo as imagens criadas por um livro." },
+        { "letter": "E", "text": "o narrador elogia os feitos artísticos e científicos da humanidade, embora aqueles seres remotos não conhecessem a televisão e o filme." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O adjetivo em destaque na frase \"Respiro o ar inaugural do mundo, o perfume das rosas do Éden ainda RECENDENTES de originalidade\" produz o sentido de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vaporizando sutilezas." },
+        { "letter": "B", "text": "exalando novidades." },
+        { "letter": "C", "text": "resplandecendo sucesso." },
+        { "letter": "D", "text": "aromatizando com perfumes." },
+        { "letter": "E", "text": "transparecendo antiguidades." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Toda a sociedade, seja ela muito ou pouco desenvolvida, vive três dilemas permanentes, fundamentais e interdependentes: O que produzir? Como produzir? Para quem produzir? Isso não constituiria problema se os recursos não fossem escassos. Não seria problema ou não faria diferença produzir uma quantidade excessiva de qualquer produto. Não seria problema se o trabalho e a matéria-prima fossem combinados de forma descabida, insensata ou sem controle. Entretanto, não existem recursos suficientes para dar conta de todas as demandas. Sendo assim, surge um instrumento para compatibilizar os objetivos econômicos aos objetivos sociais, dadas as imperfeições reguladoras do sistema de mercado. Esse instrumento é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "orçamento." },
+        { "letter": "B", "text": "balanced scorecard." },
+        { "letter": "C", "text": "planejamento." },
+        { "letter": "D", "text": "projeto." },
+        { "letter": "E", "text": "matriz SWOT." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "As etapas da receita pública seguem a ordem dos fenômenos econômicos, levando-se em consideração o modelo de orçamento existente no país. A etapa que consiste na transferência dos valores arrecadados à conta específica do Tesouro Nacional, responsável pela administração e controle da arrecadação e pela programação financeira, observando-se o princípio da unidade de tesouraria ou de caixa, conforme determina o art. 56 da Lei nº 4.320/64, é denominada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "lançamento." },
+        { "letter": "B", "text": "arrecadação." },
+        { "letter": "C", "text": "classificação." },
+        { "letter": "D", "text": "recolhimento." },
+        { "letter": "E", "text": "previsão." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei de Diretrizes Orçamentárias (LDO) estabelece:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as metas e prioridades para o exercício financeiro seguinte; orienta a elaboração do Orçamento; dispõe sobre alteração na legislação tributária; estabelece a política de aplicação das agências financeiras de fomento." },
+        { "letter": "B", "text": "o orçamento referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo poder público." },
+        { "letter": "C", "text": "as políticas públicas do governo para um período de quatro anos e os caminhos para viabilizar as metas previstas." },
+        { "letter": "D", "text": "as normas de finanças públicas voltadas para a responsabilidade na gestão fiscal." },
+        { "letter": "E", "text": "as normas gerais de direito financeiro para elaboração e controle dos orçamentos e balanços da União, dos Estados, dos Municípios e do Distrito Federal." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A modalidade de licitação, entre quaisquer interessados, para escolha de trabalho técnico, científico ou artístico, mediante a instituição de prêmio ou remuneração aos vencedores, segundo critérios constantes de edital publicado na imprensa oficial, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concorrência." },
+        { "letter": "B", "text": "leilão." },
+        { "letter": "C", "text": "competição." },
+        { "letter": "D", "text": "pregão." },
+        { "letter": "E", "text": "concurso." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Lei nº 8.666/93, convite é a modalidade de licitação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em que só participam do certame as empresas cujos donos são amigos do gestor da unidade administrativa." },
+        { "letter": "B", "text": "entre, no mínimo, três interessados do ramo pertinente a seu objeto, cadastrados ou não, escolhidos e convidados pela unidade administrativa." },
+        { "letter": "C", "text": "mais complicada de ser aplicada, sendo adequada a grandes contratações." },
+        { "letter": "D", "text": "cujo objetivo é favorecer pessoas conhecidas." },
+        { "letter": "E", "text": "entre quaisquer interessados para a venda de bens móveis inservíveis para a administração ou de produtos legalmente apreendidos ou penhorados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Ordem Bancária (OB) é o documento gerado por meio de sistema a fim de saldar despesas no serviço público. Para que a despesa pública seja realizada, devem ser cumpridas quatro fases na sequência, que são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fixação, empenho, liquidação e pagamento." },
+        { "letter": "B", "text": "estimativa, crédito, débito e registro patrimonial." },
+        { "letter": "C", "text": "lançamento, apuração, certificação e validação." },
+        { "letter": "D", "text": "suplementação, dotação, arrecadação e execução." },
+        { "letter": "E", "text": "ajuste, previsão, arrecadação e execução." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "No Brasil, em nome do bom uso dos recursos públicos, foram criadas regras para a contratação de obras, serviços, compras e alienação de bens, por meio da Lei:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "4.320/64." },
+        { "letter": "B", "text": "8.666/93." },
+        { "letter": "C", "text": "10.520/02." },
+        { "letter": "D", "text": "de Diretrizes Orçamentárias." },
+        { "letter": "E", "text": "Orçamentária Anual." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O Plano Plurianual de Investimento (PPA), previsto na Constituição Federal de 1988, estabelece as:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "regras para elaboração do planejamento em todos os níveis." },
+        { "letter": "B", "text": "diretrizes orçamentárias dos governos na esfera municipal." },
+        { "letter": "C", "text": "normas para elaboração do balanço patrimonial." },
+        { "letter": "D", "text": "diretrizes, objetivos e metas da administração pública federal para as despesas de capital e para as relativas aos programas de duração continuada." },
+        { "letter": "E", "text": "regras financeiras para o Banco Central, por um período de seis anos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O modelo de Administração Pública em vigência no Brasil tem por alicerce o princípio da eficiência e o controle dos resultados pretendidos. Esse modelo foi inserido na Constituição Federal de 1988 por meio de Emenda Constitucional e denomina-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "administração moderna." },
+        { "letter": "B", "text": "planejamento governamental." },
+        { "letter": "C", "text": "administração gerencial." },
+        { "letter": "D", "text": "administração globalizada." },
+        { "letter": "E", "text": "planejamento institucional." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com o Parágrafo 2º, artigo 2º, da Lei nº 93.872/86, que dispõe sobre a unificação dos recursos de caixa do Tesouro Nacional, atualiza e consolida a legislação pertinente e dá outras providências, a apuração e a classificação da receita arrecadada, com vista a sua destinação constitucional, caberá ao:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ministério do Planejamento." },
+        { "letter": "B", "text": "Tesouro Nacional." },
+        { "letter": "C", "text": "Banco Central." },
+        { "letter": "D", "text": "Banco do Brasil." },
+        { "letter": "E", "text": "Ministério da Fazenda." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O Orçamento Público Federal no Brasil é do tipo misto, isto quer dizer que ele é elaborado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pelo Poder Executivo e aprovado pelo Poder Judiciário." },
+        { "letter": "B", "text": "em conjunto pelos Poderes Executivo e Legislativo, e aprovado pelo Poder Judiciário." },
+        { "letter": "C", "text": "pelo Poder Legislativo em conjunto com o Judiciário." },
+        { "letter": "D", "text": "pelo Poder Executivo e aprovado pelo Legislativo." },
+        { "letter": "E", "text": "pelo Ministério da Fazenda e aprovado pelo Presidente da República." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Conforme preconizado no Item III, do Parágrafo 1º, artigo 1º, da Lei nº 6.170/07, o instrumento por meio do qual é ajustada a descentralização de crédito entre órgãos e/ou entidades integrantes dos Orçamentos Fiscal e da Seguridade Social da União, para execução de ações de interesse da unidade orçamentária descentralizadora e consecução do objeto previsto no programa de trabalho, respeitada fielmente a classificação funcional programática, denomina-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "crédito aditivo." },
+        { "letter": "B", "text": "contrato de repasse." },
+        { "letter": "C", "text": "termo de execução descentralizada." },
+        { "letter": "D", "text": "termo de ajuste." },
+        { "letter": "E", "text": "termo aditivo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Três instrumentos foram criados e definidos na Constituição Federal de 1988 com o propósito de estabelecer o modelo de Planejamento e Orçamento Federal. Esses instrumentos são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Balanço Financeiro (BF), Balanço Patrimonial (BP) e Balanço Orçamentário (BO)." },
+        { "letter": "B", "text": "Relatório de Metas (RM), Relatório Financeiro (RF) e Relatório de Ações (RA)." },
+        { "letter": "C", "text": "Relatório de Gestão (RG), Relatório de Ações (RA) e Plano de Desenvolvimento Institucional (PDI)." },
+        { "letter": "D", "text": "Diário Oficial da União (DOU), Lei de Responsabilidade Fiscal (LRF) e a Lei das Licitações (LDL)." },
+        { "letter": "E", "text": "Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O primeiro estágio da despesa, no Orçamento Público Federal, é denominado de empenho e depende da existência de dotação orçamentária para sua realização. O empenho é considerado uma:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reserva de parte do orçamento e uma garantia para quem vai receber o pagamento." },
+        { "letter": "B", "text": "receita." },
+        { "letter": "C", "text": "fase posterior à liquidação da despesa." },
+        { "letter": "D", "text": "fase posterior ao pagamento." },
+        { "letter": "E", "text": "fase da despesa que deve ser realizada por Guia de Recolhimento Única (GRU)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei Orçamentária Anual (LOA) compreende:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas o orçamento do Poder Executivo." },
+        { "letter": "B", "text": "o Orçamento Fiscal, o Orçamento da Seguridade Social e o Orçamento de Investimentos." },
+        { "letter": "C", "text": "o Orçamento da União, dos Estados, Municípios e Distrito Federal." },
+        { "letter": "D", "text": "os orçamentos das empresas públicas e privadas." },
+        { "letter": "E", "text": "os orçamentos das empresas de economia mista." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os circuitos de apoio ao microcomputador, que gerenciam praticamente todo o funcionamento da placa-mãe, são conhecidos como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "barramentos." },
+        { "letter": "B", "text": "portas." },
+        { "letter": "C", "text": "chipset." },
+        { "letter": "D", "text": "canais." },
+        { "letter": "E", "text": "registradores." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características marcantes dos processadores RISC, quando comparados com processadores CISC, as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuir uma arquitetura simplificada." },
+        { "letter": "B", "text": "permitir processamento em tempo real." },
+        { "letter": "C", "text": "garantir maior rapidez no processamento." },
+        { "letter": "D", "text": "ter um número limitado de instruções." },
+        { "letter": "E", "text": "utilizar intensivamente microcódigos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Linux, os comandos utilizados para criar diretórios e para definir os privilégios de acesso dos usuários são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "mount e chown." },
+        { "letter": "B", "text": "grep e alias." },
+        { "letter": "C", "text": "file e chroot." },
+        { "letter": "D", "text": "mkdir e chmod." },
+        { "letter": "E", "text": "finger e rmdir." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir sobre o padrão SATA.\n\nI. Apresenta um desempenho menor que uma interface SSD.\nII. Essa interface veio para substituir a interface AGP.\nIII. Trata-se de uma interface paralela que admite utilização da técnica hot-swap.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, F e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, V e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito alterado de A para C após análise de recursos."
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao se logar como um usuário padrão no Linux sem os direitos de administrador, os arquivos de configuração e o diretório desse usuário serão armazenados por padrão, respectivamente, em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "/etc e /home." },
+        { "letter": "B", "text": "/bin e /usr." },
+        { "letter": "C", "text": "/dev e /usr/docs." },
+        { "letter": "D", "text": "/usr/sbin e /home." },
+        { "letter": "E", "text": "/usr/bin e /root." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos alguns conceitos relacionados aos bancos de dados. Estabeleça a correta correspondência com suas definições ou funcionalidades, conforme apresentado na Coluna II.\n\nColuna I\n1. SGBD\n2. Processador do Banco de Dados\n3. Compilador DDL\n4. Dicionário de Dados\n5. Gerenciador de Acesso ao Disco\n\nColuna II\n( ) processa as definições do esquema do banco de dados.\n( ) utiliza o sistema operacional para acessar os dados armazenados em disco, controlando o acesso às tabelas do BD.\n( ) contém o esquema do banco de dados, suas tabelas, índices, formas de acesso e relacionamentos existentes.\n( ) manipula requisições à própria base de dados em tempo de execução, sendo responsável pelas atualizações e integridade dessa base de dados.\n( ) software com recursos específicos para facilitar a manipulação das informações dos bancos de dados e o desenvolvimento de programas aplicativos.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2, 5, 4, 1 e 3." },
+        { "letter": "B", "text": "1, 4, 3, 2 e 5." },
+        { "letter": "C", "text": "4, 1, 5, 3 e 2." },
+        { "letter": "D", "text": "3, 1, 4, 2 e 5." },
+        { "letter": "E", "text": "5, 4, 3, 2 e 1." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo por ausência da sequência correta (3, 5, 4, 2 e 1) entre as opções."
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O conceito que permite ao SGBD dispor de recursos que possibilite selecionar a autoridade de cada usuário é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "controle de integridade." },
+        { "letter": "B", "text": "compartilhamento de dados." },
+        { "letter": "C", "text": "controle de acesso." },
+        { "letter": "D", "text": "independência de dados." },
+        { "letter": "E", "text": "controle de redundância." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da linguagem SQL as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ser uma linguagem estruturada." },
+        { "letter": "B", "text": "ter sido inspirada na álgebra relacional." },
+        { "letter": "C", "text": "ser uma linguagem procedural." },
+        { "letter": "D", "text": "ter sido padronizada pelo ANSI e ISO." },
+        { "letter": "E", "text": "possuir simplicidade e facilidade de uso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem de manipulação de dados DML, os comandos que permitem remover linhas existentes em uma tabela e mudar os valores de dados em uma ou mais linhas da tabela existente são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DELETE e UPDATE." },
+        { "letter": "B", "text": "DROP e ALTER TABLE." },
+        { "letter": "C", "text": "REVOKE e UPDATE." },
+        { "letter": "D", "text": "DELETE e CREATE." },
+        { "letter": "E", "text": "DROP e ALTER INDEX." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É a ferramenta mais popular para exploração de um datawarehouse:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "OLAP." },
+        { "letter": "B", "text": "Data Mining." },
+        { "letter": "C", "text": "OLTP." },
+        { "letter": "D", "text": "SGBD." },
+        { "letter": "E", "text": "Data Mart." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características do protocolo TCP as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pertencer à camada de rede do modelo OSI." },
+        { "letter": "B", "text": "realizar a transferência de dados contínua (stream)." },
+        { "letter": "C", "text": "ser um protocolo confiável." },
+        { "letter": "D", "text": "suportar a comunicação full duplex." },
+        { "letter": "E", "text": "admitir controle de fluxo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos alguns conceitos relacionados à segurança da informação. Estabeleça a correta correspondência com suas características ou funcionalidades, conforme apresentado na coluna II.\n\nColuna I\n1. DoS\n2. Filtering\n3. Sniffing\n4. Hijacking\n5. Flood\n\nColuna II\n( ) negação de um serviço.\n( ) modificação do payload do pacote com recálculo do checksum para torná-lo válido.\n( ) monitoramento do tráfego da rede entre um trecho de rede.\n( ) roubo de sessão.\n( ) envio de pacotes repetidos através da rede.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3, 1, 4, 2 e 5." },
+        { "letter": "B", "text": "5, 4, 3, 2 e 1." },
+        { "letter": "C", "text": "2, 4, 1, 3 e 5." },
+        { "letter": "D", "text": "4, 2, 5, 3 e 1." },
+        { "letter": "E", "text": "1, 2, 3, 4 e 5." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um exemplo de memória ótica e de memória magnética, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "disco de BLU-RAY e disco rígido." },
+        { "letter": "B", "text": "pendrive e disco de CD-ROM." },
+        { "letter": "C", "text": "disco rígido e pendrive." },
+        { "letter": "D", "text": "fita magnética e disco de CD-ROM." },
+        { "letter": "E", "text": "disco de DVD e disco de BLU-RAY." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir.\n\nI. A memória ROM influencia na velocidade do computador.\nII. O setup é um programa gravado na memória RAM.\nIII. A BIOS, através do programa SETUP, faz o processo de testes dos componentes do microcomputador.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, F e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, V e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os compiladores e interpretadores são exemplos de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "softwares aplicativos." },
+        { "letter": "B", "text": "softwares utilitários." },
+        { "letter": "C", "text": "firmwares." },
+        { "letter": "D", "text": "softwares básicos." },
+        { "letter": "E", "text": "softwares livres." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para que um programa BIOS seja atualizado, ele deve ser gravado em memórias do tipo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAM ou ROM." },
+        { "letter": "B", "text": "EEPROM ou cache." },
+        { "letter": "C", "text": "Flash ou ROM." },
+        { "letter": "D", "text": "Flash ou EEPROM." },
+        { "letter": "E", "text": "EEPROM ou RAM." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um nome válido para um arquivo ou pasta no Windows 7:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "PASTA/ARQUIVO" },
+        { "letter": "B", "text": "PASTA>ARQUIVO" },
+        { "letter": "C", "text": "PASTA?ARQUIVO" },
+        { "letter": "D", "text": "PASTA!ARQUIVO" },
+        { "letter": "E", "text": "PASTA*ARQUIVO" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos alguns modos de desligamento do Windows 7. Estabeleça a correta correspondência com seus procedimentos, conforme apresentado na coluna II.\n\nColuna I\n1. Suspender\n2. Reiniciar\n3. Hibernar\n4. Bloquear\n5. Logoff\n\nColuna II\n( ) grava todo o conteúdo da memória principal em um arquivo no disco rígido e desliga o computador.\n( ) apresenta uma tela de proteção solicitando a senha do usuário, contudo os programas não são fechados.\n( ) fecha todos os aplicativos, desliga e reinicializa o computador imediatamente.\n( ) coloca o computador em estado de baixo consumo de energia para alguns componentes, porém permanece ligado.\n( ) solicita o fechamento de todos os programas ativos e desconecta o usuário atual sem desligar o computador.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3, 4, 2, 1 e 5." },
+        { "letter": "B", "text": "1, 5, 2, 3 e 4." },
+        { "letter": "C", "text": "3, 5, 4, 1 e 2." },
+        { "letter": "D", "text": "1, 4, 2, 3 e 5." },
+        { "letter": "E", "text": "3, 2, 4, 1 e 5." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Windows 7, são algumas opções oferecidas do comando formatar por ocasião da formatação de um disco rígido:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "capacidade, sistema de arquivos, tamanho da unidade de alocação e criptografia de dados." },
+        { "letter": "B", "text": "sistema de arquivos, formatação rápida, criptografia de dados e tamanho da unidade de alocação." },
+        { "letter": "C", "text": "tamanho da unidade de alocação, criptografia de dados, formatação rápida e capacidade." },
+        { "letter": "D", "text": "criptografia de dados, formatação rápida, sistema de arquivos e capacidade." },
+        { "letter": "E", "text": "formatação rápida, sistema de arquivos, tamanho da unidade de alocação e capacidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características de um software do tipo freeware:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "disponibilizar o código fonte, possuir um sistema proprietário, ser gratuito e permitir redistribuição." },
+        { "letter": "B", "text": "possuir um sistema proprietário, ser gratuito, permitir redistribuição e ser completo." },
+        { "letter": "C", "text": "ser gratuito, disponibilizar o código fonte, ser completo e permitir redistribuição." },
+        { "letter": "D", "text": "ser completo, disponibilizar o código fonte, ser gratuito e possuir um sistema proprietário." },
+        { "letter": "E", "text": "permitir redistribuição, ser completo, disponibilizar o código fonte e possuir um sistema proprietário." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O conceito utilizado pelo sistema operacional, quando o tempo de CPU é compartilhado para atender a muitos processos, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "memória virtual." },
+        { "letter": "B", "text": "pipelining." },
+        { "letter": "C", "text": "time-sharing." },
+        { "letter": "D", "text": "multiprocessamento." },
+        { "letter": "E", "text": "clustering." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir.\n\nI. Na topologia física em barra, as estações podem escutar as mensagens das demais estações.\nII. Na topologia física em anel, o sinal originado em um nó, ao passar para o nó seguinte, sofre atenuação.\nIII. A topologia física em estrela apresenta boa confiabilidade, mas se uma conexão se romper, a comunicação na rede é interrompida.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "V, F e F." },
+        { "letter": "C", "text": "F, F e F." },
+        { "letter": "D", "text": "F, V e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São linguagens de programação utilizadas tipicamente em aplicações de inteligência artificial e em aplicações orientadas a objetos, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Smalltalk e Pascal." },
+        { "letter": "B", "text": "Cobol e Fortran." },
+        { "letter": "C", "text": "SQL e C++." },
+        { "letter": "D", "text": "Lisp e Java." },
+        { "letter": "E", "text": "Javascript e PHP." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a seguinte tabela \"produto\" pertencente a um banco de dados relacional:\n{{img:0}}\nÉ uma possível chave primária para essa tabela:",
+      "images": [
+        {
+          "src": "/data/exams/coseac-uff-212-2016-tecnico-ti/assets/q54-tabela.png",
+          "alt": "Tabela produto com colunas Nota Fiscal, Código e Quantidade",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Nota Fiscal e Quantidade." },
+        { "letter": "B", "text": "Nota Fiscal." },
+        { "letter": "C", "text": "Código e Quantidade." },
+        { "letter": "D", "text": "Código." },
+        { "letter": "E", "text": "Nota Fiscal e Código." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte diagrama de classes:\n{{img:0}}\nO conceito da orientação a objetos utilizado na classe Aeroplano é:",
+      "images": [
+        {
+          "src": "/data/exams/coseac-uff-212-2016-tecnico-ti/assets/q55-diagrama-classes.png",
+          "alt": "Diagrama de classes UML com Aeronave, VeiculoAMotor, Aeroplano, Carro e Caminhão",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "sobrecarga." },
+        { "letter": "B", "text": "herança simples." },
+        { "letter": "C", "text": "polimorfismo." },
+        { "letter": "D", "text": "herança múltipla." },
+        { "letter": "E", "text": "realização." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As aplicações web do tipo LAMP possuem uma arquitetura utilizada para o desenvolvimento dessas aplicações. Nesse caso, o servidor web, o banco de dados, a linguagem de programação e o sistema operacional são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Tomcat, Informix, Perl e Linux." },
+        { "letter": "B", "text": "Internet Information Services, Oracle, Java e Windows." },
+        { "letter": "C", "text": "Apache, MySQL, PHP e Linux." },
+        { "letter": "D", "text": "Tomcat, DB2, C++ e Windows." },
+        { "letter": "E", "text": "Apache, PostgreSQL, Java e Linux." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de frameworks, linguagem de programação ou tecnologia que, quando utilizados isoladamente, geram páginas dinâmicas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Fortran e JSP." },
+        { "letter": "B", "text": "HTML e PHP." },
+        { "letter": "C", "text": "CSS e HTML." },
+        { "letter": "D", "text": "HTML e Javascript." },
+        { "letter": "E", "text": "Python e ASP." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da linguagem PHP as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuir código aberto." },
+        { "letter": "B", "text": "ser compilada." },
+        { "letter": "C", "text": "ser executada no lado do servidor." },
+        { "letter": "D", "text": "ser multiplataforma." },
+        { "letter": "E", "text": "possibilitar acesso a banco de dados por ODBC." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os programadores da linguagem Java concentram-se em criar seus próprios tipos definidos pelo usuário. Esses tipos são conhecidos como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "métodos." },
+        { "letter": "B", "text": "objetos." },
+        { "letter": "C", "text": "bytecodes." },
+        { "letter": "D", "text": "classes." },
+        { "letter": "E", "text": "variáveis." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É um ambiente de desenvolvimento integrado (IDE) utilizado para aplicações Java:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SOAP." },
+        { "letter": "B", "text": "Eclipse." },
+        { "letter": "C", "text": "Java Virtual Machine." },
+        { "letter": "D", "text": "UML." },
+        { "letter": "E", "text": "JDBC." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos alguns conceitos relacionados à estrutura de dados. Estabeleça a correta correspondência com suas definições, conforme apresentado na coluna II.\n\nColuna I\n1. Fila\n2. Pilha\n3. Lista Encadeada\n4. Árvore\n5. Vetor\n\nColuna II\n( ) coleção de itens de dados.\n( ) primeiro a entrar é o primeiro a sair.\n( ) bidimensional.\n( ) último a entrar é o primeiro a sair.\n( ) estrutura de dados estática.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5, 1, 3, 2 e 4." },
+        { "letter": "B", "text": "1, 2, 5, 3 e 4." },
+        { "letter": "C", "text": "4, 1, 3, 2 e 5." },
+        { "letter": "D", "text": "2, 3, 4, 1 e 5." },
+        { "letter": "E", "text": "3, 1, 4, 2 e 5." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir.\n\nI. O método de busca \"pesquisa binária\" necessita de um ordenamento prévio do vetor.\nII. O método \"pesquisa binária\" possui o tempo de busca maior que o método \"busca sequencial\".\nIII. O método \"busca sequencial\" é mais indicado quando se sabe antecipadamente que a maior parte dos registros necessita ser pesquisada.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, V e F." },
+        { "letter": "B", "text": "V, F e V." },
+        { "letter": "C", "text": "F, V e V." },
+        { "letter": "D", "text": "F, F e F." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da tecnologia JSP as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "admitir incompatibilidade com a linguagem XML." },
+        { "letter": "B", "text": "possibilitar a conversão de seus documentos pelo contêiner JSP em um servlet." },
+        { "letter": "C", "text": "permitir que os desenvolvedores criem conteúdo dinâmico reutilizando componentes predefinidos." },
+        { "letter": "D", "text": "suportar a utilização de componentes JavaBeans." },
+        { "letter": "E", "text": "possuir quatro componentes chave: diretivas, ações, elementos de script e bibliotecas de tags." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para se ter acesso a um banco de dados MySQL a partir de um código escrito em Java e por meio de JDBC, é necessário conhecer:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nome do banco de dados, nome do host e número da sessão." },
+        { "letter": "B", "text": "nome do host, número da sessão e número da porta." },
+        { "letter": "C", "text": "número do soquete, nome do host e número da sessão." },
+        { "letter": "D", "text": "número do soquete, nome do host e número da porta." },
+        { "letter": "E", "text": "nome do banco de dados, nome do host e número da porta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos alguns conceitos relacionados aos diagramas utilizados na UML 2.0. Estabeleça a correta correspondência com suas definições ou aplicações, conforme apresentado na coluna II.\n\nColuna I\n1. Diagrama de casos de uso\n2. Diagrama de implantação\n3. Diagrama de pacotes\n4. Diagrama de tempo\n5. Diagrama de atividade\n\nColuna II\n( ) determina as necessidades de hardware do sistema.\n( ) representa os subsistemas ou submódulos englobados por um sistema de forma a determinar as partes que o compõem.\n( ) descreve a mudança de estado de um objeto.\n( ) auxilia no levantamento e análise de requisitos.\n( ) baseia-se em redes de Petri.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3, 2, 4, 1 e 5." },
+        { "letter": "B", "text": "2, 3, 4, 1 e 5." },
+        { "letter": "C", "text": "5, 2, 3, 1 e 4." },
+        { "letter": "D", "text": "2, 3, 4, 5 e 1." },
+        { "letter": "E", "text": "3, 2, 5, 4 e 1." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

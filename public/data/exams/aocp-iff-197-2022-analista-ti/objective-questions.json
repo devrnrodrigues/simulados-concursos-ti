@@ -1,0 +1,1062 @@
+{
+  "examId": "aocp-iff-197-2022-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre o conteúdo do texto, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "solidão e infelicidade são apresentadas como consequências do envelhecimento precoce." },
+        { "letter": "B", "text": "sentir-se solitário e ser infeliz são comparados ao consumo de cigarro em uma relação de igualdade." },
+        { "letter": "C", "text": "a maioria dos americanos relatou sentir-se sozinha, e apenas 2% da população afirmou nunca ter tido depressão." },
+        { "letter": "D", "text": "como fatores de potencialização do envelhecimento, foram listados: ser solitário, não ser feliz, fumar, ser do sexo masculino, residir na zona rural." },
+        { "letter": "E", "text": "diminuição da imunidade e aumento da produção de cortisol e de insulina são alguns dos efeitos da atrofia cerebral detectada, sobretudo em mulheres deprimidas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise o período que segue:\n\n\"No Brasil, estima-se que 11 milhões de pessoas sofram da doença.\"\n\nConsiderando os aspectos linguísticos de tal trecho, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Tal período poderia ser reescrito assim: \"É estimado que, no Brasil, 11 milhões de pessoas sofram da doença.\", sem prejuízo ao sentido ou à correção gramatical." },
+        { "letter": "B", "text": "A palavra \"que\", nesse caso, atua como um pronome relativo que conecta as orações \"No Brasil, estima-se\" e \"que 11 milhões de pessoas sofram da doença.\"." },
+        { "letter": "C", "text": "Considera-se como passiva a voz verbal empregada tanto em \"No Brasil, estima-se\" quanto em \"que 11 milhões de pessoas sofram da doença.\"." },
+        { "letter": "D", "text": "O trecho \"que 11 milhões de pessoas sofram da doença\" funciona como complemento do verbo \"estima-se\"." },
+        { "letter": "E", "text": "Com o uso do \"se\" em \"estima-se\", o sujeito de tal oração passa a ser indeterminado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Dentre as expressões destacadas nas seguintes alternativas, todas exercem a mesma função sintática do termo sublinhado em \"Sentir-se solitário ou infeliz aumentava a idade biológica em até um ano e oito meses(...)\", EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) as duas emoções negativas são piores à saúde de uma pessoa do que fumar (...)\"." },
+        { "letter": "B", "text": "\"(...) as duas emoções negativas são piores à saúde de uma pessoa do que fumar (...)\"." },
+        { "letter": "C", "text": "\"(...) cerca de um terço tinham condições subjacentes importantes (...)\"." },
+        { "letter": "D", "text": "\"(...) cerca de um terço tinham condições subjacentes importantes (...)\"." },
+        { "letter": "E", "text": "\"(...) e chegaram a sobreviver a acidentes vasculares cerebrais.\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa correta quanto ao uso do acento indicativo de crase.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Em \"(...) as duas emoções negativas são piores à saúde de uma pessoa do que fumar (...)\", a substituição do \"à\" por \"para a\", embora mantivesse o sentido pretendido, prejudicaria sua correção gramatical." },
+        { "letter": "B", "text": "Em \"(...) devido às condições mais duras dos trabalhadores, (...)\", o acento indicativo de crase foi utilizado em razão de o \"a\" fazer parte de expressão adverbial causal formada por palavra feminina." },
+        { "letter": "C", "text": "Em \"(...) uma potencial situação de ameaça à sobrevivência.\", a supressão do acento indicativo de crase, nesse caso, manteria os sentidos e a correção gramatical de tal trecho." },
+        { "letter": "D", "text": "No trecho \"Especialistas acreditam que a inflamação crônica causada pela infelicidade causa danos às células (...)\", o acento indicativo de crase é facultativo nesse caso, uma vez que o substantivo feminino \"células\" poderia estar desacompanhado do artigo \"as\"." },
+        { "letter": "E", "text": "No trecho \"(...) assim como podem levar à atrofia cerebral.\", há crase, devido ao encontro da preposição \"a\", que rege o verbo \"levar\", com o artigo \"a\" que acompanha o substantivo feminino \"atrofia\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que esteja correto o valor semântico nos parênteses para a oração destacada.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...), as duas emoções negativas são piores à saúde de uma pessoa do que fumar, visto que o tabagismo acelera o envelhecimento em um ano e três meses.\". (proporção)" },
+        { "letter": "B", "text": "\"(...), as duas emoções negativas são piores à saúde de uma pessoa do que fumar, visto que o tabagismo acelera o envelhecimento em um ano e três meses.\". (finalidade)" },
+        { "letter": "C", "text": "\"(...) e tiveram seus resultados comparados para estabelecer quais estavam envelhecendo mais rápido.\". (causa)" },
+        { "letter": "D", "text": "\"Quando estamos sozinhos, nosso cérebro nos deixa em estado de hiperalerta, (...)\". (tempo)" },
+        { "letter": "E", "text": "\"Os estados mentais e psicológicos são alguns dos preditores mais robustos de resultados de saúde e de qualidade de vida, no entanto, foram omitidos dos cuidados de saúde modernos (...). (conclusão)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise os períodos que seguem:\n\n• \"A pesquisa também mostrou que danos ao relógio biológico do corpo aumentam os riscos de Alzheimer, diabetes, doenças cardíacas e câncer.\".\n• \"Assim como morar em uma área rural, devido às condições mais duras dos trabalhadores, como fábricas e menos hospitais e consultórios médicos.\".\n\nTendo em vista as regras de acentuação gráfica, assinale a alternativa correta com relação a tais trechos.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os termos \"relógio\" e \"biológico\" foram acentuados devido à mesma regra gramatical." },
+        { "letter": "B", "text": "\"Cardíacas\" recebe acento devido ao hiato entre \"i\" e \"a\"." },
+        { "letter": "C", "text": "\"Câncer\" recebe acento por ser uma paroxítona terminada em \"r\"." },
+        { "letter": "D", "text": "\"Área\" recebe acento por ser uma oxítona terminada em \"a\"." },
+        { "letter": "E", "text": "\"Fábricas\" e \"médicos\" recebem acento por serem paroxítonas, e todas as paroxítonas são acentuadas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Levando em conta os processos de formação de palavras de nossa língua, assinale a alternativa cujo termo em destaque tenha se formado pelo mesmo processo que o destacado no trecho a seguir: \"As duas emoções negativas ajudam a acelerar o relógio biológico (...)\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Solidão e infelicidade envelhecem mais rápido que o cigarro, (...)\"." },
+        { "letter": "B", "text": "\"(...) e chegaram a sobreviver a acidentes vasculares cerebrais.\"." },
+        { "letter": "C", "text": "\"Ser do sexo masculino também era uma predisposição para envelhecer mais rápido.\"." },
+        { "letter": "D", "text": "\"Ser do sexo masculino também era uma predisposição para envelhecer mais rápido.\"." },
+        { "letter": "E", "text": "\"O estado de hipervigilância também prejudica a qualidade do sono (...)\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa cujo termo em destaque NÃO tenha significado equivalente ao do destacado em \"Quando estamos sozinhos, nosso cérebro nos deixa em estado de hiperalerta, mediado pelo aumento na produção do cortisol, como uma resposta inata de nos proteger de uma potencial situação de ameaça à sobrevivência.\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Natural." },
+        { "letter": "B", "text": "Inerente." },
+        { "letter": "C", "text": "Instintivo." },
+        { "letter": "D", "text": "Congênito." },
+        { "letter": "E", "text": "Assimilado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considerando os usos da vírgula, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Em \"(...) segundo estudo feito pela Universidade de Standford nos Estados Unidos em parceria com (...)\" e em \"Os participantes foram então pareados por idade cronológica e sexo (...)\", as expressões destacadas deveriam estar entre vírgulas pela mesma razão.\n( ) Em \"Os participantes foram então pareados por idade cronológica e sexo, e tiveram seus resultados comparados (...)\", a vírgula empregada antes do \"e\" poderia ser suprimida sem prejuízo para o sentido e/ou correção gramatical.\n( ) No trecho \"(...) em parceria com a Deep Longevity, uma empresa chinesa.\", a vírgula foi empregada para isolar um aposto.\n( ) Em \"Assim como morar em uma área rural, devido às condições mais duras dos trabalhadores, como fábricas e menos hospitais e consultórios médicos.\", o uso das vírgulas é facultativo.\n( ) O trecho \"Quando estamos sozinhos, nosso cérebro nos deixa em estado de hiperalerta (...)\", caso fosse reescrito assim: \"Nosso cérebro nos deixa em estado de hiperalerta quando estamos sozinhos (...)\", desobrigaria o uso da vírgula.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F - V - V - F - V." },
+        { "letter": "B", "text": "F - V - F - V - F." },
+        { "letter": "C", "text": "V - F - V - F - V." },
+        { "letter": "D", "text": "F - V - V - F - F." },
+        { "letter": "E", "text": "V - F - F - V - F." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise o período que segue:\n\n\"Entretanto, com a pandemia do coronavírus, é nítido que há mais pessoas infelizes, solitárias e com altos níveis de ansiedade e depressão.\"\n\nConsiderando os aspectos linguísticos de tal trecho, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A conjunção \"Entretanto\" poderia ser trocada por \"Portanto\" sem prejuízo de sentido." },
+        { "letter": "B", "text": "A oração \"é nítido\" tem como sujeito oracional o trecho \"que há mais pessoas infelizes, solitárias e com altos níveis de ansiedade e depressão.\"." },
+        { "letter": "C", "text": "O segmento \"com a pandemia do coronavírus\" indica relação de consequência com o fato de haver mais pessoas infelizes, solitárias, ansiosas e depressivas atualmente." },
+        { "letter": "D", "text": "Em \"que há mais pessoas infelizes\", caso o verbo \"haver\" fosse trocado por \"existir\", o sentido seria mantido, e a flexão verbal permaneceria no singular: \"existe mais pessoas\"." },
+        { "letter": "E", "text": "Em \"que há mais pessoas infelizes, solitárias e com altos níveis de ansiedade e depressão.\", deveria ter sido usada a preposição \"de\" antes de \"depressão\", mas o não uso não afeta a correção gramatical." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "À luz da Constituição Federal da República, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa, tecnologia e inovação, exclusivamente por meio do apoio às atividades de extensão tecnológica, e concederá aos que delas se ocupem meios e condições especiais de trabalho." },
+        { "letter": "B", "text": "A lei apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao País, formação e aperfeiçoamento de seus recursos humanos e que pratiquem sistemas de remuneração que assegurem ao empregado, vinculada ao salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho." },
+        { "letter": "C", "text": "É facultado aos Estados e ao Distrito Federal vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica." },
+        { "letter": "D", "text": "O mercado interno integra o patrimônio nacional e será incentivado de modo a viabilizar o desenvolvimento cultural e socioeconômico, o bem-estar da população e a autonomia tecnológica do País, nos termos das leis estaduais." },
+        { "letter": "E", "text": "A pesquisa tecnológica voltar-se-á exclusivamente para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o disposto na Constituição Federal da República, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O prazo de validade do concurso público será de até três (3) anos, prorrogável uma vez, por igual período, desde que as regras do edital estejam de acordo com o disposto na Constituição Federal." },
+        { "letter": "B", "text": "O prazo de validade do concurso público será de até um ano, prorrogável até duas vezes, por igual período, desde que as regras do edital estejam de acordo com o disposto na Constituição Federal e haja cargos disponíveis em número suficiente para o preenchimento das vagas previstas." },
+        { "letter": "C", "text": "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período e, durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira." },
+        { "letter": "D", "text": "O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, pelo dobro do período e, durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira, desde que sua nota final seja igual ou maior que a nota dos candidatos anteriores." },
+        { "letter": "E", "text": "O prazo de validade do concurso público será de até dois anos e improrrogável." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Acerca dos servidores públicos, assinale a alternativa correta de acordo com a Constituição Federal.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter apenas contributivo, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial." },
+        { "letter": "B", "text": "É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter provisório, o valor real, conforme critérios estabelecidos em lei." },
+        { "letter": "C", "text": "O servidor abrangido por regime próprio de previdência social será aposentado compulsoriamente, com proventos integrais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar." },
+        { "letter": "D", "text": "O servidor abrangido por regime próprio de previdência social será aposentado compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 75 (setenta e cinco) anos de idade, ou aos 70 (setenta) anos de idade, na forma de lei complementar." },
+        { "letter": "E", "text": "A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Assinale a alternativa INCORRETA, de acordo com o Decreto nº 9.235/2017.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O sistema federal de ensino é composto também pelas instituições federais de ensino superior." },
+        { "letter": "B", "text": "As IES criadas pelo Poder Público estadual, distrital ou municipal e mantidas por pessoas jurídicas de direito privado e as IES qualificadas como instituições comunitárias, nos termos da Lei nº 12.881, de 12 de novembro de 2013, sujeitam-se ao sistema federal de ensino." },
+        { "letter": "C", "text": "Homologar os pareceres do CNE em pedidos de credenciamento, recredenciamento e descredenciamento de IES compete ao Ministro de Estado da Educação." },
+        { "letter": "D", "text": "As IES credenciadas para oferta de cursos de graduação podem oferecer cursos de pós-graduação stricto sensu na modalidade em que são credenciadas, nos termos da legislação específica." },
+        { "letter": "E", "text": "As instituições que ofertam exclusivamente cursos ou programas de pós-graduação stricto sensu reconhecidos pelo Ministério da Educação podem oferecer cursos de pós-graduação lato sensu nas modalidades presencial e a distância, nos termos da legislação específica." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.112/90, assinale a alternativa INCORRETA em relação aos requisitos básicos para a investidura em cargo público.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A Lei nº 8.112/90, ao dispor sobre requisitos básicos para investidura em cargos públicos, exige que o candidato goze de nacionalidade brasileira." },
+        { "letter": "B", "text": "O provimento dos cargos públicos far-se-á mediante ato da autoridade judiciária." },
+        { "letter": "C", "text": "Exige-se idade mínima de 21 (vinte e um) anos, de acordo com a Lei Civil." },
+        { "letter": "D", "text": "É necessário possuir o nível de escolaridade exigido para o exercício do cargo." },
+        { "letter": "E", "text": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Assinale a alternativa que descreve corretamente uma das formas de provimento de cargo público, de acordo com a Lei nº 8.112/90.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial transitada em julgado, com ressarcimento de todas as vantagens." },
+        { "letter": "B", "text": "Recondução é o retorno à atividade do servidor aposentado." },
+        { "letter": "C", "text": "Reversão é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental verificada em inspeção médica." },
+        { "letter": "D", "text": "O retorno à atividade de servidor em disponibilidade far-se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado." },
+        { "letter": "E", "text": "Em qualquer hipótese, será tornado sem efeito o aproveitamento e cassada a disponibilidade se o servidor não entrar em exercício no prazo legal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Assinale a alternativa que esteja em consonância com a Lei nº 11.892/2008, que institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Poderão candidatar-se ao cargo de Diretor-Geral do campus os servidores ocupantes de cargo efetivo da carreira docente ou de cargo efetivo de nível superior da carreira dos técnico-administrativos do Plano de Carreira dos Cargos Técnico-Administrativos em Educação, desde que possuam o mínimo de 5 (cinco) anos de efetivo exercício em instituição federal de educação profissional e tecnológica." },
+        { "letter": "B", "text": "Dentre outros requisitos, para se candidatar ao cargo de Diretor-Geral do campus, é necessário possuir, no mínimo, 3 (três) anos de exercício em cargo ou função de gestão na instituição." },
+        { "letter": "C", "text": "Preencher os requisitos exigidos para a candidatura ao cargo de Gestor do Instituto Federal." },
+        { "letter": "D", "text": "Ter concluído, com aproveitamento, curso de formação para o exercício de cargo ou função de gestão em instituições da administração pública ou privada." },
+        { "letter": "E", "text": "Dentre outros requisitos, para se candidatar ao cargo de Diretor-Geral do campus, é necessário possuir, no mínimo, 4 (quatro) anos de exercício em cargo ou função de gestão na instituição." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 8.112/90, dentre outros provimentos, prevê proibições ao servidor público. Assinale a alternativa que descreve corretamente uma hipótese de proibição ao servidor público.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ausentar-se do serviço durante o expediente, mesmo que previamente autorizado pela chefia imediata." },
+        { "letter": "B", "text": "Retirar, ainda que expressamente autorizado, qualquer documento ou objeto da repartição." },
+        { "letter": "C", "text": "Recusar fé a documentos públicos." },
+        { "letter": "D", "text": "Coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, exceto se a aliciação ocorrer para filiação a partido político." },
+        { "letter": "E", "text": "Manter sob sua chefia imediata, em cargo ou função de confiança, cônjuge, companheiro ou parente até o terceiro grau civil." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "À luz do disposto na Lei nº 8.027/90, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Retirar, sem prévia autorização, por escrito, da autoridade competente, qualquer documento ou objeto da repartição constitui falta administrativa punível com advertência por escrito." },
+        { "letter": "B", "text": "As faltas administrativas puníveis, com pena de suspensão por até 90 dias, serão sempre cumuladas com a destituição do cargo em comissão." },
+        { "letter": "C", "text": "Exercer comércio ou participar de sociedade comercial, exceto como acionista, cotista ou comanditário, constitui falta administrativa punível com demissão a bem do serviço público." },
+        { "letter": "D", "text": "A ofensa física, em serviço, a servidor público ou a particular, salvo em legítima defesa própria ou de outrem, é punível com suspensão por até 90 dias." },
+        { "letter": "E", "text": "Constitui falta administrativa punível com demissão a bem do serviço público utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares, exceto se expressamente autorizado pela chefia imediata." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o disposto na Constituição Federal, no capítulo referente à Administração Pública, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá exclusivamente aos seguintes princípios: legalidade, impessoalidade, moralidade, publicidade e eficiência." },
+        { "letter": "B", "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas, excluída a análise de títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração." },
+        { "letter": "C", "text": "As administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio." },
+        { "letter": "D", "text": "As funções de confiança, exercidas preferencialmente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento." },
+        { "letter": "E", "text": "Havendo compatibilidade de horários, o servidor poderá acumular cargos, desde que não ultrapasse a carga horária semanal prevista em legislação específica." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Buscando a otimização da velocidade dentro do Windows 8.1, versão em português do Brasil, qual é o nome da ferramenta que pode ser utilizada para buscar informações contidas dentro das unidades de discos, colocando em sequência as diversas partes que formam um arquivo, eliminando partes perdidas?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Desfragmentador de Disco." },
+        { "letter": "B", "text": "Monitor de Recursos." },
+        { "letter": "C", "text": "Diagnóstico de Memória do Windows." },
+        { "letter": "D", "text": "Agendador de Tarefas." },
+        { "letter": "E", "text": "Gerenciamento de Disco." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O Firewall gerencia o tráfego de pacotes entre a rede local e a internet em tempo real.\n( ) A Assinatura Digital é o processo que garante que a mensagem realmente veio do remetente, confirmando sua autenticidade.\n( ) O Backup cria cópias de segurança das informações importantes para a manutenção do negócio.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F." },
+        { "letter": "B", "text": "V - F - V." },
+        { "letter": "C", "text": "V - F - F." },
+        { "letter": "D", "text": "V - V - V." },
+        { "letter": "E", "text": "F - V - V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Utilizando-se da Ferramenta denominada Microsoft Excel 365, versão 2209 em português do Brasil, qual é o resultado da aplicação da seguinte função?\n\nARRED (22,149;1)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "22,2" },
+        { "letter": "B", "text": "22,150" },
+        { "letter": "C", "text": "22,1" },
+        { "letter": "D", "text": "22,148" },
+        { "letter": "E", "text": "23" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O comando utilizado dentro do Sistema Operacional Linux, que pode mostrar as informações detalhadas sobre seu sistema operacional, entre elas, nome da máquina, do sistema operacional e kernel, denomina-se",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "clear." },
+        { "letter": "B", "text": "uname." },
+        { "letter": "C", "text": "mkdir." },
+        { "letter": "D", "text": "lpx." },
+        { "letter": "E", "text": "hostname." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Sobre os Protocolos de Comunicação na Internet, analise as assertivas e assinale a alternativa que aponta as corretas.\n\nI. FTP é utilizado para transferências de arquivos.\nII. POP é utilizado para recuperação de mensagens de correio eletrônico.\nIII. HTTP é utilizado para a publicação de sites Web.\nIV. DHCP é utilizado para fornecer e gerenciar endereços IP em uma rede.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Apenas I, II e III." },
+        { "letter": "B", "text": "Apenas I, II e IV." },
+        { "letter": "C", "text": "Apenas II e III." },
+        { "letter": "D", "text": "Apenas I e IV." },
+        { "letter": "E", "text": "I, II, III e IV." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Autenticação da mensagem protege duas partes que trocam mensagens contra um terceiro qualquer. São características das assinaturas digitais:\n\nI. verificar o autor e a data e hora da assinatura;\nII. autenticar o conteúdo no momento da assinatura;\nIII. ser verificável por terceiros para resolver disputas.\n\nEstá(ão) correta(s):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas I." },
+        { "letter": "B", "text": "apenas I e II." },
+        { "letter": "C", "text": "apenas II e III." },
+        { "letter": "D", "text": "apenas I e III." },
+        { "letter": "E", "text": "I, II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando as características do algoritmo HMAC, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Esse algoritmo altera o desempenho original da função de hash." },
+        { "letter": "B", "text": "Pode-se comprovar que o HMAC é seguro desde que a função de hash embutida tenha algumas forças criptográficas razoáveis." },
+        { "letter": "C", "text": "Não trata a função de hash como uma \"caixa preta\", pois atua em seus mecanismos internos." },
+        { "letter": "D", "text": "Não pode ser utilizado com SHA-2." },
+        { "letter": "E", "text": "Funções de hash criptográficas, como MD5 e SHA, geralmente são menos eficientes em software do que as cifras de bloco simétricas, como DES." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "José, analista de tecnologia de informação, está trabalhando em um algoritmo gerador de números pseudoaleatórios. A esse respeito, assinale a alternativa que apresenta uma característica que deve ser implementada, considerando os princípios de criptografia.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O algoritmo deve ser não determinístico." },
+        { "letter": "B", "text": "As sequências resultantes passarão muitos testes de aleatoriedade." },
+        { "letter": "C", "text": "Sob a maioria das circunstâncias, os números gerados não funcionarão tão bem quanto se fossem aleatórios." },
+        { "letter": "D", "text": "Esse tipo de algoritmo tem suas limitações, como a ineficiência." },
+        { "letter": "E", "text": "Deve-se ter o cuidado de que seja fácil prever elementos futuros da sequência com base nos anteriores." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Monty trabalha utilizando e-mail e internet constantemente e está sofrendo com problemas relacionados a Spam. Diante disso, assinale a alternativa que apresenta um problema que NÃO se classifica nessa categoria.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "É bastante provável que receba mensagens cujo conteúdo considere impróprio ou ofensivo." },
+        { "letter": "B", "text": "Corre o risco de lotar a sua área de e-mail e, até que consiga liberar espaço, ficará impedido de receber novas mensagens." },
+        { "letter": "C", "text": "Pode resultar em gasto desnecessário de tempo e em perda de produtividade." },
+        { "letter": "D", "text": "Assegura o acesso futuro ao computador comprometido, permitindo que ele seja acessado remotamente." },
+        { "letter": "E", "text": "Corre o risco de ter mensagens legítimas classificadas como spam." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "João está atuando em um terminal Linux e atribuiu as permissões 755 para determinado arquivo. Em relação aos acessos a esse arquivo, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Atribuem permissão de leitura e execução para usuários do mesmo grupo." },
+        { "letter": "B", "text": "Não atribuem permissão de execução para usuários do mesmo grupo." },
+        { "letter": "C", "text": "Não atribuem permissão de execução para usuários fora do mesmo grupo." },
+        { "letter": "D", "text": "Atribuem permissão de leitura e escrita, mas não de execução, para o dono do arquivo." },
+        { "letter": "E", "text": "Atribuem permissão de leitura, escrita e execução para usuários do mesmo grupo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Júlia está estudando Shell script para utilizar em seu sistema operacional Linux e desenvolveu o seguinte script.",
+      "blocks": [
+        {
+          "type": "code",
+          "language": "bash",
+          "content": "#!/bin/bash\n\nread opcao;\ncase $opcao in\n\"1\")\n    data=$(date +\"%T, %d/%m/%y, %A\")\n    echo \"$data\"\n;;\n\"2\")\n    result=$((10/2))\n    echo \"divisao de 10/2 = $result\"\n;;\n\"3\")\n    echo \"Informe o seu nome:\"\n    read nome;\n    echo \"Bem-vindo ao mundo do shell script, $nome!\"\n;;\nesac"
+        },
+        {
+          "type": "text",
+          "content": "Assinale a alternativa correta quanto a esse script."
+        }
+      ],
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A sintaxe do comando case está incorreta." },
+        { "letter": "B", "text": "A criação da variável result, na linha 10, está incorreta." },
+        { "letter": "C", "text": "O usuário do script vai precisar informar, no máximo, duas entradas." },
+        { "letter": "D", "text": "Caso o usuário informe a opção 4, um erro ocorrerá." },
+        { "letter": "E", "text": "O comando esac, na linha 18, é inválido." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o sistema de arquivos Windows NTFS (Windows 7) e suas características, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Utiliza 32 bits de endereçamento, podendo endereçar até 256 TB." },
+        { "letter": "B", "text": "Não utiliza um esquema de journaling." },
+        { "letter": "C", "text": "O MFT é uma tabela que registra atributos de cada arquivo armazenado. Essa tabela é armazenada no início de cada cluster." },
+        { "letter": "D", "text": "Não possui o recurso comum em sistemas Linux: Encrypting File System (EFS)." },
+        { "letter": "E", "text": "Reserva um espaço para o MFT, geralmente mais de 10% do tamanho da partição." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Lara é gerente de TI e adicionou a seguinte regra ao firewall iptables de seu servidor Linux:",
+      "blocks": [
+        {
+          "type": "code",
+          "language": "bash",
+          "content": "iptables -A INPUT -p tcp --destination-port 22 -j ACCEPT"
+        },
+        {
+          "type": "text",
+          "content": "Assinale a alternativa correta em relação a essa configuração."
+        }
+      ],
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Vai permitir acesso à porta 22 somente para rede local." },
+        { "letter": "B", "text": "Vai permitir que a rede local acesse servidores externos usando a porta de saída 22." },
+        { "letter": "C", "text": "A porta padrão ssh estará liberada para acesso vindo da internet." },
+        { "letter": "D", "text": "Vai permitir acesso à porta 22 somente para internet." },
+        { "letter": "E", "text": "Bloqueia acesso à porta 22 para rede local e internet." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando as características do UDP (User Datagram Protocol), informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O UDP é descrito na RFC 768.\n( ) O UDP transmite segmentos que consistem em um cabeçalho de 16 bytes, seguido pela carga útil.\n( ) O UDP oferece um meio para as aplicações enviarem datagramas IP encapsulados em que é necessário estabelecer uma conexão.\n( ) O UDP não realiza controle de fluxo, controle de erros ou retransmissão após a recepção de um segmento incorreto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F - V - F - V." },
+        { "letter": "B", "text": "V - F - V - F." },
+        { "letter": "C", "text": "F - V - V - F." },
+        { "letter": "D", "text": "V - F - F - V." },
+        { "letter": "E", "text": "V - V - V - F." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Anderson é técnico de redes e precisa lidar com a interligação de duas redes diferentes, o que é extremamente difícil. Entretanto os hosts de origem e de destino estão no mesmo tipo de rede, mas há uma rede de outro tipo entre eles. Assinale a alternativa que apresenta a solução para esse cenário.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Tunneling." },
+        { "letter": "B", "text": "Circuitos virtuais concatenados." },
+        { "letter": "C", "text": "Switches." },
+        { "letter": "D", "text": "Forwarding Equivalence Class (FEC)." },
+        { "letter": "E", "text": "Encaminhamento garantido (descrito na RFC 2597)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O SNMP foi criado para facilitar o monitoramento e o gerenciamento de redes. É hoje um dos protocolos mais usados para esse fim. A esse respeito, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O SNMP foi desenhado e pensado para ser muito leve, pois os equipamentos na ponta são de baixo poder de processamento, como switches, hubs, roteadores e servidor de rede." },
+        { "letter": "B", "text": "As ferramentas mais avançadas já apresentam painéis visuais: os famosos dashboards. Esses painéis apresentam indicadores críticos do funcionamento da rede através de gráficos em tempo real." },
+        { "letter": "C", "text": "Pode ser distribuído, tendo mais de um gerente SNMP na rede." },
+        { "letter": "D", "text": "O SNMP não permite que uma ou mais máquinas da rede sejam designadas como gerentes, necessitando de uma máquina dedicada." },
+        { "letter": "E", "text": "Sua função básica é facilitar a troca de informações de gerenciamento entre os dispositivos da rede." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o endereçamento Ipv6 e suas características, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um endereço IPv6 é representado por 4 blocos de 16 bits cada um, separados pelo caracter dois pontos (:)." },
+        { "letter": "B", "text": "Cada grupo de 8 bits, denominado decahexateto ou duocteto, possui 2 símbolos hexadecimais que podem variar de 00 a FF." },
+        { "letter": "C", "text": "Zeros à direita em cada duocteto podem ser omitidos. Assim, 2001:0DB8:00AD:F000:0000:0000:0000:1000 pode ser representado por 2001:DB8:AD:F:0:0:0:1. Não se costuma informar uma máscara de sub-rede para fazer a operação de AND binário, como ocorre no IPv4, entretanto a notação de bit count foi mantida. Um provedor de Internet geralmente recebe um bloco /32 para subdividir e entregar aos seus clientes." },
+        { "letter": "D", "text": "Costuma-se informar uma máscara de sub-rede para fazer a operação de AND binário, como ocorre no Ipv4." },
+        { "letter": "E", "text": "Mantendo-se os últimos 64 bits do endereço IPv6 destinado à criação de hosts, pode-se utilizar o recurso denominado stateless autoconfiguration, que permite a geração automática do ID do host baseado em seu endereço físico (MAC-Address)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando um banco de dados PostgreSQL (versão 9 ou superior), assinale a alternativa correta sobre funcionamento da função currval(regclass).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Retorna o valor retornado mais recentemente por nextval na sessão atual, idenpendentemente do sequence." },
+        { "letter": "B", "text": "Um erro é relatado se nextval nunca foi chamado para essa sequência nessa sessão." },
+        { "letter": "C", "text": "Devolve o valor obtido mais recentemente por nextval para esse sequence, independentemente da sessão." },
+        { "letter": "D", "text": "Avança o objeto de sequência (sequence) para seu próximo valor e retorna esse valor. Isso é feito atomicamente." },
+        { "letter": "E", "text": "Define o valor de um sequence, significando que o próximo nextval avançará a sequência antes de retornar um valor." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Lara trabalha como administradora de Banco de Dados e criou a trigger a seguir em seu SGBD MySQL (versão 8 ou superior). Assinale a alternativa correta sobre esse script.",
+      "blocks": [
+        {
+          "type": "code",
+          "language": "sql",
+          "content": "CREATE TRIGGER upd_check BEFORE UPDATE ON account\n  FOR EACH ROW\n  BEGIN\n    IF NEW.amount < 0 THEN\n      SET NEW.amount = 0;\n    ELSEIF NEW.amount > 100 THEN\n      SET NEW.amount = 100;\n    END IF;\n  END;"
+        }
+      ],
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um erro ocorrerá se o novo valor para amount for negativo." },
+        { "letter": "B", "text": "NEW, nesse caso, indica o registro após o update realizado e alterações aplicadas." },
+        { "letter": "C", "text": "ELSEIF não é uma palavra reservada válida, gerando um erro de sintaxe." },
+        { "letter": "D", "text": "Executar UPDATE account SET amount = 50; não vai disparar essa trigger." },
+        { "letter": "E", "text": "Executar UPDATE account SET amount = 150; vai fazer com que todos os registros da tabela fiquem com valor amount = 100." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando as características dos SGBDs, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O SGBD permite que as informações da base de dados sejam padronizadas segundo determinado formato de armazenamento (padronização de tabela, conteúdo de campos etc.)." },
+        { "letter": "B", "text": "O SGBD deve apresentar facilidade para recuperar falhas de hardware e software." },
+        { "letter": "C", "text": "Em um Banco de Dados, as informações se encontram distribuídas em vários locais, porém não deve existir duplicação descontrolada dos dados." },
+        { "letter": "D", "text": "O SGBD impede que pessoas não autorizadas utilizem ou atualizem determinada informação por meio de permissões de acesso." },
+        { "letter": "E", "text": "O SGBD permite que um código ou chave, em uma tabela, tenha correspondência adequada em outra tabela, proporcionando integridade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O PostgreSQL trabalha com diversos tipos ou modos de bloqueios diretamente vinculados a ações específicas ao programa para controlar o acesso simultâneo a dados e tabelas. Sobre as características de bloqueios no PostgreSQL, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As operações que alteram a estrutura da tabela precisarão bloquear qualquer operação de leitura/escrita concomitante." },
+        { "letter": "B", "text": "A utilização de bloqueios explícitos evita causar impasses (deadlocks)." },
+        { "letter": "C", "text": "Os comandos UPDATE, DELETE e INSERT obtêm esse modo de bloqueio ACCESS SHARE no nível da linha." },
+        { "letter": "D", "text": "O comando SELECT obtém um bloqueio ROW EXCLUSIVE nas tabelas referenciadas." },
+        { "letter": "E", "text": "O modelo de permissões impede que bloqueios de leitura afetem operações de escrita, mas não o contrário." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Márcia implementou o seguinte algoritmo utilizando Python (versão 3 ou superior).",
+      "blocks": [
+        {
+          "type": "code",
+          "language": "python",
+          "content": "p = [1, 2, 3]\nq = [3, 2, 1]\n\nfor i in range(3):\n    if q[i] > p[i]:\n        p.pop()\n    else:\n        p.append(q[i])\n\nprint(p)"
+        },
+        {
+          "type": "text",
+          "content": "Assinale a alternativa que apresenta o resultado exibido após sua execução."
+        }
+      ],
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "[1, 2, 3]" },
+        { "letter": "B", "text": "IndexError: list index out of range" },
+        { "letter": "C", "text": "[1, 1, 1, 1]" },
+        { "letter": "D", "text": "[1, 3, 2]" },
+        { "letter": "E", "text": "[1, 2, 2, 1]" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado o código a seguir escrito em JavaScript (versão 1.6 ou superior), assinale a alternativa que apresenta o resultado exibido após sua execução.",
+      "blocks": [
+        {
+          "type": "code",
+          "language": "javascript",
+          "content": "var a = 1;\nconst b = false;\nlet c = null;\n\nconsole.log(c || b || a)"
+        }
+      ],
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "false" },
+        { "letter": "B", "text": "true" },
+        { "letter": "C", "text": "null" },
+        { "letter": "D", "text": "1" },
+        { "letter": "E", "text": "undefined" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado o contexto de um Sistema Orientado a Objetos, uma classe Livro possui um atributo Autor que, por sua vez, também é uma classe. Esse conceito é denominado",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança." },
+        { "letter": "B", "text": "composição." },
+        { "letter": "C", "text": "interface." },
+        { "letter": "D", "text": "subclasse." },
+        { "letter": "E", "text": "superclasse." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando a tag <img> em HTML (versão 5), assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "usemap pode ser utilizado em conjunto com a tag <map> para definir diferentes hiperlinks em diferentes regiões da imagem." },
+        { "letter": "B", "text": "longdesc pode ser utilizado para informar vários parágrafos de texto descritivo inline." },
+        { "letter": "C", "text": "alt permite especificar o número de pixels utilizado na visualização da imagem." },
+        { "letter": "D", "text": "ismap pode ser utilizado independentemente de restrições como descendência de outra tag." },
+        { "letter": "E", "text": "referrerpolicy não está mais disponível, sendo um atributo descontinuado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Como fica o número decimal 1984 em binário?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "10111010100" },
+        { "letter": "B", "text": "10111011000" },
+        { "letter": "C", "text": "11111000000" },
+        { "letter": "D", "text": "11111100000" },
+        { "letter": "E", "text": "10101010110" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dada uma arquitetura multinível e suas características, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "No nível mais baixo, há as linguagens Assembly." },
+        { "letter": "B", "text": "Circuitos digitais não são considerados uma camada." },
+        { "letter": "C", "text": "Assembly é considerada uma linguagem orientada a problemas." },
+        { "letter": "D", "text": "C é considerada uma linguagem de baixo nível, porém C++ não." },
+        { "letter": "E", "text": "Acima do nível de circuitos, tem-se o nível no qual se define o conjunto de instruções que determinada CPU é capaz de reconhecer." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dada a memória de um computador de 32 bits cujos bytes são numerados da esquerda para a direita, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Esse sistema é denominado little endian." },
+        { "letter": "B", "text": "Essa representação é considerada inconsistente." },
+        { "letter": "C", "text": "A representação de inteiros se dá de forma invertida nesse sistema, por exemplo, 6 = 011." },
+        { "letter": "D", "text": "Problemas são facilmente evitados ao enviar dados para um computador, para uma máquina cujos bytes são numerados da direita para esquerda." },
+        { "letter": "E", "text": "O SPARC ou os grandes mainframes da IBM são conhecidos por utilizar esse sistema." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Luís está implementando a norma ABNT NBR ISO/IEC 27002:2013 em sua organização e está na etapa de gestão de ativos. Considerando as diretrizes da norma, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Não são considerados ativos serviços de utilidades gerais, como iluminação e refrigeração.\n( ) Pessoas, suas habilidades e experiências são consideradas ativos.\n( ) Elementos intangíveis não devem ser classificados como ativos, por exemplo, imagem da organização.\n( ) Os proprietários de cada ativo devem ser identificados e a eles deve ser atribuída a responsabilidade pela manutenção dos controles.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - F - V." },
+        { "letter": "B", "text": "F - V - F - F." },
+        { "letter": "C", "text": "F - F - V - V." },
+        { "letter": "D", "text": "F - F - F - V." },
+        { "letter": "E", "text": "F - V - F - V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o ITIL V4 e suas características, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Resiliência e redundância adicional são características ligadas ao Gerenciamento de Disponibilidade." },
+        { "letter": "B", "text": "Gerenciamento da Disponibilidade trabalha para garantir que a capacidade dos serviços de TI e a infraestrutura de suporte sejam suficientes para cumprir as metas de nível de serviço negociadas." },
+        { "letter": "C", "text": "O Gerenciamento de Capacidade visa identificar o nível de indisponibilidade que o negócio é capaz de tolerar e garante que os serviços sejam desenhados considerando esses requisitos." },
+        { "letter": "D", "text": "O processo de Gerenciamento da Continuidade de Serviços de TI é responsável pela avaliação e gestão dos riscos para os serviços de TI e geralmente não gera custos adicionais." },
+        { "letter": "E", "text": "Um usuário não consegue completar uma transação sistêmica por conta do excesso de transações simultâneas e isso é um problema de indisponibilidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

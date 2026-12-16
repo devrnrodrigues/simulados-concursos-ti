@@ -1,0 +1,92 @@
+{
+  "examId": "pr4-ufrj-490-2023-analista-ti-desenvolvimento",
+  "roleCode": "E-002",
+  "notice": "490/2023",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Caderno E-002 (questões 1 a 15)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Tópicos cobrados na prova objetiva",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e interpretação de textos verbais e não verbais" },
+            { "id": "lp-2", "title": "Gêneros e tipologia textuais" },
+            { "id": "lp-3", "title": "Coesão e coerência textuais; reescrita de períodos" },
+            { "id": "lp-4", "title": "Relações semânticas (sinonímia, hiperonímia, holonímia, denotação e conotação)" },
+            { "id": "lp-5", "title": "Figuras de linguagem e funções da linguagem" },
+            { "id": "lp-6", "title": "Morfologia, sintaxe, crase, ortografia, acentuação gráfica e pontuação" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Caderno E-002 (questões 16 a 23)",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Normativos cobrados na prova objetiva",
+          "items": [
+            { "id": "leg-1", "title": "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)" },
+            { "id": "leg-2", "title": "Lei nº 12.527/2011 (Lei de Acesso à Informação)" },
+            { "id": "leg-3", "title": "Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD)" },
+            { "id": "leg-4", "title": "Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil)" },
+            { "id": "leg-5", "title": "Constituição Federal de 1988 (Princípios da Administração Pública e Administração Indireta)" },
+            { "id": "leg-6", "title": "Estatuto da Universidade Federal do Rio de Janeiro (UFRJ)" },
+            { "id": "leg-7", "title": "Lei nº 8.666/1993 (Licitações e Contratos Administrativos)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos (Desenvolvimento)",
+      "sourceReference": "Caderno E-002 (questões 24 a 48)",
+      "groups": [
+        {
+          "id": "esp-programacao",
+          "title": "Linguagens de Programação, Compiladores e Estruturas de Dados",
+          "items": [
+            { "id": "esp-1", "title": "Etapas do processo de compilação (análise léxica, sintática, semântica, geração e otimização de código)" },
+            { "id": "esp-2", "title": "Paradigmas de linguagens de programação (imperativa, lógica, scripting, visual e orientação a objetos)" },
+            { "id": "esp-3", "title": "Estruturas de dados: árvores binárias" },
+            { "id": "esp-4", "title": "Java 8: coleções, expressões lambda e interfaces funcionais" }
+          ]
+        },
+        {
+          "id": "esp-web-frameworks",
+          "title": "Desenvolvimento Web, Frameworks e Arquitetura",
+          "items": [
+            { "id": "esp-5", "title": "HTML5 e desenvolvimento front-end" },
+            { "id": "esp-6", "title": "Angular CLI e desenvolvimento baseado em componentes" },
+            { "id": "esp-7", "title": "Spring Framework: injeção de dependência" },
+            { "id": "esp-8", "title": "WordPress: configuração e administração (wp-config.php)" },
+            {
+              "id": "esp-9",
+              "title": "Sistemas distribuídos, Web Services e padrões SOA",
+              "subtopics": [
+                "Sistemas distribuídos e arquitetura orientada a serviços (SOA)",
+                "Web Services e padrões WS-* (UDDI, WS-BPEL, WS-Security, WS-Addressing, WS-Reliable Messaging, WS-Transactions)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-engenharia-bd",
+          "title": "Engenharia de Software, Banco de Dados e Segurança",
+          "items": [
+            { "id": "esp-10", "title": "Engenharia de requisitos, prototipação de baixa fidelidade e design de interação / usabilidade" },
+            { "id": "esp-11", "title": "Metodologias ágeis (Scrum e seus pilares empíricos) e TDD" },
+            { "id": "esp-12", "title": "Testes de software (caixa-branca) e controle de versão distribuído (Git)" },
+            { "id": "esp-13", "title": "Banco de dados relacional: lógica de três valores (NULL), views (materialização) e normalização (1FN a 5FN)" },
+            { "id": "esp-14", "title": "Segurança da informação: ABNT NBR ISO/IEC 27002:2013, certificação digital e confidencialidade" }
+          ]
+        }
+      ]
+    }
+  ]
+}

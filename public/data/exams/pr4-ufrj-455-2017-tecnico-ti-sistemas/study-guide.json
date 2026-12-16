@@ -1,0 +1,95 @@
+{
+  "examId": "pr4-ufrj-455-2017-tecnico-ti-sistemas",
+  "roleCode": "B-221",
+  "notice": "455/2017",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo IV, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e interpretação de textos verbais e não verbais." },
+            { "id": "lp-2", "title": "Análise de discursos no plano das relações entre Linguagem, Comunicação e Sociedade." },
+            { "id": "lp-3", "title": "Produção e recepção textuais nas práticas sociais. Usos da linguagem. Reconhecimento crítico das linguagens como elementos integradores dos sistemas e processos de comunicação." },
+            { "id": "lp-4", "title": "Elementos da Comunicação. Variedades linguísticas. Gêneros e Tipologia textuais e seus elementos constituintes." },
+            { "id": "lp-5", "title": "Coesão e coerência textuais. Equivalência e transformação de estruturas. Relações de sinonímia e antonímia." },
+            { "id": "lp-6", "title": "Classe e emprego de palavras. Frase, oração e período. Período composto (coordenação e subordinação)." },
+            { "id": "lp-7", "title": "Regência nominal e verbal. Concordância nominal e verbal. Colocação pronominal." },
+            { "id": "lp-8", "title": "Ortografia, acentuação gráfica e pontuação." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Anexo IV, p. 1",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Normativos oficiais da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "Lei Federal nº 8.112/1990" },
+            { "id": "leg-2", "title": "Lei Federal nº 12.527/2011 e Decreto Federal nº 7.724/2012" },
+            { "id": "leg-3", "title": "Decreto nº 1.171/1994" },
+            { "id": "leg-4", "title": "Lei Federal nº 8.666/1993" },
+            { "id": "leg-5", "title": "Lei Federal nº 9.784/1999" },
+            {
+              "id": "leg-6",
+              "title": "Constituição Federal de 1988",
+              "subtopics": [
+                "Título I e Título II.",
+                "Título III, capítulo I e capítulo VII (Seções I e II).",
+                "Título VIII, capítulo III (Seção I).",
+                "Princípios Constitucionais Explícitos e Implícitos.",
+                "Administração Pública Direta e Indireta."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos (B-221)",
+      "sourceReference": "Anexo IV, p. 19",
+      "groups": [
+        {
+          "id": "esp-prog",
+          "title": "Lógica, Orientação a Objetos e Linguagens",
+          "items": [
+            { "id": "esp-p-1", "title": "Lógica de programação: algoritmos, fluxogramas, depuração, estrutura de dados." },
+            { "id": "esp-p-2", "title": "Paradigma de orientação a objetos: conceitos e aplicações." },
+            { "id": "esp-p-3", "title": "Tecnologias WEB: Webservices SOAP e REST, AJAX, XML, HTML5, CSS, Javascript." },
+            { "id": "esp-p-4", "title": "Frameworks: Angular, Laravel, Bootstrap, Spring, Hibernate, JSF, Primefaces." },
+            { "id": "esp-p-5", "title": "Conhecimentos sobre Linguagens de programação WEB: PHP 7, JAVA 7 e 8." }
+          ]
+        },
+        {
+          "id": "esp-bd",
+          "title": "Banco de Dados e Modelagem",
+          "items": [
+            { "id": "esp-bd-1", "title": "Banco de dados: características dos bancos relacionais (PostgreSQL, MySQL) e a linguagem SQL." },
+            { "id": "esp-bd-2", "title": "Modelagem de dados: Diagramas Entidade-Relacionamento e mapeamento para modelo relacional." }
+          ]
+        },
+        {
+          "id": "esp-eng",
+          "title": "Arquitetura, Ferramentas, Engenharia de Software e Infraestrutura",
+          "items": [
+            { "id": "esp-e-1", "title": "Arquitetura cliente-servidor multicamadas; desenvolvimento e manutenção de sistemas e aplicações." },
+            { "id": "esp-e-2", "title": "Interface homem-máquina: interface gráfica, usabilidade e acessibilidade." },
+            { "id": "esp-e-3", "title": "Ferramentas de desenvolvimento: Git, SVN, Eclipse IDE, Netbeans IDE." },
+            { "id": "esp-e-4", "title": "Noções básicas de virtualização (Virtualbox, Xen, KVM) e containers (Docker); noções básicas de desenvolvimento seguro de software." },
+            { "id": "esp-e-5", "title": "Metodologias ágeis: Scrum, TDD, XP, Kanban." },
+            { "id": "esp-e-6", "title": "Engenharia de software: conceitos básicos, Qualidade de software, Padrão de projeto, Projeto de software, Prototipação, Testes, Gerência de configuração, Integração contínua." }
+          ]
+        }
+      ]
+    }
+  ]
+}

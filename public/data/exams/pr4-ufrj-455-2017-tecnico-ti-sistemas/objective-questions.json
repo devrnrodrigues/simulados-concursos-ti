@@ -1,0 +1,1183 @@
+{
+  "examId": "pr4-ufrj-455-2017-tecnico-ti-sistemas",
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Nesse belo poema, a autora são-tomense refere-se à:",
+      "options": [
+        { "letter": "A", "text": "arbitrariedade, ao anacronismo, à arrogância dos burocratas." },
+        { "letter": "B", "text": "fragilidade, à superstição, à insegurança de jovens gestores." },
+        { "letter": "C", "text": "distração, à sensibilidade, à arbitrariedade dos gestores públicos velhos." },
+        { "letter": "D", "text": "grandeza, à estupidez, às contradições da administração pública." },
+        { "letter": "E", "text": "infantilidade, à inocência, à ingenuidade dos burocratas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa com os versos que sintetizam a posição que tomam os burocratas no conflito entre a estreiteza tacanha da burocracia e a generosidade do pensamento livre.",
+      "options": [
+        { "letter": "A", "text": "“A certos pequenos tiranos / comove-os o enigma na pétala de uma orquídea”." },
+        { "letter": "B", "text": "“Mortifica-os a idade, são hipocondríacos / e só por distracção morrerão em África”." },
+        { "letter": "C", "text": "“São meticulosos no arrumar dos papéis / pois na simetria das coisas enterram a luz das ideias”." },
+        { "letter": "D", "text": "“Por vezes articulam breves sentenças / e estão sempre em atritos com o mesmo orçamento”." },
+        { "letter": "E", "text": "“e distribuem grãos de favor como quem outorga um foral”." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Leia o trecho a seguir:\n\n“Porque os emociona a própria bondade\ntomam por amor a vénia dos vassalos”\n\nNesses versos sobressai uma característica dos “certos pequenos tiranos”. Marque a alternativa que apresenta tal característica.",
+      "options": [
+        { "letter": "A", "text": "Bondade." },
+        { "letter": "B", "text": "Solidariedade." },
+        { "letter": "C", "text": "Sinceridade." },
+        { "letter": "D", "text": "Vaidade." },
+        { "letter": "E", "text": "Iniquidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Nessa mensagem poético-social de Conceição Lima há tinturas evidentes de ironia. Marque a alternativa em que elas NÃO aparecem:",
+      "options": [
+        { "letter": "A", "text": "“Certos pequenos tiranos”." },
+        { "letter": "B", "text": "“… e segregam uma teia de invencível apatia”." },
+        { "letter": "C", "text": "“… e só por distracção morrerão em África”." },
+        { "letter": "D", "text": "“… e estão sempre em atritos com o mesmo orçamento”." },
+        { "letter": "E", "text": "“Porque os emociona a própria bondade”." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Leia o trecho a seguir:\n\n“A certos pequenos tiranos comove-os o enigma na pétala de uma orquídea e o langor da linha na palma da própria mão.”\n\nO termo em destaque nesses versos foi utilizado como um recurso de coesão textual e refere-se:",
+      "options": [
+        { "letter": "A", "text": "ao enigma." },
+        { "letter": "B", "text": "ao langor da linha." },
+        { "letter": "C", "text": "a certos." },
+        { "letter": "D", "text": "à pétala de uma orquídea." },
+        { "letter": "E", "text": "a certos pequenos tiranos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "sourcePages": [3, 4],
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "O texto adiante é um fragmento do romance Infância, de Graciliano Ramos, publicado em 1945. Leia-o e responda à questão proposta.\n\nConsiderando as informações que o trecho dado oferece, assinale a alternativa com a afirmação INCORRETA.",
+      "options": [
+        { "letter": "A", "text": "O menino ignora as regras gramaticais de colocação dos pronomes." },
+        { "letter": "B", "text": "Mocinha, igualmente, por ignorância, não foi capaz de identificar o pronome oblíquo inserido no verbo." },
+        { "letter": "C", "text": "O pai do menino destaca o prestígio social que têm a moderação verbal e o domínio da norma culta da língua." },
+        { "letter": "D", "text": "Como as anotações do pai tinham sido feitas por escrito na última folha da carta, a colocação do pronome não ficou legível para o menino." },
+        { "letter": "E", "text": "O pai entendia que o domínio das normas gramaticais constituía uma arma poderosa para a dinâmica da vida em sociedade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Assinale a alternativa em que figuram apenas palavras proparoxítonas.",
+      "options": [
+        { "letter": "A", "text": "Áreas - há - domésticos." },
+        { "letter": "B", "text": "Ideia - há - políticos." },
+        { "letter": "C", "text": "Médicos - ideia - há." },
+        { "letter": "D", "text": "Ausência - cotidianas - pescoço." },
+        { "letter": "E", "text": "Médicos - domésticos - políticos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "No trecho “A ideia é que a contemplação desses lugares permite uma resposta intuitiva à questão (...)”, o verbo em destaque, quanto à sua regência, é:",
+      "options": [
+        { "letter": "A", "text": "transitivo direto." },
+        { "letter": "B", "text": "intransitivo." },
+        { "letter": "C", "text": "transitivo indireto." },
+        { "letter": "D", "text": "intransitivo direto." },
+        { "letter": "E", "text": "transitivo direto e indireto." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No trecho a seguir:\n\n“Tá na cara\nQue o jovem tem seu automóvel”.\n\nNesses versos da canção, Luiz Melodia destaca:",
+      "options": [
+        { "letter": "A", "text": "a ideia de que o fascínio pelo automóvel torna a juventude alienada, adepta e refém da ostentação." },
+        { "letter": "B", "text": "a evidente supervalorização do consumo em prejuízo da sensibilidade humanitária, por jovens socialmente privilegiados." },
+        { "letter": "C", "text": "uma crítica moral contundente e generalizada aos jovens que possuem automóveis." },
+        { "letter": "D", "text": "a constatação de que a vida urbana é fútil e alienante e a vida rural é mais profunda e intensa." },
+        { "letter": "E", "text": "que o segredo do bem viver consiste em romper com a sociedade de consumo e voltar-se para a meditação e silêncio." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-5",
+      "statement": "Conforme a nota de Decanos e Diretores da UFRJ, entre a gratuidade do ensino como uma conquista republicana que assegura direitos e o que ocorre nos países que possuem elevada qualidade de vida, há uma relação de:",
+      "options": [
+        { "letter": "A", "text": "instrumento." },
+        { "letter": "B", "text": "denotação ou conotação." },
+        { "letter": "C", "text": "modo ou conformidade." },
+        { "letter": "D", "text": "oposição." },
+        { "letter": "E", "text": "causa e efeito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "Na frase “O doutor Gregoróvitch dardejou-lhe um breve olhar sarcástico (...)”, o termo em destaque apresenta um pronome:",
+      "options": [
+        { "letter": "A", "text": "oblíquo em posição de mesóclise que se refere ao jornalista." },
+        { "letter": "B", "text": "reto em posição de próclise que se refere ao narrador." },
+        { "letter": "C", "text": "oblíquo em posição de ênclise que se refere ao jornalista." },
+        { "letter": "D", "text": "oblíquo em posição de ênclise que se refere ao padeiro." },
+        { "letter": "E", "text": "reto em posição de ênclise que se refere ao padeiro." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "Se quisermos manter a coesão e a coerência textuais deste período do texto dado “Havia alguma coisa de opereta, mas o homem era tão simpático,(...)”, podemos substituir a palavra em destaque por:",
+      "options": [
+        { "letter": "A", "text": "porque." },
+        { "letter": "B", "text": "uma vez que." },
+        { "letter": "C", "text": "todavia." },
+        { "letter": "D", "text": "pois." },
+        { "letter": "E", "text": "onde." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "No trecho “- Qual, doutor! (...)”, a vírgula está empregada para:",
+      "options": [
+        { "letter": "A", "text": "marcar uma pausa respiratória." },
+        { "letter": "B", "text": "assinalar a separação do aposto “doutor”." },
+        { "letter": "C", "text": "isolar o vocativo “doutor”." },
+        { "letter": "D", "text": "isolar o vocativo “Qual”." },
+        { "letter": "E", "text": "separar o substantivo “doutor” do pronome demonstrativo “Qual”." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-7",
+      "statement": "Assinale a alternativa que apresenta uma oposição NÃO abordada na letra de “Pra que discutir com Madame?”.",
+      "options": [
+        { "letter": "A", "text": "Teísmo x ateísmo." },
+        { "letter": "B", "text": "Democracia x autoritarismo." },
+        { "letter": "C", "text": "Racismo x tolerância racial." },
+        { "letter": "D", "text": "Erudito x popular." },
+        { "letter": "E", "text": "Moralismo x liberalismo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-7",
+      "statement": "No trecho a seguir:\n\n“Madame tem um parafuso a menos\nSó fala veneno, meu Deus, que horror!”\n\nEsses versos são exemplos de linguagem informal. Marque a alternativa que NÃO apresenta uma característica desse tipo de uso da língua.",
+      "options": [
+        { "letter": "A", "text": "Despreocupação com as normas gramaticais." },
+        { "letter": "B", "text": "Utilização de vocabulário rico e diversificado." },
+        { "letter": "C", "text": "Ocorrência eventual de variações regionais, culturais e sociais." },
+        { "letter": "D", "text": "Uso eventual de gírias, palavrões, palavras inventadas, onomatopeias, gestos." },
+        { "letter": "E", "text": "Uso eventual de palavras abreviadas ou contraídas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-7",
+      "statement": "Relativamente aos elementos da comunicação, é correto afirmar que, quanto ao texto dado, o receptor e o código são respectivamente:",
+      "options": [
+        { "letter": "A", "text": "Madame - o samba." },
+        { "letter": "B", "text": "o bloco - o carnaval." },
+        { "letter": "C", "text": "a raça - a língua escrita." },
+        { "letter": "D", "text": "o leitor - a língua escrita." },
+        { "letter": "E", "text": "Madame - a língua falada." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-8",
+      "statement": "Leia o trecho a seguir:\n\n“Um mundo novo onde o amor campeia, unindo os homens de todas as terras”.\n\nEsses versos, destacados do poema dado, se estruturam num período:",
+      "options": [
+        { "letter": "A", "text": "composto por subordinação." },
+        { "letter": "B", "text": "simples." },
+        { "letter": "C", "text": "composto por coordenação." },
+        { "letter": "D", "text": "composto por coordenação e subordinação." },
+        { "letter": "E", "text": "com três orações." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-9",
+      "statement": "Tendo como referência os padrões da norma culta e da gramática da língua portuguesa, pode-se afirmar que, quanto à sua classe gramatical, o interessante neologismo criado por Conceição Evaristo, escrevivência, é um:",
+      "options": [
+        { "letter": "A", "text": "adjetivo neutro." },
+        { "letter": "B", "text": "advérbio masculino." },
+        { "letter": "C", "text": "advérbio feminino." },
+        { "letter": "D", "text": "substantivo neutro." },
+        { "letter": "E", "text": "substantivo feminino." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-9",
+      "statement": "No que se refere aos elementos que determinam a tipologia textual; nas intervenções da escritora Conceição Evaristo reproduzidas no texto 9, sobressaem marcas de:",
+      "options": [
+        { "letter": "A", "text": "descrição e narração." },
+        { "letter": "B", "text": "narração e predição." },
+        { "letter": "C", "text": "exposição e argumentação." },
+        { "letter": "D", "text": "predição e descrição." },
+        { "letter": "E", "text": "narração descritiva." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-10",
+      "statement": "Leia o trecho a seguir:\n\n“Os seus olhos azuis não tinham brilho nenhum, mas eram enormes e estavam cheios de lágrimas que lhe escorriam pelo focinho.”\n\nQuanto a esse período composto do texto dado, é correto afirmar que, além da oração principal, há:",
+      "options": [
+        { "letter": "A", "text": "uma oração coordenada e duas subordinadas." },
+        { "letter": "B", "text": "uma oração subordinada e uma coordenada." },
+        { "letter": "C", "text": "três orações coordenadas." },
+        { "letter": "D", "text": "duas orações subordinadas." },
+        { "letter": "E", "text": "duas orações coordenadas e uma subordinada." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Responsabilidade Civil é a imputação, ao servidor público, da obrigação de reparar o dano que tenha causado à Administração ou a terceiro. Tal responsabilidade é apurada por meio de processo administrativo, em que são observados os princípios da ampla defesa e do contraditório, assegurados no art. 5º, inciso LV, da Constituição Federal de 1988. Sobre a responsabilidade do servidor público, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "a responsabilidade civil decorre somente de ato omissivo e culposo, ainda que não resulte em prejuízo ao erário ou a terceiros." },
+        { "letter": "B", "text": "as sanções civis, penais e administrativas não poderão se cumular, sendo dependentes entre si." },
+        { "letter": "C", "text": "a obrigação de reparar o dano em hipótese alguma estende-se aos sucessores do servidor." },
+        { "letter": "D", "text": "o servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições." },
+        { "letter": "E", "text": "a responsabilidade administrativa do servidor não será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 7,
+      "sourcePages": [7, 8],
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.112/1990, “o processo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, ou que tenham relação com as atribuições do cargo em que se encontre investido”. Sobre o processo administrativo disciplinar, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "será conduzido por comissão composta de 2 (dois) servidores, estáveis ou não, designados pela autoridade competente." },
+        { "letter": "B", "text": "a Comissão exercerá suas atividades com dependência e parcialidade, e nem sempre será assegurado o sigilo necessário à elucidação do fato." },
+        { "letter": "C", "text": "as reuniões e as audiências das comissões não terão caráter reservado." },
+        { "letter": "D", "text": "será conduzido por comissão composta de 3 (três) servidores estáveis designados pela autoridade competente." },
+        { "letter": "E", "text": "o prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias, contados da data da publicação do ato que constituir a comissão, não sendo admitida a sua prorrogação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Silvana, servidora pública federal, investida no cargo efetivo de Engenheira da UFRJ há sete anos, tem interesse em solicitar licença para capacitação. Sobre essa licença, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "a servidora poderá, após cada quinquênio de efetivo exercício e no interesse da administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, por até 3 (três) meses, para participar de curso de capacitação profissional." },
+        { "letter": "B", "text": "a servidora poderá, após cada triênio de efetivo exercício e no interesse da administração, afastar-se do exercício do cargo efetivo, sem a respectiva remuneração, por até 6 (seis) meses, para participar de curso de capacitação profissional." },
+        { "letter": "C", "text": "após 1 (um) ano de efetivo exercício e, mesmo sem o interesse da administração, a servidora poderá afastar-se do exercício do cargo efetivo, com a respectiva remuneração e por tempo indeterminado, para participar de curso de capacitação." },
+        { "letter": "D", "text": "não é possível, em hipótese alguma, a servidora afastar-se do cargo efetivo para participar de curso de capacitação." },
+        { "letter": "E", "text": "a servidora poderá, assim que entrar em exercício, pedir afastamento para participar de curso de capacitação, por prazo indeterminado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Lei nº 12.527/2011, que regula o acesso a informações, qualquer interessado poderá apresentar pedido de acesso a informações a órgãos e entidades da União, Estados, Distrito Federal e Municípios, por qualquer meio legítimo, devendo o pedido conter a identificação do requerente e a especificação da informação requerida. Sobre o procedimento de acesso à informação, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "para o acesso a informações de interesse público, a identificação do requerente pode conter exigências que inviabilizem a solicitação." },
+        { "letter": "B", "text": "sem prejuízo da segurança e da proteção das informações e do cumprimento da legislação aplicável, o órgão ou entidade poderá oferecer meios para que o próprio requerente possa pesquisar a informação de que necessitar." },
+        { "letter": "C", "text": "não são vedadas exigências relativas aos motivos determinantes da solicitação de informações de interesse público." },
+        { "letter": "D", "text": "não haverá possibilidade de interposição de recurso quando não for autorizado o acesso à informação total ou parcialmente sigilosa." },
+        { "letter": "E", "text": "não é direito do requerente obter o inteiro teor de decisão de negativa de acesso, por certidão ou cópia." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o Decreto nº 1.171/1994, são deveres fundamentais do servidor público, EXCETO:",
+      "options": [
+        { "letter": "A", "text": "ter respeito à hierarquia, porém sem nenhum temor de representar contra qualquer comprometimento indevido de sua estrutura em que se funda o Poder Estatal." },
+        { "letter": "B", "text": "jamais retardar qualquer prestação de contas, condição essencial da gestão de bens, direitos e serviços da coletividade a seu cargo." },
+        { "letter": "C", "text": "manter-se atualizado com as instruções, as normas de serviço e a legislação pertinentes ao órgão onde exerce suas funções." },
+        { "letter": "D", "text": "facilitar a fiscalização de todos os atos ou serviços por quem é de direito." },
+        { "letter": "E", "text": "ser, em função de seu espírito de solidariedade, conivente com erro ou infração ao Código de Ética de sua profissão." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "André Luiz, servidor público federal, investido no cargo efetivo de Administrador da UFRJ e lotado na Pró-Reitoria de Gestão e Governança da Universidade, precisa contratar empresa para realização de obras e serviços de engenharia no valor de R$ 2.000.000,00 (dois milhões de reais). Nos termos da Lei nº 8.666/1993, assinale a alternativa que apresenta a modalidade de licitação que deverá ser adotada no presente caso.",
+      "options": [
+        { "letter": "A", "text": "Tomada de preços." },
+        { "letter": "B", "text": "Convite." },
+        { "letter": "C", "text": "Leilão." },
+        { "letter": "D", "text": "Concurso." },
+        { "letter": "E", "text": "Concorrência." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "“O princípio da legalidade é certamente a diretriz básica da conduta dos agentes da Administração e implica subordinação completa do administrador à lei. Enquanto os indivíduos no campo privado podem fazer tudo o que a lei não veda, o administrador público só pode atuar onde a lei autoriza. Tal postulado, consagrado após séculos de evolução política, tem por origem mais próxima a criação do Estado de Direito, ou seja, do Estado que deve respeitar as próprias leis que edita.”\n(Filho, 2009, p. 19).\n\nConsiderando o princípio da legalidade na Administração Pública, nos termos da Lei nº 9784/99, assinale a alternativa correta.",
+      "options": [
+        { "letter": "A", "text": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, desconsiderando os direitos adquiridos." },
+        { "letter": "B", "text": "A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, respeitados os direitos adquiridos." },
+        { "letter": "C", "text": "A Administração pode anular seus próprios atos por motivo de conveniência e oportunidade, ainda que tais atos tenham sido praticados nos termos da lei." },
+        { "letter": "D", "text": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em dois anos, contados da data em que foram praticados, salvo comprovada má-fé." },
+        { "letter": "E", "text": "Os atos que apresentarem defeitos sanáveis não poderão, em hipótese alguma, ser convalidados pela própria administração." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição Federal de 1988 admite a acumulação remunerada de cargos em algumas situações que expressamente menciona. Em qualquer hipótese de acumulação, considera-se sempre a compatibilidade de horários entre os cargos, sem a qual a acumulação é vedada. Nos termos da Constituição Federal de 1988, sobre acumulação de cargo, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "é possível a acumulação remunerada de dois cargos ou empregos privativos de profissionais de saúde, ainda que as profissões não sejam regulamentadas." },
+        { "letter": "B", "text": "é possível a acumulação remunerada de dois cargos técnicos ou científicos." },
+        { "letter": "C", "text": "é possível a acumulação remunerada de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas." },
+        { "letter": "D", "text": "a proibição de acumular não se estende a empregos e funções públicas." },
+        { "letter": "E", "text": "a proibição de acumular só abrange autarquias e fundações." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Constituição Federal de 1988, a fixação dos padrões de vencimento e dos demais componentes remuneratórios dos servidores públicos observará:",
+      "options": [
+        { "letter": "A", "text": "a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira." },
+        { "letter": "B", "text": "somente as peculiaridades dos cargos." },
+        { "letter": "C", "text": "somente a natureza e o grau de responsabilidade dos cargos." },
+        { "letter": "D", "text": "somente a natureza dos cargos e os requisitos para a investidura." },
+        { "letter": "E", "text": "somente os requisitos para a investidura." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Flávio Augusto, servidor público federal, investido no cargo de Professor da UFRJ há 5 (cinco) anos, foi convidado para participar de uma comissão de processo administrativo disciplinar para apurar suposta acumulação ilícita de cargos por parte de outro servidor. Ao analisar o processo, descobriu que o investigado era seu cunhado, casado há dois anos com sua irmã. Sobre o presente caso, nos termos da Lei nº 9.784/1999, é correto afirmar que Flávio Augusto:",
+      "options": [
+        { "letter": "A", "text": "não está impedido de atuar no referido processo, pois a lei proíbe a atuação do servidor somente em casos que envolvam o cônjuge ou companheiro." },
+        { "letter": "B", "text": "está impedido de atuar no referido processo e deve comunicar o fato à autoridade competente, abstendo-se de atuar." },
+        { "letter": "C", "text": "não está impedido de atuar no referido processo, pois a lei proíbe a atuação do servidor somente se ele estiver em litígio, judicial ou administrativo, com o interessado." },
+        { "letter": "D", "text": "não está impedido de atuar no referido processo, pois não tem interesse direto ou indireto na matéria." },
+        { "letter": "E", "text": "embora tenha interesse direto na matéria, não está impedido de atuar no referido processo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o trecho em PostgreSQL abaixo:\n\nConsiderando a existência prévia da tabela alunos que contém as colunas id, nome e email, e desconsiderando os tipos de dados, a execução do trecho resultará:",
+      "codeBlock": {
+        "language": "sql",
+        "content": "INSERT into alunos (id, nome, email) VALUES\n(1, 'João', 'jo@o.com'), (2, 'Maria', 'mari@o.com'),\n(3, 'José', 'jose@o.com');",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "na adição de 3 novas colunas na tabela alunos." },
+        { "letter": "B", "text": "em erro, pois não podem ser feitas múltiplas inserções em um único comando SQL." },
+        { "letter": "C", "text": "em erro, pois para se realizar múltiplas inserções é necessária a utilização da cláusula SELECT." },
+        { "letter": "D", "text": "na adição de 3 novas linhas na tabela alunos." },
+        { "letter": "E", "text": "em erro, pois múltiplas inserções são possíveis somente com a utilização de colchetes para a limitação dos registros." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A instrução SQL em PostgreSQL abaixo está mal formulada:\n\nIsto aconteceu, porque:",
+      "codeBlock": {
+        "language": "sql",
+        "content": "CREATE VIEW vista AS SELECT 'Hello World';",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "não é possível criar uma visualização sem a identificação do tipo de dado e sem a determinação da quantidade de registros selecionados." },
+        { "letter": "B", "text": "a criação de uma visualização requer a utilização da cláusula FROM para o nome da tabela." },
+        { "letter": "C", "text": "a criação de uma visualização requer a definição de uma função (function) correspondente ao nome da coluna." },
+        { "letter": "D", "text": "a criação de uma visualização requer a utilização da cláusula WHERE para a restrição dos dados." },
+        { "letter": "E", "text": "por padrão, o tipo de dado será considerado indefinido (unknown) e a coluna utilizará o nome padrão ?column?." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma interface de credenciamento de usuário, utilizando JSF, para que o conteúdo do campo senha fique ilegível quando preenchido, os campos de nome e senha devem ser criados, respectivamente, pelas seguintes tags:",
+      "options": [
+        { "letter": "A", "text": "<form:inputText/> e <form:inputPassword/>" },
+        { "letter": "B", "text": "<h:inputTextarea> e <h:inputPassword/>" },
+        { "letter": "C", "text": "<html:inputField/> e <html:inputHidden/>" },
+        { "letter": "D", "text": "<h:inputText/> e <h:inputSecret/>" },
+        { "letter": "E", "text": "<h:inputField> e <h:inputHidden/>" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "html-center",
+      "statement": "Para que o atributo margin (linha 6) faça com que um elemento seja apresentado com alinhamento horizontal centralizado, é necessário que em VALOR (linha 6) seja declarado:",
+      "options": [
+        { "letter": "A", "text": "auto" },
+        { "letter": "B", "text": "center" },
+        { "letter": "C", "text": "justified" },
+        { "letter": "D", "text": "middle" },
+        { "letter": "E", "text": "front" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "html-center",
+      "statement": "A declaração de center (linha 5), define um elemento CSS do tipo:",
+      "options": [
+        { "letter": "A", "text": "ID." },
+        { "letter": "B", "text": "tag." },
+        { "letter": "C", "text": "class." },
+        { "letter": "D", "text": "annotation." },
+        { "letter": "E", "text": "attribute." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o framework Scrum, o artefato descrito como uma lista de tarefas que o Scrum Team se compromete a fazer em um Sprint é denominado:",
+      "options": [
+        { "letter": "A", "text": "Product Backlog." },
+        { "letter": "B", "text": "Sprint Backlog." },
+        { "letter": "C", "text": "Burndown chart." },
+        { "letter": "D", "text": "User stories." },
+        { "letter": "E", "text": "Tasks." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale o teste que focaliza o esforço de verificação da menor unidade de projeto de software.",
+      "options": [
+        { "letter": "A", "text": "Teste de integração." },
+        { "letter": "B", "text": "Teste de regressão." },
+        { "letter": "C", "text": "Teste de validação." },
+        { "letter": "D", "text": "Teste de unidade." },
+        { "letter": "E", "text": "Teste de projeto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ciclo do TDD - Test Driven Development, ou, em português, Desenvolvimento Guiado por Testes consiste em:",
+      "options": [
+        { "letter": "A", "text": "implementar teste unitário falho, tornar o teste bem-sucedido e refatorar." },
+        { "letter": "B", "text": "implementar a funcionalidade, executar teste unitário e refatorar." },
+        { "letter": "C", "text": "implementar teste unitário falho, refatorar e tornar o teste bem-sucedido." },
+        { "letter": "D", "text": "implementar a funcionalidade, refatorar e tornar o teste bem-sucedido." },
+        { "letter": "E", "text": "refatorar, executar teste unitário e implementar a funcionalidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale o comando que deve ser executado, em um repositório Git, através do terminal, para criar um branch chamado ufrj e colocá-lo como ativo.",
+      "options": [
+        { "letter": "A", "text": "git checkout ufrj" },
+        { "letter": "B", "text": "git branch -d ufrj" },
+        { "letter": "C", "text": "git checkout -b ufrj" },
+        { "letter": "D", "text": "git pull ufrj" },
+        { "letter": "E", "text": "git push ufrj" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma página HTML, as tags que delimitam um código Javascript são:",
+      "options": [
+        { "letter": "A", "text": "<html> e o </html>" },
+        { "letter": "B", "text": "<javascript> e o </javascript>" },
+        { "letter": "C", "text": "<script> e o </script>" },
+        { "letter": "D", "text": "<css> e o </css>" },
+        { "letter": "E", "text": "<php> e o </php>" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o programa Java a seguir, executado em um ambiente com Java 8 (JDK 1.8) e implementado no IDE Eclipse versão 4.6.3.\n\nNa execução do programa apresentado, a saída obtida será:",
+      "codeBlock": {
+        "language": "java",
+        "content": "1.public class Perfil {\n2.    public static void main(String[] args) {\n3.        int i = 29 % 3;\n4.        switch(i) {\n5.            case 1: System.out.print(\"UFRJ \"); break;\n6.            case 2: System.out.print(\"Aluno \");\n7.            case 3: { System.out.print(\"Professor \"); break; }\n8.            case 4: System.out.print(\"Técnico \");\n9.            default: System.out.print(\"Indefinido \");\n10.       }\n11.   }\n12.}",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "Aluno Professor Técnico." },
+        { "letter": "B", "text": "Aluno Professor Técnico Indefinido." },
+        { "letter": "C", "text": "Aluno Professor Indefinido." },
+        { "letter": "D", "text": "Aluno Professor UFRJ." },
+        { "letter": "E", "text": "Aluno Professor." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "der-funcionario",
+      "statement": "Uma entidade FUNCIONARIO possui um relacionamento denominado SUPERVISIONADO que pode associar diversas ocorrências na mesma entidade FUNCIONARIO. Baseado nas propriedades do diagrama entidade-relacionamento, o conceito desse relacionamento (SUPERVISIONADO) pode ser definido como:",
+      "options": [
+        { "letter": "A", "text": "especialização." },
+        { "letter": "B", "text": "generalização." },
+        { "letter": "C", "text": "agregação." },
+        { "letter": "D", "text": "relacionamento binário." },
+        { "letter": "E", "text": "autorrelacionamento." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "der-funcionario",
+      "statement": "A cardinalidade apresentada no modelo anterior indica que a entidade FUNCIONARIO:",
+      "options": [
+        { "letter": "A", "text": "pode possuir 1 supervisor e pode possuir N supervisionados." },
+        { "letter": "B", "text": "possui, necessariamente, 1 supervisor e pode possuir N supervisionados." },
+        { "letter": "C", "text": "pode possuir 1 supervisor e possui, ao menos, 1 supervisionado." },
+        { "letter": "D", "text": "pode possuir N supervisores e pode possuir 1 supervisionado." },
+        { "letter": "E", "text": "possui, necessariamente, 1 supervisor e possui, necessariamente, 1 supervisionado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, executado em um ambiente com o IDE NetBeans e Java 8 (JDK 1.8).\n\nAssinale a alternativa que apresenta o resultado da execução da classe Operacao.",
+      "codeBlock": {
+        "language": "java",
+        "content": "1.public class Operacao {\n2.    public static void main (String[] args){\n3.        for (int ctdor = 0; ctdor <= 10; ctdor++){\n4.            if(ctdor % 5 != 0)\n5.                continue;\n6.            System.out.print(ctdor);\n7.        }\n8.    }\n9.}",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "05" },
+        { "letter": "B", "text": "01234" },
+        { "letter": "C", "text": "0510" },
+        { "letter": "D", "text": "01234678910" },
+        { "letter": "E", "text": "12346789" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o fragmento de código a seguir escrito em Java e que utiliza Hibernate.\n\nDe acordo com a linha 2, é possível afirmar que o trecho indicado retornará produtos cujos preços sejam:",
+      "codeBlock": {
+        "language": "java",
+        "content": "1.Criteria crit = session.createCriteria(Produto.class);\n2.crit.add(Restrictions.gt(\"preco\",new Double(30.0)));\n3.List results = crit.list();",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "maiores ou iguais a 30." },
+        { "letter": "B", "text": "menores que 30." },
+        { "letter": "C", "text": "menores ou iguais a 30." },
+        { "letter": "D", "text": "iguais a 30." },
+        { "letter": "E", "text": "maiores que 30." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o comando a seguir, executado em um terminal linux, com o docker instalado, e utilizando o repositório padrão do docker:\n\nO comando apresentado resultará em um contêiner com as seguintes características:",
+      "codeBlock": {
+        "language": "bash",
+        "content": "# docker run --name pgSQL -p 8665:5432 -e POSTGRES_PASSWORD=pswrd -d postgres",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "de nome pgSQL, com a base de dados PostgreSQL instalada, com a senha do usuário postgres equivalente a “pswrd” e com a porta virtual 8665 escutando a porta real 5432." },
+        { "letter": "B", "text": "de nome postgres, com a base de dados PostgreSQL instalada, com a senha do usuário pgSQL equivalente a “pswrd” e com a porta virtual 5432 escutando a porta real 8665." },
+        { "letter": "C", "text": "de nome pgSQL, com a base de dados PostgreSQL instalada, com a senha do usuário postgres equivalente a “pswrd” e com a porta virtual 5432 escutando a porta real 8665." },
+        { "letter": "D", "text": "de nome postgres, com a base de dados PostgreSQL instalada, com a senha do usuário pgSQL equivalente a “pswrd” e com a porta virtual 8665 escutando a porta real 5432." },
+        { "letter": "E", "text": "de nome postgres, com a base de dados PostgreSQL instalada, com a senha do usuário pgSQL equivalente a “pswrd” e com a porta virtual 5432 escutando a porta real 5432." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-chave",
+      "statement": "Para que o script possa apresentar, ao final de sua execução, a frase ‘Acesso permitido!’ e para que a variável $chave, da classe Chave não possa ser alterada em tempo de execução e também não possa ser alterada caso a classe venha a ser estendida, as declarações VisibilidadeA (linha 3), VisibilidadeB (linha 4) e VisibilidadeC (linha 10) devem ser alteradas, respectivamente para:",
+      "options": [
+        { "letter": "A", "text": "private, protected e public" },
+        { "letter": "B", "text": "private, public e protected" },
+        { "letter": "C", "text": "public, protected, private" },
+        { "letter": "D", "text": "protected, private, public" },
+        { "letter": "E", "text": "protected, public, private" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-chave",
+      "statement": "O diagrama de classes que melhor representa a relação apresentada pode ser identificado no item:",
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/q48-a.png",
+            "alt": "Diagrama de classes UML com seta de herança (triângulo vazado e linha contínua) de Chaveiro para Chave"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/q48-b.png",
+            "alt": "Diagrama de classes UML com agregação (losango vazado) de Chaveiro para Chave com multiplicidade 1..1"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/q48-c.png",
+            "alt": "Diagrama de classes UML com composição (losango preenchido) de Chaveiro para Chave com multiplicidade 1..1"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/q48-d.png",
+            "alt": "Diagrama de classes UML com realização de interface (linha tracejada e triângulo vazado) de Chaveiro para a interface Chave"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/q48-e.png",
+            "alt": "Diagrama de classes UML com dependência tracejada de Chaveiro para Chave com multiplicidades 1..1"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-aluno-test",
+      "statement": "A classe apresentada destina-se a teste unitário de software e pode ser melhor associada à seguinte metodologia de desenvolvimento de software:",
+      "options": [
+        { "letter": "A", "text": "Behavior Driven Development (BDD)." },
+        { "letter": "B", "text": "Test Driven Development (TDD)." },
+        { "letter": "C", "text": "Feature Driven Development (FDD)." },
+        { "letter": "D", "text": "Pair Programming." },
+        { "letter": "E", "text": "Refactoring." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-aluno-test",
+      "statement": "Utilizando-se da biblioteca PHPUnit, e para que a função testNotaFinalAluno possa usar o retorno das funções testMediaPrimeiroSemestre e testMediaSegundoSemestre, as declarações AnotacaoA (linha 21) e AnotacaoB (linha 22) devem ser alteradas por:",
+      "options": [
+        { "letter": "A", "text": "@return testMediaPrimeiroSemestre e @return testMediaSegundoSemestre" },
+        { "letter": "B", "text": "@args testMediaPrimeiroSemestre e @args testMediaSegundoSemestre" },
+        { "letter": "C", "text": "@annotation testMediaPrimeiroSemestre e @annotation testMediaSegundoSemestre" },
+        { "letter": "D", "text": "@function testMediaPrimeiroSemestre e @function testMediaSegundoSemestre" },
+        { "letter": "E", "text": "@depends testMediaPrimeiroSemestre e @depends testMediaSegundoSemestre" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-51",
+      "number": 51,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-aluno-test",
+      "statement": "Considerando a correta implementação da classe Aluno e para que, no retorno da execução dos testes, todos sejam aprovados, a declaração Metodo (linha 26) precisa ser a chamada do método:",
+      "options": [
+        { "letter": "A", "text": "assertInstanceOf" },
+        { "letter": "B", "text": "assertEquals" },
+        { "letter": "C", "text": "assertSame" },
+        { "letter": "D", "text": "assertContains" },
+        { "letter": "E", "text": "assertClassHasAttribute" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-52",
+      "number": 52,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A execução da query -\n\nSELECT OCTET_LENGTH(CHAR(85,70,82,74));\n\n- em um ambiente com o MySQL versão 5.7 retornará:",
+      "options": [
+        { "letter": "A", "text": "0" },
+        { "letter": "B", "text": "“UFRJ”" },
+        { "letter": "C", "text": "um valor nulo." },
+        { "letter": "D", "text": "4" },
+        { "letter": "E", "text": "um erro de sintaxe." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-53",
+      "number": 53,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em PostgreSQL, na sua versão 9.6, uma das formas de representação do tipo de dados geométrico denominado círculo, segue, entre outras, a sintaxe: a , b , c. As variáveis desta sintaxe representam, respectivamente:",
+      "options": [
+        { "letter": "A", "text": "a posição do centro em relação ao eixo Y, a posição do centro em relação ao eixo X e o comprimento do Raio." },
+        { "letter": "B", "text": "a posição do centro em relação ao eixo X, a posição do centro em relação ao eixo Y e o comprimento do Raio." },
+        { "letter": "C", "text": "o comprimento do Raio, a posição do centro em relação ao eixo X e a posição do centro em relação ao eixo Y." },
+        { "letter": "D", "text": "o comprimento do Raio, a posição do centro em relação ao eixo Y e a posição do centro em relação ao eixo X." },
+        { "letter": "E", "text": "circulo não é um tipo de dados constante no PostgreSQL versão 9.6." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-54",
+      "number": 54,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o trecho de código em uma página HTML a seguir:\n\nEm uma página HTML com bootstrap, versão 4.0, utilizando as definições de estilo (CSS) padrões do framework, para que a tag span apresente um componente badge em cores de fundo verde e letra branca, deve-se alterar a declaração BOOTSTRAP para:",
+      "codeBlock": {
+        "language": "html",
+        "content": "1. Mensagens <span class=\"BOOTSTRAP\">{{mensagens}}</span>",
+        "placement": "block"
+      },
+      "options": [
+        { "letter": "A", "text": "badge success" },
+        { "letter": "B", "text": "btn badge-success" },
+        { "letter": "C", "text": "badge badge-success" },
+        { "letter": "D", "text": "btn btn-success" },
+        { "letter": "E", "text": "btn success" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-55",
+      "number": 55,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No framework Scrum, o papel que tem como uma das responsabilidades, maximizar o valor do produto e do trabalho do Time de Desenvolvimento, além de ser a pessoa responsável por gerenciar o Backlog do Produto é denominado:",
+      "options": [
+        { "letter": "A", "text": "Product Owner." },
+        { "letter": "B", "text": "Scrum Master." },
+        { "letter": "C", "text": "Scrum Team." },
+        { "letter": "D", "text": "Stakeholder." },
+        { "letter": "E", "text": "Development Team." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-56",
+      "number": 56,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em laravel, versão 5.5, a técnica que permite compartilhar atributos de rotas, tais como middleware ou namespaces, entre várias rotas, sem a necessidade de definir esses atributos para cada rota individualmente, é denominada:",
+      "options": [
+        { "letter": "A", "text": "Route View." },
+        { "letter": "B", "text": "Route Match." },
+        { "letter": "C", "text": "Sub-Domain Routing." },
+        { "letter": "D", "text": "Route Groups." },
+        { "letter": "E", "text": "Route Model Binding." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-57",
+      "number": 57,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta o comando a ser executado em um projeto laravel, versão 5.5, para a criação de um controller denominado AlunoController, com os métodos predefinidos: index, create, store, show, edit, update e destroy.",
+      "options": [
+        { "letter": "A", "text": "php artisan make:controller AlunoController --methods" },
+        { "letter": "B", "text": "php artisan make:controller AlunoController --functions" },
+        { "letter": "C", "text": "php artisan make:controller AlunoController --resource" },
+        { "letter": "D", "text": "php artisan make:controller AlunoController --rest" },
+        { "letter": "E", "text": "php artisan make:controller AlunoController --full" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-58",
+      "number": 58,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das declarações possíveis para se definir uma rota para o controller indicado na questão 57 é apresentada na alternativa:",
+      "options": [
+        { "letter": "A", "text": "Route::methods('aluno', 'AlunoController');" },
+        { "letter": "B", "text": "Route::functions('aluno', 'AlunoController');" },
+        { "letter": "C", "text": "Route::rest('aluno', 'AlunoController');" },
+        { "letter": "D", "text": "Route::resource('aluno', 'AlunoController');" },
+        { "letter": "E", "text": "Route::full('aluno', 'AlunoController');" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-59",
+      "number": 59,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "angular-aluno",
+      "statement": "Para que o componente em questão apresente no navegador, na tag da linha 6, na declaração TITULO, o texto: “Alunos inscritos” e na tag da linha 7, na declaração ALUNO, o texto: “Nome do Aluno”, é necessário alterar as declarações indicadas, respectivamente, por:",
+      "options": [
+        { "letter": "A", "text": "this.title e this.aluno" },
+        { "letter": "B", "text": "{{title}} e {{aluno}}" },
+        { "letter": "C", "text": "{{this.title}} e {{this.aluno}}" },
+        { "letter": "D", "text": "title e aluno" },
+        { "letter": "E", "text": "$this->title e $this->aluno" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-60",
+      "number": 60,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "angular-aluno",
+      "statement": "Assinale a alternativa que apresenta a tag necessária para declarar o uso deste componente em uma página html considerando um projeto Angular.",
+      "options": [
+        { "letter": "A", "text": "<AlunosComponent> e </AlunosComponent>" },
+        { "letter": "B", "text": "<alunos> e </alunos>" },
+        { "letter": "C", "text": "<Component> e </Component>" },
+        { "letter": "D", "text": "<app> e </app>" },
+        { "letter": "E", "text": "<selector> e </selector>" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    }
+  ]
+}

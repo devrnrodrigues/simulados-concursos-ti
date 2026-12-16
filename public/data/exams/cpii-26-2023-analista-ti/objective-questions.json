@@ -1,0 +1,1631 @@
+{
+  "examId": "cpii-26-2023-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A expressão que indica estilo coloquial poeticamente explorado pela canção de Chico César é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"porque queria\"." },
+        { "letter": "B", "text": "\"chega tem vez\"." },
+        { "letter": "C", "text": "\"cantaria a cantoria\"." },
+        { "letter": "D", "text": "\"meia-noite e meio-dia\"." },
+        { "letter": "E", "text": "\"nestes sertões de você\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O termo formado pelo mesmo processo de formação de \"cigania\" é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"anestesia\"." },
+        { "letter": "B", "text": "\"meio-dia\"." },
+        { "letter": "C", "text": "\"cantoria\"." },
+        { "letter": "D", "text": "\"poesia\"." },
+        { "letter": "E", "text": "\"vivia\"." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Na canção, o amor é caracterizado como \"belo\" por provocar sentimentos",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tranquilizantes." },
+        { "letter": "B", "text": "contraditórios." },
+        { "letter": "C", "text": "solidários." },
+        { "letter": "D", "text": "culposos." },
+        { "letter": "E", "text": "danosos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 1,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "\"se pega e chora do que ontem mesmo ria\" (verso 15)\nNo verso destacado, há exemplo da figura de linguagem denominada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "antítese." },
+        { "letter": "B", "text": "hipérbole." },
+        { "letter": "C", "text": "hipérbato." },
+        { "letter": "D", "text": "sinestesia." },
+        { "letter": "E", "text": "pleonasmo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A possibilidade da realização amorosa é expressa na canção pelo uso expressivo do recurso linguístico de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adjuntos adnominais." },
+        { "letter": "B", "text": "sequência descritiva." },
+        { "letter": "C", "text": "figuras de linguagem." },
+        { "letter": "D", "text": "substantivos abstratos." },
+        { "letter": "E", "text": "verbos no futuro do pretérito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "A partir da leitura do Texto 2, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a equipe Geolímpicos era formada por seis estudantes do Colégio Pedro II." },
+        { "letter": "B", "text": "as equipes do Colégio Pedro II inscritas na OBG conseguiram chegar às finais." },
+        { "letter": "C", "text": "três equipes do Colégio Pedro II disputaram a OBG, mas apenas uma foi premiada." },
+        { "letter": "D", "text": "a professora Amanda Cavaliere orientou as equipes do Pedro II inscritas na OBG." },
+        { "letter": "E", "text": "o Colégio Pedro II conquistou uma medalha de ouro e uma medalha de prata na OBG." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "O nome da equipe premiada na OBG é \"Geolímpicos\". Acerca do processo de formação deste neologismo, podemos afirmar que se trata de uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "composição por justaposição." },
+        { "letter": "B", "text": "composição por aglutinação." },
+        { "letter": "C", "text": "derivação prefixal." },
+        { "letter": "D", "text": "derivação sufixal." },
+        { "letter": "E", "text": "parassíntese." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Observe o período a seguir: \"A outra equipe também estava indo muito bem, mas infelizmente não conseguiu participar da última etapa da competição. Mas eles também merecem todo o reconhecimento pelo seu esforço\" (linhas 16-18).\nA conjunção que substitui o conectivo em destaque (\"Mas\", na segunda frase) sem alteração de sentido é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "caso." },
+        { "letter": "B", "text": "porque." },
+        { "letter": "C", "text": "contudo." },
+        { "letter": "D", "text": "enquanto." },
+        { "letter": "E", "text": "outrossim." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Em \"A professora de Geografia do Colégio Pedro II, Amanda Cavaliere, orientou duas equipes de alunos na 8ª Olimpíada Brasileira de Geografia (OBG), em 2023\" (linhas 1-2), a classificação sintática do termo sublinhado (\"A professora de Geografia do Colégio Pedro II\") é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aposto." },
+        { "letter": "B", "text": "sujeito." },
+        { "letter": "C", "text": "vocativo." },
+        { "letter": "D", "text": "objeto direto." },
+        { "letter": "E", "text": "predicativo do sujeito." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "No período a seguir: \"A professora elogiou a dedicação e o empenho dos alunos\" (linhas 6-7), a frase em que a palavra sublinhada pertence à mesma classe gramatical dos termos sublinhados (\"dedicação\" e \"empenho\") é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"A orientação ocorreu remotamente, por videochamadas através do Google Meet, no mês de agosto.\" (linhas 5-6) [termo: remotamente]" },
+        { "letter": "B", "text": "\"Eles estudaram muito e se dedicaram ao máximo para alcançar o melhor resultado possível\", disse a professora.\" (linhas 9-10) [termo: melhor]" },
+        { "letter": "C", "text": "\"A outra equipe também estava indo muito bem, mas infelizmente não conseguiu participar da última etapa da competição.\" (linhas 16-17) [termo: última]" },
+        { "letter": "D", "text": "\"Mas eles também merecem todo o reconhecimento pelo seu esforço\", disse a professora.\" (linhas 17-18) [termo: todo]" },
+        { "letter": "E", "text": "\"O resultado obtido pela equipe Geolímpicos é um reflexo do trabalho da professora e do empenho dos alunos.\" (linhas 19-20) [termo: reflexo]" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "A canção de Zé Ramalho é inspirada no romance \"Admirável mundo novo\", escrito por Aldous Huxley. A narrativa, de 1932, é uma ficção baseada numa distopia, onde todos os habitantes nascem com atributos previamente estipulados por cientistas. Dessa forma, todas as pessoas daquele lugar pensam de modo igual, ausentes de qualquer raciocínio lógico ou crítico.\nPartindo desta perspectiva, assinale o verso que relaciona tematicamente a música de Ramalho e o livro de Huxley.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"É duro tanto ter que caminhar\" (verso 3)" },
+        { "letter": "B", "text": "\"Povo feliz!\" (verso 11)" },
+        { "letter": "C", "text": "\"A vigilância cuida do normal\" (verso 13)" },
+        { "letter": "D", "text": "\"O povo foge da ignorância\" (verso 23)" },
+        { "letter": "E", "text": "\"A arca de Noé, o dirigível\" (verso 29)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "O refrão da canção de Zé Ramalho (\"Ê, ô, ô, vida de gado\") apresenta a palavra \"gado\" representando",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma civilização que vive sob hábitos rurais." },
+        { "letter": "B", "text": "uma sociedade marcada por conflitos violentos." },
+        { "letter": "C", "text": "um grupo de pessoas que age por instinto animal." },
+        { "letter": "D", "text": "uma coletividade que repete ações acriticamente." },
+        { "letter": "E", "text": "um percentual da sociedade que não se compreende." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "\"O povo foge da ignorância / Apesar de viver tão perto dela\". (versos 23-24)\nO termo destacado (\"Apesar de\") oferece aos versos um valor semântico de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "finalidade." },
+        { "letter": "C", "text": "proporção." },
+        { "letter": "D", "text": "explicação." },
+        { "letter": "E", "text": "concessão." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "No verso \"Já sente a ferrugem lhe comer\" (verso 8), o pronome oblíquo retoma, no âmbito da coesão referencial, o vocábulo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"massa\" (verso 1)" },
+        { "letter": "B", "text": "\"coragem\" (verso 5)" },
+        { "letter": "C", "text": "\"margem\" (verso 6)" },
+        { "letter": "D", "text": "\"engrenagem\" (verso 7)" },
+        { "letter": "E", "text": "\"comer\" (verso 8)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Analisando o conteúdo da canção de Zé Ramalho nas perspectivas temática e estilística, foram feitas as seguintes afirmativas:\nI. No verso 1, o eu-lírico se exclui da \"massa que passa nos projetos do futuro\".\nII. O refrão da canção, que se repete três vezes, reitera a ideia de uma coletividade que se movimenta por consciência e bem-estar social.\nIII. No verso \"Os automóveis ouvem a notícia\" (verso 14), o sentido se constrói a partir da figura da prosopopeia.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: V, III: V." },
+        { "letter": "B", "text": "I: V, II: F, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: V, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "\"Saudades de um tempo, de um lugar, de uma vida que ela nunca vivera. Entretanto o que doía mesmo em Maria-Nova era ver que tudo se repetia, um pouco diferente, mas, no fundo, a miséria era a mesma.\" (linhas 1-3)\nO pronome sublinhado (\"ela\") no trecho exerce um papel",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dêitico." },
+        { "letter": "B", "text": "anafórico." },
+        { "letter": "C", "text": "catafórico." },
+        { "letter": "D", "text": "endofórico." },
+        { "letter": "E", "text": "epanafórico." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "Carregado de lirismo e poesia, o texto de Conceição Evaristo se caracteriza pela utilização de uma linguagem figurada que busca transmitir, com leveza, as agruras vivenciadas por suas personagens.\nAssinale a alternativa cujo trecho se constrói, exclusivamente, com linguagem conotativa.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Gostava de alguns pontos coincidentes entre ela e o Homem.\" (linhas 6-7)" },
+        { "letter": "B", "text": "\"Ambos, quando pequenos, tinham o desejo de aprender a ler.\" (linhas 7-8)" },
+        { "letter": "C", "text": "\"Tio Tatão, por vez ou outra, aparecia com um presente, um livro.\" (linha 9)" },
+        { "letter": "D", "text": "\"Mãe Joana aprendera sozinha catando cuidadosamente as letras...\" (linhas 11-12)" },
+        { "letter": "E", "text": "\"o pouco dinheiro do pão era desvirtuado para a compra de um caderno, lápis ou borracha.\" (linhas 15-16)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "Gradação se caracteriza como uma figura de pensamento em que se utiliza uma progressão de termos que se relacionam, de modo a intensificar a ideia expressa pelo enunciado. Assinale a alternativa cujo trecho do texto de Conceição Evaristo corresponde a esta figura.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"A ferida dos do lado de cá sempre ardia, doía e sangrava muito.\" (linhas 4-5)" },
+        { "letter": "B", "text": "\"Gostava de alguns pontos coincidentes entre ela e o Homem.\" (linhas 6-7)" },
+        { "letter": "C", "text": "\"Ambos, quando pequenos, tinham o desejo de aprender a ler.\" (linhas 7-8)" },
+        { "letter": "D", "text": "\"Tio Tatão, por vez ou outra, aparecia com um presente, um livro.\" (linha 9)" },
+        { "letter": "E", "text": "\"Elas caminhavam rápidas, e aflitas esperavam pela hora da merenda.\" (linha 16)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "No segundo parágrafo do texto, a narradora relata experiências de personagens com relação à prática da leitura, com o objetivo de demonstrar",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "que a escola não era uma prioridade para a conquista do aprendizado." },
+        { "letter": "B", "text": "que os saberes escolares livraram a menina das dificuldades da vida." },
+        { "letter": "C", "text": "a carência de recursos como fator que impossibilita o letramento." },
+        { "letter": "D", "text": "que apenas os familiares da menina viabilizaram sua educação." },
+        { "letter": "E", "text": "a educação como ferramenta de transformação social." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "\"A menina, apesar da dor, pedia mais e mais aquela história.\" (linha 6)\nAssinale a alternativa cujo vocábulo do texto segue a mesma regra de acentuação do termo destacado.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"miseráveis\" (linha 3)" },
+        { "letter": "B", "text": "\"cá\" (linha 5)" },
+        { "letter": "C", "text": "\"doía\" (linha 5)" },
+        { "letter": "D", "text": "\"lápis\" (linha 15)" },
+        { "letter": "E", "text": "\"rápidas\" (linha 16)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Observe a seguinte configuração de um computador:\nIntel core i7 3.60 GHz 4 Núcleos 16GB SSD 512GB\nSuper Turbo PC Hdmi Strong Tech DVD-RW Double Layer\nEm relação a essa configuração, foram feitas as seguintes afirmativas:\nI. O computador possui um Drive leitor de DVD capaz de ler discos de dupla camada, mas não permite a gravação de dados nos discos de DVD.\nII. O computador possui uma memória RAM de 512 GB.\nIII. O processador possui uma velocidade de 3.60 GHz, é multi-core, com quatro núcleos.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: V, II: V, III: F." },
+        { "letter": "D", "text": "I: F, II: V, III: V." },
+        { "letter": "E", "text": "I: F, II: F, III: V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em relação aos principais componentes, dispositivos e periféricos dos computadores, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a arquitetura de computadores de von Neumann é um modelo composto por sistemas de memória, uma unidade de controle, uma unidade lógica aritmética e sistema de entrada/saída." },
+        { "letter": "B", "text": "as placas de vídeo onboard possuem desempenho modesto, sendo inadequadas para aplicações que exigem imagens tridimensionais de alta qualidade e velocidade." },
+        { "letter": "C", "text": "um (1) gigabyte (GB) é equivalente a 1.024 megabytes (MB)." },
+        { "letter": "D", "text": "quando um computador é desligado, as informações armazenadas na memória ROM são perdidas, pois essa memória é do tipo volátil." },
+        { "letter": "E", "text": "discos rígidos, pendrives, disquetes e Blue-Rays são usados como memórias de armazenamento de dados." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Quando computadores se interconectam, eles estabelecem uma rede que permite a transferência de dados.\nAs definições a seguir estão relacionadas a hardware, software, protocolos e serviços de rede específicos para o funcionamento das redes de computadores:\nI: Endereço lógico usado em redes baseadas no protocolo TCP/IP, composto por 4 bytes.\nII: Dispositivo de hardware ou software, executado no servidor e tem conexão com a internet. É responsável por monitorar o tráfego de dados e filtrar transmissões suspeitas.\nIII: Dispositivo que possibilita conversações simultâneas entre dispositivos diferentes, por meio de canais independentes, podendo conectar 16, 32 ou 64 portas diferentes.\nOs conceitos ligados às definições I, II e III são, respectivamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "switch | firewall | internet protocol" },
+        { "letter": "B", "text": "firewall | switch | internet protocol" },
+        { "letter": "C", "text": "internet protocol | firewall | switch" },
+        { "letter": "D", "text": "firewall | internet protocol | switch" },
+        { "letter": "E", "text": "internet protocol | switch | firewall" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Criminosos virtuais e vírus exploram vulnerabilidades online para conduzir atividades ilegais, incluindo hacking, fraudes, roubo de informações pessoais, disseminação de vírus e danos a sistemas e indivíduos. A compreensão da engenharia social é crucial nesse contexto.\nÉ correto afirmar que a engenharia social é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um termo técnico que se refere apenas a programas maliciosos que danificam hardware, enquanto os vírus são softwares maliciosos." },
+        { "letter": "B", "text": "um programa antivírus que protege contra ameaças online, enquanto os vírus são códigos maliciosos que exploram vulnerabilidades de softwares." },
+        { "letter": "C", "text": "um vírus que se aproveita das interações sociais online para roubar informações, ampliando sua capacidade de infiltração e comprometendo a segurança digital." },
+        { "letter": "D", "text": "uma técnica de computação na qual vírus são criados especificamente para se espalharem pelas redes sociais, aproveitando a vulnerabilidade e a confiança das pessoas." },
+        { "letter": "E", "text": "uma prática que permite a criminosos virtuais realizar ataques sem o uso de habilidades técnicas, manipulando pessoas para obter informações confidenciais, acessar sistemas ou disseminar vírus." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em uma estrutura de cabeamento de redes existem diversos tipos de cabos e conectores.\nO conector amplamente reconhecido para utilizar nos cabos de rede Par Trançado UTP é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "MTRJ." },
+        { "letter": "B", "text": "RJ-45." },
+        { "letter": "C", "text": "FDDI." },
+        { "letter": "D", "text": "BNC." },
+        { "letter": "E", "text": "ST." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Uma empresa decidiu oferecer uma gratificação única de R$ 200,00 para seus funcionários. O departamento de recursos humanos decidiu criar uma planilha no Microsoft Excel 2013, conforme imagem a seguir, para calcular os novos salários, considerando o salário mais essa gratificação única. A abordagem consiste em permitir que a fórmula criada para esse cálculo, inserida na célula B6, possa ser copiada para as células seguintes (B7, B8 e B9) e o novo salário seja calculado automaticamente.\n\nSabendo-se que a fórmula da célula B6 será copiada para as células subsequentes usando o recurso de alça de preenchimento, a fórmula que deverá ser usada na célula B6 para que os valores apresentados na coluna B estejam corretos é",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-analista-ti/assets/q26-planilha-excel.png",
+          "alt": "Planilha Excel com salários e valor de gratificação única",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "=A6+$C3" },
+        { "letter": "B", "text": "=A6+$C$3" },
+        { "letter": "C", "text": "=A$6+C$3" },
+        { "letter": "D", "text": "=A6+C$3$" },
+        { "letter": "E", "text": "=A$6+C3$" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Conhecer ameaças virtuais é essencial para fortalecer a segurança cibernética e proteger sistemas e dados. Isso permite a adoção de medidas preventivas.\nForam apresentadas as seguintes características de uma classe específica de ameaça virtual:\nI. Não se auto executa nem se replica automaticamente no computador.\nII. Para iniciar sua ação danosa, o usuário deve executá-lo manualmente concedendo permissão direta.\nIII. Finge ser inofensivo, induzindo o usuário a instalá-lo, mas contém instruções maliciosas.\nAs três características descritas são encontradas juntas na ameaça virtual denominada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Vírus." },
+        { "letter": "B", "text": "Spam." },
+        { "letter": "C", "text": "Worm." },
+        { "letter": "D", "text": "Trojan." },
+        { "letter": "E", "text": "Phishing." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O Microsoft Edge é um navegador integrado ao Windows 11, projetado para os usuários acessarem e interagirem com a web.\nUma ação que o modo de navegação InPrivate do Microsoft Edge é capaz de realizar é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "salvar os sites favoritos e os arquivos baixados pelo usuário." },
+        { "letter": "B", "text": "adicionar mais proteção além do que está disponível na navegação normal." },
+        { "letter": "C", "text": "salvar novas senhas, endereços ou informações preenchidas em formulários online." },
+        { "letter": "D", "text": "manter o usuário mais seguro de sites mal-intencionados, fornecendo bloqueio adicional de anúncios." },
+        { "letter": "E", "text": "associar o histórico de navegação a uma conta Microsoft, utilizando esses dados para o aprimoramento do produto." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em relação aos recursos oferecidos pelo navegador Microsoft Edge, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permite a captura de imagens da internet." },
+        { "letter": "B", "text": "oferece a opção de leitura do site em voz alta por meio de um sintetizador de voz." },
+        { "letter": "C", "text": "permite a edição de vídeos da internet por meio de integração com repositórios de vídeo." },
+        { "letter": "D", "text": "fornece proteção contra sites e downloads de arquivos potencialmente mal-intencionados." },
+        { "letter": "E", "text": "permite a geração de imagens integrado alimentado por Inteligência Artificial, por meio da ferramenta Criador de Imagens do Bing." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O e-mail permite a transferência de mensagens, documentos, imagens e outros dados, sendo imprescindível o uso de protocolos de rede.\nO protocolo responsável pelo armazenamento e transferência (envio) de e-mails, assegurando um método eficiente e confiável, é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SMTP." },
+        { "letter": "B", "text": "HTTP." },
+        { "letter": "C", "text": "DNS." },
+        { "letter": "D", "text": "SSH." },
+        { "letter": "E", "text": "FTP." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um grupo de 320 estudantes do ensino médio do Colégio Pedro II foi feita uma pesquisa e constatou-se que:\n• 150 já haviam lido alguma obra de Conceição Evaristo;\n• 130 já haviam lido alguma obra de Carolina Maria de Jesus;\n• 170 já haviam lido alguma obra de Eliana Alves Cruz;\n• 70 já haviam lido Conceição Evaristo e Carolina Maria de Jesus;\n• 90 já haviam lido Conceição Evaristo e Eliana Alves Cruz;\n• 80 já haviam lido Carolina Maria de Jesus e Eliana Alves Cruz;\n• 50 não haviam lido nenhuma das autoras.\nJá haviam lido as três autoras",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "60 estudantes." },
+        { "letter": "B", "text": "50 estudantes." },
+        { "letter": "C", "text": "70 estudantes." },
+        { "letter": "D", "text": "80 estudantes." },
+        { "letter": "E", "text": "90 estudantes." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Observe o diagrama a seguir:\n\nA região sombreada representa o conjunto",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-analista-ti/assets/q32-diagrama-venn.png",
+          "alt": "Diagrama de Venn com conjuntos A, B, C e U",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "(A - B) ∪ C)" },
+        { "letter": "B", "text": "(A ∪ B) - (A ∩ B)" },
+        { "letter": "C", "text": "(A ∪ (B ∩ C)) - (A ∩ B)" },
+        { "letter": "D", "text": "(A ∪ B ∪ C) - (A ∩ B ∩ C)" },
+        { "letter": "E", "text": "(B ∪ C) ∩ A - (A ∩ B ∩ C)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Uma quadra de tênis com dimensões reais de 23,77 metros de comprimento e 10,97 metros de largura deve ser reformada. A escala escolhida para o modelo será de 1:50.\nA área aproximada do modelo da quadra é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1.043,03 cm²." },
+        { "letter": "B", "text": "1.139,45 cm²." },
+        { "letter": "C", "text": "5.794,17 cm²." },
+        { "letter": "D", "text": "11.985,07 cm²." },
+        { "letter": "E", "text": "104.303,76 cm²." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Seja P o produto de três números positivos.\nSe aumentarmos o primeiro em 10%, o segundo em 30% e diminuirmos o terceiro em 40%, podemos afirmar que o resultado, em comparação ao P,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não se altera." },
+        { "letter": "B", "text": "aumenta 42,8%." },
+        { "letter": "C", "text": "diminui 42,8%." },
+        { "letter": "D", "text": "aumenta 14,2%." },
+        { "letter": "E", "text": "diminui 14,2%." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Sejam P e Q proposições, ao avaliarmos, com uma tabela verdade, a proposição composta (P ⇒ Q) ⇔ (~Q ⇒ ~P) é correto afirmar que se trata de uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "negação." },
+        { "letter": "B", "text": "conjunção." },
+        { "letter": "C", "text": "tautologia." },
+        { "letter": "D", "text": "contradição." },
+        { "letter": "E", "text": "aglutinação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "No Colégio Pedro II, um grupo de servidores está processando um conjunto de documentos. O tempo necessário para concluir o processo depende do número de servidores, da quantidade de documentos, da jornada de trabalho diária e do prazo, sendo que 10 servidores podem processar 2000 documentos em 5 dias trabalhando 8 horas por dia.\nO prazo foi reduzido para 3 dias, a jornada de trabalho diária foi aumentada para 10 horas e a quantidade de documentos foi aumentada para 3000.\nSerão necessários, para cumprir o novo prazo,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "8 servidores." },
+        { "letter": "B", "text": "10 servidores." },
+        { "letter": "C", "text": "12 servidores." },
+        { "letter": "D", "text": "15 servidores." },
+        { "letter": "E", "text": "20 servidores." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "A contrapositiva da frase \"Se a educação não é libertadora, então o sonho do oprimido é se tornar opressor\" é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O sonho do oprimido é uma educação libertadora\"" },
+        { "letter": "B", "text": "\"A educação é libertadora e o sonho do oprimido é não se tornar opressor\"" },
+        { "letter": "C", "text": "\"A educação não é libertadora ou o sonho do oprimido é não se tornar opressor\"" },
+        { "letter": "D", "text": "\"Se o sonho do oprimido é não se tornar opressor, então a educação é libertadora\"" },
+        { "letter": "E", "text": "\"Se o sonho do oprimido é não se tornar opressor, então a educação não é libertadora\"" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Observe a tabela-verdade incompleta abaixo onde P, Q e R são proposições simples e as letras x e y representam valores lógicos V (verdadeiro) ou F (falso).\n\nOs valores lógicos de x e y são, respectivamente,",
+      "images": [],
+      "tables": [
+        {
+          "headers": ["P", "Q", "R", "(P ⇒ ~Q) ∨ (Q ∧ R)"],
+          "rows": [
+            ["F", "V", "V", "x"],
+            ["F", "F", "F", "y"]
+          ],
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "V e V." },
+        { "letter": "B", "text": "V e F." },
+        { "letter": "C", "text": "F e V." },
+        { "letter": "D", "text": "F e F." },
+        { "letter": "E", "text": "Impossível determinar." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito retificado para A conforme Errata oficial de 23/02/2024 e Republicação do Gabarito Definitivo."
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Relatando suas férias escolares, Davi disse a verdade ao comentar:\n• Brinco com blocos de montar ou faço um desenho;\n• Acordo tarde ou não brinco com blocos de montar;\n• Tomo café com leite ou não faço um desenho.\nCerto dia Davi não quis tomar o seu café com leite, então é correto concluir que, neste dia, Davi",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "desenhou e acordou tarde." },
+        { "letter": "B", "text": "acordou tarde e não desenhou." },
+        { "letter": "C", "text": "não desenhou e não acordou tarde." },
+        { "letter": "D", "text": "brincou com blocos de montar e fez um desenho." },
+        { "letter": "E", "text": "não fez um desenho e não brincou com os blocos de montar." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Um determinado grupo de estudantes está escolhendo suas escolas, e estão sendo considerados o Colégio Pedro II (CPII), o Instituto Federal do Rio de Janeiro (IFRJ), o Centro Federal de Educação Tecnológica (CEFET), o Colégio Técnico da Universidade Federal Rural do Rio de Janeiro (CTUR) e a Fundação Osório.\nPara esses estudantes, considere válidas as seguintes premissas:\n• Todos que conhecem o CPII, conhecem o IFRJ, mas nenhum que conhece o IFRJ conhece o CTUR;\n• Todos que conhecem a Fundação Osório conhecem o CEFET, e alguns que conhecem o CEFET conhecem o CTUR;\n• Quem conhece o CEFET não conhece o IFRJ e ninguém conhece o CEFET, CTUR e a Fundação Osório.\nA partir dessas premissas, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pelo menos um conhece o CPII e o CTUR." },
+        { "letter": "B", "text": "todos que conhecem o CEFET conhecem o CPII." },
+        { "letter": "C", "text": "pelo menos um conhece a Fundação Osório e o CTUR." },
+        { "letter": "D", "text": "ninguém que conhece a Fundação Osório conhece o CPII." },
+        { "letter": "E", "text": "todos que conhecem o CEFET, conhecem a Fundação Osório." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "As garantias constitucionais são ações que têm por objetivo impedir ou reprimir a prática de atos que atentem ao pleno exercício de direitos individuais e coletivos previstos na Constituição Federal.\nSobre tais garantias, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são gratuitas as ações de \"habeas-corpus\", \"habeas-data\" e mandado de segurança, na forma da lei, assim como os atos necessários ao exercício da cidadania, salvo quando comprovada má-fé do autor." },
+        { "letter": "B", "text": "a ação popular pode ser ajuizada por organização sindical ou entidade de classe, legalmente constituída, em funcionamento há pelo menos seis meses, em defesa dos interesses de seus membros ou associados." },
+        { "letter": "C", "text": "conceder-se-á mandado de injunção para assegurar o conhecimento de informações relativas à pessoa do impetrante de terceiros, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público." },
+        { "letter": "D", "text": "o mandado de segurança coletivo pode ser impetrado por associação legalmente constituída, em funcionamento há pelo menos um ano, na defesa dos interesses da sociedade civil, do meio ambiente e do patrimônio histórico e cultural." },
+        { "letter": "E", "text": "conceder-se-á mandado de segurança para proteger direito certo e líquido, não amparado por \"habeas-corpus\" ou \"habeas-data\", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePages": [12, 13],
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.429, de 2 de junho de 1992, constitui ato de improbidade administrativa, que atenta contra os princípios da Administração Pública, a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas." },
+        { "letter": "B", "text": "retardar ou deixar de praticar, indevidamente, ato de ofício, assim como praticar ato visando fim proibido, em lei ou regulamento, ou diverso daquele previsto na regra de competência." },
+        { "letter": "C", "text": "revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço." },
+        { "letter": "D", "text": "frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros." },
+        { "letter": "E", "text": "revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do estado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Os princípios administrativos regem a atuação da Administração Pública e de seus agentes, podendo ser expressos ou implícitos.\nAssinale a alternativa em que a definição dada corresponde ao princípio apresentado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Princípio do controle ou tutela: impõe que a Administração Pública direta fiscalize as atividades das entidades da Administração indireta por ela instituídas, com o objetivo de assegurar a concretização de suas finalidades" },
+        { "letter": "B", "text": "Princípio da motivação: determina que todo agente público deve pautar-se de acordo com princípios éticos, com decoro, honestidade, devendo responder civil, administrativamente e criminalmente, se for o caso, quando agir com abuso ou desvio de poder" },
+        { "letter": "C", "text": "Princípio da presunção de legitimidade ou de veracidade: engloba a presunção da verdade e da legalidade, das quais se revestes os atos administrativos; trata-se de presunção absoluta, em decorrência do princípio da supremacia do interesse público" },
+        { "letter": "D", "text": "Princípio da publicidade: decorre desse princípio a necessidade de a Administração realizar, nas hipóteses legais, a indicação dos fundamentos de fato e de direito que justificam uma decisão, sendo dispensado quando se tratar de um ato administrativo vinculado" },
+        { "letter": "E", "text": "Princípio da hierarquia: decorre do princípio da supremacia do interesse público, determina a subordinação dos particulares ao poder público, permitindo que a Administração aplique sanções pelo descumprimento da lei, como ocorre, por exemplo, quando há cometimento de infrações de trânsito" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePages": [13, 14],
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 8.112, de 11 de dezembro de 1990, a remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.\nEm relação aos dispositivos dessa lei, foram feitas as seguintes afirmativas:\nI. A remoção pode ocorrer a pedido, para outra localidade, no interesse da Administração, para acompanhar cônjuge ou companheiro, também servidor público civil ou militar, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, que foi deslocado no interesse da Administração.\nII. A remoção pode ocorrer de ofício, no interesse da Administração, por motivo de saúde do servidor, cônjuge, companheiro ou dependente que viva às suas expensas e conste do seu assentamento funcional, condicionada à comprovação por junta médica oficial.\nIII. A remoção pode ocorrer a pedido, para outra localidade, independentemente do interesse da Administração, em virtude de processo seletivo promovido, na hipótese em que o número de interessados for superior ao número de vagas, de acordo com normas preestabelecidas pelo órgão ou entidade em que aqueles estejam lotados.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: V, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: V." },
+        { "letter": "D", "text": "I: V, II: F, III: F." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre a lei 8.112/1990 que dispõe sobre o regime jurídico dos servidores públicos civis da União, no que se refere aos Direitos e Vantagens dados ao servidor, foram feitas as seguintes afirmativas:\nI. Remuneração é a retribuição pecuniária pelo exercício de cargo público, com valor fixado em lei.\nII. O servidor em débito com o erário, que for demitido, exonerado ou que tiver sua aposentadoria ou disponibilidade cassada, terá o prazo de trinta dias para quitar o débito.\nIII. O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é irredutível.\nIV. É assegurada a isonomia de vencimentos para cargos de atribuições iguais ou assemelhadas do mesmo Poder, ou entre servidores dos três Poderes, ressalvadas as vantagens de caráter individual e as relativas à natureza ou ao local de trabalho.\nV. As faltas injustificadas decorrentes de caso fortuito ou de força maior poderão ser compensadas a critério da chefia imediata, sendo assim consideradas como efetivo exercício.\nEstão corretas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e V." },
+        { "letter": "C", "text": "II e III." },
+        { "letter": "D", "text": "III e IV." },
+        { "letter": "E", "text": "IV e V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Acerca das disposições sobre Administração Pública, previstas no art. 37 da Constituição Federal, foram feitas as seguintes afirmativas:\nI. Um município publicou edital de concurso público para provimento de cargos efetivos com prazo de validade de 3 anos, prorrogável por igual período. Pode-se afirmar que esta situação implica a nulidade do ato, assim como a punição da autoridade responsável, nos termos da lei.\nII. Os atos de improbidade administrativa importarão a cassação dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.\nIII. A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer pessoa, ainda que não servidor, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: F." },
+        { "letter": "B", "text": "I: F, II: F, III: V." },
+        { "letter": "C", "text": "I: V, II: V, III: V." },
+        { "letter": "D", "text": "I: V, II: F, III: V." },
+        { "letter": "E", "text": "I: F, II: V, III: F." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePages": [14, 15],
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 13.146/2015, em seu Art. 30 discorre que: \"Nos processos seletivos para ingresso e permanência nos cursos oferecidos pelas instituições de ensino superior e de educação profissional e tecnológica, públicas e privadas\", devem ser adotadas determinadas medidas.\nÉ medida cabível no âmbito dessa lei a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "disponibilização de provas em formatos acessíveis para atendimento às necessidades específicas do candidato com deficiência." },
+        { "letter": "B", "text": "disponibilização de recursos de acessibilidade e de tecnologia assistiva adequados, previamente escolhidos pela instituição para o candidato com deficiência." },
+        { "letter": "C", "text": "disponibilização de formulário de inscrição de exames com campos específicos para que o candidato com deficiência informe os recursos de acessibilidade e de tecnologia assistiva necessários para sua participação." },
+        { "letter": "D", "text": "adoção de critérios de avaliação das provas escritas, discursivas ou de redação que considerem a singularidade linguística da pessoa com deficiência, no domínio da modalidade escrita da língua portuguesa." },
+        { "letter": "E", "text": "dilação de tempo, conforme demanda apresentada pelo candidato com deficiência, tanto na realização de exame para seleção quanto nas atividades acadêmicas, mediante prévia solicitação e comprovação da necessidade." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada conforme Gabarito Definitivo oficial (Republicação de 22/02/2024)."
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre o que dispõe a Lei nº 11.091, de 12 de janeiro 2005, foram feitas as seguintes afirmativas quanto às Finalidades e Características dos Institutos Federais:\nI. ministrar educação profissional técnica de nível médio, prioritariamente na forma de cursos integrados, para os concluintes do ensino fundamental e para o público da educação de jovens e adultos.\nII. desenvolver a educação profissional e tecnológica como processo educativo e investigativo de geração e adaptação de soluções técnicas e tecnológicas às demandas sociais e peculiaridades regionais.\nIII. desenvolver programas de extensão e de divulgação científica e tecnológica.\nIV. realizar pesquisas aplicadas, estimulando o desenvolvimento de soluções técnicas e tecnológicas, estendendo seus benefícios à comunidade.\nEstão corretas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e III." },
+        { "letter": "C", "text": "II e III." },
+        { "letter": "D", "text": "II e IV." },
+        { "letter": "E", "text": "III e IV." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada conforme Gabarito Definitivo oficial (Republicação de 22/02/2024)."
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição Federal de 1988 dispõe, no Capítulo VII, sobre a Administração Pública. Especificamente em relação aos servidores públicos, é INCORRETO afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo." },
+        { "letter": "B", "text": "a fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará entre outros, a participação nos cursos como um dos requisitos para a promoção na carreira." },
+        { "letter": "C", "text": "a Lei da União, dos Estados, do Distrito Federal e dos Municípios poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 37, XI." },
+        { "letter": "D", "text": "a União, os Estados, o Distrito Federal e os Municípios instituirão, no âmbito de sua competência, regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas." },
+        { "letter": "E", "text": "a União, os Estados e o Distrito Federal manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePages": [15, 16],
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando o Título III, Capítulo VII, Seção II da Constituição Federal, que trata dos servidores públicos, e as modificações impostas pela Emenda Constitucional nº 103, de 2019, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o regime próprio de previdência social." },
+        { "letter": "B", "text": "o servidor abrangido por regime próprio de previdência social será aposentado, no âmbito da união, dos estados, do distrito federal e dos municípios, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem." },
+        { "letter": "C", "text": "a lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício, exceto na hipótese de tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial." },
+        { "letter": "D", "text": "invalidada por sentença judicial a demissão do servidor estável, será ele reconduzido, e o eventual ocupante da vaga, se estável, readaptado ao cargo de origem, com direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço." },
+        { "letter": "E", "text": "poderão ser estabelecidos, por lei complementar do respectivo ente federativo, idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sistema Operacional é um conjunto de programas que se situa entre os softwares aplicativos e o hardware.\nSobre os tipos de sistemas operacionais, foram feitas as seguintes afirmativas:\nI. Sistema Operacional de tempo-real precisa ser necessariamente ultrarrápido, mas seu tempo de resposta deve ser previsível no melhor e no pior caso de operação.\nII. Sistema Operacional é dito embarcado quando pode ser construído para operar sobre hardware com poucos recursos de processamento, armazenamento e energia.\nIII. Sistema Operacional distribuído deve permitir gestão eficiente de grandes quantidades de recursos (disco, memória, processadores), impondo prioridades e limites sobre o uso dos recursos pelos usuários e seus aplicativos.\nIV. Em um Sistema Operacional distribuído, os recursos de cada computador estão disponíveis a todos na rede, de forma transparente aos usuários.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V, IV: F." },
+        { "letter": "B", "text": "I: F, II: V, III: V, IV: F." },
+        { "letter": "C", "text": "I: F, II: F, III: V, IV: V." },
+        { "letter": "D", "text": "I: V, II: F, III: F, IV: V." },
+        { "letter": "E", "text": "I: F, II: V, III: F, IV: V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Desenvolvimento Ágil é marcado por uma série de características.\nUma dessas características é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Modelo Epiral." },
+        { "letter": "B", "text": "Modelo Incremental." },
+        { "letter": "C", "text": "Modelo em Cascata." },
+        { "letter": "D", "text": "Extreming Programing (XP)." },
+        { "letter": "E", "text": "Rapid Application Development (RAD)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePages": [16, 17, 18],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o código a seguir, o que deve ser retornado no arquivo findLogin.php\n\nConsidere que o propósito do programa findLogin.php seja validar o usuário e senha.\n\nA sentença que irá entrar na linha 10, tendo como finalidade retornar as informações do banco de dados, é",
+      "images": [],
+      "codeBlocks": [
+        {
+          "language": "html",
+          "content": "<html>\n  <head>\n    <meta charset = \"utf-8\"/>\n    <title>Cadastro de Conteúdos</title>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"css/estilo.css\">\n    <script src=\"jquery-3.3.1.js\"></script>\n    <script type=\"text/javascript\">\n      $(document).ready(function() //jquery\n      {\n        $('#btnEntrar').click(function(e)\n        {\n          var login = document.getElementsByName(\"login\")[0].value;\n          var senha = document.getElementsByName(\"senha\")[0].value;\n          $.getJSON( \"findLogin.php\", { login: login, senha: senha } )\n          .done(function( dados ) {\n            if (dados.length > 0)\n            {\n              $.each(dados, function(i, obj)\n              {\n                $(location).attr('href', 'menuMain.html');\n              })\n            }\n            else\n            {\n              alert(\"Usuário não encontrado!\");\n            }\n          })\n        })\n      });\n    </script>\n  </head>\n  <body>\n    <div id=\"tela_login\">\n      <form method=\"POST\" name=\"FLogin\" id=\"FLogin\">\n        <br>\n        <h4><center> Cadastro de Conteúdo </center></h4>\n        Login: <input type=\"text\" name=\"login\"></p>\n        Senha: <input type=\"password\" name=\"senha\"> </p>\n        <input type=\"button\" value=\"Entrar\" id=\"btnEntrar\"/>\n      </form>\n      <div id=\"mensagem\"></div>\n    </div>\n  </body>\n</html>",
+          "placement": "inline",
+          "inlineIndex": 0
+        },
+        {
+          "language": "php",
+          "caption": "findLogin.php",
+          "content": "1  <?php\n2  require_once('dbConn.php');\n3  $login = $_GET['login'];\n4  $senha = $_GET['senha'];\n5  $sql = \"SELECT login, senha, administrador, codColegio FROM usuario\n6  WHERE login='\".$login.\"' and senha='\".$senha.\"';// and administrador=1\";\n7  $stmt = $pdo->prepare($sql);\n8  $result=$stmt->execute();\n9\n10 $pdo = null;\n11 ?>",
+          "placement": "inline",
+          "inlineIndex": 1
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "return json_decode($stmt->fetchAll(PDO::FETCH_ASSOC));" },
+        { "letter": "B", "text": "return json_encode($stmt->fetchAll(PDO::FETCH_ASSOC));" },
+        { "letter": "C", "text": "echo json_decode($stmt->fetchAll(PDO::FETCH_ASSOC));" },
+        { "letter": "D", "text": "echo json_encode($stmt->fetchAll(PDO::FETCH_ASSOC));" },
+        { "letter": "E", "text": "foreach ($stmt as $row) echo json_encode($row['login']);" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O indexamento é uma maneira comum de melhorar o desempenho do acesso aos dados no banco de dados. Um índice permite que o servidor de banco de dados localize e recupere linhas específicas de uma tabela muito mais rápido do que seria possível sem um índice.\nOs índices também adicionam sobrecarga, portanto devem ser usados de maneira sensata.\nRelacione as colunas a seguir:\nColuna I:\n1. BTree\n2. Hash\n3. Gin\n4. BRIN\n\nColuna II:\n( ) Armazenam resumos sobre os valores armazenados em intervalos de blocos físicos consecutivos de uma tabela\n( ) São \"índices invertidos\" que são apropriados para valores de dados que contêm vários componentes, como matrizes\n( ) Podem manipular consultas de igualdade e alcance em dados que podem ser classificados em algumas ordenações\n( ) Só podem manipular comparações simples de igualdade\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3, 4." },
+        { "letter": "B", "text": "2, 1, 4, 3." },
+        { "letter": "C", "text": "2, 3, 4, 1." },
+        { "letter": "D", "text": "3, 4, 2, 1." },
+        { "letter": "E", "text": "4, 3, 1, 2." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As tecnologias de armazenamento NAS, DAS e SAN são frequentemente utilizadas em datacenters e infraestruturas de TI. Sobre essas tecnologias, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "NAS possui sistema operacional próprio." },
+        { "letter": "B", "text": "SAN é dedicada a apenas um computador." },
+        { "letter": "C", "text": "NAS são usados em geral para backup pessoal." },
+        { "letter": "D", "text": "DAS é restrito a apenas um HD de alta capacidade." },
+        { "letter": "E", "text": "DAS podem ser conectados a vários computadores ao mesmo tempo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePages": [18, 19],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o código a seguir, escrito em Python versão 3.10.12:\n\nSerá impresso",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "professores = [[\"ana\",\"luiza\"], \"bruno\", \"carla\", \"daniel\", [\"eduardo\", \"felipe\"]]\nfor i in range(0, len(professores), 2):\n    print(professores[i][0], end=' ')",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "ana b c" },
+        { "letter": "B", "text": "ana c Eduardo" },
+        { "letter": "C", "text": "['ana', 'luiza'] bruno carla" },
+        { "letter": "D", "text": "ana ana b b c c d d eduardo Eduardo" },
+        { "letter": "E", "text": "['ana', 'luiza'] carla ['eduardo', 'felipe']" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado um arquivo de inicialização chamado aplicacao.ini gravado no diretório da aplicação:\n\nA sequência de comandos da linguagem Delphi que irá ler as informações do arquivo aplicacao.ini, considerando o uso da biblioteca IniFiles, é:",
+      "images": [],
+      "codeBlock": {
+        "language": "ini",
+        "content": "[PARAMETROS]\nSERVIDOR=127.0.0.1\nLOCAL=C:\\SISTEMA\nPORTA=1234",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "var I: TIniFile;\nI:=TIniFile.Create(ExtractFilePath(Application.ExeName)+'aplicacao.ini');\nServidor:=I.Read('PARAMETROS','SERVIDOR');\nLocal:=I.Read('PARAMETROS','LOCAL');\nPorta:=I.Read('PARAMETROS','PORTA'');" },
+        { "letter": "B", "text": "var I: TIniFile;\nI:=TIniFile.Open(ExtractFilePath(Application.ExeName)+'aplicacao.ini');\nServidor:=I.ReadString('PARAMETROS','SERVIDOR','');\nLocal:=I.ReadString('PARAMETROS','LOCAL','');\nPorta:=I.ReadString('PARAMETROS','PORTA','');" },
+        { "letter": "C", "text": "var I: TIniFile;\nI:=TIniFile.Open(ExtractFilePath(Application.ExeName)+'aplicacao.ini');\nServidor:=I.Read('PARAMETROS','SERVIDOR','');\nLocal:=I.Read('PARAMETROS','LOCAL','');\nPorta:=I.Read('PARAMETROS','PORTA','');" },
+        { "letter": "D", "text": "var I: TIniFile;\nI:=TIniFile.Open(ExtractFilePath(Application.ExeName)+'aplicacao.ini');\nServidor:=I.ReadString('PARAMETROS.SERVIDOR');\nLocal:=I.ReadString('PARAMETROS.LOCAL');\nPorta:=I.ReadString('PARAMETROS.PORTA');" },
+        { "letter": "E", "text": "var I: TIniFile;\nI:=TIniFile.Create(ExtractFilePath(Application.ExeName)+'aplicacao.ini');\nServidor:=I.ReadString('PARAMETROS','SERVIDOR','');\nLocal:=I.ReadString('PARAMETROS','LOCAL','');\nPorta:=I.ReadString('PARAMETROS','PORTA','');" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePages": [19, 20],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A virtualização é um processo que permite a utilização mais eficiente do hardware físico do computador e é a base da cloud computing.\nRelacione as colunas, em que os tipos de virtualizações estão presentes na coluna I e as características de três delas estão presentes na coluna II:\nColuna I (Tipos de Virtualização):\n1. da área de trabalho\n2. de rede\n3. de armazenamento\n4. de dados\n5. de aplicativos\n6. de data center\n7. de CPU\n8. de GPU\n9. de Linux\n10. de cloud\n\nColuna II (Características):\n( ) é a tecnologia fundamental que viabiliza hypervisores, máquinas virtuais e sistemas operacionais\n( ) oferece uma variedade de serviços aos clientes, como: Infraestrutura como um serviço (IaaS); Plataforma como um serviço (PaaS); Software como serviço (SaaS)\n( ) ferramentas desse tipo de virtualização criam uma camada de software entre os aplicativos acessando os dados e os sistemas que armazenam esses dados. A camada converte uma solicitação ou consulta de dados de um aplicativo conforme necessário e retorna resultados que podem abranger vários sistemas\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5, 1, 6." },
+        { "letter": "B", "text": "7, 10, 4." },
+        { "letter": "C", "text": "9, 5, 1." },
+        { "letter": "D", "text": "9, 2, 5." },
+        { "letter": "E", "text": "10, 2, 3." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre virtualização e conteinerização, foram feitas as seguintes afirmativas:\nI. A virtualização permite que os recursos de hardware de um único computador, como processadores, memória, armazenamento, entre outros, sejam divididos em diversos computadores virtuais, chamados de máquinas virtuais (VMs).\nII. A tecnologia de virtualização permite que diversos sistemas operacionais e aplicativos de software sejam executados simultaneamente e compartilhem os recursos de um único computador físico.\nIII. Um contêiner cria um único pacote de software executável que empacota o código do aplicativo e todos os arquivos de configuração, as bibliotecas e as dependências relacionadas que são necessárias para sua execução. Como as VMs, os contêineres são integrados com uma cópia do SO.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: F, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: F." },
+        { "letter": "D", "text": "I: V, II: F, III: F." },
+        { "letter": "E", "text": "I: V, II: V, III: F." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma rede virtual privada (VPN) é uma conexão criptografada com a Internet que busca garantir a integridade e segurança extra dos dados.\nIsso é feito por meio de algoritmos de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TCP." },
+        { "letter": "B", "text": "UDP." },
+        { "letter": "C", "text": "Hash." },
+        { "letter": "D", "text": "Ordenação." },
+        { "letter": "E", "text": "Roteamento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePages": [20, 21],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Criptografia em segurança virtual é a conversão de dados de um formato legível em um formato codificado. Os dados criptografados só podem ser lidos ou processados depois de serem descriptografados. Há dois métodos de criptografia de dados disponíveis hoje em dia: simétrico e assimétrico.\nSobre os dois tipos de algoritmos que podem ser usados com a criptografia de dados, simétrica e assimétrica, associe os itens:\n1. Simétrico\n2. Assimétrico\n\n( ) Criptografia DES\n( ) Criptografia 3DES\n( ) Criptografia RSA\n( ) Criptografia RC4\n( ) Criptografia Twofish\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 1, 2, 1, 1." },
+        { "letter": "B", "text": "1, 2, 2, 1, 1." },
+        { "letter": "C", "text": "2, 1, 1, 2, 2." },
+        { "letter": "D", "text": "2, 1, 2, 2, 1." },
+        { "letter": "E", "text": "2, 2, 1, 1, 2." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma conexão TCP, qualquer um dos dois processos participantes pode encerrar a conexão. Observe o esquema apresentado a seguir:\n\nSuponha que o cliente decida encerrar a conexão conforme é mostrado. O processo da aplicação cliente emite um comando para fechar. Isso faz que o TCP cliente envie um segmento TCP especial ao processo servidor, cujo bit de flag no cabeçalho do segmento denominado ... I ..., tem valor 1. Quando o servidor recebe esse segmento, envia de volta ao cliente um segmento de reconhecimento. O servidor então envia seu próprio segmento de encerramento, que tem o bit ... II ... ajustado em 1.\nOs campos ... I ... e ... II ..., estão corretamente preenchidos, respectivamente, pelos termos",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-analista-ti/assets/q62-conexao-tcp.png",
+          "alt": "Esquema de encerramento de conexão TCP entre Cliente e Servidor",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "RST, SYN." },
+        { "letter": "B", "text": "RST, PSH." },
+        { "letter": "C", "text": "SYN, FIN." },
+        { "letter": "D", "text": "FIN, SYN." },
+        { "letter": "E", "text": "FIN, FIN." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePages": [21, 22],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado o script de criação da tabela funcionário no banco de dados Postgres:\n\nEsse script visa a obter o custo de pessoal (soma dos salários, incluindo o salário do gerente) e a quantidade de funcionários sob uma gerência (incluindo o gerente).\nAssinale a alternativa que apresenta a sentença que extrai (em uma linha) o custo de pessoal e a quantidade de funcionários da gerência identificada com o campo id=1",
+      "images": [],
+      "codeBlock": {
+        "language": "sql",
+        "content": "create table funcionario\n(id smallint,\nnome varchar(80),\nsalario numeric(18,3),\nsuperior_id bigint);\nALTER TABLE funcionario ADD CONSTRAINT pk_funcionario PRIMARY KEY (id);",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "select sum(salario) as salario_total, count(id) as total_funcionarios\nfrom funcionario\nwhere id in (select id from funcionario f where f.superior_id=1)\nUNION ALL\nselect salario, count(id) from funcionario where id=1\ngroup by salario, id" },
+        { "letter": "B", "text": "select sum(salario) as salario_total, count(id) as total_funcionarios from funcionario where id=1;" },
+        { "letter": "C", "text": "select sum(salario) as salario_total, count(id) as total_funcionarios\nfrom funcionario\nwhere id in (select id from funcionario f where f.superior_id=1);" },
+        { "letter": "D", "text": "with recursive arvore_funcionarios (id, nome, salario) as\n( select id, nome, salario from funcionario where id=1\nUNION ALL\nselect funcionario.id, funcionario.nome, funcionario.salario from funcionario\nINNER JOIN arvore_funcionarios ON funcionario.superior_id = arvore_funcionarios.id )\nselect sum(salario) as salario_total, count(id) as total_funcionarios from arvore_funcionarios;" },
+        { "letter": "E", "text": "select sum(salario) as salario_total, count(id) as total_funcionarios\nfrom funcionario\nwhere id in (select id from funcionario f where f.superior_id=1)\nUNION ALL\nselect salario, count(id) from funcionario where id=1" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere uma aplicação, como em supercomputadores, em que o desempenho e a capacidade são as principais preocupações. A confiabilidade, a disponibilidade e os mecanismos de paridade não são necessários.\nDe acordo com os níveis de RAID elencados, a alternativa que melhor atende à demanda desta aplicação será",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAID 0." },
+        { "letter": "B", "text": "RAID 1." },
+        { "letter": "C", "text": "RAID 3." },
+        { "letter": "D", "text": "RAID 4." },
+        { "letter": "E", "text": "RAID 5." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePages": [22, 23],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre paralelismo e concorrência, foram feitas as seguintes afirmativas:\nI. Paralelismo: Conjunto de tarefas sendo executadas de forma intercalada em um mesmo intervalo de tempo. É uma forma de lidar com muitas coisas ao mesmo tempo e está ligado a forma de se estruturar tarefas.\nII. Concorrência: Execução simultânea de um conjunto de tarefas, que podem ou não estar relacionadas. É uma forma de fazer muitas coisas ao mesmo tempo e está ligado a forma de se executar tarefas.\nIII. Múltiplos processos, ou processos independentes, é uma maneira simples e sem vínculo de se implementar o paralelismo.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: F, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: F." },
+        { "letter": "D", "text": "I: V, II: F, III: F." },
+        { "letter": "E", "text": "I: V, II: V, III: F." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o conjunto de comandos SQL a seguir:\n\nO resultado obtido pela execução desse conjunto é",
+      "images": [],
+      "codeBlock": {
+        "language": "sql",
+        "content": "CREATE TABLE CLIENTE (COD_CLI INT, NOME CHAR(10));\nINSERT INTO CLIENTE (COD_CLI, NOME)\nVALUES(1, 'PAULO');\nINSERT INTO CLIENTE (COD_CLI, NOME)\nVALUES(2, 'PEDRO');\n\nCREATE TABLE VENDA (COD_VENDA INT,COD_CLI INT, COD_PROD INT, QUANTIDADE INT);\nINSERT INTO VENDA(COD_VENDA, COD_CLI, COD_PROD, QUANTIDADE)\nVALUES(1, 1, 1, 1);\nINSERT INTO VENDA(COD_VENDA, COD_CLI, COD_PROD, QUANTIDADE)\nVALUES(2, 2, 2, 2);\nINSERT INTO VENDA(COD_VENDA, COD_CLI, COD_PROD, QUANTIDADE)\nVALUES(3, 1, 3, 3);\nINSERT INTO VENDA(COD_VENDA, COD_CLI, COD_PROD, QUANTIDADE)\nVALUES(4, 2, 4, 3);\n\nSELECT SUM(V.QUANTIDADE)\nFROM CLIENTE C, VENDA V\nWHERE\nC.COD_CLI = V.COD_CLI\nGROUP BY C.COD_CLI\nHAVING SUM(V.QUANTIDADE) NOT IN(4, 6, 7, 8)",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "5" },
+        { "letter": "B", "text": "4" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "2" },
+        { "letter": "E", "text": "1" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePages": [23, 24],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dado o código incompleto em PHP a seguir:\n\nDado um conjunto de comandos que, colocados em uma sequência lógica entre as linhas 14 e 19, irá retornar uma consulta do banco de dados:\na. $sql = \"SELECT id, descricao FROM turma where idescola= :escola\";\nb. $sql = \"SELECT id, descricao FROM turma Where idescola=\".$_GET['escola'];\nc. $stmt->bindParam(':escola', $escola, PDO::PARAM_INT);\nd. $stmt = $pdo->prepare($sql);\ne. $stmt->execute();\nf. stmt = $pdo->query($sql);\nForam propostas as seguintes sequências de comandos necessárias:\n1. a, d, c, e.\n2. a, d, c, f.\n3. b, d, c, f.\n4. b, f.\nAs sequências corretas são",
+      "images": [],
+      "codeBlock": {
+        "language": "php",
+        "content": "1  <?php\n2  $host = 'localhost';\n3  $usuario = 'root';\n4  $senha = '';\n5  $banco = 'conteudo';\n6  $dsn = \"mysql:host={$host};port=3306;dbname={$banco};\";\n7  try {\n8    $pdo = new PDO($dsn, $usuario, $senha);\n9  }\n10 catch (PDOException $e) {\n11   die($e->getMessage());\n12 }\n13 $escola = $_GET['escola'];\n14\n15\n16\n17\n18\n19\n20 echo json_encode($stmt->fetchAll(PDO::FETCH_ASSOC));\n21 $pdo = null;\n22 ?>",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "1 e 2." },
+        { "letter": "B", "text": "1, 2 e 3." },
+        { "letter": "C", "text": "1, 2 e 4." },
+        { "letter": "D", "text": "1, 3 e 4." },
+        { "letter": "E", "text": "2, 3 e 4." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePages": [24, 25],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com o objetivo de identificar os ativos da organização e definir as devidas responsabilidades pela proteção dos mesmos, um gestor de TI decidiu tomar por base as normas ABNT NBR ISO/IEC 27001:2013 e ABNT NBR ISO/IEC 27002:2013.\nSobre as recomendações apresentadas nas normas, foram feitas as seguintes afirmativas:\nI. Os ativos associados com informação devem ser identificados, e um inventário destes ativos deve ser estruturado e mantido. Fica facultada a identificação dos ativos associados com os recursos e processamento da informação.\nII. Os ativos mantidos no inventário devem ter um proprietário.\nIII. Todos os funcionários e partes externas devem devolver todos os ativos da organização que estejam em sua posse após o encerramento de suas atividades, do contrato ou acordo.\nAo considerarmos as afirmativas como verdadeiras ou falsas, a sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I: V, II: F, III: V." },
+        { "letter": "B", "text": "I: F, II: V, III: V." },
+        { "letter": "C", "text": "I: F, II: F, III: F." },
+        { "letter": "D", "text": "I: V, II: F, III: F." },
+        { "letter": "E", "text": "I: V, II: V, III: F." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere que Ana deseja enviar uma mensagem para Bruno com seu texto cifrado. Para tal, Ana utiliza uma chave como entrada para um algoritmo de criptografia. Este algoritmo recebe a mensagem e a chave, produzindo um texto cifrado como saída. Bruno, por sua vez, ao receber o texto cifrado, fornece uma chave e o texto cifrado ao algoritmo de decriptação, produzindo assim o texto aberto original como saída. Nesta estratégia adotada, as chaves de Ana e Bruno são idênticas e secretas. Observe o esquema a seguir:\n\nO algoritmo que melhor se aplica com base no tipo de criptografia empregado é",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-analista-ti/assets/q69-criptografia-simetrica.png",
+          "alt": "Esquema de criptografia simétrica entre Ana e Bruno com chave secreta idêntica",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "DES" },
+        { "letter": "B", "text": "DSA" },
+        { "letter": "C", "text": "ECC" },
+        { "letter": "D", "text": "RSA" },
+        { "letter": "E", "text": "Diff-Hellman" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Pedro, um analista de TI, trabalhava em uma branch local onde realizou um commit ao executar o comando git commit -m 'Insere cadastro de professores'. No entanto, esse commit foi feito de forma precipitada visto que Pedro esqueceu de adicionar um arquivo arquivo_esquecido.txt. Logo em seguida, Pedro executou o comando git add arquivo_esquecido.txt.\nO comando utilizado para que se possa refazer o commit, adicionando o arquivo esquecido, será",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "git rebase" },
+        { "letter": "B", "text": "git cherry-pick" },
+        { "letter": "C", "text": "git push --force" },
+        { "letter": "D", "text": "git commit --amend" },
+        { "letter": "E", "text": "git reset --soft HEAD~0" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q71",
+      "number": 71,
+      "sourcePages": [25, 26],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A rede sem fio é uma rede de comunicação sem cabo por onde a transmissão de dados é realizada através de ondas.\nRelacione as colunas:\nColuna I:\n1. WPAN\n2. WLAN\n3. WMAN\n4. WWAN\n\nColuna II:\n( ) O alcance dessas redes chega a dezenas de metros e, em geral, podem alcançar os 60 metros de distância com qualidade e estabilidade de sinal. Essas redes usam ondas de rádio para transmitir o sinal de internet\n( ) As redes desse tipo são de curta distância. Variam de alguns centímetros para alguns metros de distância. Os tipos mais comuns desse tipo de redes usam infravermelho e Bluetooth como forma de conexão\n( ) Não usam sinais de radiofrequência comuns. O método de transmissão usado se vale da criptografia 3G UMTS, que fornece uma robusta camada de segurança aos dados que trafegam na rede\n( ) No geral, os sinais de rádio dessas redes percorrem cerca de 4 ou 5 km. São ótimos para interligar cidades vizinhas ou áreas metropolitanas à capital do estado. A aplicação mais comum desta rede é para fornecer uma rede privada para empresas\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 4, 3." },
+        { "letter": "B", "text": "2, 1, 3, 4." },
+        { "letter": "C", "text": "2, 1, 4, 3." },
+        { "letter": "D", "text": "2, 4, 1, 3." },
+        { "letter": "E", "text": "4, 2, 3, 1." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q72",
+      "number": 72,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para manter o sistema alinhado com a estratégia e sintonizado com o ambiente, é crucial compartilhar informações e feedback de forma coerente entre todos os componentes. Assim, um sistema de entrega de valor funciona com mais eficácia.\nA figura a seguir ilustra um modelo de fluxo de informações:\n\nFonte: Guia de Conhecimento em Gerenciamento de Projetos, GUIA PMBOK 7.ª edição E O Padrão de Gerenciamento de Projetos. Disponível em: http://www.pmi.org. Acesso em: 31.out.2023. Modificado.\nCom base neste modelo, os campos ... I ... e ... II ... estão correta e respectivamente preenchidos pelos termos",
+      "images": [
+        {
+          "src": "/data/exams/cpii-26-2023-analista-ti/assets/q72-fluxo-informacoes-pmbok.png",
+          "alt": "Modelo de fluxo de informações de entrega de valor do PMBOK 7ª edição",
+          "placement": "inline",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Produto, Portfólios." },
+        { "letter": "B", "text": "Portfólios, Produto." },
+        { "letter": "C", "text": "Programas e Projetos, Produto." },
+        { "letter": "D", "text": "Portfólios, Programas e Projetos." },
+        { "letter": "E", "text": "Programas e Projetos, Portfólios." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q73",
+      "number": 73,
+      "sourcePages": [26, 27],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um usuário do sistema operacional Linux executou com sucesso uma série de três comandos. Esses comandos são apresentados a seguir na ordem em que foram executados. No entanto, o segundo comando está sendo omitido, tendo sua instrução substituída por ...II...\n\nConsiderando os resultados apresentados, o segundo comando executado pelo usuário foi",
+      "images": [],
+      "codeBlock": {
+        "language": "bash",
+        "content": "~$ ls\narquivo1.txt arquivo2.txt arquivo3.txt diretorio1 diretorio2\n~$ ...II...\n~$ ls\ndiretorio1 diretorio2",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "cd" },
+        { "letter": "B", "text": "ls *.txt" },
+        { "letter": "C", "text": "rm *.txt" },
+        { "letter": "D", "text": "rmdir /s /q" },
+        { "letter": "E", "text": "del arquivo1.txt arquivo2.txt arquivo3.txt" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q74",
+      "number": 74,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre unidades de medida relativas em CSS, relacione as colunas a seguir, em que declarações CSS estão presentes na coluna I e os conceitos sobre tais unidades de medida na coluna II:\nColuna I (Declarações):\n1: font-size: 2em;\n2: margin: 2rem;\n3: padding: 2em;\n\nColuna II (Conceitos):\n( ) Relativo ao font-size do próprio elemento\n( ) Relativo ao font-size da raiz do documento\n( ) Relativo ao font-size do elemento-pai\nA sequência correta obtida é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 2, 3." },
+        { "letter": "B", "text": "1, 3, 2." },
+        { "letter": "C", "text": "2, 3, 1." },
+        { "letter": "D", "text": "3, 1, 2." },
+        { "letter": "E", "text": "3, 2, 1." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q75",
+      "number": 75,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o código a seguir:\n\nSerá impresso na tela",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "import re\nfrom collections import Counter\ndef x(text):\n    nonPunct = re.compile('.*[A-Za-z0-9].*')\n    filtered = [w for w in text if nonPunct.match(w)]\n    counts = Counter(filtered)\n    return len(counts)\nprint (x(\"Pedro II\"))",
+        "placement": "inline",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "6" },
+        { "letter": "C", "text": "8" },
+        { "letter": "D", "text": "7" },
+        { "letter": "E", "text": "nada, pois há erro no código." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

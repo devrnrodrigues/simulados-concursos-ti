@@ -1,0 +1,917 @@
+{
+  "examId": "pr4-ufrj-491-2023-tecnico-ti-desenvolvimento",
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Em uma campanha do governo do Estado do Acre a respeito da importância da vacinação contra a Covid-19, foi divulgado um cartaz com a seguinte mensagem: “Quem não se vacina, vacila.”\n\nConsiderando o objetivo da campanha, o autor elabora a mensagem a partir do apelo para:",
+      "options": [
+        { "letter": "A", "text": "a luxúria." },
+        { "letter": "B", "text": "a avareza." },
+        { "letter": "C", "text": "a soberba." },
+        { "letter": "D", "text": "a inveja." },
+        { "letter": "E", "text": "a gula." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase que apresenta INADEQUAÇÃO gramatical.",
+      "options": [
+        { "letter": "A", "text": "Deve-se atentar para o cálculo das horas ministradas e das datas de início e término do curso em relação à carga horária da turma." },
+        { "letter": "B", "text": "O preenchimento do formulário é de responsabilidade do candidato e não lhe será entregue outro em caso de erro." },
+        { "letter": "C", "text": "A assinatura do documento somente é possível se o interessado tiver cadastrado como usuário externo no Sistema Eletrônico de Informações (SEI)." },
+        { "letter": "D", "text": "Informamos que a Resolução CEPG nº 219/2023, de 13 de julho de 2023, foi publicada em Boletim de Serviço Eletrônico UFRJ (BUFRJ) na mesma data e está disponível no portal da Pró-Reitoria de Pós-Graduação e Pesquisa." },
+        { "letter": "E", "text": "Os eventos festivos e as atividades da UFRJ, anteriormente marcados à publicação da Portaria nº 3.814, de 17 de julho de 2023, serão mantidos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A linguagem informal pode ser utilizada em alguns gêneros de textos jornalísticos a depender do público alvo a que se destinam. Assinale a frase em que ocorre linguagem informal.",
+      "options": [
+        { "letter": "A", "text": "É necessário buscar ajuda nos primeiros dias de sintoma, pois o atendimento rápido é fundamental inclusive para evitar morte do indivíduo picado pelo carrapato-estrela." },
+        { "letter": "B", "text": "Pesquisa da Secretaria de Meio Ambiente mostrou que há infestações de carrapatos em áreas não habitadas por capivaras." },
+        { "letter": "C", "text": "Os sintomas repentinos da febre maculosa são febre, que dura geralmente de duas a três semanas, dor de cabeça, calafrios e congestão das conjuntivas." },
+        { "letter": "D", "text": "Pesquisadores acham que as capivaras são os principais hospedeiros do carrapato-estrela, transmissor da febre maculosa brasileira." },
+        { "letter": "E", "text": "Entre 2011 e 2021, por exemplo, foram confirmadas 717 mortes por febre maculosa no Brasil." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Leia o título de um texto publicado, em 16 de junho de 2023, no portal www.uol.com.br: “Sexo ou smartphone? Estudo mostra que as novas gerações preferem a segunda opção”.\n\nAssinale a frase que apresenta reescrita gramaticalmente correta e coerente para a substituição do termo “a segunda opção” no contexto citado.",
+      "options": [
+        { "letter": "A", "text": "Estudo mostra que as novas gerações preferem este último." },
+        { "letter": "B", "text": "Estudo mostra que as novas gerações preferem este do que aquele." },
+        { "letter": "C", "text": "Estudo mostra que as novas gerações preferem aquele a este." },
+        { "letter": "D", "text": "Estudo mostra que as novas gerações preferem aquele último." },
+        { "letter": "E", "text": "Estudo mostra que as novas gerações preferem aquele do que este." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Leia a seguinte passagem da obra “O profeta”, do escritor libanês Khalil Gibran:\n\nEntão um homem rico disse: “Fala-nos da dádiva!”\nE ele respondeu:\n“Vós pouco dais quando dais vossas posses.\nÉ quando dais de vós próprios que realmente dais.\nPois o que são vossas posses senão coisas que guardais por medo de precisardes delas amanhã?\n[...]”\n\nNa passagem acima, a “dádiva” tratada pelo autor refere-se à:",
+      "options": [
+        { "letter": "A", "text": "singularidade de caráter." },
+        { "letter": "B", "text": "generosidade humana." },
+        { "letter": "C", "text": "liberdade de vida." },
+        { "letter": "D", "text": "resiliência cotidiana." },
+        { "letter": "E", "text": "esperança por um futuro melhor." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase em que o termo sublinhado NÃO foi utilizado segundo a gramática tradicional.",
+      "options": [
+        { "letter": "A", "text": "Stonehenge é um ponto turístico onde o turista pode sentir uma energia diferenciada." },
+        { "letter": "B", "text": "O aluno não sabia onde deveria ir para solicitar o cancelamento da matrícula." },
+        { "letter": "C", "text": "A entrega estaria garantida para o horário marcado se os produtos estivessem onde deveriam ter sido armazenados." },
+        { "letter": "D", "text": "É necessário recomeçar a vida de onde a pessoa está para que o sucesso seja atingido mais rapidamente." },
+        { "letter": "E", "text": "Nossa alegria não depende do lugar onde estamos, mas de hábitos e atitudes que temos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Para cada frase a seguir, foi sugerida a substituição da locução adverbial sublinhada por um advérbio. Assinale a opção em que o advérbio proposto mantém a equivalência semântica da locução adverbial.",
+      "options": [
+        { "letter": "A", "text": "O servidor deixou a sala de reuniões sem mais nem menos. > repentinamente" },
+        { "letter": "B", "text": "Poucas pessoas pretendem trabalhar do lado de lá da ponte. > aquém" },
+        { "letter": "C", "text": "Deixe os formulários assinados neste lugar. > ali" },
+        { "letter": "D", "text": "Amarei você para sempre! > irremediavelmente" },
+        { "letter": "E", "text": "Os candidatos esperavam em vão a divulgação do resultado naquele dia. > vagamente" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Muitas palavras podem apresentar relações semânticas específicas entre si, como oposição, sequência, associação, lugar, entre outras. Assinale a opção em que os dois pares de substantivos associados apresentam relação semântica de associação.",
+      "options": [
+        { "letter": "A", "text": "Formiga está para trabalho assim como chuva está para pluviômetro." },
+        { "letter": "B", "text": "Leão está para animal assim como médico está para doença." },
+        { "letter": "C", "text": "Novembro está para dezembro assim como estrela está para constelação." },
+        { "letter": "D", "text": "Teologia está para religião assim como pecado está para padre." },
+        { "letter": "E", "text": "Teatro está para palco assim como chegada está para saída." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a opção em que o termo sublinhado apresenta INADEQUAÇÃO de uso.",
+      "options": [
+        { "letter": "A", "text": "A professora não fazia outra coisa na reunião, se não criticar os procedimentos administrativos." },
+        { "letter": "B", "text": "Quase ninguém na reunião estava a fim de escutar as justificativas do superintendente." },
+        { "letter": "C", "text": "A cerca de trezentos metros do hospital, havia um restaurante." },
+        { "letter": "D", "text": "A demora para a tramitação do processo não tinha nada a ver com a demanda do setor." },
+        { "letter": "E", "text": "Alguns estudantes não sabiam por que não receberam o auxílio em julho." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase que NÃO apresenta desvio formal de regência.",
+      "options": [
+        { "letter": "A", "text": "Infelizmente não pude assistir o primeiro jogo da seleção feminina de futebol." },
+        { "letter": "B", "text": "Os alunos que não obedeciam o regimento não sofriam nenhum tipo de punição." },
+        { "letter": "C", "text": "Essas ações visam o acesso de qualquer indivíduo aos cursos de pós-graduação." },
+        { "letter": "D", "text": "O superintendente comunicou os servidores de que não haveria atraso do abono pecuniário." },
+        { "letter": "E", "text": "Os refugiados africanos queriam partir rumo a uma nova vida e esquecer de tudo que viveram." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Leia o título de uma notícia veiculada no jornal “O Globo”, em 24 de julho de 2023: “Ex-PM ‘Bebezão’, réu da chacina de Vigário Geral, passou duas décadas foragido, até a prescrição do crime”.\n\nA respeito da estrutura e dos sentidos veiculados pela notícia, assinale a afirmativa INCORRETA.",
+      "options": [
+        { "letter": "A", "text": "O termo “foragido” refere-se a “Ex-PM ‘Bebezão’”." },
+        { "letter": "B", "text": "O termo “réu da chacina de Vigário Geral” está entre vírgulas por ser aposto explicativo." },
+        { "letter": "C", "text": "O termo “Ex-PM” poderia ser substituído por “Ex-policial” sem prejuízo de hifenização." },
+        { "letter": "D", "text": "A preposição “até” denota limite espacial em relação ao termo “Vigário Geral”." },
+        { "letter": "E", "text": "A substituição de “duas décadas” por “vinte anos” não altera os sentidos originais do texto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a opção em que todas as palavras devem ser acentuadas graficamente.",
+      "options": [
+        { "letter": "A", "text": "torax / hifen / cateter / parabens" },
+        { "letter": "B", "text": "adolescencia / decano / gratuito / melancia" },
+        { "letter": "C", "text": "ideia / ferteis / condor / barbarie" },
+        { "letter": "D", "text": "nuvem / filatelia / enjoo / itens" },
+        { "letter": "E", "text": "polen / tenis / camera / ambar" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase em que o pronome relativo foi corretamente utilizado.",
+      "options": [
+        { "letter": "A", "text": "Ela foi uma servidora quem sempre admirei." },
+        { "letter": "B", "text": "O apartamento que moro não é tão grande quanto o seu." },
+        { "letter": "C", "text": "A reunião a qual fomos convidados foi cancelada." },
+        { "letter": "D", "text": "Esse é o rio o qual atravessamos para chegar até a aldeia." },
+        { "letter": "E", "text": "O processo do aluno cujo o diploma continha erro já foi tramitado para a reitoria." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase em que a retirada da(s) vírgula(s) altera o sentido básico do contexto.",
+      "options": [
+        { "letter": "A", "text": "A nova sede do instituto terá, também, três salas com equipamento audiovisual exclusivas para reuniões e defesas de trabalhos de pós-graduação." },
+        { "letter": "B", "text": "Ao lado do restaurante, foram construídas duas quadras poliesportivas." },
+        { "letter": "C", "text": "Todo o material inventariado, depois do período definido, será desconsiderado." },
+        { "letter": "D", "text": "Serão apresentados os resultados das pesquisas, juntamente aos artigos recentemente publicados em periódicos internacionais." },
+        { "letter": "E", "text": "Serão exibidos pôsteres, que mostram a realidade e a cultura dos habitantes locais." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase em que a forma verbal destacada denota ação presente.",
+      "options": [
+        { "letter": "A", "text": "Não expeçamos os diplomas sem o aval do setor responsável pela verificação documental." },
+        { "letter": "B", "text": "Esperemos que as novas medidas otimizem o fluxo processual no setor." },
+        { "letter": "C", "text": "Não ficamos satisfeitos com o que foi decidido na reunião de ontem." },
+        { "letter": "D", "text": "Vamos ao laboratório para fazer análise das lâminas somente amanhã." },
+        { "letter": "E", "text": "Vimos ao subsolo diariamente para verificar os disjuntores dos laboratórios." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Leia o título de uma reportagem veiculada no jornal “O Globo”, em 24 de julho de 2023: “Tabagismo: remédio leva um terço dos fumantes a largarem o cigarro e pode ser primeiro tratamento em 20 anos”.\n\nNesse título de reportagem, a conjunção “e” veicula valor semântico de:",
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "adversidade." },
+        { "letter": "C", "text": "conclusão." },
+        { "letter": "D", "text": "concessão." },
+        { "letter": "E", "text": "adição." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a opção em que a locução destacada apresenta valor adjetivo.",
+      "options": [
+        { "letter": "A", "text": "O caso dos agentes perpetradores das práticas criminosas evidencia total falta de escrúpulos." },
+        { "letter": "B", "text": "Alguns indivíduos sem educação conturbaram a reunião no Salão Nobre." },
+        { "letter": "C", "text": "Foram divulgados dois avisos pela manhã a respeito do ponto facultativo." },
+        { "letter": "D", "text": "Explicou-se em resumo o critério adotado pela concessão de bolsas." },
+        { "letter": "E", "text": "É obrigatório o aviso “beba com moderação” nas embalagens de bebidas alcoólicas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Leia o seguinte horóscopo do dia 26 de julho de 2023 para o signo de Leão: “Sua percepção das necessidades familiares se intensifica nessa Lua Crescente, permitindo-lhe atuar em benefício da estrutura material e emocional. Evite forçar seus limites e pratique autocuidado, preservando seu bem-estar.” (https://horoscopo.gshow.globo.com/signos/leao)\n\nConsiderando a função discursiva do texto acima, é correto classificá-lo como:",
+      "options": [
+        { "letter": "A", "text": "expressivo." },
+        { "letter": "B", "text": "preditivo." },
+        { "letter": "C", "text": "fático." },
+        { "letter": "D", "text": "normativo." },
+        { "letter": "E", "text": "informativo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a frase em que a concordância nominal NÃO é adequada.",
+      "options": [
+        { "letter": "A", "text": "A baixa umidade do ar requer cuidado e hidratação intensificadas." },
+        { "letter": "B", "text": "A baixa umidade do ar requer cuidado e hidratação intensificada." },
+        { "letter": "C", "text": "A baixa umidade do ar requer cuidado e hidratação intensificados." },
+        { "letter": "D", "text": "A baixa umidade do ar requer intensificado cuidado e hidratação." },
+        { "letter": "E", "text": "A baixa umidade do ar requer intensificada hidratação e cuidado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Assinale a opção em que a substituição do segmento sublinhado pelo termo sugerido afeta o sentido original da frase.",
+      "options": [
+        { "letter": "A", "text": "Jacaré que não se cuida vira bolsa de madame. > descuidado" },
+        { "letter": "B", "text": "O policial não liberou a documentação do veículo. > reteve" },
+        { "letter": "C", "text": "Aquele vaso decorativo era um objeto sem utilidade. > transitório" },
+        { "letter": "D", "text": "A bandeira que está na torre principal mostra o brasão da família real. > hasteada" },
+        { "letter": "E", "text": "Nessa cultura, não é proibido o casamento entre menores. > permite-se" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O regime disciplinar previsto na Lei Federal nº 8.112/1990 trata de questões relacionadas à apuração e ao julgamento de infrações praticadas por servidores, bem como das respectivas penalidades aplicáveis em caso de transgressões. As infrações disciplinares podem variar desde faltas leves até condutas mais graves.\n\nDe acordo com a Lei Federal nº 8.112/1990, são consideradas penalidades disciplinares, EXCETO:",
+      "options": [
+        { "letter": "A", "text": "multa." },
+        { "letter": "B", "text": "advertência." },
+        { "letter": "C", "text": "suspensão." },
+        { "letter": "D", "text": "demissão." },
+        { "letter": "E", "text": "cassação de aposentadoria ou disponibilidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Transparência Pública e a Lei de Acesso à Informação (Lei Federal nº 12.527/2011) estão intimamente relacionadas e têm como objetivo promover a abertura e a disponibilização de informações por parte dos órgãos e entidades públicas. Com essa legislação, o governo brasileiro se compromete a ser mais transparente e fornecer informações de interesse público, contribuindo para o fortalecimento da democracia e o combate à corrupção.\n\nNos termos desta lei, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "para o acesso a informações de interesse público, a identificação do requerente pode conter exigências que inviabilizem a solicitação, em prol da segurança da Administração Pública." },
+        { "letter": "B", "text": "qualquer interessado poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, não sendo obrigatória a identificação do requerente nem a especificação da informação requerida." },
+        { "letter": "C", "text": "o órgão ou entidade pública deverá autorizar ou conceder o acesso imediato à informação disponível." },
+        { "letter": "D", "text": "não são vedadas exigências relativas aos motivos determinantes da solicitação de informações de interesse público." },
+        { "letter": "E", "text": "no caso de informação sigilosa, não é direito do requerente obter o inteiro teor de decisão de negativa de acesso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Geral de Proteção de Dados Pessoais – LGPD (Lei Federal nº 13.709/2018) tem o papel fundamental de resguardar a privacidade e a intimidade das pessoas, buscando equilibrar a inovação tecnológica com a proteção dos dados pessoais. Com sua implementação, busca-se criar uma cultura de respeito à privacidade e ao controle dos indivíduos sobre suas informações, tornando o Brasil mais alinhado com as melhores práticas internacionais de proteção de dados pessoais.\n\nPara os fins desta lei, assinale a alternativa INCORRETA:",
+      "options": [
+        { "letter": "A", "text": "O consentimento do titular para tratamento de dados pessoais deverá referir-se a finalidades determinadas, e as autorizações genéricas para o tratamento desses dados serão nulas." },
+        { "letter": "B", "text": "Esta lei não se aplica ao tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos." },
+        { "letter": "C", "text": "É vedado o tratamento de dados pessoais mediante vício de consentimento do titular." },
+        { "letter": "D", "text": "A LGPD aplica-se a qualquer operação de tratamento realizada por pessoa natural, sendo vedada a operação de tratamento por pessoa jurídica de direito privado." },
+        { "letter": "E", "text": "O tratamento de dados pessoais cujo acesso é público deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O respeito à ética no serviço público é essencial para o bom funcionamento do Estado e para a construção de uma sociedade mais justa e democrática. O cumprimento dos princípios éticos fortalece a confiança dos cidadãos nas instituições públicas e contribui para o desenvolvimento e o progresso do país. Além disso, a ética no serviço público é fundamental para combater a corrupção e promover a accountability, garantindo que os servidores sejam responsabilizados por suas ações e decisões. De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, é dever fundamental do servidor:",
+      "options": [
+        { "letter": "A", "text": "retardar a prestação de contas, em casos específicos, visando ao interesse dos superiores hierárquicos." },
+        { "letter": "B", "text": "ter respeito à hierarquia e temor de representar, ainda que contra qualquer comprometimento indevido da estrutura em que se funda o poder estatal." },
+        { "letter": "C", "text": "comunicar a seus superiores, em até 15 dias, todo e qualquer ato ou fato contrário ao interesse público, exigindo as providências cabíveis." },
+        { "letter": "D", "text": "exercer sem moderação as prerrogativas funcionais que lhe sejam atribuídas, ainda que contrárias aos legítimos interesses dos usuários do serviço público e dos jurisdicionados administrativos." },
+        { "letter": "E", "text": "participar dos movimentos e estudos que se relacionem com a melhoria do exercício de suas funções, tendo por escopo a realização do bem comum." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A dispensa de licitação é uma exceção prevista na Lei Federal nº 8.666/1993, conhecida como Lei de Licitações e Contratos, que permite a contratação de serviços ou aquisição de bens sem a necessidade de realização de um processo licitatório. Essa dispensa está prevista em situações específicas e justificadas por lei. Nos termos da Lei Federal nº 8.666/1993, é dispensável a licitação:",
+      "options": [
+        { "letter": "A", "text": "nos casos de guerra ou grave perturbação da ordem." },
+        { "letter": "B", "text": "para a contratação de profissional de qualquer setor artístico, ainda que não seja consagrado pela opinião pública." },
+        { "letter": "C", "text": "para obras e serviços de engenharia de qualquer valor, desde que sejam de interesse da Administração Pública." },
+        { "letter": "D", "text": "para aquisição de materiais que só possam ser fornecidos por representantes comerciais exclusivos, ainda que haja viabilidade de competição." },
+        { "letter": "E", "text": "na contratação de entidades privadas, com ou sem fins lucrativos, para a implementação de tecnologias sociais de acesso à água e produção de alimentos, visando ao benefício das famílias rurais de baixa renda." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O Princípio do Devido Processo Legal é uma garantia fundamental presente no ordenamento jurídico brasileiro, que assegura que ninguém pode ser julgado ou ter seus direitos afetados sem a instauração de processo administrativo ou judicial. A observância do devido processo legal é uma garantia fundamental para proteger os direitos e liberdades individuais, evitando abusos e injustiças.\n\nA Lei Federal nº 9.784/1999 regula o processo administrativo no âmbito da Administração Pública Federal e estabelece normas básicas visando à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração. Para os fins desta lei, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "o processo administrativo pode iniciar-se somente a pedido do interessado." },
+        { "letter": "B", "text": "a Administração tem o dever de explicitamente emitir decisão nos processos administrativos e sobre solicitações e reclamações, ainda que em matéria fora de sua competência." },
+        { "letter": "C", "text": "os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando decidirem sobre processos administrativos de concurso ou seleção pública." },
+        { "letter": "D", "text": "contra decisões administrativas cabe recurso somente em face de razões de legalidade." },
+        { "letter": "E", "text": "a Administração deve revogar seus próprios atos, quando eivados de vícios de legalidade, e pode anulá-los por motivo de conveniência e oportunidade, desconsiderando os direitos adquiridos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição Federal de 1988 estabelece as bases e os princípios da Administração Pública no Brasil. Destacam-se alguns dos principais aspectos presentes na Constituição, tais como: princípios que visam garantir uma gestão pautada no interesse público; procedimentos que regem a investidura em cargos públicos; a responsabilização dos agentes por atos de improbidade administrativa; a responsabilidade fiscal e o controle externo. Pode-se afirmar que a Carta Magna estabelece as bases jurídicas para a organização e o funcionamento da Administração Pública, sendo um dos pilares do Estado Democrático de Direito.\n\nDe acordo com a Constituição Federal de 1988, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "não é garantido ao servidor público civil o direito à livre associação sindical." },
+        { "letter": "B", "text": "é vedada a acumulação remunerada de cargos públicos, sem exceção, ainda que haja compatibilidade de horários." },
+        { "letter": "C", "text": "os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei." },
+        { "letter": "D", "text": "os atos de improbidade administrativa importarão somente a suspensão dos direitos políticos do servidor." },
+        { "letter": "E", "text": "são estáveis após cinco anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Os Princípios Constitucionais Implícitos são aqueles que não estão expressamente mencionados no texto da Constituição, mas que podem ser inferidos a partir dos Princípios Explícitos, das Normas e das características do Ordenamento Jurídico brasileiro. São fundamentais para a interpretação e aplicação das normas constitucionais, preenchendo lacunas e adaptando a Carta Magna aos novos desafios e realidades sociais. É considerado Princípio Constitucional Implícito, EXCETO a:",
+      "options": [
+        { "letter": "A", "text": "proporcionalidade." },
+        { "letter": "B", "text": "dignidade da Pessoa Humana." },
+        { "letter": "C", "text": "supremacia do Interesse Público." },
+        { "letter": "D", "text": "moralidade." },
+        { "letter": "E", "text": "razoabilidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um Estatuto é um conjunto de normas e regras que regem a organização, o funcionamento e as atividades de uma entidade ou instituição. É um documento legal que estabelece direitos, deveres, responsabilidades e a estrutura interna da entidade, definindo sua atuação e relacionamento com seus membros e com terceiros. Nas universidades, o Estatuto estabelece a estrutura organizacional, a autonomia universitária, os órgãos colegiados, entre outras normas. De acordo com o Estatuto da Universidade Federal do Rio de Janeiro, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "constitui objetivo da Universidade Federal do Rio de Janeiro ministrar cursos de extensão, abertos somente à participação da comunidade acadêmica, de alunos e de funcionários." },
+        { "letter": "B", "text": "a autonomia administrativa consiste na faculdade de conferir graus, diplomas, títulos e outras dignidades universitárias." },
+        { "letter": "C", "text": "a autonomia de gestão financeira e patrimonial consiste na faculdade de indicar, em lista tríplice, os nomes para Reitor e Vice-Reitor, destinados à nomeação de um deles pela autoridade competente." },
+        { "letter": "D", "text": "a educação na Universidade Federal do Rio de Janeiro não atenderá à proscrição do tratamento desigual, por motivo de convicção filosófica, política ou religião." },
+        { "letter": "E", "text": "a autonomia didático-científica consiste na faculdade de criar, organizar, modificar e extinguir cursos, observadas a legislação vigente e as exigências do meio social, econômico e cultural." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O Corpo Social da Universidade Federal do Rio de Janeiro, formando uma comunidade para fins universitários, compreende o Corpo Docente, o Corpo Técnico-administrativo e o Corpo Discente. Nos termos do Estatuto da UFRJ, aos membros do corpo social assistem os seguintes direitos, EXCETO:",
+      "options": [
+        { "letter": "A", "text": "participar dos órgãos colegiados da Universidade Federal do Rio de Janeiro ou neles fazer-se representar na forma disposta no Estatuto e nos regimentos que dispuserem sobre a matéria." },
+        { "letter": "B", "text": "não sofrer punição, a não ser por falta devidamente verificada." },
+        { "letter": "C", "text": "dispor dos elementos necessários à execução das suas atribuições." },
+        { "letter": "D", "text": "recorrer à instância superior no âmbito universitário de ordem ou penalidade, emanada de autoridade universitária, que considere ilegal ou injusta." },
+        { "letter": "E", "text": "demonstrar urbanidade no procedimento e resguardar o prestígio e o bom nome da instituição." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o código abaixo, que foi executado em um servidor apache com php 8.2 e marque qual foi o resultado exibido.",
+      "codeBlock": {
+        "language": "php",
+        "code": "<!DOCTYPE html>\n<html>\n  <body>\n    <?php\n      function a1($z) {\n        a2($z,3);\n      }\n      function a2($i, $j){\n        for ($x = 1; $x <= $i; $x++) {\n          if( $x % $j > 0)\n            echo \"0\";\n          else\n            echo \"1\";\n        }\n      }\n      $a = \"10.0\";\n      a1($a);\n    ?>\n  </body>\n</html>"
+      },
+      "options": [
+        { "letter": "A", "text": "0010010010" },
+        { "letter": "B", "text": "1010010011" },
+        { "letter": "C", "text": "0010010011" },
+        { "letter": "D", "text": "1010010010" },
+        { "letter": "E", "text": "Uma mensagem de erro." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A classe Avaliacao e Pessoa estão no mesmo pacote e foi executado com o Java 8. Assinale a opção que corresponde ao resultado exibido após a execução do método public static void main(String[] args).",
+      "codeBlock": {
+        "language": "java",
+        "code": "public class Avaliacao {\n    public static void main(String[] args) {\n        final Pessoa p1 = new Pessoa(\"Pedro\", 1, 7);\n        final Pessoa p2 = new Pessoa(\"Antonio\", 2, 10);\n        final Pessoa p3 = new Pessoa(\"Paula\", 3, 9);\n        final Pessoa p4 = new Pessoa(\"Antonia\", 4, 10);\n        final Pessoa p5 = new Pessoa(\"Cleir\", 5, 10);\n        final Pessoa p6 = new Pessoa(\"Rose\", 6, 6);\n        List<Pessoa> pessoas = Arrays.asList(p1,p2,p3,p4,p5,p6);\n        pessoas.stream()\n               .sorted(Comparator.comparing(Pessoa::getNota))\n               .map(Pessoa::getNome)\n               .sorted()\n               .forEach(System.out::println);\n    }\n}\nclass Pessoa {\n    private String nome;\n    private int id;\n    private int nota;\n    public Pessoa(String nome, int id, int nota) {\n        super();\n        this.nome = nome;\n        this.id = id;\n        this.nota = nota;\n    }\n    public int getNota() {\n        return nota;\n    }\n    public String getNome() {\n        return nome;\n    }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "Antonia,Antonio,Cleir,Paula,Pedro,Rose." },
+        { "letter": "B", "text": "Antonio,Antonia,Cleir,Paula,Pedro,Rose." },
+        { "letter": "C", "text": "7,10,9,10,10,6." },
+        { "letter": "D", "text": "6,7,9,10,10,10." },
+        { "letter": "E", "text": "1, 2, 3, 4, 7, 6." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Trabalhar com datas em versões anteriores ao Java 8 sempre foi um tanto complicado, entretanto a nova API de datas presente no Java 8 mudou esse cenário. Considerando a classe LocalDate, marque a opção que representa a forma correta de adicionar 15 dias à data corrente.",
+      "options": [
+        { "letter": "A", "text": "LocalDate.now().minus(15, ChronoUnit.DAYS)" },
+        { "letter": "B", "text": "LocalDate.now().plusDays(15)" },
+        { "letter": "C", "text": "LocalDate.now().addDays(15)" },
+        { "letter": "D", "text": "LocalDate.today().plusDays(15)" },
+        { "letter": "E", "text": "LocalDate.today().addDays(15)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A partir do Java 8 é possível que interfaces possuam ter métodos concretos, ‘herdados’ por todos que implementam essa interface, sem quebrar a compatibilidade das classes mais antigas que implementam essa interface. O nome dado a esse recurso é:",
+      "options": [
+        { "letter": "A", "text": "Expressão Lambda." },
+        { "letter": "B", "text": "Default methods." },
+        { "letter": "C", "text": "Stream." },
+        { "letter": "D", "text": "Method reference." },
+        { "letter": "E", "text": "Concret methods." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Através dos Web Services é possível consumir dados e integrar sistemas na WEB. Web Services podem ser acessados a partir de protocolos padrões da WEB. Um deles é o REST, um estilo de arquitetura que define um conjunto de restrições e propriedades baseadas no protocolo HTTP. Baseado no protocolo HTTP, que possui diversos métodos, marque a opção que corresponde ao método recomendado para criar um novo recurso.",
+      "options": [
+        { "letter": "A", "text": "PUT" },
+        { "letter": "B", "text": "GET" },
+        { "letter": "C", "text": "POST" },
+        { "letter": "D", "text": "PATCH" },
+        { "letter": "E", "text": "ADD" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "HTML é uma abreviação de Hypertext Markup Language (Linguagem de Marcação de Hipertexto), ela é uma linguagem de marcação usada para definir a estrutura do seu conteúdo e que consiste em uma série de elementos. Um elemento HTML é separado de outro texto em um documento por “tags”, que consistem no nome do elemento entre “<” e “>”. Marque a opção que contém o nome do elemento usado quando deseja-se criar hiperligação (link) nas páginas web, arquivos, endereços de emails, ligações na mesma página ou endereços na URL.",
+      "options": [
+        { "letter": "A", "text": "<url>" },
+        { "letter": "B", "text": "<link>" },
+        { "letter": "C", "text": "<nav>" },
+        { "letter": "D", "text": "<a>" },
+        { "letter": "E", "text": "<address>" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a opção que representa uma desvantagem da arquitetura de microsserviços em relação a arquitetura monolítica.",
+      "options": [
+        { "letter": "A", "text": "Modularidade e reuso." },
+        { "letter": "B", "text": "Flexibilidade tecnológica." },
+        { "letter": "C", "text": "Escalabilidade." },
+        { "letter": "D", "text": "Resiliência e tolerância a falhas." },
+        { "letter": "E", "text": "Comunicação e latência." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Pode-se definir um malware como qualquer tipo de software malicioso projetado para se infiltrar no dispositivo sem seu conhecimento e prejudicá-lo de diversas formas, causando dano ou falhas no sistema e até mesmo roubando dados, além de assumir diversas formas. Quando um malware se disfarça de software legítimo e engana os usuários ao executá-lo, permitindo que seja instalado no sistema, além de funcionarem como uma porta de entrada para que hackers acessem e controlem o sistema comprometido, este é um:",
+      "options": [
+        { "letter": "A", "text": "bot." },
+        { "letter": "B", "text": "worms." },
+        { "letter": "C", "text": "spyware." },
+        { "letter": "D", "text": "adware." },
+        { "letter": "E", "text": "trojan." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a diferença entre um compilador e um interpretador marque a opção correta.",
+      "options": [
+        { "letter": "A", "text": "Um compilador gera um código intermediário e um interpretador produz um código de máquina executável." },
+        { "letter": "B", "text": "Um compilador interpreta o código linha por linha e um interpretador produz código de máquina executável." },
+        { "letter": "C", "text": "Um compilador produz código de máquina executável e um interpretador interpreta um código intermediário." },
+        { "letter": "D", "text": "Um compilador produz código de máquina executável enquanto um interpretador interpreta o código linha por linha." },
+        { "letter": "E", "text": "Um compilador interpreta o código linha por linha enquanto um interpretador produz um código de máquina executável." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código em Java a seguir:\n\nBaseado no código acima, assinale a alternativa correta.",
+      "codeBlock": {
+        "language": "java",
+        "code": "public class ContaCorrenteSobrecarga{\n    int conta;\n    int agencia;\n    double saldo;\n    void efetuarSaque(double valor){\n        this.saldo = this.saldo - valor;\n    }\n    void efetuarDeposito(double valor){\n        this.saldo = this.saldo+valor;\n    }\n    void imprimirAtributos(int a){\n        system.out.println(\"Imprime Atributos!\");\n    }\n    void imprimirAtributos(char a){\n        system.out.println(\"Imprime Atributos!\");\n    }\n    int imprimirAtributos(char a){\n        system.out.println(\"Imprime Atributos!\");\n    }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "Um erro de compilação será indicado, pois existem métodos com a mesma assinatura." },
+        { "letter": "B", "text": "Os métodos efetuarSaque e efetuarDeposito não podem ter o mesmo parâmetro." },
+        { "letter": "C", "text": "A palavra this está sendo usada de forma incorreta." },
+        { "letter": "D", "text": "Um erro de compilação será indicado, pois não há um método construtor." },
+        { "letter": "E", "text": "Métodos de mesmo nome não podem ter parâmetros diferentes." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de orientação a objetos em Java, analise os itens a seguir:\n\nI - A operação de casting é usada quando o objetivo é ajustar o retorno de um método com a atribuição a uma variável. Esse tipo de conversão é possível quando os tipos de dados são objetos (por exemplo com o uso de herança) e não em tipos primitivos.\n\nII - O uso de polimorfismo está intimamente relacionado ao mecanismo de upcasting.\n\nIII - Uma interface não pode ser instanciada, mas podem ser definidas referências do seu tipo.\n\nIV - Uma interface é formalmente uma classe abstrata, somente com atributos constantes(final) e estáticos(static) e métodos sem corpo. Estes deverão ser implementados pelas classes que irão implementar a interface.\n\nEm relação aos itens acima, pode-se afirmar:",
+      "options": [
+        { "letter": "A", "text": "Os itens I, II e III são verdadeiros." },
+        { "letter": "B", "text": "Somente o item I é falso." },
+        { "letter": "C", "text": "Os itens III e IV são falsos." },
+        { "letter": "D", "text": "Somente o item II é verdadeiro." },
+        { "letter": "E", "text": "Os itens I e II são verdadeiros." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque a opção que corresponde à conversão do número hexadecimal 3F3 para a base decimal.",
+      "options": [
+        { "letter": "A", "text": "1211" },
+        { "letter": "B", "text": "1012" },
+        { "letter": "C", "text": "1011" },
+        { "letter": "D", "text": "1020" },
+        { "letter": "E", "text": "1021" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de linguagens de programação, assinale a alternativa correta que apresenta as quatro categorias principais relacionadas aos conceitos de linguagens de programação.",
+      "options": [
+        { "letter": "A", "text": "Imperativas, funcionais, lógicas e orientadas a objetos." },
+        { "letter": "B", "text": "Orientadas a objetos, visuais, de scripting e funcionais." },
+        { "letter": "C", "text": "Imperativas, orientadas a objetos, de scripting e híbridas." },
+        { "letter": "D", "text": "Orientadas a objetos, funcionais, de scripting e lógicas." },
+        { "letter": "E", "text": "Imperativas, funcionais, lógicas e de marcação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com a norma ABNT NBR ISO/IEC 27001:2006, NÃO é um de seus termos e definições o(a):",
+      "options": [
+        { "letter": "A", "text": "aceitação do risco." },
+        { "letter": "B", "text": "ativo." },
+        { "letter": "C", "text": "integridade." },
+        { "letter": "D", "text": "aceitação da falha." },
+        { "letter": "E", "text": "declaração de aplicabilidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A segurança da informação possui princípios fundamentais que são essenciais para garantir a proteção adequada dos dados e sistemas de informação contra ameaças e riscos. Dentro do contexto do desenvolvimento de software, a integridade é um princípio crítico. Assinale a opção que descreve corretamente o princípio da integridade.",
+      "options": [
+        { "letter": "A", "text": "Permitir o acesso apenas a usuários autorizados, assegurando que a informação não seja divulgada indevidamente." },
+        { "letter": "B", "text": "Armazenar os dados em servidores seguros, protegendo-os contra acesso não autorizado." },
+        { "letter": "C", "text": "Verificar se as informações são verdadeiras, autênticas e não foram alteradas ao longo do tempo." },
+        { "letter": "D", "text": "Assegurar que os dados estejam disponíveis sempre que necessário, sem interrupções ou atrasos." },
+        { "letter": "E", "text": "Permitir o acesso irrestrito aos dados, sem a necessidade de autenticação ou controle de acesso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos do Wordpress, analise os itens a seguir:\n\nI - O Wordpress utiliza o arquivo “wp-config.php” para armazenar os dados de configuração.\n\nII - A raiz do Wordpress apresenta três subdiretórios: wp-admin, wp-content e wp-sequences.\n\nIII - O diretório wp-manager é responsável por controlar as seções administrativas do WordPress. Ao acessar o endereço padrão do seu site, seguido de “/wp-manager”, você será redirecionado à página de login, onde deverá indicar seu usuário e senha.\n\nEm relação aos itens acima, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "os itens II e III são falsos." },
+        { "letter": "B", "text": "somente o item III é verdadeiro." },
+        { "letter": "C", "text": "os itens I e III são falsos." },
+        { "letter": "D", "text": "somente o item II é falso." },
+        { "letter": "E", "text": "os itens I, II e III são verdadeiros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de chave pública e a chave privada, indique a alternativa correta.",
+      "options": [
+        { "letter": "A", "text": "É possível combinar a criptografia simétrica com a assimétrica utilizando três chaves públicas e duas privadas." },
+        { "letter": "B", "text": "A chave privada é amplamente divulgada e compartilhada com outras pessoas ou entidades. Ela é usada para criptografar os dados antes de enviá-los ao destinatário." },
+        { "letter": "C", "text": "A criptografia assimétrica também é conhecida como criptografia de chave privada." },
+        { "letter": "D", "text": "A chave pública é usada para criptografar os dados e a chave privada é usada para descriptografá-los." },
+        { "letter": "E", "text": "A chave pública e a chave privada podem ser chamadas também, respectivamente, de chave abstrata e chave específica." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um modelo que é utilizado pelos diversos Sistemas Gerenciadores de Banco de Dados (SGBD) é o de dados relacional. Sua base teórica conceitua-se em relação matemática sob o olhar de teoria de conjunto e lógica de predicado de primeira ordem, sendo o cálculo relacional considerado a base para a linguagem SQL. Essa linguagem utiliza-se de comandos de transações que são utilizados para controles de concorrência e recuperação. Ao analisar os conceitos apresentados, NÃO pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "uma transação deve preservar a consistência, significando que, se ela for completamente executada do início ao fim sem interferência de outras transações, deve levar o banco de dados de um estado consistente para outro." },
+        { "letter": "B", "text": "uma transação é uma unidade de processamento atômica e que ela deve ser realizada em sua totalidade ou ser realizada em parte observando seus relacionamentos lógicos executados em paralelo." },
+        { "letter": "C", "text": "uma transação deve parecer como se fosse executada isoladamente de outras transações, embora muitas delas estejam sendo executadas de maneira simultânea. Ou seja, a execução de uma transação não deve ser interferida por quaisquer outras transações que acontecem simultaneamente." },
+        { "letter": "D", "text": "as mudanças aplicadas ao banco de dados pela transação confirmada precisam persistir no banco de dados. Essas mudanças não devem ser perdidas por causa de alguma falha." },
+        { "letter": "E", "text": "uma transação é considerada como tendo isolamento de nível 0 (zero) se não gravar sobre as leituras sujas das transações de nível mais alto." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sob a perspectiva da abordagem relacional, a álgebra relacional é parte integral do modelo de dados relacional e possui um conjunto básico de operações que podem ser divididas em dois grupos: um grupo que inclui conjunto de operações da teoria de conjunto da matemática que são aplicáveis porque cada relação é definida como um conjunto de tuplas no modelo relacional formal e um outro grupo que consiste em operações desenvolvidas especificamente para banco de dados relacionais. Sobre os conceitos, analise os itens a seguir:\n\nI - São operações relacionais unárias: SELEÇÃO e PROJEÇÃO\n\nII - São operações de álgebra relacional com base na teoria dos conjuntos: UNIÃO, INTERSECÇÃO e SUBTRAÇÃO\n\nIII - São operações relacionais binárias: JUNÇÃO e DIVISÃO\n\nIV - São operações relacionais matriciais binárias: PRODUTO CARTESIANO ou PRODUTO CRUZADO\n\nMarque a alternativa correta.",
+      "options": [
+        { "letter": "A", "text": "Somente o item II é verdadeiro." },
+        { "letter": "B", "text": "Apenas os itens II e III são verdadeiros." },
+        { "letter": "C", "text": "Os itens I, III e IV são verdadeiros." },
+        { "letter": "D", "text": "Os itens I, II e III são verdadeiros." },
+        { "letter": "E", "text": "Todos os itens são verdadeiros." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma fase importante no desenvolvimento do projeto de aplicação de banco de dados bem-sucedida é a da modelagem conceitual de Entidade-Relacionamento que é um modelo de dados conceitual de alto nível. Sobre os conceitos do mapeamento de um modelo conceitual em um relacional, observando a etapa do mapeamento dos tipos de relacionamento binários, configurar uma terceira relação R para a finalidade de referência cruzada das chaves primárias das duas relações S e T representando os tipos de entidade é o entendimento de uma das técnicas possíveis aplicadas ao mapeamento, aqui descrito, chamada de:",
+      "options": [
+        { "letter": "A", "text": "Chave primária." },
+        { "letter": "B", "text": "Chave estrangeira." },
+        { "letter": "C", "text": "Relação mesclada." },
+        { "letter": "D", "text": "Relação de relacionamento." },
+        { "letter": "E", "text": "Relações binárias." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    }
+  ]
+}

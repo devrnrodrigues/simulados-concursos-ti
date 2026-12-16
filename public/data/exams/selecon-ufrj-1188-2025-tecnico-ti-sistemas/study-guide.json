@@ -1,0 +1,285 @@
+{
+  "examId": "selecon-ufrj-1188-2025-tecnico-ti-sistemas",
+  "roleCode": "D-040",
+  "notice": "1.188/2025",
+  "syllabus": [
+    {
+      "id": "administracao-publica",
+      "discipline": "Conhecimentos de Administração Pública",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), p. 1",
+      "groups": [
+        {
+          "id": "adm-pub-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "1. Lei nº 8.112/1990: Regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais",
+              "subtopics": [
+                "Cargo: Provimento, Nomeação, Posse, Estágio Probatório, Vacância, Readaptação, Reversão, Reintegração, Recondução, Remoção, Redistribuição.",
+                "Vantagens: Vencimento, Remuneração, Adicional de Insalubridade, Adicional de Periculosidade, Adicional por Serviço Extraordinário, Adicional Noturno, Adicional de Férias, Gratificação Natalina, Férias.",
+                "Licenças: Por Motivo de Doença em Pessoa da Família, Por Motivo de Afastamento do Cônjuge, para o Serviço Militar, Para a Atividade Política, Para Capacitação, Para Tratar de Interesses Particulares, Para Desempenho de Mandato Classista.",
+                "Afastamentos: Para servir a outro Órgão ou Entidade, Para Exercício de Mandato Eletivo, Para Estudo ou Missão no Exterior.",
+                "Tempo de Serviço e Direito de Petição.",
+                "Regime disciplinar: Deveres, Proibições, Acumulação, Responsabilidades e Penalidades.",
+                "Seguridade Social do Servidor - Benefícios: Auxílio Natalidade, Licença Para Tratamento de Saúde, Licença à Gestante, Licença à Adotante, Licença Paternidade, Licença por Acidente em Serviço, Pensão, Auxílio Funeral, Auxílio Reclusão, Aposentadoria."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "2. Princípios Constitucionais Explícitos e Implícitos"
+            },
+            {
+              "id": "adm-3",
+              "title": "3. Decreto nº 1.171/1994: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal"
+            },
+            {
+              "id": "adm-4",
+              "title": "4. Lei nº 11.091/2005: Estruturação do Plano de Carreira dos Cargos Técnico-Administrativos em Educação (PCCTAE)"
+            },
+            {
+              "id": "adm-5",
+              "title": "5. Decreto nº 9.758/2019: Forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal"
+            },
+            {
+              "id": "adm-6",
+              "title": "6. Lei nº 9.784/1999: Regula o processo administrativo no âmbito da Administração Pública Federal"
+            },
+            {
+              "id": "adm-7",
+              "title": "7. Administração Pública Direta e Indireta"
+            },
+            {
+              "id": "adm-8",
+              "title": "8. Lei nº 8.429/1992: Sanções aplicáveis em virtude da prática de atos de improbidade administrativa (§ 4º do art. 37 da Constituição Federal)"
+            },
+            {
+              "id": "adm-9",
+              "title": "9. Lei de Diretrizes Orçamentárias e Gestão Financeira no Setor Público",
+              "subtopics": [
+                "Princípios da gestão fiscal responsável.",
+                "Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000).",
+                "Princípios orçamentários (PPA, LDO e LOA)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-gerais",
+      "discipline": "Conhecimentos Gerais",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), p. 1",
+      "groups": [
+        {
+          "id": "gerais-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "ger-1",
+              "title": "1. Lei nº 12.527/2011: Lei de Acesso à Informação"
+            },
+            {
+              "id": "ger-2",
+              "title": "2. Decreto nº 7.724/2012: Regulamenta a Lei de Acesso à Informação"
+            },
+            {
+              "id": "ger-3",
+              "title": "3. Lei nº 13.709/2018: Lei Geral de Proteção de Dados Pessoais (LGPD)"
+            },
+            {
+              "id": "ger-4",
+              "title": "4. Lei nº 14.133/2021: Lei de Licitações e Contratos Administrativos"
+            },
+            {
+              "id": "ger-5",
+              "title": "5. Constituição Federal de 1988",
+              "subtopics": [
+                "Título I – Dos Princípios Fundamentais.",
+                "Título II – Dos Direitos e Garantias Fundamentais.",
+                "Título III – Da Organização do Estado (Capítulo VII – Da Administração Pública).",
+                "Título VIII – Da Ordem Social, Capítulo III (Da Educação, da Cultura e do Desporto) e Capítulo IV (Da Ciência, Tecnologia e Inovação)."
+              ]
+            },
+            {
+              "id": "ger-6",
+              "title": "6. Noções gerais sobre igualdade racial",
+              "subtopics": [
+                "Constituição da República Federativa do Brasil (art. 1º, 3º, 4º e 5º).",
+                "Lei nº 7.716/1989: Crimes resultantes de preconceito de raça ou de cor.",
+                "Lei nº 12.288/2010: Estatuto da Igualdade Racial.",
+                "Lei nº 14.532/2023: Tipifica como crime de racismo a injúria racial.",
+                "Guia Lilás: Orientações para prevenção e enfrentamento ao assédio moral e sexual e à discriminação no Governo Federal (CGU 2024)."
+              ]
+            },
+            {
+              "id": "ger-7",
+              "title": "7. Lei nº 13.146/2015: Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência)"
+            },
+            {
+              "id": "ger-8",
+              "title": "8. Manual de Redação da Presidência da República"
+            },
+            {
+              "id": "ger-9",
+              "title": "9. Lei nº 14.540/2023: Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual"
+            },
+            {
+              "id": "ger-10",
+              "title": "10. Decreto nº 9.758/2019: Forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Conhecimentos de Informática",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), pp. 1–2",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "1. Sistemas operacionais Windows e Linux",
+              "subtopics": [
+                "Conceitos e principais comandos e funções."
+              ]
+            },
+            {
+              "id": "inf-2",
+              "title": "2. Editores de textos e planilhas",
+              "subtopics": [
+                "Noções de aplicativos Microsoft Office e LibreOffice."
+              ]
+            },
+            {
+              "id": "inf-3",
+              "title": "3. Internet, Intranet e Extranet",
+              "subtopics": [
+                "Conceitos, tecnologias, ferramentas, aplicativos e procedimentos associados.",
+                "Ferramentas e aplicativos de navegação, correio eletrônico e gestão de processos e documentos eletrônicos."
+              ]
+            },
+            {
+              "id": "inf-4",
+              "title": "4. Segurança da Informação e Nuvem",
+              "subtopics": [
+                "Noções de proteção e segurança, malware, vírus, phishing e outras pragas virtuais.",
+                "Armazenamento e computação na nuvem."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo VI (atualizado até Retificação 02), pp. 5–6",
+      "groups": [
+        {
+          "id": "esp-gerais-ti",
+          "title": "Temas gerais para Técnico de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "esp-g1",
+              "title": "1. Conceitos e fundamentos básicos"
+            },
+            {
+              "id": "esp-g2",
+              "title": "2. Principais softwares utilitários",
+              "subtopics": [
+                "Compactadores de arquivos, chat, clientes de e-mails, reprodutores de vídeo, visualizadores de imagem e antivírus."
+              ]
+            },
+            {
+              "id": "esp-g3",
+              "title": "3. Ferramentas de inteligência artificial",
+              "subtopics": [
+                "Aspectos legais, éticos e técnicos."
+              ]
+            },
+            {
+              "id": "esp-g4",
+              "title": "4. Periféricos de computadores"
+            },
+            {
+              "id": "esp-g5",
+              "title": "5. Ambientes operacionais",
+              "subtopics": [
+                "Utilização básica dos sistemas operacionais Windows 10, 11 e Linux."
+              ]
+            },
+            {
+              "id": "esp-g6",
+              "title": "6. Segurança da informação e vírus de computadores",
+              "subtopics": [
+                "Conceitos básicos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-sistemas",
+          "title": "Temas específicos para Técnico de Tecnologia da Informação (Sistemas)",
+          "items": [
+            {
+              "id": "esp-s1",
+              "title": "1. Banco de dados e modelagem",
+              "subtopics": [
+                "Características dos bancos relacionais e a linguagem SQL.",
+                "Abordagem relacional.",
+                "Modelagem de dados (Diagramas Entidade-Relacionamento e Mapeamento para Modelo Relacional).",
+                "PostgreSQL e MySQL."
+              ]
+            },
+            {
+              "id": "esp-s2",
+              "title": "2. Lógica e linguagens de programação",
+              "subtopics": [
+                "Lógica de programação: algoritmos, fluxogramas, depuração e estrutura de dados.",
+                "Linguagens de programação, compiladores e interpretadores.",
+                "Representação de dados (binário, hexadecimal e decimal).",
+                "Conceitos e fundamentos de Orientação a Objetos, linguagem PHP e ShellScript.",
+                "Linguagens de programação WEB: PHP 7, Java 8 e 11.",
+                "JavaScript e toolkits, CSS3, HTML5 e JSON."
+              ]
+            },
+            {
+              "id": "esp-s3",
+              "title": "3. Engenharia de software e ferramentas",
+              "subtopics": [
+                "Ferramentas de desenvolvimento: Git.",
+                "Metodologias ágeis: Scrum, TDD, Kanban."
+              ]
+            },
+            {
+              "id": "esp-s4",
+              "title": "4. Arquitetura de sistemas",
+              "subtopics": [
+                "Arquitetura de grande porte.",
+                "Arquitetura cliente-servidor e cliente-servidor multicamadas.",
+                "Arquitetura orientada a serviço (SOA).",
+                "Arquitetura distribuída.",
+                "Arquitetura e tecnologias de sistemas de informação."
+              ]
+            },
+            {
+              "id": "esp-s5",
+              "title": "5. Legislação para Técnico de Tecnologia da Informação",
+              "subtopics": [
+                "Lei Federal nº 14.129/2021 (Lei do Governo Digital).",
+                "Decreto nº 12.069/2024 (Estratégia Nacional de Governo Digital e Rede Gov.br 2024–2027).",
+                "Decreto nº 9.756/2019 (Portal único gov.br e unificação dos canais digitais do Governo Federal).",
+                "Decreto nº 12.572/2025 (Política Nacional de Segurança da Informação e governança da segurança da informação)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

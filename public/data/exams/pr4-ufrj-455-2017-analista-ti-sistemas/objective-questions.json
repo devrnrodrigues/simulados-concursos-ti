@@ -1,0 +1,1132 @@
+{
+  "examId": "pr4-ufrj-455-2017-analista-ti-sistemas",
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Conforme a perspectiva do eu poético de As Caravanas, o verso “Não há barreira que retenha esses estranhos” expressa:",
+      "options": [
+        { "letter": "A", "text": "o medo normal que a classe média da zona sul do Rio tem dos suburbanos negros e pobres." },
+        { "letter": "B", "text": "o sentimento preconceituoso e segregacionista de elites dominantes a respeito da periferia urbana e social." },
+        { "letter": "C", "text": "a justa preocupação do cidadão comum e esclarecido com a onda de violência crescente na cidade." },
+        { "letter": "D", "text": "o estranhamento natural que a superlotação das praias cariocas nos fins de semana provoca nos moradores e turistas que circulam na orla." },
+        { "letter": "E", "text": "a frustração dos moradores da zona sul com o fracasso das tentativas de conter os suburbanos na periferia." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa com a frase que pode ser considerada uma síntese do que expressa essa bela letra de Chico Buarque.",
+      "options": [
+        { "letter": "A", "text": "“Quão maravilhosas são as pessoas que não conhecemos bem.” – Millôr Fernandes (1923-2012)." },
+        { "letter": "B", "text": "“Um homem não pode montar nas suas costas, a não ser que elas se inclinem.” – Martin Luther King (1929-1968)." },
+        { "letter": "C", "text": "“Aqueles que vivem em casas de vidro não deveriam atirar pedras.” – Geoffrey Chaucer (1343-1400)." },
+        { "letter": "D", "text": "“Se queres ser universal, começa por pintar a tua aldeia.” – Leon Tolstoi (1828-1910)." },
+        { "letter": "E", "text": "“Consciência é como a vesícula: a gente só se preocupa com ela quando dói.” – Sérgio Porto, Stanislaw Ponte Preta, (1923-1968)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Leia atentamente os versos a seguir:\n\nSol, a culpa deve ser do sol\nQue bate na moleira, o sol\nQue estoura as veias, o suor\nQue embaça os olhos e a razão\n\nConsiderando a perspectiva do autor-poeta-compositor e a totalidade da letra de As Caravanas, pode-se afirmar que, nesses versos, Chico Buarque faz referência:",
+      "options": [
+        { "letter": "A", "text": "ao excesso de luz solar e de altas temperaturas que, naturalmente, atraem a população para as praias, em busca do frescor do mar." },
+        { "letter": "B", "text": "ao velho preconceito que caracterizava o olhar colonial europeu sobre a vida nos trópicos ensolarados, que influenciou nossas elites e sua sociologia mais conservadora." },
+        { "letter": "C", "text": "ao fato de que nos meses de verão, com altas temperaturas e sol intenso, naturalmente, a população carioca tende a ficar mais tensa e intolerante." },
+        { "letter": "D", "text": "ao fato de que, espremidos nos ônibus superlotados que os conduzem dos subúrbios distantes até as praias, os suburbanos, tomados pela raiva, podem se tornar violentos." },
+        { "letter": "E", "text": "ao crescimento dos conflitos e confrontos raciais explícitos que vêm provocando, anualmente, os arrastões nas praias cariocas, diante da impotência da repressão policial." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considere o trecho a seguir:\n\nOu doido sou eu que escuto vozes\nNão há gente tão insana\nNem caravana do Arará\n\nNesses versos finais da canção As Caravanas, o admirado compositor popular:",
+      "options": [
+        { "letter": "A", "text": "põe em dúvida sua própria visão sobre os fundamentos dos desequilíbrios sociais da cidade." },
+        { "letter": "B", "text": "considera insanos tanto os suburbanos que entopem as praias cariocas no verão quanto aqueles que os odeiam e os repelem." },
+        { "letter": "C", "text": "reafirma, ironicamente, sua crítica ao caráter doentio do preconceito e das desigualdades sociais." },
+        { "letter": "D", "text": "destaca o sanatório geral em que se transforma a cidade nos meses escaldantes do verão." },
+        { "letter": "E", "text": "retoma a ideia que expressou nos versos “Que estoura as veias, o suor/ Que embaça os olhos e a razão”." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Em relação à origem das palavras “impostos“ e “impositores, assinale a alternativa com a afirmação correta:",
+      "options": [
+        { "letter": "A", "text": "na origem, um único vocábulo guardava uma multiplicidade de sentidos, dos quais, no tempo, surgiram as duas palavras em questão." },
+        { "letter": "B", "text": "conforme demonstra sua origem, as duas palavras ora eram sinônimas ora eram antônimas." },
+        { "letter": "C", "text": "a expressão “parentes próximos” refere-se ao fato de que os dois vocábulos surgiram no português no século XVII." },
+        { "letter": "D", "text": "desde sua origem, as duas palavras expressavam semelhanças e diferenças." },
+        { "letter": "E", "text": "conforme demonstra sua origem, as duas palavras sempre foram antônimas." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Considerando o conjunto das informações dadas; em relação ao trecho “Os políticos sabem que eu sou poetisa. E que o poeta enfrenta a morte quando vê o seu povo oprimido.”, é correto afirmar que a escritora:",
+      "options": [
+        { "letter": "A", "text": "teme por sua vida, em razão das críticas que faz aos políticos; faz referência aos poetas assassinados por políticos por terem enfrentado a opressão." },
+        { "letter": "B", "text": "adverte os políticos, frisa sua condição feminina, ressalta a coragem dos poetas e sua ilimitada determinação de lutar contra a opressão, sobretudo a de seus semelhantes sociais." },
+        { "letter": "C", "text": "destaca sua condição de poeta, denuncia as ameaças de morte recebidas dos políticos, ressalta seu compromisso nacionalista com a liberdade do povo brasileiro." },
+        { "letter": "D", "text": "relativiza a crítica social que faz em sua obra, ao chamar a atenção dos políticos para o fato de que é poetisa e de que os poetas se aventuram sem limites." },
+        { "letter": "E", "text": "chama atenção, prioritariamente, para a força social dos poetas e para seu compromisso poético com a luta contra todas as formas de opressão humana." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "“Quarto de despejo”, conforme indicado no título da obra da escritora Carolina Maria de Jesus, é constituído de relatos reunidos em um diário. A partir da leitura atenta dos fragmentos agrupados no texto 3, assinale a alternativa que indica uma característica do gênero textual “Diário” presente nos trechos dados.",
+      "options": [
+        { "letter": "A", "text": "Predominância da dissertação argumentativa." },
+        { "letter": "B", "text": "Uso intensivo de verbos no gerúndio." },
+        { "letter": "C", "text": "Diálogos com interlocutores identificados." },
+        { "letter": "D", "text": "Narrativa autorreflexiva." },
+        { "letter": "E", "text": "Recorrência de rimas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Sobre o termo em destaque na frase “Os homens desempregados substituíram os corvos”, pode-se afirmar que se trata de verbo:",
+      "options": [
+        { "letter": "A", "text": "intransitivo." },
+        { "letter": "B", "text": "de ligação." },
+        { "letter": "C", "text": "transitivo indireto." },
+        { "letter": "D", "text": "auxiliar." },
+        { "letter": "E", "text": "transitivo direto." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Leia o trecho a seguir:\n\n“Digam ao povo brasileiro que meu sonho era ser escritora, mas eu não tinha dinheiro para pagar uma editora.”\n\nSe quisermos manter a coesão e a coerência textuais do período acima, NÃO podemos substituir a palavra em destaque por:",
+      "options": [
+        { "letter": "A", "text": "entretanto." },
+        { "letter": "B", "text": "porém." },
+        { "letter": "C", "text": "contudo." },
+        { "letter": "D", "text": "porque." },
+        { "letter": "E", "text": "todavia." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-4",
+      "statement": "Nos versos destacados em negrito, na letra da bela canção de Luiz Melodia; as vírgulas são empregadas, respectivamente, para separar:\n\nTente me amar, pois estou te amando\nBaby, te amo, nem sei se te amo\n...\nPérola Negra, te amo, te amo",
+      "options": [
+        { "letter": "A", "text": "uma oração coordenada sindética; o vocativo; elementos da mesma função sintática; o vocativo; expressão repetida." },
+        { "letter": "B", "text": "uma oração coordenada assindética; o aposto; termos que vêm em ordem inversa; o predicativo deslocado; uma expressão conclusiva." },
+        { "letter": "C", "text": "uma oração subordinada; o predicativo deslocado; uma expressão de retificação; o aposto; um termo antecipado e repetido por pronome enfático." },
+        { "letter": "D", "text": "uma oração coordenada sindética; o predicativo deslocado; uma expressão concessiva; o vocativo; uma expressão de retificação." },
+        { "letter": "E", "text": "uma oração subordinada; o vocativo; uma expressão conclusiva; o predicativo deslocado; expressão repetida." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-5",
+      "statement": "O pedido eloquente de Policarpo Quaresma expressa, principalmente, a oposição:",
+      "options": [
+        { "letter": "A", "text": "esperteza x ingenuidade." },
+        { "letter": "B", "text": "libertação x dependência." },
+        { "letter": "C", "text": "loucura x razão." },
+        { "letter": "D", "text": "arcaico x moderno." },
+        { "letter": "E", "text": "atraso x progresso." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-5",
+      "statement": "Observe, adiante, as palavras em destaque na frase que encerra o trecho citado do romance de Lima Barreto: “(...) e, portanto, a emancipação política do país requer como complemento e consequência a sua emancipação idiomática. (...)”. Quanto à classe gramatical, os termos em destaque são respectivamente:\n\n(Termos destacados: portanto; emancipação; requer; e; sua; idiomática)",
+      "options": [
+        { "letter": "A", "text": "conjunção conclusiva, substantivo abstrato, verbo, conjunção aditiva, pronome possessivo, adjetivo." },
+        { "letter": "B", "text": "conjunção explicativa, adjetivo, verbo, preposição, pronome oblíquo, adjetivo." },
+        { "letter": "C", "text": "preposição, substantivo abstrato, verbo, preposição, pronome relativo, substantivo." },
+        { "letter": "D", "text": "conjunção adversativa, substantivo concreto, verbo, artigo, pronome possessivo, adjetivo." },
+        { "letter": "E", "text": "conjunção aditiva, substantivo concreto, verbo, conjunção adversativa, pronome possessivo, adjetivo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "A bela eufonia obtida nos versos finais da canção Mama África – “Deve ser legal / ser negão no Senegal” – equivale, em valor poético e estético, ao seu significado profundo. Assinale a alternativa com a afirmação correta a esse respeito.",
+      "options": [
+        { "letter": "A", "text": "O Senegal é um país localizado no extremo ocidental do continente africano, o que torna o seu território o local onde se localiza o ponto mais próximo das três Américas, razão pela qual o autor, brasileiro, o escolheu para o seu elogio." },
+        { "letter": "B", "text": "Dos países que integram o continente africano, o Senegal é o único cujo nome permite o recurso explorado pelo autor e mencionado no enunciado, única razão pela qual foi citado por Chico César." },
+        { "letter": "C", "text": "Num país africano de maioria negra, como o Senegal, os negros – a salvo do racismo, explícito ou velado, ocorrente em países de outros continentes – encontram melhores condições de inclusão, afirmação, proteção e desenvolvimento sociais." },
+        { "letter": "D", "text": "O uso da expressão “negão” é tolerado e natural no Senegal, ao contrário do que ocorre nos demais países que integram o continente africano." },
+        { "letter": "E", "text": "Dada a maior proximidade do Senegal com o território brasileiro, o tráfico negreiro da barbárie colonial sequestrou para o Brasil, maiormente, negros escravizados e trazidos daquela parte da África." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "Ainda em relação aos versos finais da canção Mama África – “Deve ser legal / ser negão no Senegal” – destaca-se a forma inovadora e imprevista utilizada pelo compositor paraibano para elaborar e transmitir sua mensagem. Chico César faz o uso talentoso de combinações sonoras e rítmicas, que resultam num jogo envolvente de imagens e ideias. Por essa razão, é correto afirmar que a função da linguagem que predomina nesses versos é a função:",
+      "options": [
+        { "letter": "A", "text": "metalinguística." },
+        { "letter": "B", "text": "conativa." },
+        { "letter": "C", "text": "referencial." },
+        { "letter": "D", "text": "poética." },
+        { "letter": "E", "text": "emotiva." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-6",
+      "statement": "A expressão em destaque no verso “Quando mama sai de casa / seus filhos se olodunzam” é um neologismo criado pelo autor. Chico César tomou a palavra de origem yorubá “olodum” – que, no ritual religioso do candomblé, significa ‘Deus dos Deuses’ ou ‘Deus maior’ – e a recriou no português como:",
+      "options": [
+        { "letter": "A", "text": "uma locução adjetiva." },
+        { "letter": "B", "text": "uma forma verbal." },
+        { "letter": "C", "text": "uma conjunção prepositiva." },
+        { "letter": "D", "text": "um pronome demonstrativo." },
+        { "letter": "E", "text": "um adjunto adverbial." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-7",
+      "statement": "Marque a alternativa que relaciona corretamente os termos da letra de Ismael Silva que retomam o nome Antonico, utilizados, assim, como recursos de coesão textual.",
+      "options": [
+        { "letter": "A", "text": "lhe, fosse, lo, você, fizer." },
+        { "letter": "B", "text": "pedir, boa vontade, fosse, você." },
+        { "letter": "C", "text": "Vou, sua, como se fosse, fizeram, você, fizer." },
+        { "letter": "D", "text": "pedir, depende, Faça, fosse, lo, você." },
+        { "letter": "E", "text": "lhe, sua, Faça, você, fizer." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-7",
+      "statement": "Marque a alternativa com o verso de Antonico em que aparece um pronome oblíquo em posição de ênclise.",
+      "options": [
+        { "letter": "A", "text": "Ele está mesmo dançando na corda bamba." },
+        { "letter": "B", "text": "Vou lhe pedir um favor." },
+        { "letter": "C", "text": "Porque no samba ninguém faz o que ele faz." },
+        { "letter": "D", "text": "Mas hei de vê-lo bem feliz, se Deus quiser." },
+        { "letter": "E", "text": "E agradeço pelo que você fizer." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-8",
+      "statement": "Em relação às expressões “requisito para” e “comprometido com”, constantes do fragmento da nota dos Decanos e Diretores, pode-se afirmar que os termos para e com são respectivamente:",
+      "options": [
+        { "letter": "A", "text": "conjunções que expressam a regência dos substantivos aos quais estão ligadas." },
+        { "letter": "B", "text": "preposição e conjunção que constituem marcações de regência verbal." },
+        { "letter": "C", "text": "preposições que expressam a regência do substantivo “requisito”, no primeiro caso, e do adjetivo “comprometido”, no segundo." },
+        { "letter": "D", "text": "preposição que expressa a regência do substantivo “requisito”, no primeiro caso; e conjunção que expressa a regência da forma verbal “comprometido”, no segundo caso." },
+        { "letter": "E", "text": "conjunções que expressam a regência dos adjetivos aos quais estão ligadas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-9",
+      "statement": "Releia este trecho inicial do texto dado: “De fato, se desejamos escapar à crença de que esse mundo assim apresentado é verdadeiro, e não queremos admitir a permanência de sua percepção enganosa, (...)”. Considerados os sentidos e elementos textuais e contextuais informados pelo trecho, pode-se afirmar que a sequência em destaque expressa um conteúdo de:",
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "finalidade." },
+        { "letter": "C", "text": "proporção." },
+        { "letter": "D", "text": "concessão." },
+        { "letter": "E", "text": "condição." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-10",
+      "statement": "Sobre a frase “entre perplexo e cada vez mais desencantado”, usada no início do primeiro parágrafo, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "refere-se à expressão “meados dos anos 80”; tem valor adjetivo; poderia não estar isolada entre vírgulas; indica circunstância de modo." },
+        { "letter": "B", "text": "refere-se à expressão “o povo brasileiro”; tem valor adverbial; por essa razão aparece entre vírgulas; indica circunstância de modo." },
+        { "letter": "C", "text": "refere-se à expressão “o povo brasileiro”; tem valor adjetivo; por essa razão aparece entre vírgulas; indica circunstância de tempo." },
+        { "letter": "D", "text": "refere-se à expressão “o espetáculo da mudança sem esperança”; tem valor substantivo; por essa razão aparece entre vírgulas; indica circunstância de dúvida." },
+        { "letter": "E", "text": "refere-se à expressão “o espetáculo da mudança sem esperança”; tem valor adverbial; poderia não estar isolada entre vírgulas; indica circunstância de intensidade." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Acerca do concurso público, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "durante o prazo improrrogável previsto no edital de convocação, o candidato aprovado será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira." },
+        { "letter": "B", "text": "terá validade de até 3 (três) anos, podendo ser prorrogada uma única vez, por igual período." },
+        { "letter": "C", "text": "terá validade de até 1 (um) ano, podendo ser prorrogada uma única vez, por igual período." },
+        { "letter": "D", "text": "será somente de provas e realizado em apenas uma etapa." },
+        { "letter": "E", "text": "será de provas ou de provas e títulos e realizado em apenas uma etapa." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Roberto, servidor público federal, investido no cargo de Contador da UFRJ há sete anos, revelou segredo do qual se apropriou em razão do cargo. Nos termos da Lei nº 8.112/1990, mediante processo administrativo disciplinar, a pena a ser aplicada a Roberto pelo fato de ter revelado tal segredo é:",
+      "options": [
+        { "letter": "A", "text": "advertência." },
+        { "letter": "B", "text": "suspensão por 30 (trinta) dias." },
+        { "letter": "C", "text": "demissão." },
+        { "letter": "D", "text": "suspensão por 90 (noventa) dias." },
+        { "letter": "E", "text": "suspensão por 15 (quinze) dias." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Mariana, servidora pública federal, investida no cargo de Médica no Hospital Universitário Clementino Fraga Filho/UFRJ, tem intenção de usufruir de licença para tratamento de saúde. De acordo com a Lei nº 8.112/1990, sobre tal licença, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "será concedida somente a pedido, com base em perícia médica, com prejuízo da remuneração a que fizer jus." },
+        { "letter": "B", "text": "será concedida a pedido ou de ofício, com base em perícia médica, sem prejuízo da remuneração a que fizer jus." },
+        { "letter": "C", "text": "será concedida a pedido ou de ofício, com base em perícia médica, com prejuízo da remuneração a que fizer jus." },
+        { "letter": "D", "text": "a licença para tratamento de saúde por 30 (trinta) dias poderá ser dispensada de perícia oficial, em qualquer hipótese." },
+        { "letter": "E", "text": "a licença para tratamento de saúde por 60 (sessenta) dias poderá ser dispensada de perícia oficial, em qualquer hipótese." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Lei nº 8.112/1990, são deveres do servidor público:",
+      "options": [
+        { "letter": "A", "text": "cumprir as ordens superiores, ainda que manifestamente ilegais." },
+        { "letter": "B", "text": "recusar fé a documentos públicos." },
+        { "letter": "C", "text": "promover manifestação de apreço no recinto da repartição." },
+        { "letter": "D", "text": "representar contra ilegalidade, omissão ou abuso de poder." },
+        { "letter": "E", "text": "aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 8.666/1993 estabelece normas gerais sobre licitações e contratos administrativos pertinentes a obras, serviços, inclusive de publicidade, compras, alienações e locações no âmbito dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios. O princípio da obrigatoriedade da licitação impõe que os servidores públicos realizem o procedimento antes de contratarem obras e serviços. No entanto, a lei apresenta algumas hipóteses em que a licitação é dispensável.\n\nNos termos da Lei nº 8.666/1993, assinale a alternativa que apresenta corretamente um caso que dispensa a licitação.",
+      "options": [
+        { "letter": "A", "text": "Na contratação de instituição estrangeira incumbida regimental ou estatutariamente da pesquisa, do ensino ou do desenvolvimento institucional, ainda que tenha fins lucrativos." },
+        { "letter": "B", "text": "Para aquisição de bens ou serviços nos termos de acordo internacional específico aprovado pelo Congresso Nacional, ainda que as condições ofertadas não sejam vantajosas para o Poder Público." },
+        { "letter": "C", "text": "Para aquisição de componente ou de peças de origem estrangeira, necessários à manutenção de equipamentos durante o período de garantia técnica, junto ao fornecedor original desses equipamentos, ainda que tal condição de exclusividade seja dispensável para a vigência da garantia." },
+        { "letter": "D", "text": "Na contratação de associação de portadores de deficiência física, ainda que com fins lucrativos." },
+        { "letter": "E", "text": "Quando não acudirem interessados à licitação anterior e esta, justificadamente, não puder ser repetida sem prejuízo para a Administração, mantidas, neste caso, todas as condições preestabelecidas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "“Um princípio mencionado na Constituição é o da publicidade. Indica que os atos da Administração devem merecer a mais ampla divulgação possível entre os administrados, e isso porque constitui fundamento de o princípio propiciar-lhes a possibilidade de controlar a legitimidade da conduta dos agentes administrativos. Só com a transparência dessa conduta é que poderão os indivíduos aquilatar a legalidade ou não dos atos e o grau de eficiência de que se revestem.” (Filho, 2009, p. 24).\n\nAcerca do princípio da publicidade, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem." },
+        { "letter": "B", "text": "a lei não pode, em hipótese alguma, restringir a publicidade dos atos processuais." },
+        { "letter": "C", "text": "são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas; no entanto, não será assegurado o direito à indenização pelo dano material ou moral decorrente de sua violação." },
+        { "letter": "D", "text": "é assegurado a todos o acesso à informação e resguardado o sigilo da fonte, sob qualquer hipótese." },
+        { "letter": "E", "text": "todos têm direito a receber dos órgãos públicos informações de interesse coletivo ou geral, não sendo possível receber informações de interesse particular." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 12.527/2011 dispõe sobre os procedimentos a serem observados pela União, Estados, Distrito Federal e Municípios, com o fim de garantir o acesso a informações previsto na Constituição Federal de 1988. Sobre os procedimentos no tratamento das informações pessoais, relativas à intimidade, vida privada, honra e imagem, assinale a afirmativa correta.",
+      "options": [
+        { "letter": "A", "text": "Poderão ter autorizada sua divulgação ou acesso por terceiros somente com o consentimento expresso da pessoa a que elas se referem." },
+        { "letter": "B", "text": "Não poderão, sob qualquer hipótese, ter autorizada sua divulgação ou acesso por terceiros." },
+        { "letter": "C", "text": "Poderão ter autorizada sua divulgação ou acesso por terceiros diante de previsão legal ou consentimento expresso da pessoa a que elas se referem." },
+        { "letter": "D", "text": "Terão seu acesso restrito, de acordo com a classificação de sigilo e pelo prazo máximo de 10 (dez) anos." },
+        { "letter": "E", "text": "Terão seu acesso restrito, de acordo com a classificação de sigilo e pelo prazo máximo de 50 (cinquenta) anos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "“Além dos princípios expressos, a Administração Pública ainda se orienta por outras diretrizes que também se incluem em sua principiologia, e que por isso são da mesma relevância que aqueles. São princípios implícitos, mas reconhecidos, o que revela sua aceitação geral como regras de como proceder da Administração.” (Filho, 2009, p. 30).\n\nUm exemplo de princípio implícito e reconhecido é o da autotutela, pelo qual a Administração Pública controla os seus próprios atos. Sobre o princípio da autotutela, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "a Administração pode revogar os seus próprios atos, quando eivados de vícios de legalidade; ou anulá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos." },
+        { "letter": "B", "text": "a Administração não pode anular os seus próprios atos, tendo em vista que os atos ilegais da Administração só podem ser anulados pelo Poder Judiciário." },
+        { "letter": "C", "text": "a Administração pode anular os seus próprios atos, quando eivados de vícios de legalidade; ou revogá-los, por motivo de conveniência e oportunidade, respeitados os direitos adquiridos." },
+        { "letter": "D", "text": "os atos que apresentarem defeitos sanáveis não poderão ser convalidados pela própria Administração, ainda que se evidencie que tais atos acarretarão lesão ao interesse público e prejuízo a terceiros." },
+        { "letter": "E", "text": "considera-se exercício do direito de convalidar o ato administrativo qualquer medida que importe impugnação à validade do ato." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Carolina, investida no cargo de Assistente em Administração da UFRJ, respondeu a processo administrativo disciplinar, cuja conclusão foi a demissão da servidora. Inconformada, recorreu ao Judiciário e obteve sentença favorável, ou seja, sua demissão foi invalidada por decisão judicial e Carolina foi reinvestida no cargo anteriormente ocupado. Sobre a reinvestidura de Carolina, é correto afirmar que ela será reintegrada, e:",
+      "options": [
+        { "letter": "A", "text": "na hipótese de o cargo ter sido extinto, será demitida novamente." },
+        { "letter": "B", "text": "na hipótese de o cargo ter sido extinto, será promovida." },
+        { "letter": "C", "text": "encontrando-se provido o cargo, o seu eventual ocupante será demitido." },
+        { "letter": "D", "text": "encontrando-se provido o cargo, o seu eventual ocupante será promovido." },
+        { "letter": "E", "text": "na hipótese de o cargo ter sido extinto, ficará em disponibilidade até o seu aproveitamento em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A UFRJ, Instituição de ensino, pesquisa e extensão, é estruturada na forma de autarquia especial e integrante da Administração Pública Direta. Sobre o conceito de autarquia, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "é criada por lei, sob a forma de pessoa jurídica de direito público, com patrimônio e receita próprios, para desempenhar funções que, despidas de caráter econômico, sejam próprias e típicas do Estado." },
+        { "letter": "B", "text": "é criada por lei, sob qualquer forma jurídica adequada a sua natureza, para que o Governo exerça atividades gerais de caráter econômico." },
+        { "letter": "C", "text": "é criada por lei, sob a forma de sociedades anônimas, tendo por objetivo, como regra, a exploração de atividades gerais de caráter econômico e, em algumas ocasiões, a prestação de serviços públicos." },
+        { "letter": "D", "text": "é criada por lei, sob a forma de pessoa jurídica de direito privado, sem patrimônio e receita próprios, para desempenhar funções de caráter exclusivamente econômico." },
+        { "letter": "E", "text": "é criada por lei, sob a forma de pessoa jurídica de direito público, com patrimônio e receita próprios, para desempenhar funções de caráter exclusivamente econômico." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta a estrutura de condição básica, utilizando o português estruturado.",
+      "options": [
+        { "letter": "A", "text": "Enquanto (condição) Se\n(bloco de código)\nFim Se" },
+        { "letter": "B", "text": "Enquanto (condição) Faça\n(bloco de código)\nFim Enquanto" },
+        { "letter": "C", "text": "Escolha X\nCaso X: (bloco de código)\nFim Escolha" },
+        { "letter": "D", "text": "Se (condição) Então\n(bloco de código)\nFim Se" },
+        { "letter": "E", "text": "Escolha (condição) Faça\n(bloco de código)\nFim Escolha" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que define corretamente a técnica de função fatorial empregada no pseudocódigo a seguir.",
+      "codeBlock": {
+        "language": "pseudocode",
+        "code": "1. funcao fatorial(n)\n2.   se n=1 então\n3.       fatorial = 1\n4.   senao\n5.       fatorial = n * fatorial(n-1)\n6. fim funcao"
+      },
+      "options": [
+        { "letter": "A", "text": "Árvore Binária." },
+        { "letter": "B", "text": "Backtracking." },
+        { "letter": "C", "text": "Árvore Rubro-Negra." },
+        { "letter": "D", "text": "Árvore de Decisão." },
+        { "letter": "E", "text": "Recursividade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta apenas papéis recomendados no Framework Scrum.",
+      "options": [
+        { "letter": "A", "text": "Time Scrum, Scrum Master, Product Owner." },
+        { "letter": "B", "text": "Time Scrum, Scrum Tester, Product Owner." },
+        { "letter": "C", "text": "Time Scrum, Scrum Manager, Product Owner." },
+        { "letter": "D", "text": "Scrum Manager, Scrum Tester, Product Owner." },
+        { "letter": "E", "text": "Scrum Manager, Scrum Tester, Scrum Master." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Scrum é um método de desenvolvimento que possui princípios consistentes com o manifesto ágil. Assinale a alternativa que define corretamente, dentro de uma equipe Scrum, o responsável por guiar, treinar e assistir para que todos tenham bom entendimento e usem adequadamente tal método.",
+      "options": [
+        { "letter": "A", "text": "Scrum Trainer." },
+        { "letter": "B", "text": "Product Owner." },
+        { "letter": "C", "text": "Scrum Master." },
+        { "letter": "D", "text": "Product Backlog." },
+        { "letter": "E", "text": "Scrum Guide." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Permite elaborar uma interface para criação de famílias de objetos relacionados ou interdependentes, que não especifica suas classes concretas. A partir desse padrão consegue-se criar fábricas concretas, que são responsáveis pela criação de novos objetos para atender as necessidades do cliente. Portanto, essa prática ajuda a excluir a dependência entre o cliente e a classe dos objetos usados por ele. Assinale a alternativa que se refere ao padrão de projeto descrito no texto.",
+      "options": [
+        { "letter": "A", "text": "Singleton." },
+        { "letter": "B", "text": "Builder." },
+        { "letter": "C", "text": "Prototype." },
+        { "letter": "D", "text": "Factory Method." },
+        { "letter": "E", "text": "Abstract Factory." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito a padrões de projetos, assinale a alternativa que apresenta somente padrões estruturais.",
+      "options": [
+        { "letter": "A", "text": "Adapter, Bridge, Command, Decorator e Template." },
+        { "letter": "B", "text": "Adapter, Command, Flyweight, Observer e Proxy." },
+        { "letter": "C", "text": "Composite, Decorator, Singleton, Template e Proxy." },
+        { "letter": "D", "text": "Bridge, Composite, Decorator, Facade e Proxy." },
+        { "letter": "E", "text": "Bridge, Command, Flyweight, Observer e Singleton." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "java-seufrj",
+      "statement": "Na linha 7, o segundo argumento passado como parâmetro no método addNota faz uso de:",
+      "options": [
+        { "letter": "A", "text": "method reference." },
+        { "letter": "B", "text": "expressão lambda." },
+        { "letter": "C", "text": "classe anônima." },
+        { "letter": "D", "text": "polimorfismo." },
+        { "letter": "E", "text": "método estático." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "java-seufrj",
+      "statement": "Na linha 8, o argumento passado como parâmetro no método forEach faz uso de:",
+      "options": [
+        { "letter": "A", "text": "expressão lambda." },
+        { "letter": "B", "text": "method reference." },
+        { "letter": "C", "text": "classe anônima." },
+        { "letter": "D", "text": "polimorfismo." },
+        { "letter": "E", "text": "método estático." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "java-seufrj",
+      "statement": "Assinale a alternativa que fornece o resultado da execução do programa, considerando a implementação correta de todas as classes necessárias, inclusive a implementação do método toString da classe Aluno.",
+      "options": [
+        { "letter": "A", "text": "Aluno{nome=Aluno Um, notas=[9.0]}\nAluno{nome=, notas=[9.0]}" },
+        { "letter": "B", "text": "Aluno{nome=Aluno Um, notas=[]}\nAluno{nome=, notas=[]}" },
+        { "letter": "C", "text": "Aluno{nome=Aluno Um, notas=[9.0]}" },
+        { "letter": "D", "text": "Não haverá impressão." },
+        { "letter": "E", "text": "Aluno{nome=Aluno Um, notas=[9.0]}\nAluno{nome=, notas=[]}" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale, dentre as alternativas a seguir, a que se refere corretamente à Configuração do Sistema para desenvolvimento seguro de software.",
+      "options": [
+        { "letter": "A", "text": "Utilizar conexões TLS para todo conteúdo que requer acesso autenticado ou manutenção da confidencialidade das informações sensíveis." },
+        { "letter": "B", "text": "Não expor informações sensíveis nas respostas de erros, inclusive detalhes de sistema, identificadores de sessão ou informação da conta do usuário." },
+        { "letter": "C", "text": "Implementar um sistema de controle de mudanças para gerenciar e registrar as alterações no código, tanto do desenvolvimento, quanto dos sistemas em produção." },
+        { "letter": "D", "text": "Todos os números aleatórios, nomes de arquivos aleatórios, GUIDs aleatórios e strings aleatórias devem ser geradas usando um módulo criptográfico com gerador de números aleatórios aprovado somente se os valores aleatórios gerados forem impossíveis de serem deduzidos." },
+        { "letter": "E", "text": "Limitar o número de transações que um único usuário ou dispositivo pode executar em um determinado período de tempo. As transações por período de tempo devem estar acima da necessidade real do negócio, mas abaixo o suficiente para impedir ataques automatizados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com a norma NBR ISO/IEC 9126, assinale a alternativa que contém os atributos de qualidade de software referentes às características de usabilidade.",
+      "options": [
+        { "letter": "A", "text": "Acessibilidade, estética, atratividade, inteligibilidade e apreensibilidade." },
+        { "letter": "B", "text": "Inteligibilidade, analisabilidade, conformidade e adaptabilidade." },
+        { "letter": "C", "text": "Estabilidade, testabilidade, utilização de recursos e acessibilidade." },
+        { "letter": "D", "text": "Inteligibilidade, comportamento com relação ao tempo, atratividade e operacionalidade." },
+        { "letter": "E", "text": "Segurança de acesso, maturidade, atratividade e adaptabilidade." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com a NBR ISO/IEC 9126, as qualidades externas e internas podem ser categorizadas por meio de características e subcaracterísticas. Assinale a alternativa que define corretamente aquela característica composta pelas subcaracterísticas Adequação, Acurácia e Interoperabilidade.",
+      "options": [
+        { "letter": "A", "text": "Portabilidade." },
+        { "letter": "B", "text": "Usabilidade." },
+        { "letter": "C", "text": "Manutenibilidade." },
+        { "letter": "D", "text": "Confiabilidade." },
+        { "letter": "E", "text": "Funcionalidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre as opções a seguir, assinale a que apresenta uma desvantagem da tecnologia de virtualização de máquinas.",
+      "options": [
+        { "letter": "A", "text": "Dificuldade no tratamento das flutuações na carga de trabalho." },
+        { "letter": "B", "text": "Prejuízos aos serviços das outras VM, no caso de falha de uma VM." },
+        { "letter": "C", "text": "Dificuldades na troca de plataforma da máquina virtual." },
+        { "letter": "D", "text": "Vulnerabilidades em todas as VM na máquina, em caso de fraqueza no sistema operacional da máquina hospedeira." },
+        { "letter": "E", "text": "Perda do sistema operacional da máquina hospedeira no processo de migração de seu sistema para um novo sistema operacional." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analisando o código java a seguir, assinale a alternativa que apresenta a saída caso a terceira linha do programa fosse alterada para String test = \"no\";. Considere UFRJException como uma classe que estende Exception.",
+      "codeBlock": {
+        "language": "java",
+        "code": "public class UFRJ {\n    public static void main(String [] args) {\n        String test = \"yes\";\n        try {\n            System.out.println(\"start try\");\n            ufrjTeste(test);\n            System.out.println(\"end try\");\n        } catch(UFRJException se) {\n            System.out.println(\"ufrj exception\");\n        } finally {\n            System.out.println(\"finally\");\n        }\n        System.out.println(\"end of main\");\n    }\n    static void ufrjTeste(String test) throws UFRJException {\n        System.out.println(\"start teste\");\n        if (\"yes\".equals(test))\n            throw new UFRJException();\n        System.out.println(\"end teste\");\n    }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "start try – start teste – ufrj exception – finally – end of main" },
+        { "letter": "B", "text": "start try – start teste – ufrj exception – end of main – finally" },
+        { "letter": "C", "text": "start try – end teste – start teste – end try – end of main – finally" },
+        { "letter": "D", "text": "start try – start teste – end teste – end try – finally – end of main" },
+        { "letter": "E", "text": "start try – end teste – start teste – end try – finally – end of main" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte texto: Uma técnica sistemática para construir a estrutura do programa enquanto, ao mesmo tempo, conduz testes para descobrir erros associados às interfaces. O objetivo é tomar componentes testados em nível de unidade e construir a estrutura de programa determinada pelo projeto. A afirmação apresentada está se referindo ao teste de:",
+      "options": [
+        { "letter": "A", "text": "integração." },
+        { "letter": "B", "text": "unidade." },
+        { "letter": "C", "text": "validação." },
+        { "letter": "D", "text": "sistema." },
+        { "letter": "E", "text": "depuração." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na figura a seguir, na porção superior está localizado o servidor de banco de dados. A comunicação com os servidores de aplicação é feita através de algum protocolo de rede (TCP/IP, por exemplo) e o acesso aos dados é realizado por meio da linguagem SQL (Structured Query Language). Na parte inferior estão as estações clientes. A comunicação destas com a camada intermediária é feita através da utilização de interfaces. Este é basicamente o esquema de comunicação desta arquitetura e não pode ser alterado. Nesse contexto, assinale a alternativa que apresenta as vantagens do desenvolvimento em multicamadas.",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-455-2017-analista-ti-sistemas/assets/q46-multicamadas.png",
+          "alt": "Diagrama da arquitetura multicamadas com servidor de banco de dados na parte superior, três servidores de regras de negócios na camada intermediária e três estações clientes na parte inferior"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Criptografia, Modularização, Escalabilidade." },
+        { "letter": "B", "text": "Dependência do SGBD, Escalabilidade, Economia de licenças de acesso ao banco de dados." },
+        { "letter": "C", "text": "Modularização, Clientes leves (thin-clients), Escalabilidade." },
+        { "letter": "D", "text": "Modularização, Dependência do SGBD, Facilidade de redistribuição." },
+        { "letter": "E", "text": "Facilidade de redistribuição, Clientes leves (thin-clients), Criptografia." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao contrário de uma aplicação em duas camadas, na qual há a divisão das regras de negócios entre o cliente e o servidor, em multicamadas isto não ocorre. Como a camada intermediária é a responsável por fazer todo o processamento das solicitações de dados no servidor de banco de dados, cabe à camada de apresentação somente exibir estes dados, tendo no máximo os códigos de tratamento de telas e campos. Com isso, a aplicação cliente apresenta grande diminuição de código e todo o trabalho de instalação é bastante reduzido, possuindo somente uma configuração para o cliente ter acesso à camada intermediária. Por esta razão, há diminuição de custos, uma vez que não existe necessidade de upgrade nas estações clientes que apresentam poucos recursos de hardware ou que são computadores antigos.\n\nAssinale a alternativa que identifica corretamente o tipo de vantagem do desenvolvimento em multicamadas, proposto no texto.",
+      "options": [
+        { "letter": "A", "text": "Escalabilidade." },
+        { "letter": "B", "text": "Modularização." },
+        { "letter": "C", "text": "Criptografia." },
+        { "letter": "D", "text": "Facilidade de redistribuição." },
+        { "letter": "E", "text": "Clientes leves (thin-clients)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um modelo de dados relacional, o tipo de dado que descreve os tipos de valores que podem aparecer em cada coluna é chamado de:",
+      "options": [
+        { "letter": "A", "text": "relação." },
+        { "letter": "B", "text": "domínio." },
+        { "letter": "C", "text": "atributo." },
+        { "letter": "D", "text": "tupla." },
+        { "letter": "E", "text": "conjunto." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Modelo Entidade-Relacionamento, os atributos podem ser classificados de várias formas, dependendo do tipo de informação que representam. Assinale a opção que define corretamente o atributo formado por uma ou mais subatributos (ex: endereço composto de rua, número, complemento, bairro, CEP).",
+      "options": [
+        { "letter": "A", "text": "Monovalorado." },
+        { "letter": "B", "text": "Multivalorado." },
+        { "letter": "C", "text": "Composto." },
+        { "letter": "D", "text": "Determinante." },
+        { "letter": "E", "text": "Principal." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Conforme o Modelo Entidade-Relacionamento, depois de identificados os atributos de cada um dos objetos, pode-se, sob o ponto de vista de classificação quanto à sua finalidade, enquadrá-los em três grandes grupos, denominados:",
+      "options": [
+        { "letter": "A", "text": "normativo, descritivo e analítico." },
+        { "letter": "B", "text": "descritivo, normativo e referencial." },
+        { "letter": "C", "text": "descritivo, analítico e objetivo." },
+        { "letter": "D", "text": "analítico, referencial e complementar." },
+        { "letter": "E", "text": "analítico, complementar e indicativo." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-51",
+      "number": 51,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um Modelo Entidade-Relacionamento, assinale o tipo particular de entidade que ocorre quando um atributo identificador de uma entidade inclui o atributo identificador da outra entidade.",
+      "options": [
+        { "letter": "A", "text": "Forte." },
+        { "letter": "B", "text": "Exclusiva." },
+        { "letter": "C", "text": "Estruturada." },
+        { "letter": "D", "text": "Fraca." },
+        { "letter": "E", "text": "Isolada." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-52",
+      "number": 52,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação a teste de software, quando questionado sobre a construção de um produto corretamente, a referência se dá ao conjunto de atividades que garantem que o software implemente corretamente uma função específica. Este conceito se refere à:",
+      "options": [
+        { "letter": "A", "text": "validação." },
+        { "letter": "B", "text": "homologação." },
+        { "letter": "C", "text": "aceitação." },
+        { "letter": "D", "text": "recuperação." },
+        { "letter": "E", "text": "verificação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-53",
+      "number": 53,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com o modelo Multicamadas, é possível ter a mesma regra de negócio dividida entre vários servidores através do balanceamento de carga, ou seja, quando algum deles ficar sobrecarregado o outro entrará em ação para ajudá-lo. Se ocorrer algum problema com algum servidor e este não puder mais responder às requisições (ficar off-line, por exemplo), outro servidor poderá entrar em seu lugar. Assinale a alternativa que nomeia corretamente tal propriedade e vantagem da arquitetura Cliente Servidor Multicamadas.",
+      "options": [
+        { "letter": "A", "text": "Escalabilidade." },
+        { "letter": "B", "text": "Eficiência." },
+        { "letter": "C", "text": "Confiabilidade." },
+        { "letter": "D", "text": "Reusabilidade." },
+        { "letter": "E", "text": "Flexibilidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-54",
+      "number": 54,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de orientação objeto, existe uma característica que faz com que detalhes internos do funcionamento dos métodos de uma classe permaneçam ocultos para os objetos e que por conta dessa técnica, o conhecimento a respeito da implementação interna da classe é desnecessário do ponto de vista do objeto, uma vez que isso passa a ser responsabilidade dos métodos internos da classe. A característica apresentada se refere a:",
+      "options": [
+        { "letter": "A", "text": "encapsulamento." },
+        { "letter": "B", "text": "polimorfismo." },
+        { "letter": "C", "text": "abstração." },
+        { "letter": "D", "text": "herança." },
+        { "letter": "E", "text": "namespaces." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-55",
+      "number": 55,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Há diversas maneiras de organizar registros em arquivos. Assinale a alternativa que nomeia corretamente a organização de arquivos em que os registros de diferentes relações podem ser armazenados juntos e são relacionados de diferentes relações e armazenados no mesmo bloco, de forma que uma operação de I/O busque os registros relacionados de todas as relações.",
+      "options": [
+        { "letter": "A", "text": "Organização de arquivo heap." },
+        { "letter": "B", "text": "Organização de arquivo sequencial." },
+        { "letter": "C", "text": "Organização de arquivo hashing." },
+        { "letter": "D", "text": "Organização de arquivo clustering." },
+        { "letter": "E", "text": "Organização de arquivo fixo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-56",
+      "number": 56,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que completa corretamente a cadeia de fases de um projeto de banco de dados: Modelagem Conceitual, Projeto Lógico e:",
+      "options": [
+        { "letter": "A", "text": "Modelagem Gerencial." },
+        { "letter": "B", "text": "Projeto de Controle." },
+        { "letter": "C", "text": "Projeto Detalhado." },
+        { "letter": "D", "text": "Implantação." },
+        { "letter": "E", "text": "Projeto Físico." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-57",
+      "number": 57,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Atingir um melhor entendimento e representação uniforme da empresa; suportar o projeto de novas partes da organização; adotar um modelo utilizado para controlar e monitorar as operações da empresa. Os objetivos apresentados se referem à modelagem:",
+      "options": [
+        { "letter": "A", "text": "estruturada." },
+        { "letter": "B", "text": "de processos." },
+        { "letter": "C", "text": "de informação." },
+        { "letter": "D", "text": "de monitoramento." },
+        { "letter": "E", "text": "de controle." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-58",
+      "number": 58,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, para a questão 58, executado em um ambiente com o IDE NetBeans e Java 8 (JDK 1.8).\n\nPara percorrer e exibir cada elemento contido na variável lista, sem apresentar mensagem de erro, é necessário o seguinte trecho de código:",
+      "codeBlock": {
+        "language": "java",
+        "code": "public class Lista {\n    public static void main(String[] args){\n        List<String> lista = new ArrayList <> ();\n        lista.add (\"Infotic\");\n        lista.add (\"Infratic\");\n        lista.add (\"Segtic\");\n    }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "while(lista.hasNext()) { System.out.println(lista.get()); }" },
+        { "letter": "B", "text": "while (Iterator.hasNext()){ String p = i.next(); System.out.println(p); }" },
+        { "letter": "C", "text": "for (String p : lista) { System.out.println(p); }" },
+        { "letter": "D", "text": "Iterator i = lista.iterator(); while ( i.next()){ String p = i.hasNext(); System.out.println(p); }" },
+        { "letter": "E", "text": "for (int i=0;i<=lista.size();i++) { System.out.println(lista.get(i)); }" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-59",
+      "number": 59,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-padrao",
+      "statement": "A interface denominada Padrao (linha 1), junto às classes que a implementam, que são AlunoListenNota (linha 16) e AlunoListenNome (linha 22), concretizam o desenvolvimento de software utilizando o padrão de projeto denominado:",
+      "options": [
+        { "letter": "A", "text": "Bridge." },
+        { "letter": "B", "text": "Visitor." },
+        { "letter": "C", "text": "Observer." },
+        { "letter": "D", "text": "Singleton." },
+        { "letter": "E", "text": "Proxy." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-60",
+      "number": 60,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "php-padrao",
+      "statement": "Considerando a correta implementação da classe Alunos e da definição de outros métodos auxiliares (como os métodos Getter e Setter), assinale a alternativa que apresenta o resultado, em conteúdo e ordem, da execução do seguinte trecho de código:",
+      "codeBlock": {
+        "language": "php",
+        "code": "$alunos = new Alunos();\n$alunos->addPadrao(new AlunoListenNota());\n$alunos->addPadrao(new AlunoListenNome());\n$alunos->addAluno(new Aluno(\"Aluno Um\", 4.6));\n$alunos->addAluno(new Aluno(\"\", 9.0));"
+      },
+      "options": [
+        { "letter": "A", "text": "Aluno Um Reprovado (4.6)! Propriedade Nome vazia!" },
+        { "letter": "B", "text": "Aluno Um Reprovado (9.0)! Propriedade Nome vazia!" },
+        { "letter": "C", "text": "Propriedade Nome vazia! Aluno Um Reprovado (4.6)!" },
+        { "letter": "D", "text": "Aluno Um Reprovado (4.6)!" },
+        { "letter": "E", "text": "Propriedade Nome vazia!" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    }
+  ]
+}

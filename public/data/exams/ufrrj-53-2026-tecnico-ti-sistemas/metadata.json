@@ -1,0 +1,150 @@
+{
+  "id": "ufrrj-53-2026-tecnico-ti-sistemas",
+  "title": "UFRRJ - Técnico de Tecnologia da Informação - Sistemas",
+  "institution": "Universidade Federal Rural do Rio de Janeiro (UFRRJ)",
+  "institutionAcronym": "UFRRJ",
+  "board": "UFRRJ",
+  "boardAcronym": "UFRRJ",
+  "role": "Técnico de Tecnologia da Informação - Sistemas",
+  "roleCode": "07",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 3.181,39",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFRRJ nº 53/2026, Item 1.1 e Quadro 1",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi Seropédica, Nova Iguaçu, Três Rios e Campos dos Goytacazes",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência (distribuição a critério da Administração Central)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRRJ nº 53/2026, Anexo 1, Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: Desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: Alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para mídias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: Identificar demanda de mercado; coletar dados; desenvolver leiaute de relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas; projetar dispositivos, ferramentas e posicionamento em máquinas; dimensionar vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: Selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: Definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "53/2026",
+  "noticeYear": 2026,
+  "examYear": 2026,
+  "noticePublishedAt": "2026-09-14",
+  "examAppliedAt": "2026-11-22",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    15,
+    18
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Lógica",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "TEXTO I - Outro de Elevador",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "text": "\"Ascende\", dizia o ascensorista. Depois: \"Eleva-se\". \"Para cima\". \"Para o alto\". \"Escalando\". Quando perguntavam \"Sobe ou desce?\", respondia \"A primeira alternativa\". Depois dizia \"Descende\", \"Ruma para baixo\", \"Cai controladamente\", \"A segunda alternativa\"... \"Gosto de improvisar\", justificava-se. Mas como toda arte tende para o excesso, chegou ao preciosismo. Quando perguntavam \"Sobe?\", respondia \"É o que veremos...\" ou então \"Como a Virgem Maria\". Desce? \"Dei\". Nem todo o mundo compreendia, mas alguns o instigavam. Quando comentavam que devia ser uma chatice trabalhar em elevador, ele não respondia \"Tem seus altos e baixos\", como esperavam. Respondia, criticamente, que era melhor do que trabalhar em escada, ou que não se importava, embora o seu sonho fosse, um dia, comandar alguma coisa que andasse para os lados... E quando ele perdeu o emprego porque substituíram o elevador antigo do prédio por um moderno, automático, daqueles que têm música ambiental, disse: \"Era só me pedirem - eu também canto!\"\n\nVERÍSSIMO, Luís Fernando. Disponível em: https://www.culturagenial.com. Acesso em: 07/03/2026."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Charge (Gazo)",
+      "questionNumbers": [
+        8,
+        9,
+        10
+      ],
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-53-2026-tecnico-ti-sistemas/assets/texto-2-charge.png",
+          "alt": "Charge mostrando um homem de pijama listrado segurando um aparelho com a tela exibindo IA e um cachorro conversando com um gato ao lado."
+        }
+      ],
+      "text": "Descrição da imagem: Na charge, um homem de pijama listrado segura um aparelho eletrônico com a tela exibindo \"IA\" que diz: \"Serei sempre sua amiga\". Ao lado, um cachorro diz a um gato ao seu lado que: \"Se esse negócio aprender a abanar o rabo, até nós seremos substituídos!\"\n\nDisponível em: https://blogdoaftm.com.br/charge-inteligencia-artificial-deve-afetar-60-das-profissoes/. Acesso em: 09/03/2026."
+    }
+  ],
+  "sources": {
+    "examFile": "ufrrj-53-2026-tecnico-ti-sistemas-prova.pdf",
+    "answerKeyFile": "ufrrj-53-2026-gabarito-definitivo.pdf",
+    "noticeFile": "ufrrj-edital-53-2026-completo.pdf",
+    "answerKeyRoleIdentifier": "CARGO: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO - SISTEMAS",
+    "answerKeyPage": 8
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação na soma de Conhecimentos Gerais (Língua Portuguesa + Raciocínio Lógico + Legislação)",
+      "Maior idade"
+    ],
+    "sourcePages": "p. 14 (Quadro 6 e item 6.1.2), p. 15 (item 6.9.1 d, e, f e item 8.3) e p. 16 (item 9.5)"
+  }
+}

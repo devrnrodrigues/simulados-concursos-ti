@@ -1,0 +1,19 @@
+{
+  "examId": "coseac-uff-101-2015-analista-ti",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "redacao",
+      "subjectName": "Redação",
+      "statement": "Somos impotentes em relação à passagem do tempo que, independente da nossa vontade, flui. Não há como retê-lo, tampouco dominá-lo.\n\nPara prosseguir essa discussão, são apresentados os textos abaixo, que devem ser usados como motivadores para produção de uma redação. Não os copie. Leia-os com atenção e reflita sobre o assunto.\n\n\"O tempo que antecipa o fim\nTambém desata os nós.\"\n(Novamente, de Fred Martins e Alexandre Lemos)\n\n\"Eu vejo o futuro repetir o passado\nEu vejo um museu de grandes novidades\nO tempo não para\nNão para, não, não para.\"\n(O tempo não para, de Cazuza)\n\n\"Existe um tempo certo para cada coisa, momento oportuno para cada propósito debaixo do Sol: Tempo de nascer, tempo de morrer; tempo de plantar, tempo de colher.\"\n(Bíblia, Eclesiastes, Cap. 3. Disponível em: http://kdfrases.com. Acesso em: 18/04/2015.)\n\nPartindo das ideias motivadoras expressas acima, elabore um texto dissertativo, abordando o seguinte tema:\n\nA luta do ser humano contra o tempo.\n\nNo desenvolvimento do tema, o candidato deverá:\n- demonstrar domínio da escrita-padrão;\n- manter a abordagem nos limites da proposta;\n- redigir um texto dissertativo (não serão aceitos textos narrativos nem poemas);\n- demonstrar capacidade de seleção, organização e relação de argumentos, fatos e opiniões para defender seu ponto de vista.\n\nCritérios de avaliação (100 pontos):\n- Aspectos formais da Língua Portuguesa (até 30 pontos)\n- Aspectos textuais (até 30 pontos)\n- Aspectos discursivos (até 40 pontos)",
+      "images": [],
+      "minLines": 20,
+      "maxLines": 25,
+      "maxScore": 100,
+      "expectedAnswer": null
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "examId": "ufrrj-05-2009-analista-ti",
+  "roleCode": "02",
+  "notice": "05/2009",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo programático reconstruído com base nas questões 1 a 10 da prova (Edital 05/2009)",
+      "groups": [
+        {
+          "id": "pt-ufrrj-2009",
+          "title": "Tópicos cobrados nas questões da prova",
+          "items": [
+            {
+              "id": "pt-1",
+              "title": "1. Compreensão, interpretação e tipologia textual",
+              "subtopics": [
+                "Características do texto narrativo e da crônica (Q1).",
+                "Interpretação de sentido implícito, metáforas e discurso direto em textos literários e opinativos (Q2, Q6, Q7)."
+              ]
+            },
+            {
+              "id": "pt-2",
+              "title": "2. Semântica e relações lógico-discursivas",
+              "subtopics": [
+                "Relações de sentido entre orações: causa e consequência (Q3).",
+                "Valores semânticos de palavras e expressões no contexto (ex.: uso de \"só\") (Q5)."
+              ]
+            },
+            {
+              "id": "pt-3",
+              "title": "3. Morfossintaxe: verbos e estrutura da oração",
+              "subtopics": [
+                "Tempos e modos verbais: pretérito mais-que-perfeito e futuro do subjuntivo (Q4, Q10).",
+                "Emprego e flexão do modo imperativo (Q9).",
+                "Identificação e classificação do sujeito nas orações (Q8)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematica",
+      "discipline": "Matemática",
+      "sourceReference": "Conteúdo programático reconstruído com base nas questões 11 a 15 da prova (Edital 05/2009)",
+      "groups": [
+        {
+          "id": "mat-ufrrj-2009",
+          "title": "Tópicos cobrados nas questões da prova",
+          "items": [
+            {
+              "id": "mat-1",
+              "title": "1. Porcentagem e leitura de gráficos",
+              "subtopics": [
+                "Interpretação de gráficos de setores e cálculo de percentuais (Q11)."
+              ]
+            },
+            {
+              "id": "mat-2",
+              "title": "2. Razão, proporção e divisão proporcional",
+              "subtopics": [
+                "Divisão de quantias em partes diretamente proporcionais (Q12)."
+              ]
+            },
+            {
+              "id": "mat-3",
+              "title": "3. Geometria plana",
+              "subtopics": [
+                "Áreas de figuras planas: quadrado, setor circular e regiões compostas (Q13)."
+              ]
+            },
+            {
+              "id": "mat-4",
+              "title": "4. Análise combinatória",
+              "subtopics": [
+                "Combinação simples (Q14).",
+                "Princípio fundamental da contagem e formação de números com restrições (Q15)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direitos-e-deveres",
+      "discipline": "Direitos e Deveres",
+      "sourceReference": "Conteúdo programático reconstruído com base nas questões 16 a 20 da prova (Edital 05/2009)",
+      "groups": [
+        {
+          "id": "dd-ufrrj-2009",
+          "title": "Tópicos cobrados nas questões da prova",
+          "items": [
+            {
+              "id": "dd-1",
+              "title": "1. Regime Jurídico Único dos Servidores Públicos Civis da União (Lei nº 8.112/1990)",
+              "subtopics": [
+                "Investidura em cargo público, posse, exercício e provimento (Q16).",
+                "Deveres dos servidores públicos (Art. 116) (Q17).",
+                "Acumulação de cargos públicos e compatibilidade de horários (Q19).",
+                "Direitos, vantagens, licenças e regime disciplinar (Q20)."
+              ]
+            },
+            {
+              "id": "dd-2",
+              "title": "2. Disposições Constitucionais sobre Administração Pública",
+              "subtopics": [
+                "Normas constitucionais aplicáveis aos servidores públicos e à Administração Pública (Q18)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Conteúdo programático reconstruído com base nas questões 21 a 50 da prova (Edital 05/2009)",
+      "groups": [
+        {
+          "id": "ce-redes-seguranca",
+          "title": "Redes de Computadores, Segurança e Arquitetura",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "1. Redes de Computadores e Arquitetura TCP/IP",
+              "subtopics": [
+                "Equipamentos de interconexão: switches e roteadores (Q21, Q49).",
+                "Endereçamento IPv4 por classes (classe C, sub-redes e hosts) (Q23).",
+                "Redes locais sem fio (WLAN): problemas de propagação e atenuação multiponto (Q41).",
+                "Camada de transporte: protocolo UDP e controle de congestionamento (Q48).",
+                "Tráfego de rede, congestionamento e descarte de pacotes em roteadores (Q49)."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "2. Segurança da Informação",
+              "subtopics": [
+                "Firewalls e isolamento de redes internas (Q22).",
+                "Criptografia: conceitos, algoritmos e aplicações (Q42)."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "3. Arquitetura de Computadores",
+              "subtopics": [
+                "Organização de processadores e registradores (registrador de instrução e execução) (Q40)."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-engenharia-gestao",
+          "title": "Engenharia de Software, Modelagem e Gestão de Projetos",
+          "items": [
+            {
+              "id": "ce-4",
+              "title": "4. Engenharia de Software",
+              "subtopics": [
+                "Ciclo de vida clássico e modelo em cascata (Q24).",
+                "Projeto de software: independência funcional, coesão e acoplamento modular (Q25, Q47).",
+                "Técnicas e estratégias de teste de software: caixa branca e caixa preta (Q26, Q43)."
+              ]
+            },
+            {
+              "id": "ce-5",
+              "title": "5. Modelagem com UML",
+              "subtopics": [
+                "Conceitos e mecanismos de extensão: estereótipos e especificações OMG (Q30, Q31).",
+                "Diagramas estruturais e diagramas de comportamento na UML (Q32)."
+              ]
+            },
+            {
+              "id": "ce-6",
+              "title": "6. Gestão de Projetos",
+              "subtopics": [
+                "Redes PERT e CPM: planejamento, prazos e valores quantitativos de atividades (Q50)."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-programacao-ed",
+          "title": "Programação, Orientação a Objetos e Estruturas de Dados",
+          "items": [
+            {
+              "id": "ce-7",
+              "title": "7. Programação Orientada a Objetos e Java",
+              "subtopics": [
+                "Conceitos fundamentais de POO em comparação com programação procedural (Q44).",
+                "Classes abstratas, herança e polimorfismo (Q27, Q28).",
+                "Linguagem Java: modificadores de acesso e construtores (Q29, Q46)."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "8. Linguagem C e Análise de Algoritmos",
+              "subtopics": [
+                "Tipos primitivos, modificadores (ex.: unsigned) e controle de fluxo em C (Q33, Q34).",
+                "Análise e rastreamento de algoritmos de ordenação/manipulação com ponteiros (Q45)."
+              ]
+            },
+            {
+              "id": "ce-9",
+              "title": "9. Estruturas de Dados e Organização de Arquivos",
+              "subtopics": [
+                "Estruturas lineares: implementação e equivalência entre pilhas e filas (Q35).",
+                "Organização de arquivos e indexação por chave de busca (Q36)."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-banco-dados",
+          "title": "Banco de Dados",
+          "items": [
+            {
+              "id": "ce-10",
+              "title": "10. Banco de Dados Relacionais e Distribuídos",
+              "subtopics": [
+                "Álgebra relacional e operações de consulta (Q37).",
+                "Linguagem SQL: definição de tabelas e consultas (Q38).",
+                "Bancos de dados distribuídos: replicação e impacto em operações de escrita (Q39)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

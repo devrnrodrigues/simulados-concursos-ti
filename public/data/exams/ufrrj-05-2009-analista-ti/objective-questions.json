@@ -1,0 +1,1019 @@
+{
+  "examId": "ufrrj-05-2009-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A crônica acima é uma narração porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a ação se passa integralmente em um único dia." },
+        { "letter": "B", "text": "o autor e o personagem principal se equivalem em importância." },
+        { "letter": "C", "text": "o tempo não tem nenhuma importância no desenvolvimento do tema." },
+        { "letter": "D", "text": "há presença de personagens que atuam numa sequência temporal." },
+        { "letter": "E", "text": "a cadeira é personificada, transformando-se em um personagem." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Ao responder para o comprador \"-Problema seu.\" (Linha 44), a mulher vendedora",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "deixa claro que se livrou de um problema ao livrar-se da cadeira." },
+        { "letter": "B", "text": "demonstra falta de tino comercial por não ter antecipado esse problema." },
+        { "letter": "C", "text": "dá o negócio com o homem como definitivamente encerrado." },
+        { "letter": "D", "text": "demonstra impaciência com a relutância do homem em deixar sua casa." },
+        { "letter": "E", "text": "evidencia não ter como resolver o problema para o homem." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Em \"Mostrou tanto prazer nisso que a senhora começou a não querer mais vender.\" (Linha 36) A relação de ideias estabelecida por tanto ... que é de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa e finalidade." },
+        { "letter": "B", "text": "causa e consequência." },
+        { "letter": "C", "text": "causa e concessão." },
+        { "letter": "D", "text": "comparação de igualdade." },
+        { "letter": "E", "text": "comparação com superioridade no primeiro membro." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Em\n\"nunca pensara em possuir cadeira de balanço.\" (Linha 5)\n\"o alto do espaldar fora amassado por um lotação.\" (Linha 55)\n\"que sonhara.\" (Linha 62)\n\nAs formas verbais sublinhadas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "admitem substituição por um tempo composto." },
+        { "letter": "B", "text": "indicam uma hipótese ou possibilidade." },
+        { "letter": "C", "text": "são de pretérito perfeito do indicativo." },
+        { "letter": "D", "text": "são de pretérito imperfeito do indicativo." },
+        { "letter": "E", "text": "são de pretérito imperfeito do subjuntivo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Na frase: \"Só não sorriu ao contemplar o móvel, com medo de que a proprietária carregasse no preço.\"\n\nO sentido da palavra só, em destaque na frase acima, é encontrado na palavra sublinhada em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Até esbarrar com o anúncio (por acaso), nunca pensara em possuir cadeira de balanço." },
+        { "letter": "B", "text": "E além do mais, já estou na idade de descansar." },
+        { "letter": "C", "text": "- Pois não, mas acho bom o senhor tomar cuidado, porque ela está quase sem assento." },
+        { "letter": "D", "text": "Bem, perfeito estado era da cadeira, não da palhinha." },
+        { "letter": "E", "text": "E anda à procura de marceneiro e de empalhador, que aliás não existem em parte alguma." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Quando o autor diz \"A alma é o lugar onde o que não existe, existe.\", dá a entender que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a alma é um lugar no futuro." },
+        { "letter": "B", "text": "a alma corresponde ao que está no presente." },
+        { "letter": "C", "text": "coisas terríveis assombram o presente." },
+        { "letter": "D", "text": "para a alma, aquilo que é imaginado existe." },
+        { "letter": "E", "text": "após a morte, cessa o medo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O autor conclui sua pequena história da seguinte maneira:\n\"É preciso ter olhos novos. Olhos que vejam os morangos à beira do abismo...\"\n\nOs morangos à beira do abismo significam:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o consolo diante do impossível." },
+        { "letter": "B", "text": "o verme que representa o medo do inatingível." },
+        { "letter": "C", "text": "o medo do presente diante do real inventado." },
+        { "letter": "D", "text": "a retomada da realidade diante da ameaça do futuro." },
+        { "letter": "E", "text": "a alma que se perde com a chegada da morte." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No período abaixo, temos duas orações, e cada oração tem o seu sujeito.\n\n\"Nossa imaginação perturbada enche o futuro de coisas terríveis que assombram o presente.\"\n\nOs núcleos dos sujeitos das orações transcritas são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nossa imaginação perturbada e coisas terríveis." },
+        { "letter": "B", "text": "nossa imaginação e coisas que." },
+        { "letter": "C", "text": "imaginação e coisas." },
+        { "letter": "D", "text": "imaginação e que." },
+        { "letter": "E", "text": "perturbada e terríveis." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Nas orações seguintes, o verbo aparece no imperativo\n\"Olhai os lírios dos campos... Olhai as aves dos céus...\"\n\nMantendo-se o imperativo, porém alterando o número, a forma correta seria",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "olhei." },
+        { "letter": "B", "text": "olha." },
+        { "letter": "C", "text": "olhe." },
+        { "letter": "D", "text": "olhas." },
+        { "letter": "E", "text": "olhes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Observe a forma verbal sublinhada abaixo.\n\n\"Mas o certo é viver a sua dor no momento em que ela vier...\"\n\nDas formas verbais a seguir, a que se encontra no mesmo tempo e modo que vier é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vir." },
+        { "letter": "B", "text": "ser." },
+        { "letter": "C", "text": "ver." },
+        { "letter": "D", "text": "ir." },
+        { "letter": "E", "text": "pôr." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "matematica",
+      "subjectName": "Matemática",
+      "statement": "O gráfico a seguir mostra a preferência de internautas por três \"sites\" de relacionamentos. Os três setores representam os percentuais de internautas que preferem os \"sites\" A, B e C. O \"site\" A é o preferido, o percentual de preferência do site B é maior que do \"site\" C. A opção que melhor expressa os percentuais de internautas que preferem os \"sites\" A, B e C, respectivamente, é\n{{img:0}}",
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-05-2009-analista-ti/assets/q11-grafico.png",
+          "alt": "Gráfico de setores em 3D mostrando uma fatia majoritária (site A), uma fatia média (site B) e uma fatia menor (site C)",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "70%, 18% e 12%." },
+        { "letter": "B", "text": "50%, 30% e 20%." },
+        { "letter": "C", "text": "45%, 35% e 20%." },
+        { "letter": "D", "text": "90%, 8% e 2%." },
+        { "letter": "E", "text": "60%, 32% e 8%." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "matematica",
+      "subjectName": "Matemática",
+      "statement": "Foi dividida entre Pedro e Laura a quantia de R$ 11.000,00, na razão direta de suas idades. Se Pedro tem 29 anos e Laura 26 anos, a parte que coube a Laura é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "R$ 2.600,00" },
+        { "letter": "B", "text": "R$ 2.900,00" },
+        { "letter": "C", "text": "R$ 4.600,00" },
+        { "letter": "D", "text": "R$ 5.200,00" },
+        { "letter": "E", "text": "R$ 5.800,00" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "matematica",
+      "subjectName": "Matemática",
+      "statement": "Na figura, ABCD é um quadrado e BD um arco de circunferência de centro A. Considerando-se π = 22/7, a área da parte colorida de amarelo mede\n{{img:0}}",
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-05-2009-analista-ti/assets/q13-quadrado.png",
+          "alt": "Quadrado ABCD de lado a = √14 cm com arco BD de centro A e região hachurada entre o arco e os lados DC e BC",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "30 cm²" },
+        { "letter": "B", "text": "14 cm²" },
+        { "letter": "C", "text": "8 cm²" },
+        { "letter": "D", "text": "5 cm²" },
+        { "letter": "E", "text": "3 cm²" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "matematica",
+      "subjectName": "Matemática",
+      "statement": "Em um restaurante é possível escolher 8 entre 15 ingredientes para fazer um prato. A quantidade de pratos diferentes contendo exatamente 8 ingredientes, não repetidos, é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5040." },
+        { "letter": "B", "text": "120." },
+        { "letter": "C", "text": "11475." },
+        { "letter": "D", "text": "6435." },
+        { "letter": "E", "text": "40320." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "matematica",
+      "subjectName": "Matemática",
+      "statement": "A quantidade de números pares, naturais e com três dígitos distintos existentes entre 99 e 999 é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "320." },
+        { "letter": "B", "text": "328." },
+        { "letter": "C", "text": "392." },
+        { "letter": "D", "text": "579." },
+        { "letter": "E", "text": "648." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "Analise as afirmativas abaixo, relacionadas à investidura de cargo público, segundo a Lei 8.112/90.\n\nI. A investidura em cargo público ocorrerá com o exercício.\nII. O provimento dos cargos públicos da UFRRJ far-se-á mediante ato do Ministro da Educação.\nIII. São formas de provimento de cargo público: a nomeação, a promoção e a readaptação.\n\nDas afirmativas acima, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e III." },
+        { "letter": "C", "text": "II e III." },
+        { "letter": "D", "text": "II." },
+        { "letter": "E", "text": "III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "O Regime Jurídico Único, de que trata a Lei nº 8.112, de 1990, em seu artigo 116, registra os doze itens considerados deveres dos servidores.\n\nLeia os itens abaixo.\n\nI. Ser assíduo e pontual ao serviço.\nII. Exercer com zelo e dedicação as atribuições do cargo.\nIII. Cumprir as ordens superiores, ainda que manifestamente ilegais.\nIV. Manter conduta compatível com a moralidade administrativa.\nV. Atender com presteza ao público em geral, prestando todas as informações requeridas.\n\nConsiderando-se V (verdadeiro) ou F (falso), assinale a alternativa que corresponde à seqüência correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - V - F - F" },
+        { "letter": "B", "text": "V - V - F - V - F" },
+        { "letter": "C", "text": "V - V - V - V - V" },
+        { "letter": "D", "text": "F - V - F - V - F" },
+        { "letter": "E", "text": "F - F - V - V - F" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "De acordo com a redação dada pela Constituição, assinale a afirmativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Somente a administração pública direta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, pessoalidade, moralidade, publicidade e eficiência." },
+        { "letter": "B", "text": "É vedada a acumulação remunerada de cargos públicos, mesmo quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI, de um cargo de professor com outro técnico ou científico." },
+        { "letter": "C", "text": "A remuneração dos servidores públicos e o subsídio de que trata o § 4º do Artigo 39 poderão ser fixados ou alterados por decreto, observada a iniciativa em cada caso, assegurada a revisão geral anual, sempre na mesma data e sem distinção de índices." },
+        { "letter": "D", "text": "Durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira." },
+        { "letter": "E", "text": "Os atos de improbidade administrativa implicarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e graduação previstas em lei, com prejuízo da ação penal cabível." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "Analise as afirmativas abaixo, considerando o que estabelece a Lei 8.112/90.\n\nI. A acumulação de cargos, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.\nII. O servidor vinculado ao regime desta Lei, que acumular licitamente dois cargos efetivos, quando investido em cargo de provimento em comissão, ficará sempre afastado de ambos os cargos efetivos.\nIII. Em hipótese alguma, o servidor poderá exercer mais de um cargo em comissão, nem ser remunerado pela participação em órgão de deliberação coletiva.\n\nDas afirmativas acima, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "II e III." },
+        { "letter": "C", "text": "I." },
+        { "letter": "D", "text": "II." },
+        { "letter": "E", "text": "III." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "Assinale a alternativa correta, de acordo com o estabelecido no Regime Jurídico único dos servidores públicos Civis.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Será tornado sem efeito o ato de provimento, se a posse não ocorrer no prazo de 45 (quarenta e cinco) dias." },
+        { "letter": "B", "text": "O servidor estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou de processo administrativo disciplinar no qual lhe seja assegurada ampla defesa." },
+        { "letter": "C", "text": "A promoção interrompe o tempo de exercício, que é contado no novo posicionamento na carreira a partir da data de publicação do ato que promover o servidor." },
+        { "letter": "D", "text": "Ao tomar posse, o servidor nomeado para cargo de provimento efetivo ficará sujeito a estágio probatório." },
+        { "letter": "E", "text": "O servidor em estágio probatório não poderá exercer quaisquer cargos de provimento em comissão ou funções de direção, chefia ou assessoramento no órgão ou entidade de lotação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as afirmações abaixo.\n\nI. Um switch possui um número fixo de entradas, o que limita o número de hosts que podem estar conectados a ele.\nII. Grandes redes podem ser construídas através da interconexão de diversos switchs.\nIII. Switchs são conectados entre si por enlaces ponto a ponto.\nIV. O acréscimo de um novo host a uma rede, através de sua conexão a um switch, fará com que os hosts já conectados tenham um desempenho pior na rede.\n\nDas afirmativas apresentadas, estão corretas somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I, II e IV." },
+        { "letter": "B", "text": "I, II e III." },
+        { "letter": "C", "text": "I, II e IV." },
+        { "letter": "D", "text": "II e III." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações sobre Redes de Computadores.\n\nI. Um firewall é uma combinação de hardware e software que isola a rede interna de uma organização da Internet em geral, permitindo que alguns pacotes passem e outros não.\nII. Um proxy pode diminuir substancialmente o tempo de resposta para a requisição de um cliente.\nIII. O modo padrão do protocolo HTTP usa conexões persistentes sem paralelismo.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações.\n\nI. No endereçamento de classes cheias, uma sub-rede de classe C pode acomodar, no máximo, 254 hospedeiros (hosts).\nII. Seja X o endereço IP de uma interface em uma sub-rede. Então, em nenhuma outra sub-rede existe uma interface com endereço IP igual a X.\nIII. O DHCP é um protocolo que fornece endereços IP temporários automaticamente.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ciclo de vida clássico da engenharia de software, também chamado de modelo em cascata, consiste das seguintes atividades:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "análise e engenharia de sistemas, projeto, análise de riscos, engenharia, codificação, avaliação do cliente e manutenção." },
+        { "letter": "B", "text": "análise de requisitos de software, análise de riscos, projeto, codificação e avaliação do cliente." },
+        { "letter": "C", "text": "análise e engenharia de sistemas, análise de requisitos de software, projeto, codificação, teste e manutenção." },
+        { "letter": "D", "text": "análise de requisitos de software, projeto, codificação, teste e avaliação do cliente." },
+        { "letter": "E", "text": "análise e engenharia de sistemas, análise de requisitos de software, análise de riscos, codificação, avaliação do cliente e manutenção." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as assertivas abaixo.\n\nI. A independência funcional visa à construção de módulos independentes, mais fáceis de gerenciar e mais fáceis de serem reutilizados.\nII. A independência funcional é medida usando-se dois critérios qualitativos: a coesão e o acoplamento.\nIII. Um módulo deve, idealmente, possuir alto grau de coesão e baixo grau de acoplamento.\n\nConsiderando V (verdadeiro) e F (falso), assinale a alternativa que corresponde à sequência correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - V." },
+        { "letter": "B", "text": "V - V - F." },
+        { "letter": "C", "text": "V - F - V." },
+        { "letter": "D", "text": "F - V - F." },
+        { "letter": "E", "text": "F - F - V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as afirmativas abaixo, sobre as técnicas de teste de softwares.\n\nI. O teste de caixa branca é capaz de verificar os caminhos dependentes dentro de um módulo.\nII. O teste de caixa branca é capaz de verificar as estruturas de dados internas a um módulo.\nIII. O teste de caixa preta verifica as estruturas de dados externas a um módulo.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "I e II." },
+        { "letter": "C", "text": "I, II e III." },
+        { "letter": "D", "text": "I e III." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as afirmativas abaixo, sobre programação orientada a objetos.\n\nI. Uma classe que pode ser instanciada e que herda de uma classe abstrata X deverá, obrigatoriamente, implementar todos os métodos declarados como abstratos na classe X.\nII. A diferença entre classe abstrata e interface é que a primeira pode ser instanciada, enquanto a segunda não.\nIII. A sobrecarga de métodos acontece quando dois métodos têm o mesmo nome, porém o tipo de retorno é diferente.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as afirmativas abaixo.\n\nI. O polimorfismo permite a manipulação de instâncias de classes diferentes, que herdam de uma mesma classe ancestral, de forma unificada.\nII. Encapsulamento é a técnica que permite a um objeto conter outros objetos da mesma classe.\nIII. Um campo estático em uma classe é compartilhado por todas as instâncias dessa classe.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre os modificadores de acesso da linguagem Java, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "campos public podem ser acessados diretamente, usando o nome da classe, sem a necessidade de criar-se uma instância da mesma." },
+        { "letter": "B", "text": "campos estáticos são usados para compartilhar uma informação para todas as instâncias de uma classe." },
+        { "letter": "C", "text": "atributos definidos como private podem ser acessados pelos métodos de sua classe e também pelos métodos das classes herdeiras da sua." },
+        { "letter": "D", "text": "um método private de uma classe não pode ser sobreposto por suas classes herdeiras." },
+        { "letter": "E", "text": "o modificador protected é mais ou menos restritivo do que o default, uma vez que não permite o acesso direto a campos herdados de classes de pacotes diferentes." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à modelagem UML, analise as assertivas abaixo.\n\nI. Estereótipo é um elemento de modelagem que rotula tipos de Classes de Objeto. A notação usada pela UML para estereótipos, dentro da representação gráfica da Classe de Objeto, é colocá-lo entre <<>> acima do nome da classe.\nII. O diagrama de colaboração mostra a interação entre os objetos ao longo do tempo, apresentando os objetos que participam da interação e a sequência de mensagens trocadas.\nIII. Operações são procedimentos que executam as responsabilidades de uma classe de objetos e, portanto, definem o comportamento dos objetos da classe.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo a especificação da OMG, a UML é uma linguagem para especificação, construção, visualização e documentação de artefatos de um sistema de software intensivo. Sobre a UML, pode-se afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consiste de uma linguagem descritiva e formal, essencialmente textual." },
+        { "letter": "B", "text": "é altamente dependente dos processos e linguagens que serão utilizadas, pois pretende reproduzir, o mais fielmente possível, as características do paradigma de programação que será utilizado." },
+        { "letter": "C", "text": "o elemento chamado \"ator\" é sempre interno ao sistema e representa papéis que os processos internos devem executar." },
+        { "letter": "D", "text": "os casos de uso representam a funcionalidade de um sistema e enfatizam interações externas com outras entidades, podendo ser visto como uma caixa-preta pelos usuários externos ao sistema." },
+        { "letter": "E", "text": "um diagrama de classe representa uma visão dinâmica do modelo, em que os elementos são representados por classes, com sua estrutura interna, seus relacionamentos e os diferentes estados que a mesma pode assumir ao longo do tempo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A UML define alguns tipos de diagramas, divididos em duas categorias: os diagramas estruturais e os diagramas de comportamento. Sobre eles, podemos dizer que os diagramas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de comportamento descrevem as relações dinâmicas entre os componentes e compreendem os diagramas de Caso de Uso, de Desenvolvimento, de Colaboração de Componentes." },
+        { "letter": "B", "text": "estruturais descrevem as relações estáticas entre os componentes e compreendem os diagramas de Classe, de Objeto, de Componentes e de Desenvolvimento." },
+        { "letter": "C", "text": "de sequência representam a organização e dependência existentes entre os componentes de software." },
+        { "letter": "D", "text": "de Estado descrevem as interações entre objetos como séries de mensagens sequenciadas." },
+        { "letter": "E", "text": "de Desenvolvimento apresentam uma visão dinâmica do sistema, modelando o fluxo de controle de uma atividade para outra." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise a execução do trecho de programa C.\n\n```c\n#include <stdio.h>\nint main( void ) {\n    int x, y;\n    x = y = 0;\n    while ( y++ < 10 ) {\n        x = y << 1;\n    }\n    printf(\"%d\", x);\n}\n```\n\nAo final da execução, o valor da variável x é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "9." },
+        { "letter": "B", "text": "10." },
+        { "letter": "C", "text": "11." },
+        { "letter": "D", "text": "18." },
+        { "letter": "E", "text": "20." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes afirmativas relativas à linguagem C.\n\nI. O modificador unsigned faz com que os tipos primitivos int e char armazenem apenas valores não negativos.\nII. São exemplos de operadores bit a bit: &, ^, << e >>.\nIII. Os operadores bit a bit têm maior precedência do que os operadores aritméticos.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as afirmativas abaixo, sobre estruturas de dados.\n\nI. Uma fila pode ser implementada usando duas pilhas.\nII. Uma pilha pode ser implementada usando duas filas.\nIII. Uma árvore pode ser implementada usando uma fila e uma pilha.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes afirmações sobre organização de arquivos. Denote por chave de busca um atributo ou conjunto de atributos utilizados para pesquisar registros em um arquivo.\n\nI. Em um índice denso, existe um registro de índice para cada registro do arquivo de dados.\nII. Em um índice esparso, existe um registro de índice para somente alguns valores da chave de busca.\nIII. Os índices secundários são todos índices densos.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Álgebra Relacional permite a realização de operações de consulta altamente complexas em bancos de dados relacionais. Sobre elas, é correto afirmar que o(a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "operação de Projeção de uma relação R seleciona todas as tuplas que satisfizerem a uma determinada condição." },
+        { "letter": "B", "text": "operação de Diferença das relações R1 e R2 produz uma relação que inclui todas as tuplas em R1 que não estão em R2, desde que R1 e R2 tenham uma união compatível." },
+        { "letter": "C", "text": "junção natural de uma relação R produz uma relação com apenas alguns dos atributos de R, removendo as tuplas repetidas." },
+        { "letter": "D", "text": "produto cartesiano das relações R1 e R2 produz uma relação que inclui todas as tuplas em R1 e R2, desde que R1 e R2 tenham uma união compatível." },
+        { "letter": "E", "text": "operação de Divisão das relações R1 e R2 produz uma relação que inclui todas as tuplas em R1 e R2, porém apenas os atributos de R1, desde que R1 e R2 tenham uma união compatível." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as tabelas abaixo e responda.\n\n```sql\nDept (DepNume integer(4) not null,\n      DepNome char(20) not null,\n      DepLoca char(20) not null,\n      primary key (DepNume) );\n\nEmp (EmpNume integer(5) not null,\n     EmpNome char(30) not null,\n     DepNume integer(4) not null,\n     EmpSalario integer(10,2),\n     primary key (EmpNume),\n     foreign key has (DepNume) );\n```\n\nO comando SQL retorna todos os departamentos que possuem empregados com remuneração maior que 3500 é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SELECT DEPNOME\nFROM DEPT A\nWHERE NOT EXISTS (SELECT *\nFROM EMP\nWHERE EMPSALARIO > 3500 AND EMP.DEPNUME = A.DEPNUME);" },
+        { "letter": "B", "text": "SELECT DEPNOME\nFROM DEPT A\nWHERE EXISTS (SELECT *\nFROM EMP\nWHERE EMP.SALARIO > 3500 );" },
+        { "letter": "C", "text": "SELECT DEPNOME\nFROM DEPT A\nWHERE EXISTS (SELECT *\nFROM EMP\nWHERE EMP.SALARIO > 3500 AND EMP.DEPNUME = A.DEPNUME);" },
+        { "letter": "D", "text": "SELECT DEPNOME\nFROM DEPT A, EMP\nWHERE EMP.SALARIO > 3500;" },
+        { "letter": "E", "text": "SELECT DEPNOME\nFROM DEPT A, EMP\nWHERE EMP.SALARIO > 3500 AND EMP.DEPNUME <> A.DEPNUME;" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações sobre Banco de Dados Distribuídos.\n\nI. A replicação não é adequada, quando o número de escritas no banco, dos dados replicados, é grande.\nII. Disponibilidade e aumento de paralelismo na leitura são vantagens da replicação.\nIII. A fragmentação vertical divide uma relação r em várias relações, tais que, cada tupla de r pertence a pelo menos um dos fragmentos.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações sobre arquitetura de computadores.\n\nI. O registrador de instrução é o registrador que tem a função de armazenar a instrução a ser executada pela UCP.\nII. O contador de instrução é o registrador que armazena quantas instruções já foram executadas, para fins estatísticos.\nIII. O decodificador de instrução é o dispositivo que identifica que operação será realizada, de acordo com a instrução armazenada no registrador de instrução.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O problema que pode ocorrer em redes LAN sem fio, conhecido como atenuação multiponto, pode ser descrito como o(a)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reflexão de sinal ocasionada por objetos sólidos, fazendo com que o sinal possa ser recebido por diversos pontos distintos." },
+        { "letter": "B", "text": "comunicação inicial que ocorre entre um computador móvel e os pontos de acesso que estão ao alcance de sua antena, a fim de o mesmo identificar as redes que estão a seu alcance." },
+        { "letter": "C", "text": "atenuação do sinal que ocorre de forma proporcionalmente indireta à distância entre os computadores e um ponto de acesso." },
+        { "letter": "D", "text": "transmissão que ocorre entre computadores de uma mesma rede, quando os mesmos não estão conectados a nenhum ponto de acesso, formando, assim, uma rede local." },
+        { "letter": "E", "text": "fenômeno que ocorre quando um computador está em movimento e, de forma similar ao que ocorre com os telefones celulares, for afastado da estação base, à qual o mesmo está conectado, e entrar na faixa de alcance de outra estação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a opção correta no que tange à criptografia.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os algoritmos de chave simétrica utilizam a mesma chave para codificação e decodificação." },
+        { "letter": "B", "text": "Devido à sua natureza dinâmica, que requer constante atualização, só é possível implementar algoritmos de criptografia em software." },
+        { "letter": "C", "text": "A cifra DES, criada em 1977, foi amplamente adotada, e a mesma ainda é segura quando utilizada em sua forma original." },
+        { "letter": "D", "text": "Whitening é uma técnica utilizada para tornar o algoritmo de chave simétrica mais forte." },
+        { "letter": "E", "text": "O ponto fraco do algoritmo de criptografia RSA é a atual facilidade de fatoração dos números extensos, uma vez que os processadores estão cada vez mais poderosos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando as estratégias existentes para teste de software, assinale a opção correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os testes são realizados usando-se uma estratégia top-down, ou seja, a partir do nível de integração do sistema, em direção ao nível de módulos do mesmo." },
+        { "letter": "B", "text": "Diferentes técnicas de teste são apropriadas a diferentes pontos do tempo." },
+        { "letter": "C", "text": "A atividade de teste é realizada exclusivamente por um grupo independente de teste, não podendo envolver a equipe de desenvolvimento." },
+        { "letter": "D", "text": "A validação de software visa a garantir que o mesmo implemente corretamente uma função específica." },
+        { "letter": "E", "text": "O teste de caixa branca é mais indicado para a realização dos testes de integração, enquanto os testes de caixa preta são mais indicados para os testes de unidades." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Programação Procedural é incapaz de reproduzir algumas propriedades da Programação Orientada a Objetos. Tais propriedades, consideradas o grande trunfo deste paradigma são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modularidade, herança e encapsulamento." },
+        { "letter": "B", "text": "encapsulamento, reutilização de código e herança." },
+        { "letter": "C", "text": "encapsulamento, herança e sobrecarga." },
+        { "letter": "D", "text": "coleções, sobrecarga e reutilização de código." },
+        { "letter": "E", "text": "modularidade, sobrecarga e encapsulamento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Examine o trecho de código abaixo, que implementa um procedimento.\n\n```c\nvoid misterio(int *vetor[]){\n    int i,j,troca, aux;\n    do{\n        troca = 0;\n        for(i=0;i<TAM-1;i++){\n            if(vetor[i]>vetor[i+1]){\n                aux = vetor[i];\n                vetor[i] = vetor[i+1];\n                vetor[i+1] = aux;\n                troca=1;\n            }\n        }\n    }while(troca);\n    return;\n}\n```\n\nEle é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "busca binária." },
+        { "letter": "B", "text": "busca sequencial." },
+        { "letter": "C", "text": "quick-sort." },
+        { "letter": "D", "text": "bubble-sort." },
+        { "letter": "E", "text": "ordenação por seleção." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes afirmativas em relação à linguagem JAVA.\n\nI. Construtores são métodos especiais que são chamados automaticamente quando instâncias são criadas através da palavra-chave new.\nII. O tipo de retorno é considerado parte da assinatura; logo, podem existir dois métodos com o mesmo nome, tipo de argumentos, mas com tipo de retorno diferente.\nIII. O laço while repete um comando ou bloco de comandos enquanto uma condição for verdadeira. O laço do-while possui a mesma função, mas garante que o comando ou bloco de comando seja executado pelo menos uma vez.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações sobre Engenharia de Software.\n\nI. É uma boa prática de engenharia de software que os módulos do sistema tenham baixa coesão e alto acoplamento.\nII. O teste caixa-branca é um método de projeto de casos de teste que usa a estrutura de controle do projeto procedimental para derivar casos de teste.\nIII. A fase de levantamento de requisitos no ciclo de vida em cascata com sobreposição sempre é concluída antes do início da fase de análise.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise as seguintes informações sobre TCP/IP (Redes de Computadores):\n\nI. UDP não possui controle de congestionamento.\nII. O UDP emprega um teste de verificação de erros que usa a idéia de complemento de 1 da soma de todas as palavras de 16 bits de cada segmento.\nIII. O DNS é um protocolo de camada de aplicação que usa TCP.\n\nDas afirmativas apresentadas, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II." },
+        { "letter": "C", "text": "III." },
+        { "letter": "D", "text": "I e II." },
+        { "letter": "E", "text": "I e III." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando o tráfego de uma rede aumenta muito, os roteadores já não são capazes de suportá-lo e começam a perder pacotes. No caso de tráfego muito intenso, o desempenho entra em colapso.\nAnalise os itens apresentados sobre os fatores que podem determinar esse congestionamento.\n\nI. Se a memória do roteador for insuficiente para armazenar todos os pacotes que chegam ao mesmo tempo.\nII. Se os processadores dos roteadores forem lentos na execução das tarefas, poderão surgir filas.\nIII. A incompatibilidade entre partes do sistema, com linhas rápidas e processadores lentos, por exemplo.\nIV. A atualização crescente do tamanho da palavra de memórias dos processadores, de 32 para 64 bits, sem a respectiva atualização da capacidade das linhas de transmissão.\n\nConsiderando-se V (verdadeiro) ou F (falso), assinale a alternativa que corresponde à sequência correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - V - F" },
+        { "letter": "B", "text": "V - V - V - F" },
+        { "letter": "C", "text": "F - F - F - V" },
+        { "letter": "D", "text": "F - V - F - V" },
+        { "letter": "E", "text": "F - F - V - V" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise os tópicos abaixo, sobre os valores quantitativos que podem ser considerados em uma rede PERT ou CPM.\n\nI. O tempo de vida útil de um projeto de software.\nII. O limite mais tarde para o início de uma tarefa.\nIII. O término mais tardio e o término mais breve de uma tarefa.\nIV. O caminho crítico que determina a duração de um projeto.\n\nDos tópicos apresentados, está(ão) correta(s) somente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I." },
+        { "letter": "B", "text": "II e III." },
+        { "letter": "C", "text": "I, II e III." },
+        { "letter": "D", "text": "I, III e IV." },
+        { "letter": "E", "text": "II, III e IV." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

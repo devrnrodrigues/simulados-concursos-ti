@@ -1,0 +1,16 @@
+{
+  "examId": "cpii-06-2022-tecnico-ti",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "statement": "Tendo os textos da prova de Língua Portuguesa como motivadores para sua reflexão, elabore um texto dissertativo-argumentativo em que manifeste seu ponto de vista a respeito da seguinte questão:\n\nCombate à evasão escolar: quais as possibilidades e os limites diante do agravamento dos problemas socioeconômicos?\n\nRequisitos da banca:\n- Evitar cópia integral ou parcial de fragmentos dos textos da prova;\n- Conter obrigatoriamente argumentos que sustentem suas opiniões;\n- Ter entre 20 e 25 linhas;\n- Apresentar letra legível e não conter rasuras;\n- Ter, no mínimo, três parágrafos;\n- Estar de acordo com a norma-padrão para a modalidade escrita;\n- Ser em prosa e estar de acordo com a proposta apresentada.",
+      "images": [],
+      "minLines": 20,
+      "maxLines": 25,
+      "expectedAnswer": null
+    }
+  ]
+}

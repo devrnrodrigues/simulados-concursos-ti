@@ -1,0 +1,2550 @@
+{
+  "examId": "cosea-unirio-002-2014-analista-ti-desenvolvimento",
+  "sharedContexts": [
+    {
+      "id": "texto-publicidade-danosa-crianca",
+      "title": "Publicidade danosa à criança (Dalmo de Abreu Dallari)",
+      "text": "O controle da publicidade dirigida à criança vincula-se à questão da liberdade de comércio e não à liberdade de expressão, que é um direito fundamental da pessoa humana. Essa distinção é essencial, pois retira a base jurídica dos que, interessados prioritariamente no comércio, tentam sustentar a alegação de inconstitucionalidade das normas legais e regulamentares que fixam diretrizes para a publicidade dirigida à criança. Essa diferenciação entre o direito à liberdade da publicidade com o objetivo de promoção de vendas e, portanto, como capítulo da liberdade de comércio, e as limitações da publicidade que vise a captação de vontades, de maneira geral, afetando negativamente direitos fundamentais da pessoa humana, foi ressaltada com grande ênfase e com sólido embasamento jurídico pela Corte Constitucional da Colômbia, em decisão proferida no final de 2013.\n\nA questão que suscitou o pronunciamento da Corte Constitucional colombiana era a publicidade do tabaco e, tomando por base justamente a diferença entre o direito à publicidade comercial e o direito de livre expressão, que é atributo da pessoa humana universalmente consagrado, a Corte rejeitou a alegação de inconstitucionalidade das limitações jurídicas à publicidade comercial, para a proteção dos direitos fundamentais da pessoa humana.\n\nEssas considerações são necessárias e oportunas no Brasil, para que se dê efetividade aos direitos fundamentais das crianças, enquanto seres humanos, assim como aos direitos e garantias que lhes são especificamente assegurados em documentos jurídicos internacionais e, expressamente e com grande ênfase, na Constituição brasileira de 1988. Como ponto de partida para as considerações jurídicas sobre a constitucionalidade das limitações legais e regulamentares à publicidade dirigida à criança, vem muito a propósito lembrar o que dispõe o artigo 227 da Constituição: \"É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida..., à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-las a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão\".\n\nUm dos instrumentos jurídicos tendo por objetivo garantir a efetividade desses dispositivos constitucionais é o Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), órgão vinculado à Secretaria de Direitos Humanos da Presidência da República, criado pela Lei nº 8.242, de 1991. Entre suas atribuições está a competência para \"elaborar as normas gerais da política nacional de atendimento dos direitos da criança e do adolescente\", incluindo-se aí, evidentemente, a competência para o estabelecimento de diretrizes visando dar efetivo cumprimento às obrigações internacionais assumidas pelo Brasil em relação aos direitos da criança e do adolescente, de modo especial na Convenção sobre os Direitos da Criança, incorporada ao sistema normativo brasileiro em 1990. A isso tudo se acrescentam inúmeros dispositivos do Estatuto da Criança e do Adolescente, lei número 8.069, também de 1990, cujo artigo 72 dispõe que as obrigações nele previstas não excluem da prevenção especial outras decorrentes dos princípios por ela adotados.\n\nFoi justamente no sentido de dar efetividade a essas disposições jurídicas, que configuram obrigações do Estado brasileiro, que o Conanda editou a Resolução 163/2014, de 4 de Abril de 2014, fixando diretrizes sobre a publicidade comercial que é dirigida maliciosamente à criança, explorando suas fragilidades e, assim, ofendendo seus direitos fundamentais, induzindo-a a sentir a necessidade de consumir determinados bens e serviços, tendo o objetivo prioritário de proporcionar lucro aos anunciantes. A Resolução considera abusivo o direcionamento da publicidade e de comunicação mercadológica à criança, \"com a intenção de persuadi-la para o consumo de qualquer produto ou serviço\". São abusivos os anúncios que contêm linguagem infantil, trilhas sonoras de músicas infantis, desenho animado, promoção de distribuição de prêmios ou brindes colecionáveis, com apelo ao público infantil entre outros aspectos.\n\nVoltando à observação inicial, essa Resolução do Conanda tem perfeito enquadramento nas disposições constitucionais e contribui para que o Brasil dê efetividade às obrigações jurídicas assumidas internacionalmente com relação à proteção dos direitos e da dignidade da criança e do adolescente. Não tem cabimento a alegação de inconstitucionalidade da Resolução 163/2014, que é expressão do cumprimento das competências, que são direitos e obrigações jurídicas do Conanda e que, efetivamente, é um passo importante para o afastamento de abusos que são frequentemente cometidos na publicidade comercial dirigida ao público infantil. A proteção e a busca de efetivação dos direitos da criança e do adolescente devem ter, por determinação constitucional, absoluta prioridade sobre objetivos comerciais, não se podendo admitir que a liberdade de comércio se confunda com a liberdade como direito fundamental da pessoa humana. A aplicação da Resolução do Conanda será extremamente valiosa, contribuindo para que na vida social brasileira a criança e o adolescente sejam tratados como prioridades.\n\n* Dalmo de Abreu Dallari é jurista. Jornal do Brasil digital HTTP://www.jb.com.br/dalmo-dallari/noticias/2014",
+      "questionNumbers": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao gerenciamento de memória em sistemas operacionais, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o espaço de endereçamento virtual disponível para os processos nunca pode ser maior que a memória física disponível."
+        },
+        {
+          "letter": "B",
+          "text": "o mecanismo de troca (swap) tem um custo elevado em relação a tempo de execução."
+        },
+        {
+          "letter": "C",
+          "text": "a utilização de memória virtual permite que partes do processo sejam alocadas na memória física e o restante no disco."
+        },
+        {
+          "letter": "D",
+          "text": "a técnica de paginação permite a alocação de vários processos em áreas diferentes da memória física, mas essas sendo contíguas."
+        },
+        {
+          "letter": "E",
+          "text": "a cópia de um processo da memória para o disco é chamada de swap-in enquanto que a cópia do disco para a memória, de swap-out."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao sistema operacional Linux, é CORRETO afirmar que o comando",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "pwd é usado para mostrar a versão utilizada do sistema operacional."
+        },
+        {
+          "letter": "B",
+          "text": "du exibe um resumo do espaço livre em disco."
+        },
+        {
+          "letter": "C",
+          "text": "chmod muda o dono de um diretório."
+        },
+        {
+          "letter": "D",
+          "text": "mkdir cria permissões para um diretório."
+        },
+        {
+          "letter": "E",
+          "text": "who mostra quem está logado no sistema."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando a linguagem de script shell script, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tanto \"termo\" quanto \"$termo\" representam variáveis, assim para exibir o valor atribuído a elas utiliza-se \"echo termo\" e \"echo $termo\" respectivamente."
+        },
+        {
+          "letter": "B",
+          "text": "No controle de fluxo com if, o operador -e é utilizado para verificar a igualdade entre os operandos."
+        },
+        {
+          "letter": "C",
+          "text": "$0 é uma variável especial que indica o primeiro parâmetro passado."
+        },
+        {
+          "letter": "D",
+          "text": "$# é uma variável especial que indica o número de parâmetros passados."
+        },
+        {
+          "letter": "E",
+          "text": "O E lógico pode ser utilizados para associar duas condições através do comando '||'."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O comando Set-ExecutionPolicy permite determinar a política de execução de scripts em powershell. Sobre essas políticas, é CORRETO afirmar que, na política",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Restricted apenas scripts desenvolvidos pelo usuário podem ser executados."
+        },
+        {
+          "letter": "B",
+          "text": "AllSigned, apenas os scripts desenvolvidos pelo usuário e certificados como confiáveis podem ser executados."
+        },
+        {
+          "letter": "C",
+          "text": "Restricted nenhum script pode ser executado."
+        },
+        {
+          "letter": "D",
+          "text": "RemoteSigned, apenas os scripts baixados da internet e certificados como confiáveis são executados."
+        },
+        {
+          "letter": "E",
+          "text": "Unrestricted apenas scripts baixados da internet, sem restrições sobre a origem deles, podem ser executados."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Do ponto de vista lógico, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "quando definindo uma linguagem, é preciso especificar a sua sintaxe e a sua semântica."
+        },
+        {
+          "letter": "B",
+          "text": "sintaxe especifica, apenas, um grupo de símbolos, sendo a semântica a responsável por indicar de que forma esses símbolos podem ser combinados para formar os elementos da linguagem."
+        },
+        {
+          "letter": "C",
+          "text": "a sintaxe da lógica proposicional é a mesma da lógica dos predicados."
+        },
+        {
+          "letter": "D",
+          "text": "um sistema dedutivo completo é um sistema que usa uma linguagem que teve a sua sintaxe e a sua semântica especificadas de forma completa."
+        },
+        {
+          "letter": "E",
+          "text": "um sistema dedutivo correto é um sistema que associa valor verdadeiro ou falso às fórmulas bem formadas da linguagem."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação à fórmula ∀y(P(x) ∧ ∃x(P(y) ∨ Q(x))) da lógica dos predicados, onde x e y são variáveis e P e Q são predicados unários, pode-se afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "tanto a primeira quanto a segunda ocorrência da variável x são ligadas, já que elas pertencem ao escopo do quantificador existencial."
+        },
+        {
+          "letter": "B",
+          "text": "a variável y é livre, já que ela pertence, apenas, ao escopo do quantificador existencial."
+        },
+        {
+          "letter": "C",
+          "text": "a primeira ocorrência da variável x é livre, já que ela não é quantificada."
+        },
+        {
+          "letter": "D",
+          "text": "o quantificador existencial pode ser movido para imediatamente depois do quantificador universal, já que o significado da fórmula não se alteraria."
+        },
+        {
+          "letter": "E",
+          "text": "o quantificador existencial não pode ser movido para imediatamente antes da subfórmula Q(x), pois o significado da fórmula seria alterado."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja I uma função de valoração na lógica proposicional e a fórmula α = (P → Q), onde P e Q são símbolos proposicionais. É possível afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se I(α)=V, então podemos afirmar que I(Q)=V."
+        },
+        {
+          "letter": "B",
+          "text": "Se I(P)=V, então podemos afirmar que I(α)=V."
+        },
+        {
+          "letter": "C",
+          "text": "Se I(α)=F, então podemos afirmar que I((P∨R)→(Q∨R))=F."
+        },
+        {
+          "letter": "D",
+          "text": "Se I(α)=V, então podemos afirmar que I((¬P∨Q)→(P∨Q))=V."
+        },
+        {
+          "letter": "E",
+          "text": "Se I(α)=F, então podemos afirmar que I((¬P∨Q)→(P∨Q))=V."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sejam α e β, fórmulas na lógica proposicional. É possível afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se α e β são satisfazíveis, então α≡β."
+        },
+        {
+          "letter": "B",
+          "text": "Se α é insatisfazível, então existe pelo menos uma interpretação I tal que I(α)=V."
+        },
+        {
+          "letter": "C",
+          "text": "Se α e β são insatisfazíveis, então existe pelo menos uma interpretação I tal que I(α→β)=F."
+        },
+        {
+          "letter": "D",
+          "text": "Se α e β são satisfazíveis, então não existe interpretação I tal que I(α→β)=F."
+        },
+        {
+          "letter": "E",
+          "text": "Se α é uma tautologia, então não existe interpretação I tal que I(¬α)=V."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere aluno, um predicado unário na lógica dos predicados, representando a propriedade ser aluno, e U o conjunto universo com 8 objetos. É possível afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Se I(∃x aluno(x))=V para uma interpretação I, então 1 objeto de U é aluno."
+        },
+        {
+          "letter": "B",
+          "text": "Se I(¬∀x aluno(x))=V para uma interpretação I, então 0 objetos de U são alunos."
+        },
+        {
+          "letter": "C",
+          "text": "Se I(∀x aluno(x))=V para uma interpretação I, então os 8 objetos de U são alunos."
+        },
+        {
+          "letter": "D",
+          "text": "Se I(¬∃x aluno(x))=F para uma interpretação I, então 1 objeto de U é aluno."
+        },
+        {
+          "letter": "E",
+          "text": "Se I(∀x aluno(x))=F para uma interpretação I, então 0 objetos de U são alunos."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a análise de algoritmos, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o algoritmo MERGE-SORT é um algoritmo que recebe como entrada duas listas ordenadas e retorna a junção ordenada delas."
+        },
+        {
+          "letter": "B",
+          "text": "o BUBBLE-SORT e o algoritmo de ordenação por inserção fazem, em média, o mesmo número de comparações."
+        },
+        {
+          "letter": "C",
+          "text": "o algoritmo BUBBLE-SORT é um exemplo de algoritmo de ordenação que utiliza a técnica dividir para conquistar."
+        },
+        {
+          "letter": "D",
+          "text": "tanto o algoritmo QUICKSORT quanto o de ordenação por inserção tem complexidade O(n × log n)."
+        },
+        {
+          "letter": "E",
+          "text": "o desempenho na execução do algoritmo QUICK-SORT independe da escolha do pivô."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere um cinema, onde a disposição das poltronas segue a estrutura de uma matriz com N filas de cadeiras (linhas), cada uma contendo M cadeiras (colunas). Um sistema de venda de ingressos para este cinema está sendo desenvolvido, onde a referida matriz de poltronas é armazenada em um vetor, segundo sua sequência de linhas, da primeira para a última, e, em cada linha, da primeira coluna para a última. Sendo a primeira posição no vetor a de índice 0 (zero), a posição k da poltrona do cinema localizada à fila de número f e à coluna de número c é igual a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "c + f × M."
+        },
+        {
+          "letter": "B",
+          "text": "f + c × M."
+        },
+        {
+          "letter": "C",
+          "text": "M × (c - 1) + (f - 1)."
+        },
+        {
+          "letter": "D",
+          "text": "M × (f - 1) + (c - 1)."
+        },
+        {
+          "letter": "E",
+          "text": "M × c + M × f."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja Lo uma lista ordenada e Lno uma lista não ordenada, ambas com 100 elementos. Os números de comparações, no pior caso, quando aplicando uma busca binária em Lo e uma busca sequencial em Lno são, respectivamente,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "7 e 100."
+        },
+        {
+          "letter": "B",
+          "text": "50 e 100."
+        },
+        {
+          "letter": "C",
+          "text": "7 e 1."
+        },
+        {
+          "letter": "D",
+          "text": "50 e 1."
+        },
+        {
+          "letter": "E",
+          "text": "50 e 50."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre listas lineares, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "na representação encadeada, um elemento pode ser inserido em qualquer posição da lista sem movimentar os elementos subsequentes de suas atuais posições na memória."
+        },
+        {
+          "letter": "B",
+          "text": "se os elementos são incluídos em uma lista por uma das extremidades e retirados pela outra, essa lista é uma pilha."
+        },
+        {
+          "letter": "C",
+          "text": "na representação encadeada, a exclusão de um elemento provoca a movimentação dos demais elementos de suas atuais posições de memória."
+        },
+        {
+          "letter": "D",
+          "text": "na representação vetorial, a inserção de um elemento em qualquer posição da lista é feita com esforço computacional constante."
+        },
+        {
+          "letter": "E",
+          "text": "filas podem ser implementadas apenas através da representação vetorial."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos paradigmas de programação, é CORRETO afirmar que a programação",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "estruturada defende que os programas sejam divididos em blocos, assim o fluxo de controle é feito de bloco em bloco, sequencialmente."
+        },
+        {
+          "letter": "B",
+          "text": "estruturada é baseada na composição e na interação entre diversas unidades de software chamadas de objetos."
+        },
+        {
+          "letter": "C",
+          "text": "modular preconiza que todos os programas possíveis podem ser reduzidos a apenas duas estruturas: sequência e repetição."
+        },
+        {
+          "letter": "D",
+          "text": "orientada a objetos cria rotinas de programação através de módulos, que são interligados entre si através de uma interface comum."
+        },
+        {
+          "letter": "E",
+          "text": "orientada a objetos permite múltiplas instâncias de uma mesma classe e estas com diferentes atributos de instâncias."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre as funções, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "na passagem por valor, o parâmetro que vai ser passado na chamada da função deve ser uma variável, de tal forma que uma alteração de valor neste parâmetro também altera a variável correspondente."
+        },
+        {
+          "letter": "B",
+          "text": "uma recursão consiste em uma função chamar ela mesma com parâmetros sempre do mesmo valor."
+        },
+        {
+          "letter": "C",
+          "text": "na passagem por referência, o parâmetro que vai ser passado na chamada da função deve ser uma variável, de tal forma que uma alteração de valor neste parâmetro também altera a variável correspondente."
+        },
+        {
+          "letter": "D",
+          "text": "uma variável é dita global quando a sua passagem no momento da chamada de uma função se dá tanto por valor quanto por referência, enquanto que uma variável é dita local quando esta passagem se dá, apenas, por valor."
+        },
+        {
+          "letter": "E",
+          "text": "na passagem por valor, o parâmetro passado na chamada da função é o ponteiro para a variável que contém o valor desejado."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o escopo de variáveis, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "mesmo variáveis definidas em escopos diferentes precisam necessariamente ter nomes diferentes."
+        },
+        {
+          "letter": "B",
+          "text": "na linguagem javascript, o escopo de uma variável declarada dentro de uma função é toda a função, independente do local onde ela foi declarada."
+        },
+        {
+          "letter": "C",
+          "text": "na linguagem Java, o escopo de uma variável declarada dentro de uma função é toda a função, independente do local onde ela foi declarada."
+        },
+        {
+          "letter": "D",
+          "text": "na linguagem javascript, se uma variável global e uma variável local a uma função tiverem o mesmo nome, o valor atribuído à variável global será o utilizado dentro da função, até que uma atribuição seja feita à variável local."
+        },
+        {
+          "letter": "E",
+          "text": "na linguagem Python, não é possível atribuir um valor a uma variável global de dentro de uma função."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o comando range para construção de listas na linguagem Python, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "range(4,6) gera a lista [4,5]."
+        },
+        {
+          "letter": "B",
+          "text": "range(5) gera a lista [1,2,3,4,5]."
+        },
+        {
+          "letter": "C",
+          "text": "range(4,6) gera a lista [4,5,6,7,8,9]."
+        },
+        {
+          "letter": "D",
+          "text": "range(5,1) gera a lista [5]."
+        },
+        {
+          "letter": "E",
+          "text": "range(5,1,-2) gera a lista [4,5]."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o paradigma da orientação a objetos, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "herança é um mecanismo que permite que uma classe derivada de uma superclasse herde, apenas, os métodos públicos desta."
+        },
+        {
+          "letter": "B",
+          "text": "polimorfismo é o princípio pelo qual duas ou mais classes derivadas de uma mesma superclasse podem invocar métodos que têm a mesma identificação, mas comportamentos distintos, especializados para cada classe derivada."
+        },
+        {
+          "letter": "C",
+          "text": "encapsulamento é o mecanismo que oculta para as classes derivadas os detalhes internos do funcionamento dos métodos da superclasse correspondente."
+        },
+        {
+          "letter": "D",
+          "text": "o conceito de abstração define uma classe como sendo abstrata, quando ela herda de uma classe que não tem instâncias."
+        },
+        {
+          "letter": "E",
+          "text": "as linguagens de programação orientadas a objetos suportam herança simples e herança múltipla."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando conceitos de orientação a objetos e a programação na linguagem Java, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "variáveis e métodos protegidos (protected) só são acessíveis a métodos da própria classe."
+        },
+        {
+          "letter": "B",
+          "text": "uma interface Java é uma classe abstrata para a qual todos os métodos são implicitamente abstract e public, e todos os atributos são implicitamente static e final."
+        },
+        {
+          "letter": "C",
+          "text": "todas as classes em Java herdam direta ou indiretamente os métodos da classe Vector."
+        },
+        {
+          "letter": "D",
+          "text": "classes derivadas só podem acessar ou herdar os membros públicos (public) da sua superclasse."
+        },
+        {
+          "letter": "E",
+          "text": "construtor é um tipo de classe que declara atributos comuns de várias classes em uma hierarquia de classes."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A saída resultante da execução do código Python a seguir é",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "d1 = dict(a=1,b=2)\nd2 = {'a': 1,'b':2}\nr1 = d1 == d2\ns1 = str('abc')\ns2 = str('abc')\nr2 = s1 != s2\nr3 = len('a')==len('b')\nprint r1, r2, r3"
+      },
+      "options": [
+        {
+          "letter": "A",
+          "text": "True True False"
+        },
+        {
+          "letter": "B",
+          "text": "False True False"
+        },
+        {
+          "letter": "C",
+          "text": "True True True"
+        },
+        {
+          "letter": "D",
+          "text": "False False True"
+        },
+        {
+          "letter": "E",
+          "text": "True False True"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre as principais características da abordagem de bancos de dados, quando comparada à abordagem de processamento de arquivos, NÃO se inclui",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "natureza autodescrita."
+        },
+        {
+          "letter": "B",
+          "text": "suporte a múltiplas visões dos dados."
+        },
+        {
+          "letter": "C",
+          "text": "processamento de transações multiusuário."
+        },
+        {
+          "letter": "D",
+          "text": "compartilhamento dos dados para múltiplos usuários."
+        },
+        {
+          "letter": "E",
+          "text": "liberdade de cada aplicação nomear e estruturar os itens de dados armazenados de forma independente."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No padrão ANSI para arquitetura de gerenciadores de bancos de dados, surge o conceito de independência entre programas e dados que consiste na capacidade de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "manter a integridade do banco de dados através do uso de chaves estrangeiras."
+        },
+        {
+          "letter": "B",
+          "text": "alterar o esquema de um nível sem ter que necessariamente alterar o esquema de nível mais elevado."
+        },
+        {
+          "letter": "C",
+          "text": "apagar dados do banco de dados e desfazer essas remoções dentro de uma única transação."
+        },
+        {
+          "letter": "D",
+          "text": "executar consultas SQL com vários níveis de subconsultas."
+        },
+        {
+          "letter": "E",
+          "text": "fazer alterações em dados que somente serão visíveis a outros usuários quando do término da transação."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de bancos de dados é responsável por",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "identificar os dados a serem armazenados no banco de dados."
+        },
+        {
+          "letter": "B",
+          "text": "escolher as estruturas apropriadas para representar os dados e armazená-los no banco de dados."
+        },
+        {
+          "letter": "C",
+          "text": "comunicar-se com os potenciais usuários do banco de dados para compreender seus requisitos de informações."
+        },
+        {
+          "letter": "D",
+          "text": "conceder autorizações de acesso ao banco de dados."
+        },
+        {
+          "letter": "E",
+          "text": "criar o projeto lógico do banco de dados para satisfazer os requisitos de informações identificados."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que se refere ao projeto de um banco de dados, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um caminho de acesso é uma estrutura que torna mais segura a busca por registros particulares no banco de dados."
+        },
+        {
+          "letter": "B",
+          "text": "modelos lógicos de dados provêm conceitos mais próximos à percepção do usuário."
+        },
+        {
+          "letter": "C",
+          "text": "modelos conceituais de dados descrevem detalhes de como os dados estão armazenados no disco."
+        },
+        {
+          "letter": "D",
+          "text": "modelos de dados representacionais escondem detalhes do armazenamento dos dados no disco, mas podem ser implementados em um sistema computacional."
+        },
+        {
+          "letter": "E",
+          "text": "modelos lógicos de dados representam informações como formato dos registros, ordenação dos registros e caminhos de acesso aos dados."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um conjunto de atributos FK no esquema de relação R1 é uma chave estrangeira de R1 que referencia a relação R2, se\n(i) os atributos em FK tem o mesmo domínio que os atributos da chave primária PK de R2; e\n(ii) para cada valor de FK em uma tupla t1 do estado atual da relação r1(R1), ou ele está presente como um valor de PK para alguma tupla no estado atual r2(R2) (neste caso, podemos afirmar que t1[FK] = t2[PK]) ou ele é nulo\n\nPode-se afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "i deve ser verdadeira, mas ii não necessariamente precisa ser."
+        },
+        {
+          "letter": "B",
+          "text": "ii deve ser verdadeira, mas i não necessariamente precisa ser."
+        },
+        {
+          "letter": "C",
+          "text": "i e ii não precisam ser verdadeiras."
+        },
+        {
+          "letter": "D",
+          "text": "i e ii devem ser verdadeiras."
+        },
+        {
+          "letter": "E",
+          "text": "ii deve ser falsa."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere um esquema relacional composto pelas estruturas de tabelas definidas a seguir:\n\nPedidos (CodigoPedido, CodigoCliente, Valor)\nCodigoCliente referencia Clientes\nClientes (CodigoCliente, NomeCliente, Cidade)\n\nA especificação do comando SQL para uma consulta que retorna os nomes de clientes e o valor total de seus pedidos para os clientes que moram na cidade de São Paulo e cuja soma dos valores de seus pedidos ultrapasse R$ 5.000,00 é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "SELECT Clientes.NomeCliente, SUM(Pedidos.Valor) FROM Pedidos INNER JOIN Clientes ON Pedidos.CodigoCliente = Clientes.CodigoCliente WHERE Pedidos.Valor > 5000 and Clientes.Cidade = 'São Paulo' GROUP BY Clientes.NomeCliente."
+        },
+        {
+          "letter": "B",
+          "text": "SELECT Clientes.NomeCliente, SUM(Pedidos.Valor) FROM Pedidos INNER JOIN Clientes ON Pedidos.CodigoCliente = Clientes.CodigoCliente GROUP BY Clientes.NomeCliente HAVING Pedidos.Valor > 5000 and Clientes.Cidade = 'São Paulo'."
+        },
+        {
+          "letter": "C",
+          "text": "SELECT Clientes.NomeCliente, SUM(Pedidos.Valor) FROM Pedidos INNER JOIN Clientes ON Pedidos.CodigoCliente = Clientes.CodigoCliente WHERE Clientes.Cidade = 'São Paulo' GROUP BY Clientes.NomeCliente HAVING SUM(Pedidos.Valor) > 5000."
+        },
+        {
+          "letter": "D",
+          "text": "SELECT Clientes.NomeCliente, SUM(Pedidos.Valor) FROM Pedidos INNER JOIN Clientes ON Pedidos.CodigoCliente = Clientes.CodigoCliente HAVING Pedidos.Valor > 5000 GROUP BY Clientes.NomeCliente."
+        },
+        {
+          "letter": "E",
+          "text": "SELECT Clientes.NomeCliente, SUM(Pedidos.Valor) FROM Pedidos INNER JOIN Clientes ON Pedidos.CodigoCliente = Clientes.CodigoCliente WHERE Pedidos.Valor > 5000 and Clientes.Cidade = 'São Paulo'."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo o padrão ANSI, os 3 níveis de arquitetura de um SGBD são:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Conceitual, lógico e físico."
+        },
+        {
+          "letter": "B",
+          "text": "Externo, lógico e interno."
+        },
+        {
+          "letter": "C",
+          "text": "Conceitual, lógico e interno."
+        },
+        {
+          "letter": "D",
+          "text": "Externo, conceitual e interno."
+        },
+        {
+          "letter": "E",
+          "text": "Conceitual, estrutural e físico."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o esquema de um banco de dados relacional e o comando SQL abaixo:\n\nEMPREGADO (SSN, PNOME, DATANASC, SALARIO, DNO)\nDNO REFERENCIA DEPARTAMENTO\nDEPARTAMENTO (DNUMERO, DNOME, GERSSN)\nGERSSN REFERENCIA EMPREGADO\nPROJETO (PNUMERO, PJNOME, DNUM)\nDNUM REFERENCIA DEPARTAMENTO\nTRABALHA_EM (ESSN, PNO, HORAS)\nESSN REFERENCIA EMPREGADO\nPNO REFERENCIA PROJETO\nDEPENDENTE (ESSN, NOME_DEPENDENTE, SEXO, DATANASC)\nESSN REFERENCIA EMPREGADO\n\nSELECT PNOME\nFROM EMPREGADO\nWHERE (SELECT COUNT(*) FROM DEPENDENTE WHERE SSN=ESSN) >= 3;\n\nO comando SQL retorna",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o nome de todos os dependentes dos empregados com três ou mais filhos."
+        },
+        {
+          "letter": "B",
+          "text": "o nome de todos os empregados com três ou mais dependentes."
+        },
+        {
+          "letter": "C",
+          "text": "o nome de todos os empregados com dependentes."
+        },
+        {
+          "letter": "D",
+          "text": "o nome dos três primeiros empregados com três ou mais dependentes."
+        },
+        {
+          "letter": "E",
+          "text": "o nome dos três primeiros dependentes dos empregados com três ou mais filhos."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o conceito de visões na terminologia SQL, analise as seguintes afirmativas:\n\nI) Uma visão é uma tabela única, derivada de outras tabelas.\nII) Uma visão melhora o desempenho de uma consulta, pelo fato de já estar armazenada fisicamente no disco.\nIII) Qualquer comando de consulta ou de atualização pode ser executado sobre uma visão.\nIV) Na técnica de atualização incremental de uma visão, o SGBD determina quais tuplas devem ser inseridas, removidas ou atualizadas na tabela virtual, quando um comando de atualização é aplicado em uma das tabelas base da visão.\n\nÉ (são) CORRETA (S), apenas, a(s) afirmativa (s)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "I e VI."
+        },
+        {
+          "letter": "B",
+          "text": "I e III."
+        },
+        {
+          "letter": "C",
+          "text": "II e III."
+        },
+        {
+          "letter": "D",
+          "text": "I e II."
+        },
+        {
+          "letter": "E",
+          "text": "I."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre normalização de dados, pode-se afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "é o processo de normalizar um determinado atributo da base de dados que se encontra em uma escala diferente dos demais."
+        },
+        {
+          "letter": "B",
+          "text": "maximiza a redundância da base de dados."
+        },
+        {
+          "letter": "C",
+          "text": "normalmente, após a normalização algumas tabelas acabam sendo divididas em duas ou mais tabelas."
+        },
+        {
+          "letter": "D",
+          "text": "facilita a manipulação dos dados, já que todos os registros relevantes são considerados em uma única tabela."
+        },
+        {
+          "letter": "E",
+          "text": "o produto da normalização é uma tabela única."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando a otimização de consultas em banco de dados, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o espaço de buffers não influencia o desempenho dos algoritmos de junção."
+        },
+        {
+          "letter": "B",
+          "text": "o resultado da otimização é um plano de execução ótimo para a consulta."
+        },
+        {
+          "letter": "C",
+          "text": "a ordenação física dos dados de uma tabela não influencia as escolhas do otimizador de consultas."
+        },
+        {
+          "letter": "D",
+          "text": "operações em tabelas com triggers associados são executadas primeiro."
+        },
+        {
+          "letter": "E",
+          "text": "a existência de índices influencia as escolhas do otimizador de consultas."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre os princípios do manifesto ágil para desenvolvimento de software, NÃO se inclui (em)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "a satisfação do cliente deve ser priorizada através da entrega contínua."
+        },
+        {
+          "letter": "B",
+          "text": "conversas face a face são preferíveis para e entre uma equipe de desenvolvimento."
+        },
+        {
+          "letter": "C",
+          "text": "simplicidade é essencial."
+        },
+        {
+          "letter": "D",
+          "text": "mudança nos requisitos devem ser evitadas."
+        },
+        {
+          "letter": "E",
+          "text": "entregas de software funcionando devem ser realizadas frequentemente."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As vantagens do método de \"Registro Prévio da Escrita\" (ou write-ahead logging - WAL) no SGBD PostgreSQL são",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aumento do número de leituras ao disco; necessidade de um backup do sistema de arquivos perfeitamente consistente como ponto de partida para a recuperação de dados; possibilidade de suporte à recuperação para um ponto no tempo (point-in-time recovery)."
+        },
+        {
+          "letter": "B",
+          "text": "redução significativa do número de escritas em disco; possibilidade do suporte a backup contínuo (continuous archiving); possibilidade do suporte à recuperação para um ponto no tempo (point-in-time recovery)."
+        },
+        {
+          "letter": "C",
+          "text": "redução significativa do número de escritas em disco; necessidade de realização frequente de um backup completo dos dados; possibilidade de suporte à recuperação para um ponto no tempo (point-in-time recovery)."
+        },
+        {
+          "letter": "D",
+          "text": "aumento do número de acessos a índices; possibilidade do suporte a backup contínuo (continuous archiving); possibilidade do suporte à recuperação para um ponto no tempo (point-in-time recovery)."
+        },
+        {
+          "letter": "E",
+          "text": "redução significativa do número de leituras em disco; dispensa o uso de backups da base de dados; permite desfazer inconsistências internas no disco."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um SGBD relacional, a atividade de sintonia (tuning) consiste de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Constantemente monitorar o projeto físico do banco de dados e revê-lo."
+        },
+        {
+          "letter": "B",
+          "text": "Constantemente coletar os requisitos dos usuários, analisá-los e rever o projeto conceitual do banco de dados."
+        },
+        {
+          "letter": "C",
+          "text": "Criar estruturas físicas para armazenamento dos dados, a partir do projeto lógico do banco de dados."
+        },
+        {
+          "letter": "D",
+          "text": "Mapear o esquema conceitual de um banco de dados para um esquema lógico."
+        },
+        {
+          "letter": "E",
+          "text": "Constantemente analisar os esquemas de uma relação com relação às dependências funcionais e chaves primárias, de modo a minimizar a redundância de dados e as anomalias de inserção, deleção e atualização."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma desvantagem do Ciclo de Vida tradicional do Desenvolvimento de Sistemas é a seguinte:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "com frequência, as necessidades do usuário ficam subdeclaradas ou são mal-entendidas."
+        },
+        {
+          "letter": "B",
+          "text": "revisão formal no final de cada fase permite o máximo de controle gerencial."
+        },
+        {
+          "letter": "C",
+          "text": "cria uma considerável documentação do sistema."
+        },
+        {
+          "letter": "D",
+          "text": "documentação formal assegura que as exigências do sistema possam ser rastreadas até as necessidades declaradas da empresa."
+        },
+        {
+          "letter": "E",
+          "text": "não contempla requisitos estáveis e bem definidos"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o autor Schwaber, o Scrum é um framework para desenvolvimento e manutenção de produtos complexos baseado em três pilares, que são:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "simplicidade, reflexão, organização."
+        },
+        {
+          "letter": "B",
+          "text": "transparência, inspeção e adaptação."
+        },
+        {
+          "letter": "C",
+          "text": "Scrum master, product owner, time de desenvolvimento."
+        },
+        {
+          "letter": "D",
+          "text": "backlog (do produto e do sprint), gráfico de burndown, incremento do produto."
+        },
+        {
+          "letter": "E",
+          "text": "controle, documentação, previsibilidade."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Gerência de Requisitos é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um conjunto de atividades que auxilia a equipe de um projeto a identificar, controlar e rastrear requisitos e mudanças nos requisitos a qualquer momento e à medida que o projeto progride."
+        },
+        {
+          "letter": "B",
+          "text": "uma atividade da engenharia de software que tem como objetivo preencher o gap entre os requisitos em nível de sistemas e o projeto do software."
+        },
+        {
+          "letter": "C",
+          "text": "um método composto pelas seguintes fases: reconhecimento do problema, avaliação e síntese; modelagem; especificação e revisão."
+        },
+        {
+          "letter": "D",
+          "text": "uma técnica que traduz as necessidades de um cliente em requisitos técnicos para o software."
+        },
+        {
+          "letter": "E",
+          "text": "um conjunto de atividades que auxilia a equipe de um projeto a decompor um problema em suas partes constituintes."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere um sistema de informação bancário simplificado que dispara uma transação T1 para um SGBD relacional, que transfira R$ 100,00 da conta X para a conta Y e é definida pela seguinte sequência de operações (em uma linguagem hipotética):\n\nConsidere, ainda, que uma transação T2 esteja sendo executada simultaneamente com T1. Caso a transação T2 realize a operação Escrita(Y), depois da execução da operação 5 e antes da execução da operação 7 por T1, a propriedade de transações que será violada no banco de dados. Essa violação é denominada",
+      "images": [],
+      "tables": [
+        {
+          "headers": [
+            "Passo",
+            "T1"
+          ],
+          "rows": [
+            [
+              "1",
+              "Begin_transaction;"
+            ],
+            [
+              "2",
+              "Leitura(X);"
+            ],
+            [
+              "3",
+              "X = X - 100;"
+            ],
+            [
+              "4",
+              "Escrita(X);"
+            ],
+            [
+              "5",
+              "Leitura(Y);"
+            ],
+            [
+              "6",
+              "Y = Y + 100;"
+            ],
+            [
+              "7",
+              "Escrita(Y);"
+            ],
+            [
+              "8",
+              "End_transaction;"
+            ]
+          ]
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "atomicidade."
+        },
+        {
+          "letter": "B",
+          "text": "isolamento."
+        },
+        {
+          "letter": "C",
+          "text": "distributividade."
+        },
+        {
+          "letter": "D",
+          "text": "consistência."
+        },
+        {
+          "letter": "E",
+          "text": "durabilidade."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a seguinte especificação de índice na linguagem SQL:\nCREATE UNIQUE INDEX ORD_PROD_IDX ON ORDERS (MFR, PRODUTO);\n\nÉ CORRETO afirmar que a especificação constrói",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "um índice para a tabela PRODUTO baseado na coluna MFR desta tabela, sendo que todos os elementos do índice são únicos."
+        },
+        {
+          "letter": "B",
+          "text": "um índice para a tabela MFR baseado na coluna PRODUTO desta tabela, sendo que todos os elementos do índice são únicos."
+        },
+        {
+          "letter": "C",
+          "text": "um índice para a tabela ORDERS baseado nas colunas MFR e PRODUTO, sendo que a combinação das duas colunas têm valor único no índice."
+        },
+        {
+          "letter": "D",
+          "text": "um índice único para a tabela ORDERS baseado na coluna PRODUTO com critério de ordenação MFR."
+        },
+        {
+          "letter": "E",
+          "text": "um índice único para a tabela PRODUTO baseado na coluna ORDERS com critério de ordenação MFR."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma transação em um sistema de banco de dados pode ser descrita como uma unidade de execução de programa que acessa e, possivelmente, atualiza vários itens de dados. Para o gerenciamento de transações em sistemas de bancos de dados, é CORRETO afirmar que",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "atomicidade para uma transação significa que cada operação de uma transação é refletida na base de dados ou nenhuma operação o é."
+        },
+        {
+          "letter": "B",
+          "text": "um escalonamento é a ordem de execução de várias transações de forma concorrente, mas nunca entrelaçada."
+        },
+        {
+          "letter": "C",
+          "text": "integridade para uma transação significa que a execução de uma transação acontece sem que ela sofra concorrência de outra transação."
+        },
+        {
+          "letter": "D",
+          "text": "mesmo após a execução de um comando commit, é possível a uma transação retornar a seu estado inicial com a utilização de rollback."
+        },
+        {
+          "letter": "E",
+          "text": "em transações que ocorrem simultaneamente, não existe qualquer garantia de que os dados lidos em um determinado momento são consistentes, independente do nível de isolamento utilizado."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "O resumo mais adequado para o texto \"Publicidade danosa às crianças\" está indicado em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apresentando um breve histórico da educação de crianças no Brasil, o texto sobre Publicidade e Propaganda aborda sobre a linguagem. Há uma conceituação de propaganda enganosa e abusiva e, finalmente, trata da especificidade da mídia para crianças, relatando a influência e os efeitos da propaganda nesse público. Sendo a criança o ponto central, torna-se imprescindível a conceituação desse target e defendendo-a como ser humano em desenvolvimento. Elenca, por fim, os instrumentos jurídicos brasileiros, comparando-os aos da Corte colombiana, que, em tempos outros, decidiu sobre a propaganda de tabaco com repercussões públicas desfavoráveis à época."
+        },
+        {
+          "letter": "B",
+          "text": "Sendo o impacto da propaganda destinada ao público infantil importante para as empresas e a sociedade, o artigo apresenta o entendimento das crianças na tarefa de interpretar/decodificar uma propaganda. O estudo, de caráter exploratório, envolveu pesquisa bibliográfica e entrevistas com crianças, além dos instrumentos jurídicos brasileiros, a exemplo da Constituição Federal de 1988, o Conanda e o Estatuto da Criança e do Adolescente. Os resultados sugerem que as crianças reconhecem as marcas, conseguem entender os comerciais e manifestam influência das propagandas no consumo. Por isso, é essencial estudar o comportamento do consumidor, associando à liberdade de expressão, direito fundamental do ser humano."
+        },
+        {
+          "letter": "C",
+          "text": "Baseando-se no direito fundamental do homem, trata o texto de posicionamento crítico acerca do controle da publicidade dirigida à criança, combatendo a ideia de direito à liberdade da publicidade para alcançar a promoção de vendas, visto a influência negativa que essa exerce nos pequenos. Traz à lume a decisão da Corte Constitucional da Colômbia quanto à publicidade do tabaco, ao enfatizar quão oportuna é a discussão sobre o tema no Brasil, mostrando que existem outros instrumentos jurídicos a exemplo do Conanda e do Estatuto da Criança e do Adolescente, bem como a Constituição de 1988. Por fim, ratifica a necessidade de proteção dos direitos e da dignidade da criança em detrimento ao lucro incomensurável dos comerciantes."
+        },
+        {
+          "letter": "D",
+          "text": "Buscando o discurso publicitário como um tipo de produção simbólica que objetiva fazer a aproximação entre o produto anunciado e o público-alvo, o artigo tem como objetivo analisar a publicidade à luz dos instrumentos jurídicos brasileiros, considerando a propaganda como um indicador privilegiado do contexto sociocultural onde é veiculada. A hipótese desenvolvida é que a publicidade recupera os elementos que fazem parte do repertório da cultura da sociedade a qual se dirige e, assim, pode ser considerada um reflexo das relações de sociabilidade e da cultura dessa sociedade. Nesse caso específico, a criança é um ser extremamente vulnerável, cabendo ao Estado protegê-la a exemplo do que acontece com outros países como a Colômbia."
+        },
+        {
+          "letter": "E",
+          "text": "Defendendo a ideia de que a publicidade dirigida ao público infantil é danosa porque pressiona as crianças a desejarem cada vez mais bens de consumo, associando-os a um discurso enganoso de alegria, felicidade e status social, o artigo apresenta de forma analógica as repercussões ocorridas no Brasil e na Colômbia acerca dos instrumentos jurídicos que regem o bem estar das pessoas, especialmente, as crianças. Baseado no Conanda conclui que, além de trazer sofrimento às crianças que não podem adquirir esses bens devido à falta de recursos financeiros, essa pressão causa estresse familiar e não pode ser devidamente elaborada pelos pequenos, cujo senso crítico ainda está em desenvolvimento."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A dicotomia que representa o tema central do texto é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "direitos fundamentais X convivência familiar."
+        },
+        {
+          "letter": "B",
+          "text": "liberdade de publicidade X promoção de vendas."
+        },
+        {
+          "letter": "C",
+          "text": "direcionamento da publicidade X comunicação à criança."
+        },
+        {
+          "letter": "D",
+          "text": "liberdade de comércio X liberdade de expressão."
+        },
+        {
+          "letter": "E",
+          "text": "linguagem infantil X linguagem dos adolescentes."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "De acordo com a norma padrão culta da língua, é INADEQUADA a ausência do acento indicativo de crase na seguinte relação de regência:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"tomando por base justamente a diferença entre o direito à publicidade comercial (...)\" (1º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) para as considerações jurídicas sobre a constitucionalidade das limitações legais e regulamentares (...)\" (2º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"(...) pois retira a base jurídica dos que, interessados prioritariamente no comércio, (...)\" (1º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) e as limitações da publicidade que vise a captação de vontades, (...)\" (1º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"(...), contribuindo para que na vida social brasileira a criança e o adolescente sejam tratados como prioridades.\" (5º §)"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "No trecho, \"Essa diferenciação entre o direito à liberdade da publicidade com o objetivo de promoção de vendas e, portanto, como capítulo da liberdade de comércio, (...)\", a palavra em destaque estabelece, com o período anterior, valor semântico de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "conclusão."
+        },
+        {
+          "letter": "B",
+          "text": "causa."
+        },
+        {
+          "letter": "C",
+          "text": "explicação."
+        },
+        {
+          "letter": "D",
+          "text": "consequência."
+        },
+        {
+          "letter": "E",
+          "text": "oposição."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "O trecho em que há falta de paralelismo entre os termos, de acordo com a norma culta padrão, é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) era a publicidade do tabaco e, tomando por base justamente a diferença entre o direito à publicidade comercial e o direito de livre expressão, (...)\" (1º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida..., (...)\" (2º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"(...) em relação aos direitos da criança e do adolescente, de modo especial na Convenção sobre os Direitos da Criança, incorporada ao sistema normativo brasileiro em 1990.\" (3º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"Voltando à observação inicial, essa Resolução do Conanda tem perfeito enquadramento nas disposições constitucionais e contribui (...)\" (5º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"para que se dê efetividade aos direitos fundamentais das crianças, enquanto seres humanos, assim como aos direitos e garantias que lhes são especificamente assegurados (...)\" (2º §)"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "Em relação à palavra em destaque, o fragmento que apresenta valor sintático-semântico diferente é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) e não à liberdade de expressão, que é um direito fundamental da pessoa humana.\" (1º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) retira a base jurídica dos que, interessados prioritariamente no comércio, tentam sustentar a alegação de inconstitucionalidade das normas legais (...)\" (1º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"(...) direito à publicidade comercial e o direito de livre expressão, que é atributo da pessoa humana universalmente consagrado, (...)\" (1º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) Resolução 163/2014, que é expressão do cumprimento das competências, (...)\" (5º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"(...) cumprimento das competências, que são direitos e obrigações jurídicas do Conanda e que, efetivamente, é um passo importante (...)\" (5º §)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A derivação verbo/nome de mesma relação semântica está contemplada no seguinte par:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "direcionar / direito"
+        },
+        {
+          "letter": "B",
+          "text": "cumprimentar / comprimento"
+        },
+        {
+          "letter": "C",
+          "text": "disponibilizar / dispositivos"
+        },
+        {
+          "letter": "D",
+          "text": "alegar / alegação"
+        },
+        {
+          "letter": "E",
+          "text": "dignificar / dignidade"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A CORRETA identificação da função sintática do pronome sublinhado está indicada em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...) e garantias que lhes são especificamente asseguradas em documentos jurídicos internacionais, (...)\" (2º §) - adjunto adnominal"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) vincula-se à questão da liberdade de comércio e não à liberdade de expressão\" - sujeito"
+        },
+        {
+          "letter": "C",
+          "text": "\"(...) cujo artigo 72 dispõe que as obrigações nele previstas não excluem\" (3º §) - complemento nominal"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) com a intenção de persuadi-la para consumo de qualquer produto ou serviço (...)\" (4º §) - objeto direto"
+        },
+        {
+          "letter": "E",
+          "text": "\"(...) não excluem da prevenção especial outras decorrentes dos princípios por ela adotados.\" (3º §) - objeto indireto"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "No 3º parágrafo, a palavra ou expressão que faz a coesão entre as duas exposições, a saber: dos instrumentos jurídicos e dos dispositivos do Estatuto da Criança é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "cujo artigo."
+        },
+        {
+          "letter": "B",
+          "text": "entre suas atribuições."
+        },
+        {
+          "letter": "C",
+          "text": "nele."
+        },
+        {
+          "letter": "D",
+          "text": "outras decorrentes."
+        },
+        {
+          "letter": "E",
+          "text": "A isso tudo."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "O ponto de vista defendido pelo enunciador acerca da influência da propaganda na vida das crianças é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"São abusivos os anúncios que contêm linguagem infantil, trilhas sonoras de músicas infantis, desenho animado, promoção de distribuição de prêmios (...)\" (4º §)."
+        },
+        {
+          "letter": "B",
+          "text": "\"Não tem cabimento a alegação de inconstitucionalidade da Resolução 163/2014, que é expressão do cumprimento das competências (...)\" (5º §)."
+        },
+        {
+          "letter": "C",
+          "text": "\"A Corte rejeitou a alegação de inconstitucionalidade das limitações jurídicas à publicidade comercial, para a proteção dos direitos fundamentais da pessoa humana.\" (1º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"O controle da publicidade dirigida à criança vincula-se à questão da liberdade de comércio e não à liberdade de expressão, (...)\" (1º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"Um dos instrumentos jurídicos tendo por objetivos garantir a efetividade desses dispositivos constitucionais é o Conselho Nacional dos direitos da Criança e do Adolescente (Conanda)\" (3º §)."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A expressão Essas considerações, no início do 2º parágrafo, refere-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ao pronunciamento da Corte Constitucional Colombiana, especificamente, retomando o argumento de autoridade do 1º parágrafo."
+        },
+        {
+          "letter": "B",
+          "text": "à rejeição de alegação de inconstitucionalidade e das limitações jurídicas, ratificando a negação predominante no texto."
+        },
+        {
+          "letter": "C",
+          "text": "à decisão sugerida no final de 2013, exclusivamente, contrapondo essa ideia à exposta no 2º parágrafo como argumento mais forte."
+        },
+        {
+          "letter": "D",
+          "text": "à valorização a ser dada ao longo do texto acerca da posição brasileira sobre a propaganda e a influência à formação infantil, corroborando a tese defendida."
+        },
+        {
+          "letter": "E",
+          "text": "ao exposto no 1º parágrafo, abrindo um novo estágio no processo de argumentação."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "No trecho: \"(...) e contribui para que o Brasil dê efetividade às obrigações jurídicas assumidas internacionalmente com relação à proteção (...)\" (5º §), a oração em destaque indica, semanticamente, em relação à anterior, ideia de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "causa."
+        },
+        {
+          "letter": "B",
+          "text": "concessão."
+        },
+        {
+          "letter": "C",
+          "text": "proporção."
+        },
+        {
+          "letter": "D",
+          "text": "consequência."
+        },
+        {
+          "letter": "E",
+          "text": "finalidade."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "Uma estratégia de argumentação utilizada pelo enunciador do texto é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "discorrer sobre a influência da Conanda nas atitudes dos adolescentes."
+        },
+        {
+          "letter": "B",
+          "text": "expor diferentes comparações relativas às situações semelhantes em diferentes países."
+        },
+        {
+          "letter": "C",
+          "text": "apresentar o que ocorreu na Corte Constitucional da Colômbia com a publicidade do tabaco."
+        },
+        {
+          "letter": "D",
+          "text": "exemplificar a reação das crianças perante determinadas propagandas vinculadas na TV no ano de 2013."
+        },
+        {
+          "letter": "E",
+          "text": "relatar fatos que influenciaram a decisão da Secretaria de Direitos Humanos da Presidência da República."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "Para a finalização de seu texto, o enunciador utiliza a seguinte estratégia:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ratifica o exposto no artigo 227 da Constituição, exemplificando com caso concreto."
+        },
+        {
+          "letter": "B",
+          "text": "Retoma o exposto no 3º §, apresentando as propriedades da Conanda e da Constituição."
+        },
+        {
+          "letter": "C",
+          "text": "Fixa as diretrizes de novas ações para evitar novos abusos."
+        },
+        {
+          "letter": "D",
+          "text": "Descreve a necessidade de cumprimento das obrigações internacionais."
+        },
+        {
+          "letter": "E",
+          "text": "Determina diretrizes efetivas para novos procedimentos em âmbito nacional."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A linguagem predominante no texto é a referencial porque o produtor do texto",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "utiliza processos expressivos para introduzir sentidos diferentes de palavras e expressões."
+        },
+        {
+          "letter": "B",
+          "text": "apresenta modificações na estrutura das orações subordinadas."
+        },
+        {
+          "letter": "C",
+          "text": "discorre acerca de fatos reais para defesa de seu ponto de vista."
+        },
+        {
+          "letter": "D",
+          "text": "confronta elementos diversos com a presença de conjunções coordenadas."
+        },
+        {
+          "letter": "E",
+          "text": "amplia o sentido das expressões populares com emprego de relações do tipo parte pelo todo."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "O texto argumentativo é estruturado em três grandes partes, a saber: introdução, desenvolvimento e conclusão. Para sustentar seus argumentos, no desenvolvimento, o enunciador utiliza a seguinte estratégia de argumentação:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "argumento de autoridade, ao citar instrumentos jurídicos brasileiros."
+        },
+        {
+          "letter": "B",
+          "text": "relação causa / consequência, ao citar instrumentos jurídicos de outros países."
+        },
+        {
+          "letter": "C",
+          "text": "dados numéricos, ao propor levantamento de diferentes resoluções vinculadas à Secretaria de Direitos Humanos."
+        },
+        {
+          "letter": "D",
+          "text": "analogia, ao comparar diferentes propagandas comerciais destinadas às crianças."
+        },
+        {
+          "letter": "E",
+          "text": "ilustração, ao contar fatos de exploração infantil ocorridos em diferentes famílias."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "O enunciador vai construindo o seu ponto de vista ao longo do texto. Os vocábulos utilizados que corroboram, semanticamente, o ponto de vista defendido é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "maliciosamente / abusos."
+        },
+        {
+          "letter": "B",
+          "text": "obrigação / diretrizes."
+        },
+        {
+          "letter": "C",
+          "text": "direcionamento / prioritário."
+        },
+        {
+          "letter": "D",
+          "text": "colecionáveis / distribuição."
+        },
+        {
+          "letter": "E",
+          "text": "linguagem infantil / disposição jurídica."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "Há marca de oralidade no seguinte trecho:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"(...), para que se dê efetividade aos direitos fundamentais das crianças, (...) assim como os direitos (...)\" (2º §)"
+        },
+        {
+          "letter": "B",
+          "text": "\"(...) incluindo-se aí, evidentemente, a competência para o estabelecimento de diretrizes (...)\" (3º §)"
+        },
+        {
+          "letter": "C",
+          "text": "\"A isso tudo se acrescentam inúmeros dispositivos do Estatuto da criança e do Adolescente, lei número 8.069, (...)\" (3º §)"
+        },
+        {
+          "letter": "D",
+          "text": "\"(...) que configuram obrigações do Estado brasileiro, que o Conanda editou a Resolução 163/2014, (...)\" (4º §)"
+        },
+        {
+          "letter": "E",
+          "text": "\"Essas considerações são necessárias e oportunas no Brasil, (...)\" (2º §)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A CORRETA classificação da predicação dos verbos em destaque está contemplada em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "\"Essa distinção é essencial, pois retira a base jurídica\" (transitivo indireto)."
+        },
+        {
+          "letter": "B",
+          "text": "\"A Corte rejeitou a alegação de inconstitucionalidade das limitações jurídicas (...)\" (transitivo direto e indireto)."
+        },
+        {
+          "letter": "C",
+          "text": "\"A questão que suscitou o pronunciamento da Corte (...)\" (transitivo direto)."
+        },
+        {
+          "letter": "D",
+          "text": "\"A resolução considera abusivo o direcionamento da publicidade (...)\" (verbo de ligação)."
+        },
+        {
+          "letter": "E",
+          "text": "\"(...) para que se dê efetividade aos direitos fundamentais da criança (...)\" (verbo transitivo direto)."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-publicidade-danosa-crianca",
+      "statement": "A função das aspas no 2º e no 3º parágrafos é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "representar uma legenda jurídica."
+        },
+        {
+          "letter": "B",
+          "text": "assinalar uma crítica irônica."
+        },
+        {
+          "letter": "C",
+          "text": "realçar o sentido de uma expressão."
+        },
+        {
+          "letter": "D",
+          "text": "destacar uma transcrição textual."
+        },
+        {
+          "letter": "E",
+          "text": "separar uma expressão explicativa."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O servidor público, segundo a Lei nº 8.112/90 e atualizações, responde civil, penal e administrativamente pelo exercício irregular de suas atribuições funcionais, EXCETO:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública."
+        },
+        {
+          "letter": "B",
+          "text": "a responsabilidade civil decorre de ato comissivo, doloso ou culposo, que resulte em prejuízo ao erário público ou a terceiros."
+        },
+        {
+          "letter": "C",
+          "text": "a indenização de prejuízo dolosamente causado ao erário somente será liquidada em única parcela em trinta dias, não se admitindo parcelamento aos servidores aposentados ou que se encontre preso."
+        },
+        {
+          "letter": "D",
+          "text": "a obrigação de reparar o dano estende-se aos sucessores e contra eles será executada, até o limite do valor da herança recebida."
+        },
+        {
+          "letter": "E",
+          "text": "as sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si, mas a responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "No ano de 2012, a UNIRIO realizou concurso público para o cargo de Professor Adjunto I, sendo aprovado no certame Marcus Silva, que nomeado em portaria pelo Reitor, tomou posse e, no prazo legal, entrou em exercício. Na avaliação para o desempenho do cargo decorrente do estágio probatório, verificou-se sua justa adequação a quase todos os fatores descrito na lei 8.112/90, exceto o dever de produtividade científica. Considerando essa situação hipotética, analise a questão do estágio probatório e os deveres funcionais do servidor Marcus Silva, conforme a lei regente.",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A ética no serviço público, assiduidade, responsabilidade, comportamento e a higiene pessoal são causas que podem levar o servidor à reprovação no estágio probatório, enquanto o dever da produtividade é relativizado por ser um fator subjetivo, não passível de exoneração."
+        },
+        {
+          "letter": "B",
+          "text": "Caso adquirisse estabilidade no cargo de professor, só mediante sentença judicial poderia perdê-lo, em virtude de, após estágio probatório em que se afere a capacidade para o desempenho do cargo, pois o servidor Marcus Silva violou apenas um fator, o da produtividade, cumprindo os demais de forma integral. Nesse caso, o servidor Marcus Silva, apenas, foi reprovado parcialmente no estágio probatório e assim não será exonerado."
+        },
+        {
+          "letter": "C",
+          "text": "Durante o estágio probatório se afere apenas a aptidão para o desempenho do cargo, Marcus Silva não poderá ser exonerado, apenas, em razão da infringência de, apenas, um dever funcional, o da produtividade, que deveria se somar a todos os outros fatores, para somente levar à reprovação no estágio probatório. Assim o servidor Marcus Silva não será exonerado."
+        },
+        {
+          "letter": "D",
+          "text": "No estágio probatório se afere a aptidão e a capacidade para o desempenho do cargo de professor, em que entre outros fatores, exige-se o de produtividade científica que não foi comprovada. Assim o servidor Marcus Silva não foi aprovado no estágio probatório e será exonerado, independentemente do cumprimento dos outros fatores indicados em lei."
+        },
+        {
+          "letter": "E",
+          "text": "Mesmo que Marcus Silva fosse servidor estável da UNIRIO, somente seria afastado do serviço público devido à reprovação no estágio probatório sob o fundamento da baixa produtividade aliado à baixa assiduidade, já que no estágio probatório se afere, apenas, a capacidade para o desempenho do cargo."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "A reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão por decisão judicial, com ressarcimento de todas as vantagens, conforme a Lei 8.112/90, denomina-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aproveitamento."
+        },
+        {
+          "letter": "B",
+          "text": "readaptação."
+        },
+        {
+          "letter": "C",
+          "text": "recondução."
+        },
+        {
+          "letter": "D",
+          "text": "disponibilidade."
+        },
+        {
+          "letter": "E",
+          "text": "reintegração."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Na reintegração de servidor e encontrando-se provido o cargo, o seu eventual ocupante será reconduzido ao cargo de origem, sem direito à indenização ou aproveitado em outro cargo. Quando o cargo público foi extinto, por decorrência no campo do avanço tecnológico, o servidor não será demitido, mas colocado em",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aproveitamento."
+        },
+        {
+          "letter": "B",
+          "text": "readaptação."
+        },
+        {
+          "letter": "C",
+          "text": "disponibilidade."
+        },
+        {
+          "letter": "D",
+          "text": "recondução."
+        },
+        {
+          "letter": "E",
+          "text": "na reserva."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "No caso de deslocamento de cargo de provimento efetivo, por interesse da administração, ocupado ou vago no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC), denomina-se",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ajustamento de lotação e da força de trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "redistribuição."
+        },
+        {
+          "letter": "C",
+          "text": "reserva renumerada."
+        },
+        {
+          "letter": "D",
+          "text": "reorganização de órgão ou entidade."
+        },
+        {
+          "letter": "E",
+          "text": "disponibilidade ou aproveitamento."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O servidor que opera direta e permanentemente com Raios X ou substâncias radioativas gozará férias, proibida em qualquer hipótese à acumulação, devido às características da atividade laboral, de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "20 (vinte) dias consecutivos de férias em cada semestre de atividade profissional."
+        },
+        {
+          "letter": "B",
+          "text": "30 (trinta) dias consecutivos de férias no ano da atividade profissional."
+        },
+        {
+          "letter": "C",
+          "text": "15 (quinze) dias consecutivos de férias em cada semestre."
+        },
+        {
+          "letter": "D",
+          "text": "60 (sessenta) dias consecutivos ou não de férias no ano da atividade profissional."
+        },
+        {
+          "letter": "E",
+          "text": "30 (vinte) dias não consecutivos de férias em cada semestre de atividade profissional."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias que o servidor percebe mensalmente. Contudo essa remuneração não poderá ser superior à soma dos valores percebidos como remuneração a dos Ministros de Estado. A Lei 8.122/90 exclui do teto de remuneração a seguinte vantagem:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "adicional diurno e vespertino relativo ao local ou à natureza do trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "gratificação por encargo de curso ou concurso."
+        },
+        {
+          "letter": "C",
+          "text": "adicional por tempo de serviço militar."
+        },
+        {
+          "letter": "D",
+          "text": "adicional pelo exercício de atividades insalubres, perigosas ou penosas."
+        },
+        {
+          "letter": "E",
+          "text": "prestação de serviço continuado e ordinário."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "Constituem indenizações ao servidor, segundo a Lei nº 8.112/90 e atualizações,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "gratificações e adicionais."
+        },
+        {
+          "letter": "B",
+          "text": "as indenizações sempre se incorporam ao vencimento para qualquer efeito."
+        },
+        {
+          "letter": "C",
+          "text": "adicional de férias e noturno."
+        },
+        {
+          "letter": "D",
+          "text": "diárias, transporte, auxílio-moradia e ajuda de custo."
+        },
+        {
+          "letter": "E",
+          "text": "retribuição por exercício de função de direção e chefia."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "As concessões, direitos e vantagens do servidor público, permitem que o mesmo se ausente do serviço, sem qualquer prejuízo,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "dois dias para doação de sangue."
+        },
+        {
+          "letter": "B",
+          "text": "oito dias para alistamento ou recadastramento eleitoral."
+        },
+        {
+          "letter": "C",
+          "text": "oito dias consecutivos em razão de falecimento do cônjuge, pais, madrasta ou padrasto e filhos."
+        },
+        {
+          "letter": "D",
+          "text": "para todos os dias de provas ao servidor estudante."
+        },
+        {
+          "letter": "E",
+          "text": "pelo menos uma vez por semana, ao servidor portador de deficiência."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "lei-8112",
+      "subjectName": "Lei nº 8.112/90",
+      "statement": "O processo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, instaurada da seguinte forma:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "poderá participar de comissão de sindicância ou de inquérito, cônjuge, companheiro ou parente do acusado, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau."
+        },
+        {
+          "letter": "B",
+          "text": "na fase final do processo disciplinar denomina-se julgamento judicial, que poderá ser remetido ao Ministério Público."
+        },
+        {
+          "letter": "C",
+          "text": "por comissão composta de três servidores estáveis designados pela autoridade competente, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado."
+        },
+        {
+          "letter": "D",
+          "text": "por comissão composta de cinco servidores estáveis designados pela autoridade competente, sendo que seu presidente será indicado pela autoridade nomeante, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado."
+        },
+        {
+          "letter": "E",
+          "text": "o secretário da comissão será servidor designado pelo seu presidente, não podendo a indicação recair em um de seus membros."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

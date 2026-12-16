@@ -1,0 +1,289 @@
+{
+  "id": "pr4-ufrj-455-2017-tecnico-ti-sistemas",
+  "title": "UFRJ - Técnico de Tecnologia da Informação (Desenvolvimento Java/PHP e PostgreSQL/Oracle)",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento - Linguagem JAVA e PHP - Banco de Dados PostGre e Oracle",
+  "roleCode": "B-221",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 4,
+  "vacanciesSource": "Edital UFRJ nº 455/2017, Anexo I (p. 6)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 4,
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "notice": "455/2017",
+  "noticeYear": 2017,
+  "examYear": null,
+  "noticePublishedAt": "2017-07-31",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [20],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30,
+      "minimumPercentage": 50
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1 - Certos pequenos tiranos",
+      "sourcePage": 3,
+      "questionRange": "1 a 5",
+      "caption": "Conceição Lima. Notas: 1 Languidez; 2 Em algum Lugar; 3 Reverência; 4 Subordinado, submisso.",
+      "paragraphs": [
+        "Conceição Lima nasceu em 1961, na ilha de São Tomé, em São Tomé e Príncipe, país africano de língua portuguesa que se tornou independente de Portugal em 1975, após 500 anos de colonização. Ela cresceu em meio às lutas políticas pela independência de seu país. Formada pelo King's College de Londres, Conceição é jornalista e trabalha para a BBC.",
+        "Certos pequenos tiranos\n“A certos pequenos tiranos\ncomove-os o enigma na pétala de uma orquídea\ne o langor¹ da linha na palma da própria mão.\n\nAlgures², um estranho brinquedo falece\nna secretária onde existem.\n\nPor vezes articulam breves sentenças\ne estão sempre em atritos com o mesmo orçamento.\n\nMas crêem no amparo de feitiços e amuletos\ne segregam uma teia de invencível apatia\nque tolhe as impressoras, as portas dos armários\ne contrai as linhas das quatro paredes.\n\nPorque os emociona a própria bondade\ntomam por amor a vénia³ dos vassalos⁴\nos pequenos tiranos\nque publicam altos amigos como títulos de jornal\ne distribuem grãos de favor como quem outorga um foral.\n\nSão meticulosos no arrumar dos papéis\npois na simetria das coisas enterram a luz das ideias.\n\nMortifica-os a idade, são hipocondríacos\ne só por distracção morrerão em África.\n(...)”"
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2 - Infância",
+      "sourcePage": 4,
+      "questionRange": "6",
+      "caption": "Fragmento do romance Infância, de Graciliano Ramos (1945).",
+      "paragraphs": [
+        "“Poder ser alguém em uma sociedade, para muitas pessoas sempre esteve ligado ao fato de ter conhecimento da letra, ser letrado. O pai tinha consciência da importância do poder que tinha a escrita, pois, em sua concepção, um homem letrado era um homem 'sabido' que possuía armas terríveis, as letras. No entanto, o sujeito aprende a ler, mas não adquire, muitas vezes, a capacidade de fazer uso da escrita. Como aconteceu com o menino: Certamente meu pai usara um horrível embuste naquela maldita manhã, inculcando-me a excelência do papel impresso. Eu não lia direito, mas, arfando penosamente, conseguia mastigar os conceitos sisudos: 'A preguiça é a chave da pobreza - Quem não ouve conselhos raras vezes acerta - Fala pouco e bem: ter-te-ão por alguém.'",
+        "Esse Terteão para mim era um homem, e não pude saber que fazia ele na página final da carta. As outras folhas se desprendiam, restavam-me as linhas em negrita, resumo da ciência anunciada por meu pai.",
+        "- Mocinha, quem é Terteão?",
+        "Mocinha estranhou a pergunta. Não havia pensado que Terteão fosse homem. Talvez fosse. “Fala pouco e bem: ter-te-ão por alguém”.",
+        "- Mocinha, que quer dizer isso?",
+        "Mocinha confessou honestamente que não conhecia Terteão. E eu fiquei triste, remoendo a promessa de meu pai, aguardando novas decepções.”"
+      ]
+    },
+    {
+      "id": "texto-3",
+      "title": "TEXTO 3 - Teste do pescoço",
+      "sourcePage": 4,
+      "questionRange": "7 e 8",
+      "caption": "Fragmento inicial do Relatório das desigualdades de raça, gênero e classe / ano 2017 / n. 1 / p. 1 gemaa / Grupo de Estudos Multidisciplinares da Ação Afirmativa | UERJ.",
+      "paragraphs": [
+        "“Há alguns anos circula na internet o 'teste do pescoço', que instiga o leitor a refletir sobre as desigualdades em nossa sociedade a partir de suas experiências cotidianas, particularmente naquilo que toca a presença ou ausência de negros e brancos em diferentes atividades e espaços sociais: qual a cor dos médicos, dos trabalhadores domésticos, dos políticos, de professores, alunos e funcionários em colégios de elite e nas universidades etc. A ideia é que a contemplação desses lugares permite uma resposta intuitiva à questão se há ou não discriminação no Brasil: pretos e pardos são raramente encontrados nas áreas e funções de maior poder aquisitivo e status social, ao passo que brancos nelas dominam. (...)”."
+      ]
+    },
+    {
+      "id": "texto-4",
+      "title": "TEXTO 4 - Congênito",
+      "sourcePage": 4,
+      "questionRange": "9",
+      "caption": "Luiz Melodia.",
+      "paragraphs": [
+        "Se a gente falasse menos\nTalvez compreendesse mais\nTeatro, boate, cinema\nQualquer prazer não satisfaz\nPalavra figura de espanto, quanto\nNa terra tento descansar\n(...)\nMas o tudo que se tem\nNão representa nada\nTá na cara\nQue o jovem tem seu automóvel\nO tudo que se tem\nNão representa tudo\nO puro conteúdo é consideração\nQuem não vê!\nNão goza de consideração\nQuem não vê!\nEntão sai a consideração\nQuem não vê\nNão goza de considera\n(...)"
+      ]
+    },
+    {
+      "id": "texto-5",
+      "title": "TEXTO 5 - Nota da Plenária de Decanos e Diretores da UFRJ",
+      "sourcePage": 5,
+      "questionRange": "10",
+      "caption": "Trecho inicial do documento “Futuro da universidade federal ameaçado, futuro da nação ameaçado: nota da Plenária de Decanos e Diretores da UFRJ”, de 31 de julho de 2017.",
+      "paragraphs": [
+        "“Os decanos e diretores presentes à 102ª Reunião da Plenária de Decanos e Diretores da UFRJ reafirmam a defesa da plena gratuidade nos estabelecimentos oficiais, nos termos do Art. 206, IV, da Constituição Federal, um requisito para a democracia e o desenvolvimento nacional comprometido com o bem viver de todo o povo. A gratuidade é uma conquista republicana que assegura o direito de todos à educação e estabelece o dever do Estado no fomento da educação, cultura, ciência e tecnologia, tal como ocorre nos países que possuem elevada qualidade de vida.(...)”."
+      ]
+    },
+    {
+      "id": "texto-6",
+      "title": "TEXTO 6 - O triste fim de Policarpo Quaresma",
+      "sourcePage": 5,
+      "questionRange": "11 a 13",
+      "caption": "Fragmento de “O triste fim de Policarpo Quaresma”, Lima Barreto, p. 19.",
+      "paragraphs": [
+        "“(...) - O doutor é formado em Direito? indaguei por minha vez - Não. Formei-me em Línguas Orientais e Exegese Bíblica, na Universidade de Sófia, tendo começado o curso no Cairo. Disfarcei a vontade que me deu de rir, ouvindo tão extravagante titulo escolar. Havia alguma coisa de opereta, mas o homem era tão simpático, tinha sido tão amável e parecia tão ilustrado que me esforcei por sujeitar o meu ímpeto de rir, soltando uma frase à-toa: - Na Europa o homem de estudo tem campo, sabe onde deve chegar; aqui... - Qual, doutor! Não há como a sua terra! A questão é pendurar, quando se entra, a sobrecasaca de cavalheiro no Pão de Açúcar; e no mais - tudo vai às mil maravilhas! O padeiro ficou atônito com a cínica franqueza do julgamento do jornalista. Teve um assomo de virtude e objetou pudicamente: - Nem tanto, doutor! Nem tanto! olhe que ainda há homens honestos nesta terra e em altas posições - o que é mais raro! O doutor Gregoróvitch dardejou-lhe um breve olhar sarcástico e expelindo uma longa fumaça cheia de dúvida e de troça, disse devagar: - Pode ser, Laje! Quem sabe?”"
+      ]
+    },
+    {
+      "id": "texto-7",
+      "title": "TEXTO 7 - Pra que discutir com madame?",
+      "sourcePage": 6,
+      "questionRange": "14 a 16",
+      "caption": "De Haroldo Barbosa e Janet de Almeida (1945).",
+      "paragraphs": [
+        "Madame diz que a raça não melhora\nQue a vida piora por causa do samba,\nMadame diz que o samba tem pecado\nQue o samba é coitado e devia acabar,\nMadame diz que o samba tem cachaça,\nMistura de raça, mistura de cor.",
+        "Madame diz que o samba democrata,\né música barata sem nenhum valor,\nVamos acabar com o samba,\nMadame não gosta que ninguém sambe\nVive dizendo que samba é vexame\nPra que discutir com madame?",
+        "No carnaval que vem também concorro,\nMeu bloco de morro vai cantar ópera,\nE na avenida, entre mil apertos,\nVocês vão ver gente cantando concerto\nMadame tem um parafuso a menos\nSó fala veneno, meu Deus, que horror!\nO samba brasileiro democrata\nBrasileiro na batata é que tem valor."
+      ]
+    },
+    {
+      "id": "texto-8",
+      "title": "TEXTO 8 - Construir",
+      "sourcePage": 6,
+      "questionRange": "17",
+      "caption": "Fragmento do poema CONSTRUIR, de Alda do Espírito Santo (1926, São Tomé e Príncipe - 2010, Luanda, Angola).",
+      "paragraphs": [
+        "Construir sobre a fachada do luar das nossas terras\nUm mundo novo onde o amor campeia, unindo os homens de todas as terras\nPor sobre os recalques, os ódios e as incompreensões, as torturas de todas as eras.\nÉ um longo caminho a percorrer no mundo dos homens.\nÉ difícil, sim, percorrer este longo caminho\nDe longe de toda a África martirizada.\nCrucificada todos os dias na alma dos seus filhos.\n(...)"
+      ]
+    },
+    {
+      "id": "texto-9",
+      "title": "TEXTO 9 - A escrevivência de Conceição Evaristo",
+      "sourcePage": 6,
+      "questionRange": "18 e 19",
+      "caption": "Fragmento da cobertura jornalística, feita na Feira Literária Internacional de Parati (FLIP), 15ª edição (2017).",
+      "paragraphs": [
+        "“A escrevivência de Conceição Evaristo e a visibilidade negra na literatura",
+        "Atravessada por falas de afeto e resistência, Ana Maria perguntou a Conceição como amar em tempos tão difíceis, especialmente para os negros. 'Tem um projeto histórico de nos apartarmos uns dos outros. [...] Os laços afetivos nos permitem sobreviver nessa sociedade. Amamos e nos damos, nos damos e amamos.'",
+        "Em dado momento, pontuou a dificuldade das mulheres negras de publicar livros. 'Nunca nos dão a competência da arte literária. Há um imaginário de que dançamos, cozinhamos, cuidamos bem de uma casa. Somos, sim, capazes de lavar, de passar, mas também de dar aula, de exercer a medicina, de sermos políticas, de sermos professoras, de sermos escritoras', ressaltou ela, que inclusive trabalhou como educadora no bairro do Caju (RJ), na década de 1970.",
+        "Termo criado por Conceição, escrevivências define a escrita marcada por suas experiências como mulher negra. E acrescentou: 'Quero escrever um texto que se aproxime o máximo possível de uma linguagem oralizada, aproximá-lo da língua viva do cotidiano'.”"
+      ]
+    },
+    {
+      "id": "texto-10",
+      "title": "TEXTO 10 - Nós matámos o Cão Tinhoso",
+      "sourcePage": 7,
+      "questionRange": "20",
+      "caption": "Fragmento do conto “NÓS MATÁMOS O CÃO TINHOSO”, do escritor moçambicano Luís Bernardo Honwana.",
+      "paragraphs": [
+        "“O Cão-Tinhoso olhava-me com força. Os seus olhos azuis não tinham brilho nenhum, mas eram enormes e estavam cheios de lágrimas que lhe escorriam pelo focinho. Metiam medo aqueles olhos, assim tão grandes, a olhar como uma pessoa a pedir qualquer coisa sem querer dizer. Quando eu olhava agora para dentro deles, sentia um peso muito maior do que quando tinha a corda a tremer de tão esticada, com os ossos a querer fugir da minha mão e com os latidos que saíam a chiar, afogados na boca fechada. (...)”."
+      ]
+    },
+    {
+      "id": "html-center",
+      "title": "Código HTML e CSS - Classe .center",
+      "sourcePage": 9,
+      "questionRange": "34 e 35",
+      "paragraphs": [
+        "Observe o código em HTML apresentado a seguir e responda as questões 34 e 35."
+      ],
+      "codeBlocks": [
+        {
+          "language": "html",
+          "content": "1. <!DOCTYPE html>\n2. <html>\n3. <head>\n4. <style>\n5. .center {\n6.   margin: VALOR;\n7.   width: 60%;\n8.   border: 1px solid darkgray;\n9.   padding: 10px;\n10. }\n11. </style>\n12. </head>\n13. ..."
+        }
+      ]
+    },
+    {
+      "id": "der-funcionario",
+      "title": "Diagrama Entidade-Relacionamento - FUNCIONARIO",
+      "sourcePage": 10,
+      "questionRange": "42 e 43",
+      "paragraphs": [
+        "Considerando o diagrama a seguir, responda as questões 42 e 43."
+      ],
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-455-2017-tecnico-ti-sistemas/assets/der-funcionario-supervisionado.png",
+          "alt": "Diagrama Entidade-Relacionamento com a entidade FUNCIONARIO e autorrelacionamento com papéis SUPERVISOR (1) e SUPERVISIONADO (N)"
+        }
+      ]
+    },
+    {
+      "id": "php-chave",
+      "title": "Código PHP - Classes Chave e Chaveiro",
+      "sourcePage": 11,
+      "questionRange": "47 e 48",
+      "paragraphs": [
+        "Considere o código em PHP apresentado a seguir e responda as questões 47 e 48."
+      ],
+      "codeBlocks": [
+        {
+          "language": "php",
+          "content": "1. <?php\n2. class Chave {\n3.   VisibilidadeA $chave = 'chave_de_acesso';\n4.   VisibilidadeB function getChave(){\n5.     return $this->chave;\n6.   }\n7. }\n8.\n9. class Chaveiro extends Chave {\n10.   VisibilidadeC function abrir(){\n11.     return\n12.       (parent::getChave() == 'chave_de_acesso')?\n13.       'Acesso permitido!' :\n14.       'Acesso negado!';\n15.   }\n16. }\n17.\n18. $acesso = new Chaveiro();\n19. echo $acesso->abrir();\n20. ?>"
+        }
+      ]
+    },
+    {
+      "id": "php-aluno-test",
+      "title": "Código PHP - Classe AlunoTest (PHPUnit)",
+      "sourcePage": 12,
+      "questionRange": "49 a 51",
+      "paragraphs": [
+        "Considere o código em PHP apresentado a seguir e responda as questões 49, 50 e 51."
+      ],
+      "codeBlocks": [
+        {
+          "language": "php",
+          "content": "1. ...\n2. use PHPUnit_Framework_TestCase as PHPUnit;\n3.\n4. class AlunoTest extends PHPUnit {\n5.   protected $aluno;\n6.   public function __construct(){\n7.     $this->aluno = new Aluno(1,\"Aluno\",\"Um\",\"um@aluno.com\", [6,6,7,9]);\n8.   }\n9.\n10.  public function testMediaPrimeiroSemestre(){\n11.    $this->assertEquals(6, $this->aluno->getMedia(1));\n12.    return $this->aluno->getMedia(1);\n13.  }\n14.\n15.  public function testMediaSegundoSemestre(){\n16.    $this->assertEquals(8, $this->aluno->getMedia(2));\n17.    return $this->aluno->getMedia(2);\n18.  }\n19.\n20.  /**\n21.   * AnotacaoA\n22.   * AnotacaoB\n23.   */\n24.  public function testNotaFinalAluno(){\n25.    $this->assertEquals(7,(func_get_args()[0]+func_get_args()[1])/2);\n26.    $this->Metodo(Aluno::class,$this->aluno);\n27.  }\n28. }"
+        }
+      ]
+    },
+    {
+      "id": "angular-aluno",
+      "title": "Código Angular - AlunoComponent",
+      "sourcePage": 13,
+      "questionRange": "59 e 60",
+      "paragraphs": [
+        "Considerando o código a seguir, implementado em Angular, versão 4.4.0, responda as questões 59 e 60."
+      ],
+      "codeBlocks": [
+        {
+          "language": "typescript",
+          "content": "1. import { Component } from '@angular/core';\n2.\n3. @Component({\n4.   selector: 'alunos',\n5.   template: `\n6.     <h1>TITULO</h1>\n7.     <h2>Nome do Aluno: ALUNO</h2>\n8.   `\n9. })\n10. export class AlunoComponent {\n11.   title = 'Alunos inscritos';\n12.   aluno = 'Nome do Aluno';\n13. }"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/2017/07/30/edital-n-455-de-17-de-julho-de-2016/",
+    "examUrl": "https://concursos.pr4.ufrj.br/images/stories/_concursos_PR4/edital-455-2017/Provas-Objetivas/WEB-B-221---Tcnico-de-TI---Linguagem-Java-e-PHP---Banco-de-Dados-PostGre-e-Oracle.pdf",
+    "answerKeyUrl": "https://concursos.pr4.ufrj.br/images/stories/_concursos_PR4/edital-455-2017/Gabaritos-Finais/GFPO---B-221---retificado-2.pdf",
+    "noticeFile": "pr4-ufrj-edital-455-2017-consolidado.pdf",
+    "examFile": "pr4-ufrj-455-2017-tecnico-ti-sistemas-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-455-2017-tecnico-ti-sistemas-gabarito.pdf"
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 90,
+    "discursiveMaxScore": 0,
+    "passingScore": 45,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos",
+      "Maior pontuação nas questões específicas",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em RJU (Legislação)",
+      "Maior idade (abaixo de 60 anos)"
+    ],
+    "notes": "Prova Objetiva com 60 questões (90 pontos, mínimo de 45 pontos e mínimos por disciplina: 10 em Língua Portuguesa, 5 em Legislação e 30 em Conhecimentos Específicos). Gabarito Final (retificado 2) para B-221 com 1 questão anulada (questão 20).",
+    "sourcePages": "Edital nº 455/2017 (Anexo III e item 12.6.1)"
+  }
+}

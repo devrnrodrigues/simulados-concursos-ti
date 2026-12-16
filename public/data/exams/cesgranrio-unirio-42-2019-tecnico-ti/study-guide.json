@@ -1,0 +1,198 @@
+{
+  "examId": "cesgranrio-unirio-42-2019-tecnico-ti",
+  "roleCode": "Prova 6",
+  "notice": "42/2019",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa I",
+      "sourceReference": "Edital nº 42/2019, Anexo III, p. 20",
+      "groups": [
+        {
+          "id": "lp-i-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão de texto" },
+            { "id": "lp-2", "title": "2. Valor contextual das palavras" },
+            { "id": "lp-3", "title": "3. Valores sintáticos e semânticos das classes de palavras" },
+            { "id": "lp-4", "title": "4. Regência verbal e nominal" },
+            { "id": "lp-5", "title": "5. Emprego do acento indicativo de crase" },
+            { "id": "lp-6", "title": "6. Emprego e colocação dos pronomes" },
+            { "id": "lp-7", "title": "7. Concordância verbal e nominal" },
+            { "id": "lp-8", "title": "8. Sinônimos, antônimos, homônimos e parônimos" },
+            { "id": "lp-9", "title": "9. Emprego dos sinais de pontuação" },
+            { "id": "lp-10", "title": "10. Sistema ortográfico vigente" },
+            { "id": "lp-11", "title": "11. Acentuação gráfica" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica-basica",
+      "discipline": "Informática Básica I",
+      "sourceReference": "Edital nº 42/2019, Anexo III, p. 20",
+      "groups": [
+        {
+          "id": "inf-i-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "1. Fundamentos do Sistema Operacional Windows (Windows 8)",
+              "subtopics": [
+                "Visão geral das partes de um computador e das suas funções.",
+                "Área de trabalho e componentes principais: ícones, menu iniciar e barra de tarefas.",
+                "Manipulação de janelas, menu, botões, barras e caixas.",
+                "Windows Explorer: manipulação de arquivos e pastas.",
+                "Funções e uso do Painel de Controle, da lixeira e da ajuda."
+              ]
+            },
+            {
+              "id": "inf-2",
+              "title": "2. Noções do ambiente Microsoft Office (Word 2010, Excel 2010, PowerPoint 2010)",
+              "subtopics": [
+                "Word 2010: janelas e menus, barras de ferramentas, operações com arquivos, layout da página, impressão, edição e formatação de textos, estilos, cabeçalhos e rodapés, tabelas, revisões, proteção de documentos, inserção de tabelas e gráficos do Excel, recursos de desenho.",
+                "Excel 2010: edição e formatação de planilhas simples, seleção de células e intervalos, formatação de dados, inserção, exclusão e redimensionamento de células, linhas e colunas, fórmulas e funções, tabelas e gráficos, preparação para impressão.",
+                "PowerPoint 2010: criação de apresentação, slide mestre, layout e estruturação do slide, formatação de texto, marcadores, numeração, objetos, gráficos e tabelas, transições e animação, ordenação e formas de exibição."
+              ]
+            },
+            {
+              "id": "inf-3",
+              "title": "3. Conceitos relacionados à Internet e Intranet",
+              "subtopics": [
+                "Organização e estrutura: coordenação, protocolos, endereços, backbone, navegador (browser), provedor de acesso, tipos de conexão.",
+                "Serviços: WWW (hipertexto, URL), correio eletrônico, videoconferências, busca e pesquisa, conversação, mensagens e comunidades."
+              ]
+            },
+            {
+              "id": "inf-4",
+              "title": "4. Navegadores (Google Chrome, Mozilla Firefox, Microsoft Internet Explorer)",
+              "subtopics": [
+                "Interface, janelas, abas e barra de endereço, favoritos, marcadores, pastas, guias, histórico, configurações, navegação e navegação segura."
+              ]
+            },
+            {
+              "id": "inf-5",
+              "title": "5. Correio eletrônico",
+              "subtopics": [
+                "Função, composição do endereço, caixas de entrada, saída, lixo, rascunho e spam.",
+                "Ações de envio e recepção de mensagens, configuração, classificação dos destinatários, servidores de e-mail e seus protocolos, pastas, anexos, formatação de textos e webmail."
+              ]
+            },
+            {
+              "id": "inf-6",
+              "title": "6. Segurança da informação",
+              "subtopics": [
+                "Conceitos gerais, políticas de segurança, confidencialidade, disponibilidade, integridade e autenticidade.",
+                "Noções de gerenciamento de riscos, ameaças e vulnerabilidades, criptografia, certificação digital, firewall e antivírus."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação I",
+      "sourceReference": "Edital nº 42/2019, Anexo III, p. 20",
+      "groups": [
+        {
+          "id": "leg-i-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Decreto nº 1.171/1994 e suas alterações (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)" },
+            { "id": "leg-2", "title": "2. Lei nº 8.112/1990 e suas alterações (Regime Jurídico dos Servidores Públicos Civis da União)" },
+            { "id": "leg-3", "title": "3. Estatuto da Universidade Federal do Estado do Rio de Janeiro 2018" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital nº 42/2019, Anexo III, p. 22",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "1. Arquitetura e organização de computadores",
+              "subtopics": [
+                "1.1 Conceitos.",
+                "1.2 Processadores.",
+                "1.3 Memórias.",
+                "1.4 Entrada e saída.",
+                "1.5 Processamento.",
+                "1.6 Armazenamento.",
+                "1.7 Montagem e manutenção de computadores."
+              ]
+            },
+            {
+              "id": "esp-2",
+              "title": "2. Sistemas operacionais",
+              "subtopics": [
+                "2.1 Conceitos.",
+                "2.2 Processos.",
+                "2.3 Memória.",
+                "2.4 Arquivos.",
+                "2.5 Entrada e saída.",
+                "2.6 Sistema Operacional Windows 8: conceitos e serviços.",
+                "2.7 Sistema Operacional Linux: conceitos e serviços."
+              ]
+            },
+            {
+              "id": "esp-3",
+              "title": "3. Redes de computadores",
+              "subtopics": [
+                "3.1 Topologias.",
+                "3.2 Modelos de referência.",
+                "3.3 Tecnologias de Redes LAN.",
+                "3.4 Arquiteturas e Protocolos.",
+                "3.5 Roteamento."
+              ]
+            },
+            {
+              "id": "esp-4",
+              "title": "4. Engenharia de software",
+              "subtopics": [
+                "4.1 Análise e projeto de software orientado a objetos.",
+                "4.2 Linguagem de especificação de software orientado a objetos UML 2 (Unified Modeling Language)."
+              ]
+            },
+            {
+              "id": "esp-5",
+              "title": "5. Banco de dados",
+              "subtopics": [
+                "5.1 Conceitos.",
+                "5.2 Projeto de banco de dados relacional (conceitual, lógico e físico).",
+                "5.3 Linguagem de Definição de Dados (DDL), Linguagem de Manipulação de Dados (DML), Linguagem de Consulta de Dados (DQL) e Linguagem de Controle de Dados (DCL), Linguagem SQL Padrão ANSI 1999.",
+                "5.4 Conceito e aplicabilidade de procedimentos armazenados no banco e gatilhos.",
+                "5.5 Administração de bancos de dados."
+              ]
+            },
+            {
+              "id": "esp-6",
+              "title": "6. Linguagens de programação",
+              "subtopics": [
+                "6.1 Programação Orientada a Objetos (Conceitos).",
+                "6.2 Linguagem de Programação Python (sintaxe da linguagem, mecanismos de entrada e saída, manipulação de cadeias de caracteres, tratamento de exceções e estruturas de dados).",
+                "6.3 Programação de sistemas WEB."
+              ]
+            },
+            {
+              "id": "esp-7",
+              "title": "7. Segurança da Informação",
+              "subtopics": [
+                "Fundamentos de segurança.",
+                "7.1 Noções de integridade e controle de acesso.",
+                "7.2 Fundamentos de segurança de redes."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

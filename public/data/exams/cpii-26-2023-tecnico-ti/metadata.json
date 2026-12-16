@@ -1,0 +1,159 @@
+{
+  "id": "cpii-26-2023-tecnico-ti",
+  "title": "CPII: Técnico em Tecnologia da Informação",
+  "institution": "Colégio Pedro II (CPII)",
+  "institutionAcronym": "CPII",
+  "board": "Banca Própria (CPII)",
+  "boardAcronym": "CPII",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": null,
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio Técnico",
+  "initialSalary": "R$ 2.667,19",
+  "totalVacancies": 7,
+  "vacanciesSource": "Edital CPII nº 26/2023, Tabela 1 (p. 2) e Retificação nº 27/2023 (p. 2)",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do Colégio Pedro II e Reitoria (RJ, Niterói e Duque de Caxias)",
+      "vacancies": 7,
+      "details": "Lotação conforme necessidade e conveniência do Colégio Pedro II nos campi Engenho Novo I e II, Humaitá I e II, Realengo I e II, São Cristóvão I, II e III, Tijuca I e II, Centro, Duque de Caxias, Niterói, Centro de Referência em Educação Infantil Realengo ou Reitoria.",
+      "modalities": {
+        "broadCompetition": 5,
+        "ppp": 1,
+        "pcdAndOthers": 1
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital CPII nº 26/2023, Anexo 2, Técnico de Tecnologia da Informação (p. 29)",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando a interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "26/2023",
+  "noticeYear": 2023,
+  "examYear": 2024,
+  "noticePublishedAt": "2023-09-08",
+  "examAppliedAt": "2024-02-04",
+  "durationMinutes": 240,
+  "objectiveCount": 75,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "official_definitive",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 41,
+      "endQuestion": 50,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 51,
+      "endQuestion": 75,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1: Pedagogia do oprimido (Paulo Freire)",
+      "questionNumbers": [1, 2, 3, 4, 5],
+      "text": "1   Não é no silêncio(1) que os homens se fazem, mas na palavra, no trabalho, na ação-reflexão.\n    Mas, se dizer a palavra verdadeira, que é trabalho, que é práxis, é transformar o mundo, dizer a palavra não é privilégio de alguns homens, mas direito de todos os homens.\n5   Precisamente por isto, ninguém pode dizer a palavra verdadeira sozinho, ou dizê-la para os outros, num ato de prescrição, com o qual rouba a palavra aos demais.\n    O diálogo é este encontro dos homens, mediatizados pelo mundo, para pronunciá-lo, não se esgotando, portanto, na relação eu-tu.\n    Esta é a razão por que não é possível o diálogo entre os que querem a pronúncia\n10  do mundo e os que não a querem; entre os que negam aos demais o direito de dizer a palavra e os que se acham negados deste direito. É preciso primeiro que os que assim se encontram negados no direito primordial de dizer a palavra reconquistem esse direito, proibindo que este assalto desumanizante continue.\n    Se é dizendo a palavra com que, pronunciando o mundo, os homens o transformam,\n15  o diálogo se impõe como caminho pelo qual os homens ganham significação enquanto homens.\n\n(1) Não nos referimos, obviamente, ao silêncio das meditações profundas em que os homens, numa forma só aparente de sair do mundo, dele \"afastando-se\" para \"admirá-lo\" em sua globalidade, com ele, por isto, continuam. Daí que estas formas de recolhimento só sejam verdadeiras quando os homens nelas se encontrem \"molhados\" de realidade e não quando, significando um desprezo ao mundo, sejam maneiras de fugir dele, numa espécie de \"esquizofrenia histórica\".\n\nFREIRE, Paulo. Pedagogia do oprimido. São Paulo: Paz e Terra, 2018. p. 108-109."
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2: Manifesto pela leitura (Irene Vallejo)",
+      "questionNumbers": [6, 7, 8, 9, 10],
+      "text": "1   Ler nos ensina a falar e nos educa na arte do diálogo. \"Os livros fazem os lábios\", costumava dizer há vinte séculos o mestre da retórica Quintiliano. Às vezes encontramos nas páginas, prodigiosamente transparentes, ideias e sentimentos que estavam confusos em nós mesmos e, com isso, o ofício de viver nos parece menos caótico. O vocabulário da\n5   nossa vida está naquilo que lemos. À nossa maneira, todos somos narradores e precisamos diariamente das palavras certas para contar e para contar-nos, para convencer e encantar aqueles que nos ouvem.\n    Por este motivo, quem lê é capaz de externar suas ideias com mais clareza, traduzir suas emoções em palavras, organizar e verbalizar seu percurso de aprendizagem. Como\n10  destaca o filósofo Gregorio Luri: \"Leitura, escrita e fala são coisas unidas. Por meio da leitura reforçamos o significado das palavras que julgamos entender e aprendemos palavras novas. As crianças que leem mais falam e escrevem melhor. Nosso fracasso escolar é basicamente um fracasso linguístico. Inclusive em matemática.\"\n\nVALLEJO, Irene. Manifesto pela leitura. Disponível em: https://www.quatrocincoum.com.br. Acesso em: 21 out. 2023."
+    },
+    {
+      "id": "texto-3",
+      "title": "TEXTO 3: Entrevista com Lubi Prates (Tomaz Amorim)",
+      "questionNumbers": [11, 12, 13, 14, 15],
+      "text": "1   Eu descobri a literatura no colégio. Fui muito, muito influenciada pelo que a professora de literatura apresentava porque a escola era minha possibilidade de educação. Lembro também de um livro didático de literatura que foi doado para mim e minhas irmãs pelos patrões da minha mãe: esse livro foi um grande companheiro durante meu Ensino Médio.\n5   Meu interesse maior de leitura sempre foi poesia, li muitos \"clássicos\" e aprendi a escrever com eles. No terceiro ano, mostrei alguns poemas para minha professora, ela nunca devolveu e eu pensei: poxa, talvez, eles sejam bem ruins. Isso me marcou muito e passei anos sem escrever, mas lendo muito. Em 2004, quando teve o boom dos blogs, comecei a escrever e publicar prosas e contos. Testando uma forma de expressão mais concisa, que\n10  tem muito mais a ver com a minha voz, com a forma que me comunico, retornei à poesia e estou aqui até hoje. Com a minha identificação enquanto negra, percebi que minhas referências literárias eram brancas e isso aparecia na minha escrita. Passei a buscar referências com as quais me sentia representada: graças aos Orixás muitas delas ainda são vivas e, por isso, mantenho relações próximas, me reeduco.\n\nAMORIM, Tomaz. Entrevista com Lubi Prates. Revista Fórum. Online, 24 de setembro de 2019. Disponível em: https://revistaforum.com.br. Acesso em: 30.set.2019."
+    },
+    {
+      "id": "texto-4",
+      "title": "TEXTO 4: Hino dos Alunos do Colégio Pedro II",
+      "questionNumbers": [16, 17, 18, 19, 20],
+      "text": "Hino dos Alunos do Colégio Pedro II\nMúsica: Francisco Braga / Letra: Hamilton Elia\n\n1   Nós levamos nas mãos o futuro de uma grande e brilhante Nação.\n    Nosso passo constante e seguro rasga estradas de luz na amplidão.\n    Nós sentimos, no peito, o desejo de crescer, de lutar, de subir.\n    Nós trazemos no olhar o lampejo de um risonho e fulgente porvir.\n5   Vivemos para o estudo, Soldados da Ciência,\n    O livro é nosso escudo e arma a inteligência.\n    Por isso, sem temer foi sempre o nosso lema\n    Buscarmos no saber a perfeição suprema.\n    Estudaram aqui brasileiros de um enorme e subido valor.\n10  Seu exemplo segui, companheiros, não deixemos o antigo esplendor.\n    Alentemos, ardente, a esperança de buscar, de alcançar, de manter,\n    No Brasil, a maior confiança que só pode a ciência trazer.\n    Vivemos para o estudo, Soldados da Ciência,\n    O livro é nosso escudo e arma a inteligência.\n15  Por isso, sem temer foi sempre o nosso lema\n    Buscarmos no saber a perfeição suprema.\n\nDisponível em: https://www.cp2.g12.br. Acesso em: 31.out.2023"
+    }
+  ],
+  "sources": {
+    "examFile": "cpii-2024-tecnico-ti-prova.pdf",
+    "answerKeyFile": "cpii-2024-edital-26-2023-gabarito-definitivo.pdf",
+    "noticeFile": "cpii-edital-26-2023-completo.pdf",
+    "answerKeyRoleIdentifier": "TÉCNICO EM TECNOLOGIA DA INFORMAÇÃO (NÍVEL D)",
+    "answerKeyPage": 6
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "passingScore": 60,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade para candidatos com idade igual ou superior a 60 anos",
+      "Maior pontuação nas questões de Conhecimentos Específicos relativos à sua área de atuação",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Legislação",
+      "Maior pontuação nas questões de Informática",
+      "Maior pontuação nas questões de Raciocínio Lógico",
+      "Maior idade",
+      "Exercício da função de jurado"
+    ],
+    "notes": "Prova objetiva de 75 questões (100 pontos no total), com aprovação exigindo nota igual ou superior a 60 pontos e pontuação diferente de zero em todas as disciplinas. Gabarito definitivo conforme Republicação de 22/02/2024.",
+    "sourcePages": "Edital pp. 16, 20, 21; Gabarito Definitivo Republicado pp. 1, 2, 3, 4, 6"
+  }
+}

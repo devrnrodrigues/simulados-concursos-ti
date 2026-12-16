@@ -1,0 +1,160 @@
+{
+  "id": "cpii-26-2023-analista-ti",
+  "title": "CPII: Analista de Tecnologia da Informação",
+  "institution": "Colégio Pedro II (CPII)",
+  "institutionAcronym": "CPII",
+  "board": "Banca Própria (CPII)",
+  "boardAcronym": "CPII",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": null,
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.556,92",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital CPII nº 26/2023, Tabela 1 (p. 2) e Retificação nº 27/2023 (p. 2)",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do Colégio Pedro II e Reitoria (RJ, Niterói e Duque de Caxias)",
+      "vacancies": 1,
+      "details": "Lotação conforme necessidade e conveniência do Colégio Pedro II nos campi Engenho Novo I e II, Humaitá I e II, Realengo I e II, São Cristóvão I, II e III, Tijuca I e II, Centro, Duque de Caxias, Niterói, Centro de Referência em Educação Infantil Realengo ou Reitoria.",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital CPII nº 26/2023, Anexo 2, Analista de Tecnologia da Informação (p. 29)",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidade do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados, prestar treinamento e suporte técnico ao usuário, elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos e oferecer soluções para ambientes informatizados e pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "26/2023",
+  "noticeYear": 2023,
+  "examYear": 2024,
+  "noticePublishedAt": "2023-09-08",
+  "examAppliedAt": "2024-02-04",
+  "durationMinutes": 240,
+  "objectiveCount": 75,
+  "discursiveCount": 0,
+  "annulledQuestions": [47, 48],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 41,
+      "endQuestion": 50,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 51,
+      "endQuestion": 75,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1: Estado de poesia (Chico César)",
+      "questionNumbers": [1, 2, 3, 4, 5],
+      "text": "1   Para viver em estado de poesia,\n    me entranharia nestes sertões de você,\n    para deixar a vida que eu vivia\n    de cigania antes de te conhecer,\n5   de enganos livres que eu tinha porque queria,\n    por não saber que mais dia menos dia\n    eu todo me encantaria pelo todo do teu ser,\n    pra misturar meia-noite e meio-dia\n    e, enfim, saber que cantaria a cantoria\n10  que há tanto tempo queria a canção do bem-querer.\n    É belo, vês, o amor sem anestesia,\n    dói de bom, arde de doce,\n    queima, acalma, mata, cria,\n    chega tem vez que a pessoa que enamora\n15  se pega e chora do que ontem mesmo ria,\n    chega tem hora que ri de dentro pra fora,\n    não fica nem vai embora,\n    é o estado de poesia.\n\nCHICO CÉSAR. \"Estado de poesia\"."
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2: Alunos do Pedro II conquistam medalha de prata na OBG 2023",
+      "questionNumbers": [6, 7, 8, 9, 10],
+      "text": "1   A professora de Geografia do Colégio Pedro II, Amanda Cavaliere, orientou duas equipes de alunos na 8ª Olimpíada Brasileira de Geografia (OBG), em 2023. Uma das equipes, formada pelos estudantes Larissa Lobato, Enzo Valim e Victor Hugo Guimarães, da 1301, obteve medalha de prata na competição.\n5   A orientação ocorreu remotamente, por videochamadas através do Google Meet, no mês de agosto. A professora elogiou a dedicação e o empenho dos alunos, que estudaram e se prepararam com afinco para a competição.\n    \"Os alunos estavam muito motivados e interessados em aprender mais sobre Geografia. Eles estudaram muito e se dedicaram ao máximo para alcançar o melhor resultado\n10  possível\", disse a professora.\n    A equipe Geolímpicos, como foi batizada, gabaritou a 3ª fase da OBG, que foi realizada de forma online.\n    A outra equipe orientada pela professora, formada por Livia Caryne da Costa Barboza, Guilherme Dorneles Evangelista da Costa e Beatriz Martins Merigueti Silva, também estava\n15  se saindo bem na competição, mas não conseguiu participar da última etapa.\n    \"A outra equipe também estava indo muito bem, mas infelizmente não conseguiu participar da última etapa da competição. Mas eles também merecem todo o reconhecimento pelo seu esforço\", disse a professora.\n    O resultado obtido pela equipe Geolímpicos é um reflexo do trabalho da professora e do\n20  empenho dos alunos.\n    A medalha de prata é um grande feito e um motivo de orgulho para o Colégio Pedro II.\n\nDisponível em: https://www.cp2.g12.br. Acesso em: 30.out.2023"
+    },
+    {
+      "id": "texto-3",
+      "title": "TEXTO 3: Admirável Gado Novo (Zé Ramalho)",
+      "questionNumbers": [11, 12, 13, 14, 15],
+      "text": "1   Vocês que fazem parte dessa massa\n    Que passa nos projetos do futuro\n    É duro tanto ter que caminhar\n    E dar muito mais do que receber\n5   E ter que demonstrar sua coragem\n    À margem do que possa parecer\n    E ver que toda essa engrenagem\n    Já sente a ferrugem lhe comer\n    Ê, ô, ô, vida de gado\n10  Povo marcado, ê!\n    Povo feliz!\n    Lá fora faz um tempo confortável\n    A vigilância cuida do normal\n    Os automóveis ouvem a notícia\n15  Os homens a publicam no jornal\n    E correm através da madrugada\n    A única velhice que chegou\n    Demoram-se na beira da estrada\n    E passam a contar o que sobrou!\n20  Ê, ô, ô, vida de gado\n    Povo marcado, ê!\n    Povo feliz!\n    O povo foge da ignorância\n25  Apesar de viver tão perto dela\n    E sonham com melhores tempos idos\n    Contemplam essa vida numa cela\n    Esperam nova possibilidade\n    De verem esse mundo se acabar\n    A arca de Noé, o dirigível\n30  Não voam, nem se pode flutuar\n    Não voam, nem se pode flutuar\n    Não voam, nem se pode flutuar\n    Ê, ô, ô, vida de gado\n    Povo marcado, ê!\n35  Povo feliz!\n\nRAMALHO, Zé. A peleja do diabo com o dono do céu. Rio de Janeiro: Sony, 1979."
+    },
+    {
+      "id": "texto-4",
+      "title": "TEXTO 4: Becos da Memória (fragmento, Conceição Evaristo)",
+      "questionNumbers": [16, 17, 18, 19, 20],
+      "text": "1   (...) Saudades de um tempo, de um lugar, de uma vida que ela nunca vivera. Entretanto o que doía mesmo em Maria-Nova era ver que tudo se repetia, um pouco diferente, mas, no fundo, a miséria era a mesma. O seu povo, os oprimidos, os miseráveis; em todas as histórias, quase nunca eram os vencedores, e sim, quase sempre, os vencidos. A ferida\n5   dos do lado de cá sempre ardia, doía e sangrava muito.\n    A menina, apesar da dor, pedia mais e mais aquela história. Gostava de alguns pontos coincidentes entre ela e o Homem. Ambos, quando pequenos, tinham o desejo de aprender a ler. Pequenina ainda, se entretinha horas e horas com revistas e jornais que a mãe e a tia lhe traziam. Tio Tatão, por vez ou outra, aparecia com um presente, um livro.\n10  Maria-Velha e Mãe Joana sabiam ler. Maria-Velha aprendera com uns missionários que volta e meia apareciam no lugarejo em que foram criadas. Mãe Joana aprendera sozinha catando cuidadosamente as letras, nas horas de folga nas casas em que trabalhava. Era, talvez, por isso o seu grande desejo e esforço para que os filhos aprendessem a leitura. Todos foram para a escola. Muitas vezes a fome acompanhava as crianças pelo caminho,\n15  pois o pouco dinheiro do pão era desvirtuado para a compra de um caderno, lápis ou borracha. Elas caminhavam rápidas, e aflitas esperavam pela hora da merenda. Maria-Nova, à medida que aprendia, se tornava mestra dos irmãos menores e das crianças vizinhas. Maria-Nova crescia, lia, crescia.\n\nEVARISTO, Conceição. Becos da memória. 1ª ed. Rio de Janeiro: Pallas, 2017. p. 6"
+    }
+  ],
+  "sources": {
+    "examFile": "cpii-2024-analista-ti-prova.pdf",
+    "answerKeyFile": "cpii-2024-edital-26-2023-gabarito-definitivo.pdf",
+    "noticeFile": "cpii-edital-26-2023-completo.pdf",
+    "answerKeyRoleIdentifier": "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO (NÍVEL E)",
+    "answerKeyPage": 8
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "passingScore": 60,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade para candidatos com idade igual ou superior a 60 anos",
+      "Maior pontuação nas questões de Conhecimentos Específicos relativos à sua área de atuação",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Legislação",
+      "Maior pontuação nas questões de Informática",
+      "Maior pontuação nas questões de Raciocínio Lógico",
+      "Maior idade",
+      "Exercício da função de jurado"
+    ],
+    "notes": "Prova objetiva de 75 questões (100 pontos no total), com aprovação exigindo nota igual ou superior a 60 pontos e pontuação diferente de zero em todas as disciplinas. Gabarito definitivo republicado em 22/02/2024 e retificado pela Errata de 23/02/2024 (questão 38 alterada para A; questões 47 e 48 anuladas para Nível E).",
+    "sourcePages": "Edital pp. 16, 20, 21; Gabarito Definitivo Republicado pp. 1, 2, 3, 4, 8; Errata p. 1"
+  }
+}

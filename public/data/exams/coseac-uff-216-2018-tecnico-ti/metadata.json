@@ -1,0 +1,139 @@
+{
+  "id": "coseac-uff-216-2018-tecnico-ti",
+  "title": "UFF - Técnico de Tecnologia da Informação (D-209)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "D-209",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital UFF nº 216/2018, Subitem 2.2.4",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 3,
+      "details": "2 Ampla Concorrência · 0 PcD · 1 Negro",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 216/2018, Subitem 3.2, Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas; gerar aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para médias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos e metas de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: identificar demanda de mercado; coletar dados; desenvolver leiaute de telas e relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas em CNC; projetar dispositivos, ferramentas e posicionamento de peças em máquinas; dimensionar vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "216/2018",
+  "noticeYear": 2018,
+  "examYear": 2019,
+  "noticePublishedAt": "2018-11-13",
+  "examAppliedAt": "2019-03-24",
+  "durationMinutes": 270,
+  "objectiveCount": 65,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "definitive",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 16,
+      "endQuestion": 30,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 65,
+      "questionCount": 35,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto 1: Aprenda a chamar a polícia (Luís Fernando Veríssimo)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "text": "APRENDA A CHAMAR A POLÍCIA\n\nEu tenho o sono muito leve, e numa noite dessas notei que havia alguém andando sorrateiramente no quintal de casa. Levantei em silêncio e fiquei acompanhando os leves ruídos que vinham lá de fora, até ver uma silhueta passando pela janela do banheiro. Como minha casa era muito segura, com grades nas janelas e trancas internas nas portas, não fiquei muito preocupado, mas era claro que eu não ia deixar um ladrão ali, espiando tranquilamente.\nLiguei baixinho para a polícia, informei a situação e o meu endereço.\nPerguntaram-me se o ladrão estava armado ou se já estava no interior da casa.\nEsclareci que não e disseram-me que não havia nenhuma viatura por perto para ajudar, mas que iriam mandar alguém assim que fosse possível.\nUm minuto depois, liguei de novo e disse com a voz calma:\n- Oi, eu liguei há pouco porque tinha alguém no meu quintal. Não precisa mais ter pressa. Eu já matei o ladrão com um tiro da escopeta calibre 12, que tenho guardada em casa para estas situações. O tiro fez um estrago danado no cara!\nPassados menos de três minutos, estavam na minha rua cinco carros da polícia, um helicóptero, uma unidade do resgate, uma equipe de TV e a turma dos direitos humanos, que não perderiam isso por nada neste mundo.\nEles prenderam o ladrão em flagrante, que ficava olhando tudo com cara de assombrado. Talvez ele estivesse pensando que aquela era a casa do Comandante da Polícia.\nNo meio do tumulto, um tenente se aproximou de mim e disse:\n- Pensei que tivesse dito que tinha matado o ladrão.\nEu respondi:\n- Pensei que tivesse dito que não havia ninguém disponível.\n\nVERÍSSIMO, Luís Fernando. Aprenda a chamar a polícia. Disponível em: https://portuguesemdestaque.blogspot.com/p/cronicas.html. Acesso em jan. 2019."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto 2: Sobrevivência na selva (Carlos Heitor Cony)",
+      "questionNumbers": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "text": "TEXTO 2\n\nEm um artigo, publicado em 23 de março de 1999 na Folha de S. Paulo, Carlos Heitor Cony transcreve um manual de \"Sobrevivência na Selva\", escrito pelo jornalista Leon Eliachar. Eis alguns mandamentos:\n1) Não sair de casa;\n2) Não ficar em casa;\n3) Se sair, não sair sozinho, nem acompanhado;\n4) Se sair sozinho ou acompanhado, não sair a pé nem de carro;\n5) Se sair a pé, não andar devagar, nem depressa, nem parar;\n6) Se sair de carro, não parar nas esquinas, nem no meio da rua, nem nas calçadas, nem nos sinais. Melhor deixar o carro na garagem e pegar uma condução;\n7) Se pegar uma condução, não pegar ônibus, nem táxi, nem trem, nem carona;\n8) Se decidir ficar em casa, não ficar sozinho nem acompanhado;\n9) Se ficar sozinho ou acompanhado, não deixar a porta aberta nem fechada;\n10) Como não adianta mudar de cidade ou de país, o único jeito é ficar no ar. Mas não num avião.\nSegundo o colunista da Folha de S. Paulo Carlos Heitor Cony, Leon não seguiu os conselhos que deu, pois foi assassinado no banheiro de seu apartamento. O caso dele teria sido passional, já que se apaixonara por uma mulher casada. De qualquer forma, segundo o colunista, Leon poderia ter acrescentado um mandamento aos dez que inventou: \"11) Não amar a mulher do próximo nem a própria.\".\n\nCONY, Carlos Heitor. Sobrevivência na selva. Folha de São Paulo, São Paulo, 23 mar. 1999."
+    }
+  ],
+  "sources": {
+    "examFile": "uff-2019-edital-216-2018-tecnico-ti-prova.pdf",
+    "answerKeyFile": "uff-2019-edital-216-2018-tecnico-ti-gabarito.pdf",
+    "noticeFile": "uff-edital-216-2018-completo.pdf",
+    "answerKeyRoleIdentifier": "Cargo: Técnico de Tecnologia da Informação",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos (Estatuto do Idoso, art. 27, parágrafo único)",
+      "Maior número de pontos na Parte III da Prova Escrita (Conhecimentos Específicos)",
+      "Maior número de pontos na Parte IV da Prova Escrita (Redação)",
+      "Maior número de pontos na Parte I da Prova Escrita (Língua Portuguesa)",
+      "Maior número de pontos na Parte II da Prova Escrita (Noções Básicas de Administração Pública)",
+      "Candidato de mais idade",
+      "Candidato ter exercido a função de jurado (art. 440 do Código de Processo Penal)"
+    ],
+    "notes": "Pontuação das Partes I, II e III totaliza 100 pontos: Língua Portuguesa (15 questões x 1 pt, mínimo 8), Noções Básicas de Administração Pública (15 questões x 1 pt, mínimo 8) e Conhecimentos Específicos (35 questões x 2 pts, mínimo 40). A Parte IV (Redação, 100 pontos, mínimo > 0) compõe a Nota Final da Prova Escrita pela fórmula NFPE = (3*(P1+P2+P3) + 2*PR) / 5.",
+    "sourcePages": "Edital pp. 5, 11, 43-44, 56, 64, 70-73; Retificação Edital nº 10/2019 p. 1"
+  }
+}

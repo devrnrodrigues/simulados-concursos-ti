@@ -1,0 +1,129 @@
+{
+  "examId": "cesgranrio-cefet-rj-11-2014-analista-ti",
+  "roleCode": "Prova 14",
+  "notice": "0011/2014",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe E (p. 27)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de textos de diferentes gêneros textuais" },
+            { "id": "lp-2", "title": "2. Coerência e coesão textual" },
+            { "id": "lp-3", "title": "3. Significação contextual das palavras" },
+            { "id": "lp-4", "title": "4. Denotação e conotação" },
+            { "id": "lp-5", "title": "5. Ortografia" },
+            { "id": "lp-6", "title": "6. Acentuação gráfica" },
+            { "id": "lp-7", "title": "7. Pontuação" },
+            { "id": "lp-8", "title": "8. Verbos regulares e irregulares: emprego de tempos e modos verbais" },
+            { "id": "lp-9", "title": "9. Concordância verbal e nominal" },
+            { "id": "lp-10", "title": "10. Regência verbal e nominal" },
+            { "id": "lp-11", "title": "11. Emprego do acento indicativo de crase" },
+            { "id": "lp-12", "title": "12. Emprego das classes das palavras" },
+            { "id": "lp-13", "title": "13. Sintaxe da oração e do período" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematica-raciocinio-logico",
+      "discipline": "Matemática e Raciocínio Lógico",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe E (p. 27)",
+      "groups": [
+        {
+          "id": "mrl-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "mrl-1", "title": "1. Números reais: operações e problemas" },
+            { "id": "mrl-2", "title": "2. Porcentagem" },
+            { "id": "mrl-3", "title": "3. Juros simples e compostos" },
+            { "id": "mrl-4", "title": "4. Princípio fundamental da contagem" },
+            { "id": "mrl-5", "title": "5. Noções de probabilidade" },
+            { "id": "mrl-6", "title": "6. Análise de dados representados em tabelas e gráficos" },
+            { "id": "mrl-7", "title": "7. Estrutura lógica de relações entre pessoas, lugares, objetos ou eventos" },
+            { "id": "mrl-8", "title": "8. Deduções de novas informações a partir de outras apresentadas" },
+            { "id": "mrl-9", "title": "9. Orientação espacial e temporal" },
+            { "id": "mrl-10", "title": "10. Diagramas lógicos" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe E (pp. 27-28)",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "inf-1", "title": "1. Conceitos básicos de computação" },
+            { "id": "inf-2", "title": "2. Componentes de hardware e software de computadores" },
+            { "id": "inf-3", "title": "3. Operação, configuração de sistemas operacionais Windows (XP e Windows 7)" },
+            { "id": "inf-4", "title": "4. Suítes Microsoft Office 2007 e Libre Office 3: instalação e configuração, funcionalidades e aplicativos" },
+            { "id": "inf-5", "title": "5. Uso de planilhas eletrônicas (Excel e Calc)" },
+            { "id": "inf-6", "title": "6. Uso de Internet (navegação web, correio eletrônico)" },
+            { "id": "inf-7", "title": "7. Noções de segurança (proteção de informação, vírus e assemelhados)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Básicos dos Cargos de Classe E (p. 28)",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Constituição Federal: Da Administração Pública (artigos 37 a 41)" },
+            { "id": "leg-2", "title": "2. Regime Jurídico Único (Lei nº 8.112/1990) e suas alterações" },
+            { "id": "leg-3", "title": "3. Processo Administrativo no âmbito da Administração Pública Federal (Lei nº 9.784/1999)" },
+            { "id": "leg-4", "title": "4. Improbidade Administrativa na Lei nº 8.429/1992 (artigos 1º a 13)" },
+            { "id": "leg-5", "title": "5. Atos de improbidade administrativa e suas penas" },
+            { "id": "leg-6", "title": "6. Seguridade Social do Servidor Público" },
+            { "id": "leg-7", "title": "7. Crimes contra a fé pública e contra a administração pública no Código Penal" },
+            { "id": "leg-8", "title": "8. Código de Ética do Servidor Público Federal" },
+            { "id": "leg-9", "title": "9. Lei nº 11.892 de 29 de dezembro de 2008 - Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos - Analista de Tecnologia da Informação",
+      "sourceReference": "Edital nº 0011/2014, Anexo II - Conteúdos Específicos dos Cargos de Classe E (p. 28)",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "esp-1", "title": "1. Governança de TI" },
+            { "id": "esp-2", "title": "2. Gestão de Projetos" },
+            { "id": "esp-3", "title": "3. Gestão de Contratos" },
+            { "id": "esp-4", "title": "4. Gestão de Segurança" },
+            { "id": "esp-5", "title": "5. IN 04" },
+            { "id": "esp-6", "title": "6. UML/DER" },
+            { "id": "esp-7", "title": "7. Desenvolvimento Ágil (XP, Scrum, Kanban)" },
+            { "id": "esp-8", "title": "8. Linguagem de Programação (DELPHI / PHP / Symfony / ASP / HTML / CSS / JavaScript / Ajax / SQL / Shell Script)" },
+            { "id": "esp-9", "title": "9. Design Pattern" },
+            { "id": "esp-10", "title": "10. Modelo MVC" },
+            { "id": "esp-11", "title": "11. Web Service" },
+            { "id": "esp-12", "title": "12. Web Server (Apache / Glassfish / Tomcat)" },
+            { "id": "esp-13", "title": "13. Administração e Configuração de Banco de Dados (MySQL / SQL Server / PostgreSQL)" },
+            { "id": "esp-14", "title": "14. TCP / IP" },
+            { "id": "esp-15", "title": "15. Camada OSI" },
+            { "id": "esp-16", "title": "16. Windows Server" },
+            { "id": "esp-17", "title": "17. Linux Server (Debian)" },
+            { "id": "esp-18", "title": "18. Virtualização de Servidores (KVM / Proxmox)" }
+          ]
+        }
+      ]
+    }
+  ]
+}

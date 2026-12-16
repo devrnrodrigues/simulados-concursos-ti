@@ -1,0 +1,236 @@
+{
+  "examId": "coseac-uff-337-2019-tecnico-ti",
+  "roleCode": "D-209",
+  "notice": "337/2019",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático Nível Médio (alterado pelo Comunicado Oficial nº 3, de 02/03/2020), p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "1. Língua portuguesa, as várias normas e a variedade padrão"
+            },
+            {
+              "id": "lp-2",
+              "title": "2. Ortografia oficial"
+            },
+            {
+              "id": "lp-3",
+              "title": "3. Léxico, formação e significação das palavras"
+            },
+            {
+              "id": "lp-4",
+              "title": "4. Regras de concordância, regência e colocação"
+            },
+            {
+              "id": "lp-5",
+              "title": "5. Articulação de orações"
+            },
+            {
+              "id": "lp-6",
+              "title": "6. Estilo e figuras de linguagem"
+            },
+            {
+              "id": "lp-7",
+              "title": "7. Texto e discurso. Coesão e coerência textuais"
+            },
+            {
+              "id": "lp-8",
+              "title": "8. Gêneros textuais e modos de organização do texto: narração, descrição, argumentação e injunção"
+            },
+            {
+              "id": "lp-9",
+              "title": "9. Pontuação"
+            },
+            {
+              "id": "lp-10",
+              "title": "10. O gênero ofício"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções Básicas de Administração Pública",
+      "sourceReference": "Conteúdo Programático Nível Médio (alterado pelo Comunicado Oficial nº 3, de 02/03/2020), pp. 1-2",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "1. Ética e cidadania na Administração Pública",
+              "subtopics": [
+                "Conceito: Ética e Moral.",
+                "Ética, princípios e valores.",
+                "Ética e democracia: exercício da cidadania.",
+                "Princípios do atendimento de excelência: a ética na Administração Pública."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "2. Decreto nº 1.171/1994: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal"
+            },
+            {
+              "id": "adm-3",
+              "title": "3. Constituição Federal de 1988, art. 1º a 16 e art. 37 ao 41"
+            },
+            {
+              "id": "adm-4",
+              "title": "4. Punição do servidor pela conduta antiética (demais esferas de responsabilidade)",
+              "subtopics": [
+                "Lei nº 8.429/1992 (Lei de Improbidade Administrativa).",
+                "Decreto-Lei nº 2.848/1940 (Código Penal), art. 312 a 327 (Crimes praticados pelo funcionário público contra a Administração Pública)."
+              ]
+            },
+            {
+              "id": "adm-5",
+              "title": "5. Lei nº 8.112/1990: Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais"
+            },
+            {
+              "id": "adm-6",
+              "title": "6. Lei nº 9.784/1999: Processo administrativo no âmbito da Administração Pública Federal"
+            },
+            {
+              "id": "adm-7",
+              "title": "7. Lei nº 12.527/2011: Lei de Acesso à Informação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Conteúdo Programático Nível Médio (Técnico de Tecnologia da Informação), pp. 10-12",
+      "groups": [
+        {
+          "id": "ce-hw-sw-so",
+          "title": "Hardware, Software e Sistemas Operacionais",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "1. Hardware",
+              "subtopics": [
+                "Conceitos, processadores, memórias, placa-mãe, barramentos, interfaces, chipset, impressoras e periféricos."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "2. Software",
+              "subtopics": [
+                "Conceitos, utilização, configurações, software livre, software básico, software utilitário, software aplicativo e interfaces.",
+                "Tecnologias de computação móvel e aplicativos móveis."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "3. Sistemas Operacionais",
+              "subtopics": [
+                "Conceitos dos sistemas operacionais, segurança de computadores e sistemas operacionais multimídia.",
+                "Principais sistemas operacionais em uso (Linux, Unix e Windows): conceitos, comandos e operações.",
+                "Gerenciamento de arquivos: organização de arquivos, métodos de acesso, gerência de alocação de espaço em disco, proteção de acesso, ACL e tipos de sistemas de arquivo."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-dev",
+          "title": "Orientação a Objetos, Algoritmos e Linguagens de Programação",
+          "items": [
+            {
+              "id": "ce-4",
+              "title": "4. Orientação a Objetos e UML 2.0",
+              "subtopics": [
+                "Conceitos, objetos, classes, interfaces, métodos, assinatura, abstração, herança, encapsulamento, polimorfismo e sobrecarga.",
+                "Identificação e utilização da UML 2.0."
+              ]
+            },
+            {
+              "id": "ce-5",
+              "title": "5. Estrutura de Dados e Algoritmos",
+              "subtopics": [
+                "Conceitos e reconhecimento das estruturas de dados e dos mecanismos de busca e pesquisa.",
+                "Interpretação e escrita de algoritmos; algoritmos gráficos e narrativos."
+              ]
+            },
+            {
+              "id": "ce-6",
+              "title": "6. Linguagens de Programação, Java, PHP e Tecnologias Web",
+              "subtopics": [
+                "Conceitos, linguagens compiladas x interpretadas, características das principais linguagens e gerações (1ª, 2ª, 3ª e 4ª gerações).",
+                "Java e PHP: variáveis, operadores, métodos, expressões, estruturas de controle, manipulação de dados, funções, orientação a objetos, pacotes, modificadores, coleções, principais APIs.",
+                "Criação de sites, formulários com HTML e CSS, acesso a banco de dados (ODBC e JDBC).",
+                "Arquitetura Java (J2EE, J2SE, J2SDK, J2ME), aplicativos web JSF, Servlets, JSP, RichFaces, Facelets, JPA, EJB, JBoss, Apache, Tomcat, Eclipse, WTP, SOAP e controle de versões (CVS).",
+                "Linguagens web de marcação, transformação e apresentação; intranets, extranets e mecanismos de busca."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-bd",
+          "title": "Banco de Dados e Linguagem SQL",
+          "items": [
+            {
+              "id": "ce-7",
+              "title": "7. Banco de Dados",
+              "subtopics": [
+                "Conceitos e padrão ANSI para arquitetura de SGBD.",
+                "Modelo relacional, de rede e hierárquico; álgebra e cálculo relacional; normalização e desnormalização; transações.",
+                "Modelagem E-R (entidades, atributos, relacionamentos, cardinalidade, generalização e especialização) e mapeamento para modelo relacional.",
+                "DDL, DML, Data Warehouse, Data Mining e Data Marts.",
+                "Conceitos e fundamentos de MySQL, PostgreSQL, SQLite, Oracle, SQL Server, Firebird e DBX."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "8. Linguagem SQL Padrão e SQL/SQL*Plus",
+              "subtopics": [
+                "Comandos, cláusulas, operadores, constraints, índices, criação de tabelas, visões, controle de acesso, consultas hierárquicas e analíticas, operadores de conjuntos.",
+                "Funções de agregação, junções (produto cartesiano, interna, externa esquerda/direita/ambos), subqueries, triggers, stored procedures, ETL, concorrência, segurança, otimização e bancos centralizados x distribuídos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ce-gestao-seg-redes",
+          "title": "Tecnologia da Informação, Segurança e Redes",
+          "items": [
+            {
+              "id": "ce-9",
+              "title": "9. Tecnologia da Informação e Gestão",
+              "subtopics": [
+                "Sistemas de Informação, infraestrutura de TI, sistemas de suporte, sistemas de planejamento e controle operacionais, Web 2.0 e mídia social.",
+                "Sistemas corporativos, Business Intelligence e suporte à decisão, Planejamento Estratégico de TI, Gestão de Processos de Negócio e Desenvolvimento de Sistemas.",
+                "Ecologia global, ética e responsabilidade social."
+              ]
+            },
+            {
+              "id": "ce-10",
+              "title": "10. Segurança da Informação",
+              "subtopics": [
+                "Conceitos, segurança em redes de computadores, vulnerabilidades, mecanismos de ataques e defesa, políticas de segurança, sistemas de criptografia e assinatura eletrônica."
+              ]
+            },
+            {
+              "id": "ce-11",
+              "title": "11. Redes de Computadores",
+              "subtopics": [
+                "Conceitos, estrutura e arquitetura, formas e meios de transmissão, tipos de redes, topologias, equipamentos de conectividade, endereçamento IP, firewall, redes sem fio, protocolos, serviços, montagem e manutenção.",
+                "Modelo de referência OSI e modelo TCP/IP."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

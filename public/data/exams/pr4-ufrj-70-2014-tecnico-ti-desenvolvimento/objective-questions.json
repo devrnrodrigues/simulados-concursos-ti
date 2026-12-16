@@ -1,0 +1,2060 @@
+{
+  "examId": "pr4-ufrj-70-2014-tecnico-ti-desenvolvimento",
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "O verde da moda",
+      "text": "O v ER d E d A m O d A Muita gente acha que clorofila faz bem à saúde. Os estudiosos dizem que é bobagem. 1 Todo mundo aprende na escola que a clorofila, aquele pigmento que dá cor verde às plantas, está na base da fotossíntese - o processo pelo qual os vegetais, na presença de luz solar, absorvem o gás carbônico da atmosfera 5 e liberam oxigênio. Fundamental na natureza, a clorofila desde há muito tem o papel de coadjuvante nos produtos de higiene pessoal. É adicionada a pastas de dentes e desodorantes, por causa da sensação de frescor que propicia. De uns tempos para cá, no entanto, os naturebas 10 começaram a divulgar que a substância é capaz de operar verdadeiros milagres também nos corpinhos que não têm caule, folhas e frutos. Ela limparia a corrente sanguínea, fortaleceria o sistema imunológico, revitalizaria o cérebro, diminuiria a depressão, retardaria o envelhecimento, evi - 15 taria a ressaca e - pasme - até ajudaria no tratamento de doenças como o câncer e a Aids. Como há quem acredite em tudo (e também quem ganhe dinheiro com tudo), o consumo de clorofila não tardou a virar moda. Ela passou a ser vendida na forma de sucos, sorvetes e cremes e lo - 20 ções para o corpo. A última novidade vem do Havaí. Uma empresa daquele Estado americano lançou o primeiro desodorante em comprimido à base de clorofila. Uma pastilha pela manhã, outra à noite e tchan, tchan, tchan: em no máximo quatro dias, o usuário já sentiria uma mudança 25 incrível. Qual seria ela? “Todos os odores do organismo desaparecem”, diz Eddie Onouye, um dos donos do laboratório que fabrica o tal desodorante. Essa história de clorofila está deixando verdes de raiva os estudiosos mais sérios. Eles afirmam que tudo não pas - 30 sa de mais uma bobagem destinada a enganar quem tem QI de pterodófita. “O consumo de clorofila não serve para nada”, esclarece a professora Ursula Lanfer Marquez, da Faculdade de Ciências Farmacêuticas da Universidade de São Paulo. O motivo é simples: as moléculas da substân - 35 cia não são absorvidas pelo organismo. Os defensores do modismo argumentam que, uma vez ingerida, a molécula de clorofila se quebra e libera magnésio, mineral importante para os ossos, dentes, músculos e para a transmissão de impulsos nervosos. “Nem sempre há essa liberação de 40 magnésio e, quando há, as suas quantidades são tão pequenas que não têm nenhum efeito”, explica Ursula. Para ingerir magnésio, basta comer bem. O mineral é encontrado na maioria dos alimentos - laticínios, peixes, carne, frutos do mar, maçã, abacate, banana, feijão, rúcula, batata e 45 agrião, entre outros. (NEIVA, Paula Beatriz. Revista Veja, edição 1746, 10 abr. 2002, p. 73)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "Trecho literário (Castro Alves)",
+      "text": "Observe atentamente o trecho literário e responda as questões de 6 a 10: “(...) E à tarde, quando o sol - condor sangrento -, No ocidente se aninha sonolento, Como a abelha na flor... E a luz da estrela trêmula se irmana Co’a fogueira noturna da cabana, Que acendera o pastor, (...)” (©Castro Alves Boa Vista, 1867, Espumas Flutuantes, 1870)",
+      "questionNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A respeito do subtítulo do texto, pode-se afirmar que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a segunda ratifica a ideia contida na primeira."
+        },
+        {
+          "letter": "B",
+          "text": "as duas frases apresentam ideias semelhantes."
+        },
+        {
+          "letter": "C",
+          "text": "a segunda frase é incoerente em relação à primeira."
+        },
+        {
+          "letter": "D",
+          "text": "as duas frases apresentam sujeitos correferenciais."
+        },
+        {
+          "letter": "E",
+          "text": "as duas frases sintetizam as principais ideias do texto."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "sharedContextId": "texto-1"
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O conectivo que pode ser utilizado entre as frases do subtítulo, reforçando a ideia pretendida, segundo o ponto de vista do texto, é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "então."
+        },
+        {
+          "letter": "B",
+          "text": "portanto."
+        },
+        {
+          "letter": "C",
+          "text": "porque."
+        },
+        {
+          "letter": "D",
+          "text": "porém."
+        },
+        {
+          "letter": "E",
+          "text": "logo."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "sharedContextId": "texto-1"
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Observe o fragmento do texto: “Todo mundo aprende na escola que a clorofila, aquele pigmento que dá cor verde às plantas, está na base da fotossíntese” (1º§, l. 1-3). O conectivo destacado introduz:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "informação qualificadora e exerce função de sujeito."
+        },
+        {
+          "letter": "B",
+          "text": "complemento verbal e exerce função de objeto direto."
+        },
+        {
+          "letter": "C",
+          "text": "ideia acessória e exerce função de advérbio."
+        },
+        {
+          "letter": "D",
+          "text": "adjunto adnominal e exerce função de predicativo."
+        },
+        {
+          "letter": "E",
+          "text": "complemento nominal e exerce função de aposto."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "sharedContextId": "texto-1"
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No texto, o autor se refere aos adeptos do uso do suco de clorofila como naturebas (1º§, l. 9). Assinale a alternativa em que a formação sufixal apresenta o mesmo valor semântico da palavra destacada:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "malabarista, motorista, ciclista."
+        },
+        {
+          "letter": "B",
+          "text": "amador, contador, zelador."
+        },
+        {
+          "letter": "C",
+          "text": "fofoqueiro, encrenqueiro, funqueiro."
+        },
+        {
+          "letter": "D",
+          "text": "merendeira, lancheira, mamadeira."
+        },
+        {
+          "letter": "E",
+          "text": "comerciário, bancário, secretário."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "sharedContextId": "texto-1"
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "“Ela limparia a corrente sanguínea, fortaleceria o sistema imunológico, revitalizaria o cérebro, diminuiria a depressão, retardaria o envelhecimento, evitaria a ressaca e - pasme - até ajudaria no tratamento de doenças como o câncer e a Aids” (1º§, l. 12-16). Nesta passagem, o autor indica a incerteza frente ao que está sendo expresso. Assinale a alternativa que apresenta o elemento linguístico utilizado para concretizar esse posicionamento:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "construção de orações coordenadas assindéticas."
+        },
+        {
+          "letter": "B",
+          "text": "omissão do sujeito na maioria das frases."
+        },
+        {
+          "letter": "C",
+          "text": "utilização de frases curtas."
+        },
+        {
+          "letter": "D",
+          "text": "uso do verbo no futuro do pretérito."
+        },
+        {
+          "letter": "E",
+          "text": "preferência da ordem sujeito-verbo-objeto."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "sharedContextId": "texto-1"
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No fragmento poético, Castro Alves descreve com grande carga intuitiva:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a aurora."
+        },
+        {
+          "letter": "B",
+          "text": "o alvorecer."
+        },
+        {
+          "letter": "C",
+          "text": "o crepúsculo."
+        },
+        {
+          "letter": "D",
+          "text": "a madrugada."
+        },
+        {
+          "letter": "E",
+          "text": "o amanhecer."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "sharedContextId": "texto-2"
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "“No ocidente se aninha sonolento”. O termo destacado pode ser substituído sem prejuízo de sentido por:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "leste."
+        },
+        {
+          "letter": "B",
+          "text": "ocaso."
+        },
+        {
+          "letter": "C",
+          "text": "oriente."
+        },
+        {
+          "letter": "D",
+          "text": "nascente."
+        },
+        {
+          "letter": "E",
+          "text": "este."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "sharedContextId": "texto-2"
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Nos versos “E a luz da estrela trêmula se irmana / Co’a fogueira noturna da cabana”, Castro Alves estava se referindo à:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "distância entre a estrela e a fogueira do pastor."
+        },
+        {
+          "letter": "B",
+          "text": "extensão de tempo espaço do universo como um todo."
+        },
+        {
+          "letter": "C",
+          "text": "oposição de valores entre as luzes da estrela e da fogueira."
+        },
+        {
+          "letter": "D",
+          "text": "mesma magnitude das luzes entre a estrela e a fogueira."
+        },
+        {
+          "letter": "E",
+          "text": "união igualada das luzes da estrela e da fogueira."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "sharedContextId": "texto-2"
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A expressão “ condor sangrento ” introduz uma figura de linguagem que ocorre quando uma palavra passa a designar alguma coisa com a qual não mantém nenhuma relação subjetiva. Trata-se, pois, de uma:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "metonímia."
+        },
+        {
+          "letter": "B",
+          "text": "catacrese."
+        },
+        {
+          "letter": "C",
+          "text": "antonomásia."
+        },
+        {
+          "letter": "D",
+          "text": "símile."
+        },
+        {
+          "letter": "E",
+          "text": "metáfora."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "sharedContextId": "texto-2"
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Nos versos “Co’a fogueira noturna da cabana,/ Que acendera o pastor” o verbo sublinhado denota uma ação passada anterior a outro fato também passado. A forma verbal corresponde ao:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "futuro do pretérito do modo subjuntivo."
+        },
+        {
+          "letter": "B",
+          "text": "pretérito mais-que-perfeito do modo indicativo."
+        },
+        {
+          "letter": "C",
+          "text": "presente do modo imperativo."
+        },
+        {
+          "letter": "D",
+          "text": "pretérito imperfeito do modo indicativo."
+        },
+        {
+          "letter": "E",
+          "text": "presente do modo indicativo."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "sharedContextId": "texto-2"
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Dentre as alternativas adiante, marque aquela que apresenta dispositivo da Lei Federal n° 8.112/1990 que expressa diretamente preceito da nova ordem democrática constitucional.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As faltas justificadas decorrentes de caso fortuito ou de força maior poderão ser compensadas a critério da chefia imediata, sendo assim consideradas como efetivo exercício."
+        },
+        {
+          "letter": "B",
+          "text": "O servidor perderá a remuneração do dia em que faltar ao serviço, sem motivo justificado."
+        },
+        {
+          "letter": "C",
+          "text": "Os benefícios do Plano de Seguridade Social do servidor compreendem assistência à saúde."
+        },
+        {
+          "letter": "D",
+          "text": "Salvo por imposição legal, ou mandado judicial, nenhum desconto incidirá sobre a remuneração ou provento."
+        },
+        {
+          "letter": "E",
+          "text": "A ação disciplinar prescreverá em 2 (dois) anos, quanto à suspensão."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Considerando os dois dispositivos da Lei Federal n° 8.112/1990 apresentados a seguir: “Art. 5º São requisitos básicos para investidura em cargo público: I - a nacionalidade brasileira; (...)” § 3º As universidades e instituições de pesquisa científica e tecnológica federais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, de acordo com as normas e os procedimentos desta Lei. (...)” É correto afirmar que os legisladores reconheceram que as universidades e instituições de pesquisa científica e tecnológica federais:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "precisam ter autonomia plena para compor seu quadro de pessoal."
+        },
+        {
+          "letter": "B",
+          "text": "necessitam dos cientistas estrangeiros, mais qualificados do que os brasileiros."
+        },
+        {
+          "letter": "C",
+          "text": "devem ter tratamento distinto dos demais órgãos da administração, em razão da natureza especializada de suas atividades."
+        },
+        {
+          "letter": "D",
+          "text": "precisam dispor de meios para se apropriar das tecnologias dos países mais desenvolvidos que se negam a transferir conhecimento."
+        },
+        {
+          "letter": "E",
+          "text": "dependem da expertise de estrangeiros para promover o desenvolvimento tecnológico do país."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Dentre os deveres do servidor adiante relacionados - conforme estabelecido na Lei Federal n° 8.112/1990 - assinale aquele que se opõe frontalmente à manifestação mais comum do excesso burocrático que, muitas vezes, caracteriza as relações dos órgãos públicos com as demandas administrativas dos cidadãos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Atender com presteza à expedição de certidões requeridas para defesa de direito ou esclarecimento de situações de interesse pessoal."
+        },
+        {
+          "letter": "B",
+          "text": "Zelar pela economia do material e a conservação do patrimônio público."
+        },
+        {
+          "letter": "C",
+          "text": "Guardar sigilo sobre assunto da repartição."
+        },
+        {
+          "letter": "D",
+          "text": "Ser assíduo e pontual ao serviço."
+        },
+        {
+          "letter": "E",
+          "text": "Cumprir as ordens superiores, exceto quando manifestamente ilegais."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Alvo permanente de setores que defendem a privatização de serviços essenciais prestados pelo Estado, a seguridade social é um direito fundamental e uma conquista dos trabalhadores. Assinale, adiante, a alternativa com afirmação correta sobre o que estabelece a Lei Federal n° 8.112/1990 a respeito da Seguridade Social do Servidor.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O servidor ocupante de cargo em comissão que não seja, simultaneamente, ocupante de cargo ou emprego efetivo na administração pública terá direito aos benefícios do Plano de Seguridade Social, com exceção da assistência à saúde."
+        },
+        {
+          "letter": "B",
+          "text": "As aposentadorias e pensões serão concedidas e mantidas pelos órgãos ou entidades aos quais se encontram vinculados os servidores."
+        },
+        {
+          "letter": "C",
+          "text": "Não será assegurada ao servidor licenciado ou afastado sem remuneração a manutenção da vinculação ao regime do Plano de Seguridade Social do Servidor Público."
+        },
+        {
+          "letter": "D",
+          "text": "O Plano de Seguridade Social assegura cobertura aos riscos a que estão sujeitos o servidor e sua família, exclusivamente nos casos do exercício de funções consideradas insalubres ou perigosas."
+        },
+        {
+          "letter": "E",
+          "text": "Os benefícios do Plano de Seguridade Social do servidor não compreendem, quanto ao servidor, o salário-família."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Felizmente, o desejo e os mecanismos de participação e controle da sociedade sobre o Estado e suas instituições são crescentes. Esse processo é imprescindível para a consolidação e o aperfeiçoamento de nossa frágil democracia. Ainda que já se faça necessária uma ampla atualização do Regime Jurídico dos Servidores Públicos Civis da União, das Autarquias e das Fundações Públicas Federais, é inegável sua contribuição para a reorganização relativamente democrática da administração pública federal. Dentre os dispositivos da Lei Federal n° 8.112/1990 relacionados nas alternativas, assinale aquele que pode ser diretamente relacionado com o conceito de controle social mencionado:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Só poderá ser empossado aquele que for julgado apto física e mentalmente para o exercício do cargo."
+        },
+        {
+          "letter": "B",
+          "text": "A posse poderá dar-se mediante procuração específica."
+        },
+        {
+          "letter": "C",
+          "text": "No ato da posse, o servidor apresentará declaração de bens e valores que constituem seu patrimônio e declaração quanto ao exercício ou não de outro cargo, emprego ou função pública."
+        },
+        {
+          "letter": "D",
+          "text": "É de quinze dias o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse."
+        },
+        {
+          "letter": "E",
+          "text": "À autoridade competente do órgão ou entidade para onde for nomeado ou designado o servidor compete dar-lhe exercício."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Durante vários anos do regime militar, a ditadura editou numerosa regulamentação que proibia a realização de concursos públicos. Os vetos integravam a estratégia de modernização conservadora das estruturas do Estado, que atingiu também as universidades. Assim, a redemocratização do país, iniciada com a derrubada do regime, implicava necessariamente, também, a democratização do acesso aos cargos da administração governamental. Fonte: www.youtube.com Assinale, adiante, a alternativa que apresenta a afirmação correta relativamente a cargo público, conforme inscrito na Lei Federal n° 8.112/1990.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional ou introduzidas em decorrência de inovação tecnológica."
+        },
+        {
+          "letter": "B",
+          "text": "Chama-se cargo público o conjunto legal de responsabilidades que serão atribuídas a um servidor no momento de sua posse."
+        },
+        {
+          "letter": "C",
+          "text": "Criados por lei - ou por decisão do Presidente da República, em casos de calamidade -, os cargos públicos poderão ser para provimento em caráter efetivo, em comissão ou, excepcionalmente, temporários."
+        },
+        {
+          "letter": "D",
+          "text": "Os cargos públicos, acessíveis a todos os brasileiros, são criados por lei, com denominação própria e vencimento pago pelos cofres públicos, para provimento em caráter efetivo ou em comissão."
+        },
+        {
+          "letter": "E",
+          "text": "É permitida a prestação de serviços gratuitos, em cargos efetivos ou em comissão, conforme os casos previstos em lei."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "A regulação das nomeações estabelecida na Lei Federal n° 8.112/1990 constitui, também, fator de promoção de transparência e equidade na administração pública. Assinale, a alternativa que apresenta afirmação correta quanto a esse ato administrativo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A nomeação para cargo de carreira ou cargo isolado de provimento efetivo depende de prévia habilitação em concurso público de provas ou de provas e títulos, obedecidos a ordem de classificação e o prazo de sua validade."
+        },
+        {
+          "letter": "B",
+          "text": "A nomeação far-se-á em caráter efetivo, independentemente de quando se tratar de cargo isolado de provimento efetivo ou de carreira."
+        },
+        {
+          "letter": "C",
+          "text": "O servidor ocupante de cargo em comissão ou de natureza especial não poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança."
+        },
+        {
+          "letter": "D",
+          "text": "A nomeação far-se-á em caráter temporário, quando se tratar de cargo isolado de provimento efetivo ou de carreira."
+        },
+        {
+          "letter": "E",
+          "text": "A nomeação far-se-á em caráter efetivo, inclusive na condição de interino, para cargos de confiança vagos."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Das proibições a que está submetido o servidor, elencadas nas alternativas a seguir, marque aquela que está relacionada com eventuais tentativas de partidarização da administração pública. Ao servidor é proibido:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "promover manifestação de apreço ou desapreço no recinto da repartição."
+        },
+        {
+          "letter": "B",
+          "text": "manter sob sua chefia imediata, em cargo ou função de confiança, cônjuge, companheiro ou parente até o segundo grau civil."
+        },
+        {
+          "letter": "C",
+          "text": "coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+        },
+        {
+          "letter": "D",
+          "text": "retirar, sem prévia anuência da autoridade competente, qualquer documento ou objeto da repartição."
+        },
+        {
+          "letter": "E",
+          "text": "cometer a pessoa estranha à repartição, fora dos casos previstos em lei, o desempenho de atribuição que seja de sua responsabilidade ou de seu subordinado."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Quanto ao vencimento e à remuneração, ambos regulados no Título III da Lei Federal n° 8.112/1990, é correto afirmar que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é redutível exclusivamente no período do estágio probatório."
+        },
+        {
+          "letter": "B",
+          "text": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei."
+        },
+        {
+          "letter": "C",
+          "text": "A isonomia de vencimentos é assegurada exclusivamente para cargos de atribuições iguais ou assemelhadas do mesmo Poder."
+        },
+        {
+          "letter": "D",
+          "text": "Remuneração é o vencimento do cargo efetivo, deduzidas as vantagens pecuniárias permanentes estabelecidas em lei."
+        },
+        {
+          "letter": "E",
+          "text": "Vencimento é a retribuição pecuniária pelo exercício de cargo público ou comissionado, com valor fixado em lei, acrescida de vantagens transitórias obtidas por meio de avaliação de desempenho."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Regime Jurídico",
+      "statement": "Em relação aos benefícios do Plano de Seguridade Social estabelecido na Lei Federal n° 8.112/1990, é correto afirmar que, quanto ao servidor, eles NÃO compreendem:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "auxílio-natalidade."
+        },
+        {
+          "letter": "B",
+          "text": "salário-família."
+        },
+        {
+          "letter": "C",
+          "text": "licença à gestante, à adotante e licençapaternidade."
+        },
+        {
+          "letter": "D",
+          "text": "auxílio-reclusão."
+        },
+        {
+          "letter": "E",
+          "text": "assistência à saúde. I N f OR má TICA"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "De acordo com o BrOffice 3.2 , no Writer, o ícone utilizado para copiar a formatação do objeto ou do texto selecionado e aplicá-la a outro objeto ou a outra seleção de texto é o:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "pincel de estilo."
+        },
+        {
+          "letter": "B",
+          "text": "localizar e substituir."
+        },
+        {
+          "letter": "C",
+          "text": "gallery ."
+        },
+        {
+          "letter": "D",
+          "text": "navegador."
+        },
+        {
+          "letter": "E",
+          "text": "copiar."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "De acordo com o BrOffice 3.2, no Calc, ao clicar na opção “formatar”, e em seguida “página”, é aberta uma janela que contém várias abas. Assinale em qual delas temos acesso ao recurso fator de escala.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cabeçalho."
+        },
+        {
+          "letter": "B",
+          "text": "Rodapé."
+        },
+        {
+          "letter": "C",
+          "text": "Bordas."
+        },
+        {
+          "letter": "D",
+          "text": "Planilha."
+        },
+        {
+          "letter": "E",
+          "text": "Página."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "De acordo com o BrOffice 3.2, no Calc, é possível visualizar o resultado da função média, soma, máximo e mínimo, sem sequer digitar ou inserir as funções. Marque em que parte da área de trabalho do Calc pode-se encontrar esse resultado.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Caixa de nomes."
+        },
+        {
+          "letter": "B",
+          "text": "Barra de ferramentas."
+        },
+        {
+          "letter": "C",
+          "text": "Cabeçalho de coluna."
+        },
+        {
+          "letter": "D",
+          "text": "Barra de fórmulas."
+        },
+        {
+          "letter": "E",
+          "text": "Barra de status."
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "No tocante à utilização de comandos para organização e manipulação de arquivos e diretórios no sistema operacional Linux, o comando responsável pela atribuição de permissões de arquivos é o:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "tail"
+        },
+        {
+          "letter": "B",
+          "text": "vi"
+        },
+        {
+          "letter": "C",
+          "text": "chmod"
+        },
+        {
+          "letter": "D",
+          "text": "nmap"
+        },
+        {
+          "letter": "E",
+          "text": "top"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "No Sistema Operacional Linux, o comando ls é utilizado para:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "listar diretórios e arquivos."
+        },
+        {
+          "letter": "B",
+          "text": "listar aplicativos em execução."
+        },
+        {
+          "letter": "C",
+          "text": "excluir diretórios."
+        },
+        {
+          "letter": "D",
+          "text": "criar um diretório seguro."
+        },
+        {
+          "letter": "E",
+          "text": "criar um arquivo."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "No Sistema Operacional Windows 7, os atalhos que executam, respectivamente, as seguintes ações: Mostrar a “Área de Trabalho” ou restaurar todas as janelas ; e executar o Windows Explorer é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tecla Windows + M ; Tecla Windows + J",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q26-opt-a.png",
+            "alt": "Tecla Windows + M ; Tecla Windows + J",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "B",
+          "text": "Tecla Windows + D ; Tecla Windows + E",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q26-opt-b.png",
+            "alt": "Tecla Windows + D ; Tecla Windows + E",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "C",
+          "text": "Tecla Windows + A ; Tecla Windows + W",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q26-opt-c.png",
+            "alt": "Tecla Windows + A ; Tecla Windows + W",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "D",
+          "text": "Ctrl + D ; Ctrl + E",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q26-opt-d.png",
+            "alt": "Ctrl + D ; Ctrl + E",
+            "placement": "inline"
+          }
+        },
+        {
+          "letter": "E",
+          "text": "Ctrl + I ; Ctrl + P",
+          "image": {
+            "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q26-opt-e.png",
+            "alt": "Ctrl + I ; Ctrl + P",
+            "placement": "inline"
+          }
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "O principal objetivo de uma _______________ é compartilhar informações e recursos de computação, a partir de um local interno de uma empresa. E normalmente inclui ligações através de um ou mais computadores ligados à_______________, também conhecida como rede mundial de computadores.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "internet, intranet."
+        },
+        {
+          "letter": "B",
+          "text": "wan, intranet."
+        },
+        {
+          "letter": "C",
+          "text": "intranet , internet."
+        },
+        {
+          "letter": "D",
+          "text": "internet, lan."
+        },
+        {
+          "letter": "E",
+          "text": "wan, lan."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "Assinale a alternativa que NÃO apresenta um tipo de vírus de computador:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "hacker ."
+        },
+        {
+          "letter": "B",
+          "text": "trojan ."
+        },
+        {
+          "letter": "C",
+          "text": "phishing ."
+        },
+        {
+          "letter": "D",
+          "text": "keylogger ."
+        },
+        {
+          "letter": "E",
+          "text": "worm ."
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "Ao se acessar a internet em locais públicos, informações como e-mails, senhas, histórico de pesquisas em sites acessados devem ser mantidas em sigilo. Para isso, vários browsers/navegadores possuem recursos que impedem o armazenamento desses dados. No navegador Mozila Firefox, esse recurso recebe o nome de:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "navegação sigilosa."
+        },
+        {
+          "letter": "B",
+          "text": "navegação privativa."
+        },
+        {
+          "letter": "C",
+          "text": "navegação absoluta."
+        },
+        {
+          "letter": "D",
+          "text": "ambiente privado."
+        },
+        {
+          "letter": "E",
+          "text": "acesso privativo."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "nocoes-informatica",
+      "subjectName": "Noções de Informática",
+      "statement": "Dentre as formas de se gerenciar as mensagens de um correio eletrônico, uma é a de serviços providos por empresas tais como: Google, Hotmail, Yahoo. Outra forma é através de ferramentas de gerenciamento de e-mails como Mozilla Thunderbird e Microsoft Outlook. A utilização dessas ferramentas requer a configuração de serviços baseados nos protocolos POP3 e SMTP. Os protocolos correspondem, respectivamente:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ao envio de e-mails e recebimento de e-mails."
+        },
+        {
+          "letter": "B",
+          "text": "ao espelhamento de e-mails e recebimento de e-mails."
+        },
+        {
+          "letter": "C",
+          "text": "à retirada de e-mails e recebimento de e-mails."
+        },
+        {
+          "letter": "D",
+          "text": "à exclusão de e-mails e envio de e-mails."
+        },
+        {
+          "letter": "E",
+          "text": "ao recebimento de e-mails e envio de e-mails. C ON h ECI m ENTOS E SPECÍ f ICOS"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o algoritmo: 1 variáveis 2 a, c: real 3 inicio 4 a ← 4 5 c ← 6 6 c ←c + a 7 c ← c - a 8 c ← c + 1 9 escreva(“O Resultado de C é: “ , c) 10 fim Com base no algoritmo apresentado, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O resultado de c será igual a 6."
+        },
+        {
+          "letter": "B",
+          "text": "O resultado de c será vazio."
+        },
+        {
+          "letter": "C",
+          "text": "O resultado de c será igual a 0."
+        },
+        {
+          "letter": "D",
+          "text": "O resultado de c será igual a 7."
+        },
+        {
+          "letter": "E",
+          "text": "O resultado de c será igual a 10."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Deseja-se implementar um algoritmo que leia 150 números e ao final informe quantos número(s) está(ão) no intervalo entre 30 (inclusive) e 150 (inclusive). Das alternativas abaixo, marque a que executa o que é pedido.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "variáveis x, num, i: inteiro início i ← 0 para x de 1 até 150 faça escreva(“Digite um número: “) leia(num) se num >= 30 ou num <= 150 então i ← i + 1 fimse fimpara escreva(“O total de números digitados que estão entre 30 e 150 é ”, i) fimalgoritmo"
+        },
+        {
+          "letter": "B",
+          "text": "variáveis x, num, i: inteiro início i ← 0 escreva(“Digite um número: “) leia(num) para x de 1 ate 150 faça se num >= 30 e num <= 150 então i ← i + 1 fimse fimpara escreva(“O total de números digitados que estão entre 30 e 150 é ”, i) fimalgoritmo"
+        },
+        {
+          "letter": "C",
+          "text": "variáveis x, num: inteiro início i ← 1 para x de 1 ate 150 faça escreva(“Digite um número: “) leia(num) se num > 30 então se num <= 150 então i ← i + 1 fimse fimse fimpara escreva(“O total de números digitados que estão entre 30 e 150 é ”, i) fimalgoritmo"
+        },
+        {
+          "letter": "D",
+          "text": "variáveis x, num, i: inteiro início i ← 0 x ← 1 Enquanto x <150 faça escreva(“Digite um número: “) leia(num) se num >= 30 então se num < 150 então i ← i + 1 fimse fimse x ← x+1; fimenquanto escreva(“O total de números digitados que estão entre 30 e 150 é ”, i) fimalgoritmo"
+        },
+        {
+          "letter": "E",
+          "text": "variáveis x, num, i: inteiro início i ← 0 para x de 1 até 150 faça escreva(“Digite um número: “) leia(num) se num >= 30 então se num <= 150 então i ← i + 1 fimse fimse fimpara escreva(“O total de números digitados que estão entre 30 e 150 é ”, i) fimalgoritmo"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A respeito da estrutura de dados Pilha, assinale a alternativa que representa o princípio em que a estrutura é baseada.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "FIFO"
+        },
+        {
+          "letter": "B",
+          "text": "LIFO"
+        },
+        {
+          "letter": "C",
+          "text": "FOLI"
+        },
+        {
+          "letter": "D",
+          "text": "FOFI"
+        },
+        {
+          "letter": "E",
+          "text": "LIFI"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo Tanenbaum (2007): “As arquiteturas cliente-servidor multidivididas ou multicamadas são uma consequência direta da divisão de aplicações em uma interface de usuário em componentes de processamento e em um nível de dados. As diferentes divisões correspondem diretamente à organização lógica das aplicações”. Assinale a alternativa correta que corresponde às duas classificações referentes à organização de aplicações nesse tipo de arquitetura.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Estruturada e não estruturada."
+        },
+        {
+          "letter": "B",
+          "text": "Vertical e distribuída."
+        },
+        {
+          "letter": "C",
+          "text": "Distribuída e horizontal."
+        },
+        {
+          "letter": "D",
+          "text": "Vertical e horizontal."
+        },
+        {
+          "letter": "E",
+          "text": "Estruturada e distribuída."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A respeito do paradigma de Orientação a objetos, assinale a alternativa correta relacionada ao conceito de polimorfismo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O polimorfismo permite invocar métodos com assinaturas e comportamentos distintos."
+        },
+        {
+          "letter": "B",
+          "text": "O polimorfismo garante, de forma centralizada, a integridade interna de várias instâncias de uma classe."
+        },
+        {
+          "letter": "C",
+          "text": "O polimorfismo permite, via uma abstração, trabalhar com instâncias de classes diferentes, de uma forma unificada."
+        },
+        {
+          "letter": "D",
+          "text": "O polimorfismo é uma técnica do paradigma de orientação a objetos que garante o reuso de uma classe."
+        },
+        {
+          "letter": "E",
+          "text": "O polimorfismo permite a um objeto se transformar em outro tipo de objeto."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No paradigma de orientação a objetos, marque a alternativa que permite a comunicação entre os objetos das classes de uma determinada aplicação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "troca de mensagens."
+        },
+        {
+          "letter": "B",
+          "text": "implementação de classes."
+        },
+        {
+          "letter": "C",
+          "text": "assinatura de métodos."
+        },
+        {
+          "letter": "D",
+          "text": "herança."
+        },
+        {
+          "letter": "E",
+          "text": "sobrecarga de métodos."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere que em um sistema de informação existem diversos grupos de usuários, tais como “gerentes” e “subordinados”. Em um determinado momento, o grupo “subordinados” passa a ter acesso às informações que apenas o grupo “gerentes” deveria acessar. Esse cenário fere o Princípio da Segurança da Informação que se chama:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "integridade."
+        },
+        {
+          "letter": "B",
+          "text": "disponibilidade."
+        },
+        {
+          "letter": "C",
+          "text": "autenticidade."
+        },
+        {
+          "letter": "D",
+          "text": "não repúdio."
+        },
+        {
+          "letter": "E",
+          "text": "confidencialidade."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma solução de segurança baseada em hardware ou software que, a partir de um conjunto de regras ou instruções, analisa o tráfego de rede para determinar quais pacotes de dados entram ou saem conceitua um:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "DNS"
+        },
+        {
+          "letter": "B",
+          "text": "FIREWALL"
+        },
+        {
+          "letter": "C",
+          "text": "DHCP"
+        },
+        {
+          "letter": "D",
+          "text": "DDoS"
+        },
+        {
+          "letter": "E",
+          "text": "APACHE"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito às metodologias de desenvolvimento de software , assinale a alternativa abaixo que NÃO é uma metodologia ágil.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "XP ( Extreme Programming )"
+        },
+        {
+          "letter": "B",
+          "text": "SCRUM"
+        },
+        {
+          "letter": "C",
+          "text": "FDD ( Feature Driven Development )"
+        },
+        {
+          "letter": "D",
+          "text": "DSDM ( Dynamic Systems Development Method )"
+        },
+        {
+          "letter": "E",
+          "text": "RUP"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As metodologias ágeis são frequentemente utilizadas juntamente com um método, que, basicamente, tem como principal objetivo transformar o trabalho em andamento visível para toda a equipe, criando um sinal visual que indica que o novo trabalho pode ou não ser iniciado, e se o limite acordado para cada fase está sendo respeitado. Esse método é o(a):",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bankan"
+        },
+        {
+          "letter": "B",
+          "text": "Ruby"
+        },
+        {
+          "letter": "C",
+          "text": "Kanban"
+        },
+        {
+          "letter": "D",
+          "text": "SOA"
+        },
+        {
+          "letter": "E",
+          "text": "ATT"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa abaixo que NÃO refere-se a um tipo de sistema de arquivos em sistemas operacionais.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "fit"
+        },
+        {
+          "letter": "B",
+          "text": "ntfs"
+        },
+        {
+          "letter": "C",
+          "text": "fat32"
+        },
+        {
+          "letter": "D",
+          "text": "ext3"
+        },
+        {
+          "letter": "E",
+          "text": "ext2"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque qual das alternativas abaixo trata de um dispositivo de saída de dados em um microcomputador.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Teclado."
+        },
+        {
+          "letter": "B",
+          "text": "Mouse."
+        },
+        {
+          "letter": "C",
+          "text": "Monitor."
+        },
+        {
+          "letter": "D",
+          "text": "S canner ."
+        },
+        {
+          "letter": "E",
+          "text": "Microfone."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com a Free Software Foundation , para que um software seja considerado livre ele precisa possuir um conjunto de liberdades para os usuários. As liberdades são em número de:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3"
+        },
+        {
+          "letter": "B",
+          "text": "4"
+        },
+        {
+          "letter": "C",
+          "text": "6"
+        },
+        {
+          "letter": "D",
+          "text": "9"
+        },
+        {
+          "letter": "E",
+          "text": "5"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a parte de um código escrito na linguagem de programação PHP, abaixo: switch ($x){ case 0: print “x é igual a zero”; case 1: print “x é igual a um”; case 2: print “x é igual a dois”; } No código acima está faltando um comando dentro de cada case (0, 1 e 2), para que a estrutura do Switch esteja correta. O comando que falta é o(a):",
+      "options": [
+        {
+          "letter": "A",
+          "text": "c ontinue"
+        },
+        {
+          "letter": "B",
+          "text": "e lse"
+        },
+        {
+          "letter": "C",
+          "text": "d efine"
+        },
+        {
+          "letter": "D",
+          "text": "s earch"
+        },
+        {
+          "letter": "E",
+          "text": "b reak"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Algumas aplicações WEB escritas na linguagem de programação PHP podem estar vulneráveis a certos tipos de ataques. Marque a alternativa que apresenta o que é considerado um ataque que consiste na inserção de uma query via uma aplicação web .",
+      "options": [
+        {
+          "letter": "A",
+          "text": "SQL injection ."
+        },
+        {
+          "letter": "B",
+          "text": "SQL trojan ."
+        },
+        {
+          "letter": "C",
+          "text": "SQL cracker ."
+        },
+        {
+          "letter": "D",
+          "text": "Cross Site script ."
+        },
+        {
+          "letter": "E",
+          "text": "Broken Authentication and Session Management ."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que tange à abstração dos dados em um sistema de banco de dados, alguns níveis de abstração foram criados para que detalhes de como os dados são armazenados e mantidos fossem transparentes ao usuário. Esses níveis de abstração são:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o físico, o lógico e a visão."
+        },
+        {
+          "letter": "B",
+          "text": "o físico, o abstrato e o complexo."
+        },
+        {
+          "letter": "C",
+          "text": "o lógico, o abstrato e o complexo."
+        },
+        {
+          "letter": "D",
+          "text": "o modelo, a visão e o controle."
+        },
+        {
+          "letter": "E",
+          "text": "o físico, a visão e o complexo."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A SQL ( Structured Query Language ) é uma linguagem de pesquisa declarativa para banco de dados relacional. No que se refere aos subconjuntos da linguagem SQL, são expressões DML e DDL, respectivamente:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "GRANT e SELECT."
+        },
+        {
+          "letter": "B",
+          "text": "REVOKE e GRANT."
+        },
+        {
+          "letter": "C",
+          "text": "SELECT e INSERT."
+        },
+        {
+          "letter": "D",
+          "text": "INSERT e ALTER."
+        },
+        {
+          "letter": "E",
+          "text": "CREATE e INSERT."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em geral, o objetivo de um projeto de banco de dados relacional é obter um conjunto de esquemas de relação que nos permite armazenar informações sem redundância desnecessária, além de permitir recuperar informações facilmente. Isso é permitido através da normalização desses esquemas de relações. No que diz respeito à normalização de dados, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Normalmente, após a aplicação das regras de normalização de dados, nunca ocorrerão relações divididas em duas ou mais, permitindo assim que o banco de dados fique com o mínimo de relações."
+        },
+        {
+          "letter": "B",
+          "text": "Uma relação não estará na primeira forma normal se não houver grupo de dados repetidos, isto é, se todos os valores forem únicos."
+        },
+        {
+          "letter": "C",
+          "text": "Uma relação está na terceira forma normal unicamente pelo fato de nenhuma coluna não-chave depender de outra coluna não-chave."
+        },
+        {
+          "letter": "D",
+          "text": "A dependência funcional é um conceito que não impacta na normalização de relações."
+        },
+        {
+          "letter": "E",
+          "text": "Uma relação está na segunda forma normal se ela estiver na primeira forma normal e todos os atributos, os quais não são chave, forem totalmente dependentes da chave primária."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A utilização de DTDs para validação de documentos XML teve grande importância quando o padrão XML surgiu. No entanto, devido a algumas limitações, os DTDs caíram em desuso. Assim, a W3C, desde 2001, passou a recomendar oficialmente um novo padrão para validação de documentos XML. Assinale a alternativa que corresponde a este padrão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "DMD"
+        },
+        {
+          "letter": "B",
+          "text": "XSD"
+        },
+        {
+          "letter": "C",
+          "text": "XSL"
+        },
+        {
+          "letter": "D",
+          "text": "XTD"
+        },
+        {
+          "letter": "E",
+          "text": "XHTML"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A versão 5 da linguagem HTML traz consigo importantes mudanças quanto ao papel do HTML no mundo da Web , através de novas funcionalidades, como semântica e acessibilidade. Assinale a alternativa que apresenta exemplos de novos elementos da nova versão dessa linguagem.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "<del> e <div>"
+        },
+        {
+          "letter": "B",
+          "text": "<a> e <abbr>"
+        },
+        {
+          "letter": "C",
+          "text": "<blockquote> e <br>"
+        },
+        {
+          "letter": "D",
+          "text": "<audio> e <command>"
+        },
+        {
+          "letter": "E",
+          "text": "<audio> e <a>"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Ajax ( Asynchronous Javascript And XML ) utiliza um objeto específico, localizado no cliente, baseado em Javascript , para interagir com os scripts no servidor. Dessa forma, é possível efetuar solicitações ao servidor web de forma assíncrona, sem ter que atualizar toda a página. Esse objeto é conhecido por:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "XMLHttpReset"
+        },
+        {
+          "letter": "B",
+          "text": "XMLHttpRewrite"
+        },
+        {
+          "letter": "C",
+          "text": "XMLHttpRequest"
+        },
+        {
+          "letter": "D",
+          "text": "XMLHttpResponse"
+        },
+        {
+          "letter": "E",
+          "text": "XMLHttpRead"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A partir da versão 5, a linguagem PHP foi modificada para permitir melhor performance e mais funcionalidades relacionadas à orientação a objetos. Assim, o PHP 5 permite que os desenvolvedores declarem métodos construtores para as classes. Assinale a alternativa que corresponde à sintaxe correta e utilizada por convenção para a declaração de um método construtor em uma classe na linguagem PHP 5.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "<?php class Carro { function __construct() { print “Método construtor \\n”; } } ?>"
+        },
+        {
+          "letter": "B",
+          "text": "<?php class Carro { function carro() { print “Método construtor \\n”; } } ?>"
+        },
+        {
+          "letter": "C",
+          "text": "<?php class Carro { function Carro(__construct()) { print “Método construtor \\n”; } } ?>"
+        },
+        {
+          "letter": "D",
+          "text": "<?php class Carro { } function Carro() { print “Método construtor \\n”; } ?>"
+        },
+        {
+          "letter": "E",
+          "text": "<?php class Carro { } function __construct() { print “Método construtor \\n”; } ?>"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em JavaScript, um objeto Array é usado para armazenar vários valores em uma única variável. No que tange à criação de objetos Array em JavaScript, assinale a alternativa que apresenta sintaxe correta para a criação do objeto em questão.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "var nomes = new ArrayVector(); nomes[0] =”Ana”; nomes[1] =”Pedro”; nomes[2] =”Jorge”;"
+        },
+        {
+          "letter": "B",
+          "text": "var nomes -> [“Ana”,”Pedro”,”Jorge”];"
+        },
+        {
+          "letter": "C",
+          "text": "String nomes[3] = new String[“Ana”,”Pedro”,”Jorge”];"
+        },
+        {
+          "letter": "D",
+          "text": "var nomes=new Array(“Ana”,”Pedro”,”Jorge”);"
+        },
+        {
+          "letter": "E",
+          "text": "String nomes[3] -> new String[“Ana”,”Pedro”,”Jorge”];"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O código HTML apresentado gera uma lista ordenada identificada de forma sequencial por: 1 <html> 2 <h1>Lista</h1> 3 <ol type=’I’> 4 <li>Alice 5 <li>Antonio 6 <li>Joana 7 <li>Maria 8 </html>",
+      "options": [
+        {
+          "letter": "A",
+          "text": "letras minúsculas."
+        },
+        {
+          "letter": "B",
+          "text": "algarismos romanos maiúsculos."
+        },
+        {
+          "letter": "C",
+          "text": "algarismos arábicos padrão."
+        },
+        {
+          "letter": "D",
+          "text": "algarismos romanos minúsculos."
+        },
+        {
+          "letter": "E",
+          "text": "letras maiúsculas."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-55",
+      "number": 55,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando a necessidade de soluções ótimas de Tecnologia da Informação (TI) como fator determinante do bom funcionamento de uma Organização, os profissionais de TI, em qualquer área que atuem, precisam primar pelo bom atendimento e, em particular:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "propor, de imediato, novos processos de trabalho aos seus usuários e ouvi-los somente após a implementação e implantação da solução, para verificar se as suas necessidades foram atendidas, dispensando testes dessa solução; e, ao final, fazer o usuário se sentir parceiro da solução eleita, sem a necessidade de explicar toda a complexidade técnica, existente por trás do seu trabalho."
+        },
+        {
+          "letter": "B",
+          "text": "propor, de imediato, novos processos de trabalho aos seus usuários e ouvi-los após a implementação e implantação da solução, para verificar se as suas necessidades foram atendidas, dispensando testes dessa solução; e, ao final, deixar explícito que a autoria da solução é exclusiva da equipe de TIC, mas explicando detalhadamente toda a complexidade técnica, existente por trás do seu trabalho."
+        },
+        {
+          "letter": "C",
+          "text": "mapear os processos de trabalho dos seus usuários e ouvi-los antes, durante e após a implementação da solução; interpretar e considerar, de fato, as suas necessidades; gerar testes de soluções que garantam os resultados desejados; e, ao final, fazer o usuário se sentir parceiro da solução eleita, sem a necessidade de explicar toda a complexidade técnica, existente por trás do seu trabalho."
+        },
+        {
+          "letter": "D",
+          "text": "definir os processos de trabalho dos seus usuários, sem a necessidade de ouvi-los, a priori, para o desenvolvimento da solução; interpretar e considerar, de fato, as suas necessidades de alteração da solução implantada; gerar testes de soluções que garantam os resultados desejados; e, ao final, fazer o usuário se sentir parceiro da solução eleita, sem a necessidade de explicar toda a complexidade técnica, existente por trás do seu trabalho."
+        },
+        {
+          "letter": "E",
+          "text": "mapear os processos de trabalho dos seus usuários e ouvi-los antes, durante e após a implementação da solução; e interpretar e considerar, de fato, as suas necessidades. Isto garante a eficácia, eficiência e efetividade da solução e propicia a dispensa de testes da solução implementada e permite ao usuário se sentir parceiro dessa solução, sem a necessidade de explicar toda complexidade técnica, existente por trás do seu trabalho."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-56",
+      "number": 56,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Lidar com pessoas é uma das atividades do profissional de TI. É quase sempre uma tarefa que requer cuidados com o outro e também sujeita ao estresse diário das pessoas, gerado pela pressão para se atingir metas, implicado pelo uso da tecnologia, parte importante no processo para o alcance de resultados. Nessa perspectiva, a atividade do profissional de TI deve ser a de:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "compreender que, quase sempre, os usuários não entendem as ferramentas que usam, apenas as operam, e que, por este motivo, precisam que o profissional de TI esteja sempre atualizado para lhes prover meios e recursos para que obtenham eficiência, eficácia e efetividade nas suas atividades."
+        },
+        {
+          "letter": "B",
+          "text": "ouvir o que o usuário precisa expor, mas sempre deixando claro que o tempo é curto, informando que em princípio a demanda não pode ser atendida, mesmo que seja possível prover uma solução imediata, visando não gerar expectativas no usuário e diminuir o seu nível de ansiedade."
+        },
+        {
+          "letter": "C",
+          "text": "controlar as suas emoções e as emoções de seus usuários, controlando as reações de ambos para se evitar conflitos, mas deve deixar claro que as palavras impensadas ditas no calor de uma situação estão sendo consideradas e registradas para uma discussão em momento oportuno."
+        },
+        {
+          "letter": "D",
+          "text": "atender de modo padrão, dado que é necessário equalizar o nível de informação e as necessidades de todos os usuários, definindo um modelo de respostas que possa resolver todos os assuntos, de maneira uniforme e com o mesmo nível de informação para todos os usuários."
+        },
+        {
+          "letter": "E",
+          "text": "ter sempre em mente que é o profissional especializado em solucionar problemas e definir normas de funcionamento e o processo de trabalho do usuário, buscando sempre trazê-lo para o seu lugar."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma reunião ordinária da equipe de TI deve ter como objetivo a avaliação do progresso do serviço de TI, por meio das atividades executadas em um período, identificar novos riscos, analisar pendências, registrar ocorrências, distribuir novas tarefas e identificar problemas e necessidades dos componentes da equipe. Em relação às técnicas de organização e de realização de reuniões na área de TI, é correto afirmar que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "visando à eficiência, somente os eventos iniciais de um projeto deverão apresentar ata de reunião com, no mínimo, os seguintes dados: lista de presença, pauta, decisões tomadas, pendências não solucionadas e aprovações."
+        },
+        {
+          "letter": "B",
+          "text": "cada participante da reunião deve ter um papel definido e claro para todos os demais participantes, que devem ser coadministradores conscientes do tempo comum, mas é fundamental a inserção de um participante sem papel explícito, como observador."
+        },
+        {
+          "letter": "C",
+          "text": "os participantes de uma reunião devem possuir habilidades e competências que incluem planejamento e controle; a definição do tempo de duração da reunião e a distribuição do tempo entre os vários assuntos da pauta devem ser votadas no início da reunião, podendo ser alteradas em qualquer momento."
+        },
+        {
+          "letter": "D",
+          "text": "os participantes de uma reunião devem possuir habilidades e competências como planejamento e organização; a definição do tempo de duração da reunião e a distribuição do tempo entre os vários assuntos da pauta devem ser definidas no início de cada reunião, em função dos participantes que comparecerem."
+        },
+        {
+          "letter": "E",
+          "text": "na convocação da reunião, o organizador deve enviar a cada participante a agenda proposta, a pauta, a data, o horário de início e de término, os objetivos, a lista de participantes e o local de realização da reunião, com as instruções de acesso, sempre que necessário."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-58",
+      "number": 58,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma reunião de equipe de TI, o profissional de TI, organizador de uma reunião, deve:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "utilizar a sua autoridade para impedir que algum dos participantes monopolize o tempo ou desvie a atenção de alguns dos participantes, mas deve formar um subgrupo para que questões secundárias ou externas à pauta sejam resolvidas em paralelo."
+        },
+        {
+          "letter": "B",
+          "text": "cuidar para que a sala de reuniões esteja disponível e pronta no horário agendado, enviando sempre um repre sentante para avaliar se há quórum para que a reunião seja iniciada, só comparecendo após a chegada de todos os participantes."
+        },
+        {
+          "letter": "C",
+          "text": "convocar sempre a equipe completa para todos os assuntos, mesmo aqueles que poderiam ser resolvidos por um pequeno grupo, pois as decisões comunicadas posteriormente geram perda no processo de comunicação; se o assunto for relevante, as pessoas se sentirão motivadas a estar presentes na hora certa e pelo tempo necessário."
+        },
+        {
+          "letter": "D",
+          "text": "garantir meios para que a pauta seja visualizada por todos os participantes simultaneamente, seja um um data show , ou mesmo um quadro na sala de reuniões, de forma que lhe possibilite o controle sobre os pontos discutidos e a conclusão sobre eles."
+        },
+        {
+          "letter": "E",
+          "text": "convidar sempre uma autoridade importante da organização para valorizar os membros da equipe, produzindo a cada reunião um evento, consciente de que a data e horário da reunião estarão sujeitos a alterações devido à conveniência do convidado “VIP”; a reunião só deve ser iniciada quando o convidado chegar e fizer a sua abertura."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-59",
+      "number": 59,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Maria é técnica de TI de uma instituição e recebeu um chamado para resolver um problema no banco de dados MySQL de um sistema de estoque. Ela detectou que existem várias tuplas, cuja chave estrangeira CNPJ na tabela ENTRADA_NOTA_FISCAL possui valor que não existe em nenhuma tupla da tabela FORNECEDOR na chave primária correspondente (FORNECEDOR.CNPJ). Para solucionar este problema, Maria deverá corrigir primeiramente cada tupla cujo valor não exista na tabela FORNECEDOR, e logo após deverá executar um comando SQL para garantir a integridade referencial entre as tabelas. Assinale a alternativa que corresponde a esse comando.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "ALTER TABLE `estoque`.`ENTRADA_NOTA_FISCAL` ADD RESTRICTION `FK_CNPJ` FOREIGN KEY (`CNPJ_FORNECEDOR` ) REFERENCES `estoque`.`FORNECEDOR` (`idENTRADA_NOTA_FISCAL` ) ON DELETE NO ACTION ON UPDATE RESTRICT;"
+        },
+        {
+          "letter": "B",
+          "text": "ALTER TABLE `estoque`.`ENTRADA_NOTA_FISCAL` ADD CONSTRAINT `FK_CNPJ` FOREIGN KEY (`CNPJ_FORNECEDOR` ) REFERENCES `estoque`. `FORNECEDOR` (`CNPJ`) ON DELETE RESTRICT ON UPDATE RESTRICT;"
+        },
+        {
+          "letter": "C",
+          "text": "EDIT TABLE `estoque`.`ENTRADA_NOTA_FISCAL` ADD CONSTRAINT `FK_CNPJ` FOREIGN KEY (`CNPJ_FORNECEDOR` ) REFERENCES `estoque`.`ENTRADA_NOTA_FISCAL` (`idENTRADA_NOTA_FISCAL` ) ON DELETE RESTRICT ON UPDATE RESTRICT;"
+        },
+        {
+          "letter": "D",
+          "text": "ALTER TABLE `estoque`.`ENTRADA_NOTA_FISCAL` ADD RESTRICTION `FK_CNPJ` FOREIGN KEY (`CNPJ` ) REFERENCES `estoque`.`ENTRADA_NOTA_FISCAL` (`idENTRADA_NOTA_FISCAL` ) ON DELETE RESTRICT ON UPDATE RESTRICT;"
+        },
+        {
+          "letter": "E",
+          "text": "DROP TABLE `estoque`.`ENTRADA_NOTA_FISCAL` ADD CONSTRAINT `FK_CNPJ` FOREIGN KEY (`CNPJ_FORNECEDOR` ) REFERENCES `estoque`.`ENTRADA_NOTA_FISCAL` (`idENTRADA_NOTA_FISCAL` ) ON DELETE RESTRICT ON UPDATE RESTRICT;"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q59-diagrama-er.png",
+          "alt": "Diagrama ER MySQL com tabelas FORNECEDOR, ENTRADA_NOTA_FISCAL e PRODUTO",
+          "placement": "block"
+        }
+      ]
+    },
+    {
+      "id": "q-60",
+      "number": 60,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O esquema de dados a seguir, em MySQL, está relacionado à entrada de produtos com nota fiscal em um sistema de estoque, no qual os produtos são classificados por categoria (Material de Informática, Material de Limpeza, Material de Escritório, etc). Toda entrega de produto de um fornecedor é acompanhada de sua nota fiscal para conferência e efeito de comprovação. Deseja-se um relatório capaz de apresentar corretamente, em valores, os totais de entrada de todos os produtos com nota fiscal, agrupados por sua categoria e em um determinado intervalo de data. Com base nesse esquema de dados e considerando que o formato de data utilizado para consultas SQL é “YYYY-MM-DD”, assinale a alternativa cuja query atende ao que foi pedido. - flip chart ou",
+      "options": [
+        {
+          "letter": "A",
+          "text": "SELECT CP.NOCATEGORIA, SUM(INF.QTDE * INF.VLUNITARIO_PRODUTO) TOTAL FROM ITEM_NOTA_FISCAL INF, ENTRADA_NOTA_FISCAL ENF, PRODUTO P, CATEGORIA_PRODUTO CP WHERE INF.CDENTRADA_NOTA_FISCAL = ENF.CDENTRADA_NOTA_FISCAL AND INF.PRODUTO_CDPRODUTO = P.CDPRODUTO AND P.CATEGORIA_PRODUTO_CDCATEGORIA = CP.CDCATEGORIA AND ENF.DTENTREGA BETWEEN ‘2011-01-01’ AND ‘2014-01-01’ ORDER BY CP.NOCATEGORIA;"
+        },
+        {
+          "letter": "B",
+          "text": "SELECT CP.NOCATEGORIA, SUM(INF.QUANTIDADE * INF.VLUNITARIO_PRODUTO) TOTAL FROM ITEM_NOTA_FISCAL INF, ENTRADA_NOTA_FISCAL ENF, PRODUTO P, CATEGORIA_PRODUTO CP WHERE INF.CDENTRADA_NOTA_FISCAL = ENF.CDENTRADA_NOTA_FISCAL AND P.CATEGORIA_PRODUTO_CDCATEGORIA = CP.CDCATEGORIA AND ENF.DTENTREGA BETWEEN ‘2011-01-01’ , ‘2014-01-01’ GROUP BY CP.NOCATEGORIA;"
+        },
+        {
+          "letter": "C",
+          "text": "SELECT CP.NOCATEGORIA, SUM(INF.QUANTIDADE * INF.VLUNITARIO_PRODUTO) TOTAL FROM ITEM_NOTA_FISCAL INF, ENTRADA_NOTA_FISCAL ENF, PRODUTO P, CATEGORIA_PRODUTO CP WHERE INF.CDENTRADA_NOTA_FISCAL <> ENF.CDENTRADA_NOTA_FISCAL AND INF.PRODUTO_CDPRODUTO = P.CDPRODUTO AND P.CATEGORIA_PRODUTO_CDCATEGORIA = CP.CDCATEGORIA AND ENF.DTENTREGA BETWEEN ‘2011-01-01’ , ‘2014-01-01’ GROUP BY CP.NOCATEGORIA;"
+        },
+        {
+          "letter": "D",
+          "text": "SELECT1 CP.NOCATEGORIA, SUM(INF.QUANTIDADE * INF.VLUNITARIO_PRODUTO) TOTAL FROM ITEM_NOTA_FISCAL INF, ENTRADA_NOTA_FISCAL ENF, PRODUTO P, CATEGORIA_PRODUTO CP WHERE INF.CDENTRADA_NOTA_FISCAL = ENF.CDENTRADA_NOTA_FISCAL AND INF.PRODUTO_CDPRODUTO = P.CDPRODUTO AND P.CATEGORIA_PRODUTO_CDCATEGORIA = CP.CDCATEGORIA AND ENF.DTENTREGA BETWEEN ‘2011-01-01’ , ‘2014-01-01’ ORDER BY CP.NOCATEGORIA;"
+        },
+        {
+          "letter": "E",
+          "text": "SELECT CP.NOCATEGORIA, SUM(INF.QUANTIDADE * INF.VLUNITARIO_PRODUTO) TOTAL FROM ITEM_NOTA_FISCAL INF, ENTRADA_NOTA_FISCAL ENF, PRODUTO P, CATEGORIA_PRODUTO CP WHERE INF.CDENTRADA_NOTA_FISCAL = ENF.CDENTRADA_NOTA_FISCAL AND INF.PRODUTO_CDPRODUTO = P.CDPRODUTO AND P.CATEGORIA_PRODUTO_CDCATEGORIA = CP.CDCATEGORIA AND ENF.DTENTREGA BETWEEN ‘2011-01-01’ AND ‘2014-01-01’ GROUP BY CP.NOCATEGORIA;"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-70-2014-tecnico-ti-desenvolvimento/assets/q60-esquema-dados.png",
+          "alt": "Esquema de dados MySQL com tabelas PRODUTO, ITEM_NOTA_FISCAL, ENTRADA_NOTA_FISCAL e CATEGORIA_PRODUTO",
+          "placement": "block"
+        }
+      ]
+    }
+  ]
+}

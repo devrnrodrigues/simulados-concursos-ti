@@ -1,0 +1,158 @@
+{
+  "examId": "cosea-unirio-002-2014-analista-ti-desenvolvimento",
+  "roleCode": "Analista Tecnologia da Informação / Desenvolvimento de Sistemas",
+  "notice": "002/2014",
+  "syllabus": [
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 9) e item 9.1 (p. 13); conteúdo estruturado com base nas 40 questões da prova objetiva",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo baseado nas questões da prova",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "1. Sistemas Operacionais e Scripts",
+              "subtopics": [
+                "Gerenciamento de memória em sistemas operacionais (endereçamento virtual e memória física).",
+                "Sistema operacional Linux: comandos básicos e administração.",
+                "Programação em Shell Script.",
+                "PowerShell: políticas de execução de scripts (Set-ExecutionPolicy)."
+              ]
+            },
+            {
+              "id": "esp-2",
+              "title": "2. Lógica Matemática",
+              "subtopics": [
+                "Lógica proposicional: símbolos proposicionais, funções de valoração, conectivos, implicação e equivalências lógicas.",
+                "Lógica de predicados: quantificadores universal e existencial, predicados unários e conjunto universo."
+              ]
+            },
+            {
+              "id": "esp-3",
+              "title": "3. Algoritmos e Estruturas de Dados",
+              "subtopics": [
+                "Análise de algoritmos e complexidade no pior caso.",
+                "Vetores e matrizes: representação e mapeamento de matrizes em vetores por linhas.",
+                "Algoritmos de busca: busca binária em listas ordenadas e busca sequencial em listas não ordenadas.",
+                "Listas lineares."
+              ]
+            },
+            {
+              "id": "esp-4",
+              "title": "4. Paradigmas e Linguagens de Programação",
+              "subtopics": [
+                "Paradigmas de programação.",
+                "Funções, passagem de parâmetros e escopo de variáveis.",
+                "Linguagem Python: comando range, construção de listas e rastreamento de execução.",
+                "Programação Orientada a Objetos (POO) e programação na linguagem Java."
+              ]
+            },
+            {
+              "id": "esp-5",
+              "title": "5. Banco de Dados e SGBD",
+              "subtopics": [
+                "Abordagem de bancos de dados versus processamento de arquivos; papel do Administrador de Banco de Dados (DBA).",
+                "Arquitetura ANSI de três níveis e independência entre programas e dados.",
+                "Projeto de banco de dados, modelo relacional, chaves primárias, chaves estrangeiras e normalização de dados.",
+                "Linguagem SQL: consultas, junções, agregações, subconsultas, visões (views), atualização incremental e criação de índices (CREATE UNIQUE INDEX).",
+                "Otimização de consultas e atividade de sintonia (tuning) em SGBD relacional.",
+                "Registro Prévio da Escrita (Write-Ahead Logging - WAL) no PostgreSQL.",
+                "Gerenciamento de transações, propriedades ACID e controle de concorrência."
+              ]
+            },
+            {
+              "id": "esp-6",
+              "title": "6. Engenharia de Software",
+              "subtopics": [
+                "Ciclo de vida tradicional do desenvolvimento de sistemas.",
+                "Desenvolvimento ágil: princípios do Manifesto Ágil e framework Scrum (pilares segundo Schwaber).",
+                "Gerência de Requisitos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 9); conteúdo estruturado com base nas 20 questões da prova objetiva",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo baseado nas questões da prova",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "1. Compreensão, Interpretação e Argumentação",
+              "subtopics": [
+                "Compreensão, resumo e tema central do texto.",
+                "Identificação do ponto de vista do enunciador e estratégias de argumentação e conclusão no texto argumentativo.",
+                "Funções da linguagem (linguagem referencial) e marcas de oralidade."
+              ]
+            },
+            {
+              "id": "lp-2",
+              "title": "2. Coesão, Coerência e Semântica",
+              "subtopics": [
+                "Coesão textual, referenciação e valor semântico de conectivos e orações.",
+                "Semântica vocabular e derivação verbo/nome."
+              ]
+            },
+            {
+              "id": "lp-3",
+              "title": "3. Morfossintaxe, Regência e Pontuação",
+              "subtopics": [
+                "Valor sintático-semântico das palavras, função sintática dos pronomes e predicação verbal.",
+                "Paralelismo sintático entre termos.",
+                "Regência e emprego do acento indicativo de crase.",
+                "Emprego dos sinais de pontuação (função das aspas)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lei-8112",
+      "discipline": "Lei nº 8.112/90",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 9); conteúdo estruturado com base nas 10 questões da prova objetiva",
+      "groups": [
+        {
+          "id": "lei-geral",
+          "title": "Conteúdo baseado nas questões da prova",
+          "items": [
+            {
+              "id": "lei-1",
+              "title": "1. Provimento, Vacância e Movimentação",
+              "subtopics": [
+                "Nomeação, posse, exercício e estágio probatório.",
+                "Reintegração, recondução, aproveitamento e disponibilidade.",
+                "Redistribuição de cargo de provimento efetivo no âmbito da Administração Federal (SIPEC)."
+              ]
+            },
+            {
+              "id": "lei-2",
+              "title": "2. Direitos, Vantagens e Concessões",
+              "subtopics": [
+                "Férias (incluindo servidor que opera direta e permanentemente com Raios X ou substâncias radioativas).",
+                "Vencimento, remuneração, teto remuneratório, indenizações e concessões (ausências sem prejuízo)."
+              ]
+            },
+            {
+              "id": "lei-3",
+              "title": "3. Regime Disciplinar e Responsabilidades",
+              "subtopics": [
+                "Deveres funcionais e responsabilidade civil, penal e administrativa do servidor.",
+                "Processo Administrativo Disciplinar (PAD): instauração e apuração de responsabilidade."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

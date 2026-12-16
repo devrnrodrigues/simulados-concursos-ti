@@ -1,0 +1,182 @@
+{
+  "examId": "cpii-06-2022-tecnico-ti",
+  "roleCode": null,
+  "notice": "06/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 06/2022, Anexo 3, Classe D, pp. 31-32",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de texto" },
+            { "id": "lp-2", "title": "2. Tipos e gêneros textuais" },
+            { "id": "lp-3", "title": "3. Norma padrão e variantes linguísticas" },
+            { "id": "lp-4", "title": "4. Ortografia oficial em vigor" },
+            { "id": "lp-5", "title": "5. Pontuação" },
+            { "id": "lp-6", "title": "6. O processo de comunicação e as funções da linguagem" },
+            { "id": "lp-7", "title": "7. Coerência e coesão textual" },
+            { "id": "lp-8", "title": "8. Estrutura morfossintática: frase, oração, períodos compostos por coordenação e subordinação" },
+            { "id": "lp-9", "title": "9. Conectivos: valores lógico-semânticos" },
+            { "id": "lp-10", "title": "10. Regências verbal e nominal" },
+            { "id": "lp-11", "title": "11. Colocação pronominal" },
+            { "id": "lp-12", "title": "12. Uso do sinal indicativo de crase" },
+            { "id": "lp-13", "title": "13. Emprego de nomes, pronomes, conjunções, advérbios, preposições, modos e tempos verbais, emprego dos pronomes pessoais e das formas de tratamento" },
+            { "id": "lp-14", "title": "14. Emprego do pronome relativo" },
+            { "id": "lp-15", "title": "15. Emprego das conjunções e das preposições" },
+            { "id": "lp-16", "title": "16. Semântica: polissemia, sinonímia, paronímia, homonímia, denotação e conotação, figuras de linguagem" },
+            { "id": "lp-17", "title": "17. Processos de formação de palavras: prefixo e sufixo" },
+            { "id": "lp-18", "title": "18. Derivação e composição" },
+            { "id": "lp-19", "title": "19. Neologismos e estrangeirismos" },
+            { "id": "lp-20", "title": "20. Normas técnicas de redação oficial" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Retificação nº 01 ao Edital nº 06/2022, Classe D, pp. 11-12",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Constituição Federal de 1988 e alterações: Título I, Título II (Capítulos I a V) e Título III, Capítulo VII (Seções I e II)" },
+            { "id": "leg-2", "title": "2. Lei nº 8.112/1990 e alterações: Regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais" },
+            { "id": "leg-3", "title": "3. Decreto nº 1.171/1994 e alterações: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal" },
+            { "id": "leg-4", "title": "4. Lei nº 11.091/2005 e alterações: Plano de Carreira dos Cargos Técnico-Administrativos em Educação (PCCTAE)" },
+            { "id": "leg-5", "title": "5. Decreto nº 5.824/2006 e alterações: Incentivo à Qualificação e enquadramento por nível de capacitação" },
+            { "id": "leg-6", "title": "6. Lei nº 11.892/2008 e alterações: Rede Federal de Educação Profissional, Científica e Tecnológica e Institutos Federais" },
+            { "id": "leg-7", "title": "7. Lei nº 9.394/1996 e alterações: Diretrizes e Bases da Educação Nacional (LDB)" },
+            { "id": "leg-8", "title": "8. Lei nº 8.429/1992 e alterações: Sanções aplicáveis aos agentes públicos por atos de improbidade administrativa" },
+            { "id": "leg-9", "title": "9. Lei nº 9.784/1999 e alterações: Processo administrativo no âmbito da Administração Pública Federal" },
+            { "id": "leg-10", "title": "10. Lei nº 13.146/2015 e alterações: Estatuto da Pessoa com Deficiência" },
+            { "id": "leg-11", "title": "11. Lei nº 12.527/2011: Lei de Acesso à Informação" },
+            { "id": "leg-12", "title": "12. Decreto nº 7.724/2012: Regulamenta a Lei nº 12.527/2011" },
+            { "id": "leg-13", "title": "13. Lei nº 14.172/2021 e alterações: Garantia de acesso à internet, com fins educacionais, a alunos e professores da educação básica pública" },
+            { "id": "leg-14", "title": "14. Lei nº 9.504/1997: Das Condutas Vedadas aos Agentes Públicos em Campanhas Eleitorais (artigos 73 a 78)" },
+            { "id": "leg-15", "title": "15. Lei nº 13.709/2018: Lei Geral de Proteção de Dados Pessoais (LGPD)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Retificação nº 01 ao Edital nº 06/2022, Classes C, D e E, pp. 10-11",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "1. Conceitos e Aplicações",
+              "subtopics": [
+                "Informática e Computador; Hardware e Software; Tipos de computador; Sistema Operacional.",
+                "Dispositivos de armazenamento e dispositivos periféricos.",
+                "Representação da Informação; Bit, byte, Kilobyte, Megabyte, Gigabyte, Terabyte.",
+                "Redes de computadores; Internet, Intranet e Extranet; Segurança da Informação."
+              ]
+            },
+            { "id": "inf-2", "title": "2. Sistema Operacional: recursos disponíveis no Microsoft Windows 10" },
+            { "id": "inf-3", "title": "3. Editor de texto: recursos disponíveis no Microsoft Word 2013" },
+            { "id": "inf-4", "title": "4. Planilha eletrônica: recursos disponíveis no Microsoft Excel 2013" },
+            { "id": "inf-5", "title": "5. Gerador de Apresentações: recursos disponíveis no Microsoft PowerPoint 2013" },
+            { "id": "inf-6", "title": "6. Gerenciador de Banco de Dados: recursos disponíveis no Microsoft Access 2013" },
+            {
+              "id": "inf-7",
+              "title": "7. Internet",
+              "subtopics": [
+                "Programas de navegação (navegadores); Navegação, impressão, busca e pesquisa.",
+                "URL, links, homepage, sites; Correio Eletrônico; Formulários Google."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Retificação nº 01 ao Edital nº 06/2022, Técnico em Tecnologia da Informação, p. 10",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "1. Sistemas Operacionais",
+              "subtopics": [
+                "Linux: Distro Debian e derivados; administração de contas, sistemas de arquivos, instalação e gerenciamento de pacotes; serviços; comandos (manipulação de arquivos, diretórios, etc.), permissões, diretórios.",
+                "Protocolo TCP/IP."
+              ]
+            },
+            {
+              "id": "esp-2",
+              "title": "2. Construção de algoritmos e estrutura de dados",
+              "subtopics": [
+                "Programação estruturada; programação orientada a objetos.",
+                "Estrutura de dados: vetor, matriz, listas, pilhas, filas, árvores.",
+                "Algoritmos básicos de pesquisa e ordenação (pesquisa sequencial e binária; árvore binária de busca; busca em cadeia de caracteres).",
+                "Organização de arquivos (organização física; métodos de acesso e pesquisa).",
+                "Design Pattern; SOLID; Object Calisthenics."
+              ]
+            },
+            {
+              "id": "esp-3",
+              "title": "3. Interface homem-máquina e arquitetura",
+              "subtopics": [
+                "Interface gráfica, usabilidade e acessibilidade.",
+                "Ferramentas de desenvolvimento: Eclipse IDE, Netbeans IDE.",
+                "Noções básicas de desenvolvimento seguro de software.",
+                "Arquitetura cliente-servidor multicamadas; Desenvolvimento e manutenção de sistemas e aplicações.",
+                "Noções básicas de virtualização e containers."
+              ]
+            },
+            {
+              "id": "esp-4",
+              "title": "4. Linguagem de Programação e Engenharia de Software",
+              "subtopics": [
+                "ShellScript (Bash); Delphi; Linguagem de Marcação HTML / XHTML / XML / XSLT; Estilo CSS; JavaScript / Ajax.",
+                "PHP; Framework Symfony; Doctrine; FOS; KNP; Sonata; Python; Framework Django.",
+                "Versionamento de Código com Git / Gitlab.",
+                "Testes Unitários; Testes de Integração; Testes Funcionais; OWASP TOP 10; Integração Contínua com Jenkins."
+              ]
+            },
+            {
+              "id": "esp-5",
+              "title": "5. Modelagem",
+              "subtopics": [
+                "UML 2.0 (diagrama de classes e diagrama de casos de uso).",
+                "Modelagem de dados; modelagem de processos."
+              ]
+            },
+            {
+              "id": "esp-6",
+              "title": "6. Banco de Dados",
+              "subtopics": [
+                "Linguagem SQL; SGBD MySQL; SGBD SQL Server; PostgreSQL; Stored Procedure."
+              ]
+            },
+            { "id": "esp-7", "title": "7. WebServer: IIS, Apache, NGinX" },
+            { "id": "esp-8", "title": "8. Metodologias ágeis, Scrum, Kanban, gestão de projetos" },
+            {
+              "id": "esp-9",
+              "title": "9. Conceitos de Segurança da Informação",
+              "subtopics": [
+                "Autenticação, certificação digital, chaves pública e privada, protocolos seguros.",
+                "Tipos de ataques, vírus, trojans, firewall, IDS, filtro de pacotes, proxy, malwares."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

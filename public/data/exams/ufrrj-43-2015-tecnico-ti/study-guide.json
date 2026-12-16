@@ -1,0 +1,88 @@
+{
+  "examId": "ufrrj-43-2015-tecnico-ti",
+  "roleCode": "14",
+  "notice": "43/2015",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital UFRRJ nº 43/2015 - Programa de Nível Médio (referência indexada ufrrj.br)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Tópicos do programa",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de textos e gêneros discursivos" },
+            { "id": "lp-2", "title": "2. Coesão e coerência textual" },
+            { "id": "lp-3", "title": "3. Sintaxe e gramática normativa" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico",
+      "discipline": "Raciocínio Lógico",
+      "sourceReference": "Edital UFRRJ nº 43/2015 - Programa para Técnico em TI (referência indexada ufrrj.br)",
+      "groups": [
+        {
+          "id": "rl-geral",
+          "title": "Tópicos do programa",
+          "items": [
+            { "id": "rl-1", "title": "1. Proposições e conectivos lógicos" },
+            { "id": "rl-2", "title": "2. Tabelas-verdade e equivalências lógicas" },
+            { "id": "rl-3", "title": "3. Diagramas lógicos" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direitos-e-deveres",
+      "discipline": "Direitos e Deveres",
+      "sourceReference": "Edital UFRRJ nº 43/2015 - Legislação Básica (referência indexada ufrrj.br)",
+      "groups": [
+        {
+          "id": "dd-geral",
+          "title": "Tópicos do programa",
+          "items": [
+            { "id": "dd-1", "title": "1. Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990): direitos, deveres, proibições e regime disciplinar" },
+            { "id": "dd-2", "title": "2. Preceitos constitucionais aplicáveis à Administração Pública" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos - Técnico em Tecnologia da Informação",
+      "sourceReference": "Edital UFRRJ nº 43/2015 - programa_tecnico_tecnologia_informacao_43_2015.pdf (referência indexada ufrrj.br)",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Tópicos do programa",
+          "items": [
+            { "id": "esp-1", "title": "1. Conceitos de programação e estruturas de dados: paradigmas procedural e orientado a objetos" },
+            { "id": "esp-2", "title": "2. Bancos de dados SQL: conceitos, comandos, construções, aspectos de integridade e segurança; stored procedures" },
+            { "id": "esp-3", "title": "3. Linguagem de programação Python: conceitos, comandos e métodos; programação com sockets" },
+            { "id": "esp-4", "title": "4. Linguagem de programação PHP: conceitos, comandos e recursos associados" },
+            {
+              "id": "esp-5",
+              "title": "5. Desenvolvimento Web e tecnologias correlatas",
+              "subtopics": [
+                "Arquitetura em Camadas e MVC para Sistemas Web e Frameworks MVC.",
+                "Servlets e JSP; visão geral de JSF e Struts.",
+                "Fundamentos de HTML5, CSS, noções de JavaScript, Ajax e biblioteca jQuery."
+              ]
+            },
+            {
+              "id": "esp-6",
+              "title": "6. Metodologias ágeis e testes de software",
+              "subtopics": [
+                "Critérios de teste funcional e ferramentas de apoio.",
+                "Mock Objects, construção de casos de teste a partir de casos de uso, testes exploratórios e automação de testes."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

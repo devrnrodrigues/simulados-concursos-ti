@@ -1,0 +1,1432 @@
+{
+  "examId": "aocp-unirio-190-2025-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considerando a leitura e a consequente compreensão do texto, analise as assertivas e assinale a alternativa que aponta as corretas.\n\nI. Na analogia estabelecida entre os filmes \"O Agente Secreto\" e o \"Tubarão\", a distinção essencial apontada pelo autor é de gênero: enquanto este é aventura/terror com um animal, aquele é mistério/terror com violências humanas e sociais.\nII. O cinema, como o Cine São Luiz, funciona como um pano de fundo histórico e geográfico, cuja principal função é localizar a ação do filme no Recife dos anos 1970.\nIII. A comunidade de \"refugiados\" onde Marcelo passa a viver reforça a ideia do cinema como refúgio, criando um paralelo literal entre quem foge da violência política e quem busca abrigo na escuridão de uma sala de projeção.\nIV. A ressonância com \"O Som ao Redor\" desloca o foco da análise, no texto, para uma leitura política que se sobrepõe e diminui a importância do caráter de reflexão sobre o que é fazer cinema, presente em \"O Agente Secreto\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Apenas I e III." },
+        { "letter": "B", "text": "Apenas II e IV." },
+        { "letter": "C", "text": "Apenas II e III." },
+        { "letter": "D", "text": "Apenas I e IV." },
+        { "letter": "E", "text": "Apenas III e IV." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Ao longo do texto, o autor constrói a ideia de \"imensidão\" do filme, anunciada no título. Sobre tal ideia, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A imensidão é apresentada de forma fragmentada (\"fatiada\"), composta por múltiplas camadas que vão desde uma reflexão metalinguística sobre o cinema até uma denúncia social abrangente." },
+        { "letter": "B", "text": "A referência final ao prêmio de direção de Kleber Mendonça Filho e sua comparação honrosa com Glauber Rocha serve para encerrar o argumento, conferindo à \"imensidão\" do filme um status de legado consagrado na cinematografia brasileira." },
+        { "letter": "C", "text": "O conceito de imensidão no texto tem como núcleo principal a amplitude temporal e cronológica da narrativa, que é o elemento responsável por conectar as diversas violências retratadas, da ditadura militar aos dias atuais." },
+        { "letter": "D", "text": "A imensidão abrange tanto o terror, representado pela metáfora do tubarão, quanto elementos de esperança, como o banco de sangue que simboliza vida e regeneração." },
+        { "letter": "E", "text": "A menção a \"O Som ao Redor\" amplia a imensidão ao inscrever \"O Agente Secreto\" em um projeto cinematográfico coerente, que investiga a permanência de estruturas de exploração e violência sob novas roupagens ao longo do tempo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O texto lido enquadra-se no gênero resenha crítica. Em relação às características desse gênero, as quais se manifestam no texto em questão, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O texto tem caráter predominantemente expositivo, pois seu objetivo principal é informar o leitor, de forma neutra e objetiva, sobre o enredo, o elenco e a data de lançamento do filme.\n( ) Uma função central da resenha crítica é a avaliação, o que fica claro quando o autor analisa elementos do filme (como a metáfora do tubarão) e emite juízos de valor, posicionando a obra em um contexto cinematográfico mais amplo.\n( ) A argumentação é um traço essencial desse gênero. Para sustentar sua tese sobre a \"imensidão\" do filme, o autor seleciona e interpreta evidências textuais, como os símbolos do cinema e do sangue, e estabelece comparações com outros filmes.\n( ) A estrutura do texto é livre e associativa, sem preocupação com a persuasão do leitor, uma vez que o gênero resenha prioriza a expressão impressionista e pessoal do autor, a despeito de qualquer tentativa de análise fundamentada.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F - V - V - V." },
+        { "letter": "B", "text": "F - V - V - F." },
+        { "letter": "C", "text": "F - F - V - V." },
+        { "letter": "D", "text": "V - V - F - F." },
+        { "letter": "E", "text": "V - F - F - V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa cujos termos destacados acentuam-se, respectivamente, pelos mesmos motivos que os sublinhados em: \"O cinema, como se sabe, sempre foi um lugar de refúgio [...]. E Marcelo, [...] logo no início do longa, vai para uma comunidade de pessoas que se dizem 'refugiadas'.\".\n\n(Termos sublinhados no enunciado: \"refúgio\" e \"início\".)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"A mãe não é sua única perda. Foi criado pelo avô e perdeu a mulher.\" (destacados: única, avô)." },
+        { "letter": "B", "text": "\"'O Agente Secreto' é uma obra de mistério - e terror. Há mais cinemas na história [...]\" (destacados: mistério, história)." },
+        { "letter": "C", "text": "\"É também no prédio onde no passado existiu um cinema que Fernando, o filho de Marcelo, pratica a medicina.\" (destacados: É, prédio)." },
+        { "letter": "D", "text": "\"Ele trata da violência que ora é oficial, ora é particular [...]. Essa máquina infernal existia no passado e não deixou de existir no presente.\" (destacados: violência, máquina)." },
+        { "letter": "E", "text": "\"[...] nunca me comoveu muito o prêmio do júri que 'Bacurau' ganhou alguns anos atrás.\" (destacados: prêmio, júri)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Quanto aos usos adequados das vírgulas e suas respectivas funções no texto, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Em \"Naquele ano, também, o Brasil já estava saindo da fase mais difícil [...]\", o emprego das vírgulas isolando \"também\" é obrigatório." },
+        { "letter": "B", "text": "No trecho \"[...] para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\", as vírgulas isolam uma expressão explicativa." },
+        { "letter": "C", "text": "Em \"Como já se pode notar, estamos no território de 'Tubarão' [...]\", o emprego da vírgula é facultativo." },
+        { "letter": "D", "text": "No trecho \"E tudo isso é o que temos a deglutir, pouco a pouco, neste filme realmente imenso, com um elenco admiravelmente equilibrado em torno de um Wagner Moura assombroso.\", as vírgulas empregadas isolam expressões adverbiais em sequência." },
+        { "letter": "E", "text": "Em \"O prêmio foi dividido com 'Os Miseráveis', de Ladj Ly, que me parecia muito superior.\", ambas as vírgulas foram empregadas por uma questão de ênfase, podendo, portanto, serem retiradas do texto, sem prejuízo gramatical ou de sentido à porção textual em questão." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considerando a análise de determinados elementos linguísticos presentes no texto, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Em \"O filme explicará tudo isso e por que esses fatos aconteceram.\", a expressão destacada (\"por que\") deveria estar empregada na forma \"porque\", já que o uso \"por que\" - separado e sem acento - restringe-se a perguntas.\n( ) No trecho \"[...] para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\", os verbos destacados (\"encontrar\" e \"comprovar\") apresentam complementos sem preposição, embora suas regências sejam distintas.\n( ) No período: \"É também no prédio onde no passado existiu um cinema que Fernando, o filho de Marcelo, pratica a medicina.\", os verbos empregados (\"É\", \"existiu\", \"pratica\") encontram-se no mesmo tempo verbal.\n( ) Em \"Essa máquina infernal existia no passado e não deixou de existir no presente. [...] Assim como a moderna Recife é o lugar onde sobrevive a antiga exploração dos engenhos em 'O Som ao Redor'\", as expressões destacadas (\"Essa máquina infernal\" e \"a antiga exploração dos engenhos\") têm a mesma função sintática.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F - V - F - V." },
+        { "letter": "B", "text": "F - F - F - V." },
+        { "letter": "C", "text": "F - V - V - F." },
+        { "letter": "D", "text": "V - V - F - F." },
+        { "letter": "E", "text": "V - F - V - F." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Dentre as expressões destacadas, a que exerce a mesma função sintática do segmento sublinhado em \"'O Agente Secreto' é uma obra de mistério - e terror.\" (segmento: \"de mistério - e terror\") é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Nesse momento, Marcelo volta ao Recife para viver, bem discretamente [...]\" (destacado: ao Recife)." },
+        { "letter": "B", "text": "\"Ele trata da violência que ora é oficial, ora é particular [...]\" (destacado: da violência)." },
+        { "letter": "C", "text": "\"Ele trata da violência que ora é oficial, ora é particular, dos milionários e de seus capangas [...]\" (destacado: dos milionários e de seus capangas)." },
+        { "letter": "D", "text": "\"Ele trata da violência [...] e do roubo de ideias, do assassinato [...]\" (destacado: de ideias)." },
+        { "letter": "E", "text": "\"Assim como a moderna Recife é o lugar onde sobrevive a antiga exploração dos engenhos em 'O Som ao Redor' [...]\" (destacado: dos engenhos)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Tendo em vista as regras de colocação pronominal da língua portuguesa, assinale a alternativa em que a reescrita proposta mantém-se condizente com a norma-padrão.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Como já se pode notar, estamos no território de 'Tubarão' [...]\". Reescrita: Como já pode-se notar, estamos no território de \"Tubarão\" [...]." },
+        { "letter": "B", "text": "\"[...] da imensidade a que se abre o novo filme de Kleber Mendonça Filho.\". Reescrita: [...] da imensidade a que abre-se o novo filme de Kleber Mendonça Filho." },
+        { "letter": "C", "text": "\"Muito pessoalmente, devo dizer que nunca me comoveu muito o prêmio do júri [...]\". Reescrita: Muito pessoalmente, devo dizer que nunca comoveu-me muito o prêmio do júri [...]." },
+        { "letter": "D", "text": "\"[...] o Brasil é o lugar onde práticas iníquas vão se perpetuando [...]\". Reescrita: [...] o Brasil é o lugar onde práticas iníquas vão perpetuando-se [...]." },
+        { "letter": "E", "text": "\"O prêmio foi dividido com 'Os Miseráveis', de Ladj Ly, que me parecia muito superior.\". Reescrita: O prêmio foi dividido com \"Os Miseráveis\", de Ladj Ly, que parecia-me muito superior\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que a substituição proposta entre parênteses - para o termo ou expressão destacado(a) - possa ser realizada, sem que haja, com isso, prejuízo gramatical e/ou alteração de sentido.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O filme explicará tudo isso e por que esses fatos aconteceram.\" (destacado: esses -> estes)." },
+        { "letter": "B", "text": "\"[...] para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\" (destacado: pode -> pôde)." },
+        { "letter": "C", "text": "\"Há mais cinemas na história - e atenção a partir daqui com os 'spoilers'.\" (destacado: Há mais cinemas -> Existe mais cinemas)." },
+        { "letter": "D", "text": "\"Num banco de sangue, isto é, um lugar onde o sangue não existe como perda [...]\". (destacado: onde -> no qual)." },
+        { "letter": "E", "text": "\"Assim como a moderna Recife é o lugar onde sobrevive a antiga exploração dos engenhos em 'O Som ao Redor', o Brasil é o lugar onde práticas iníquas vão se perpetuando [...]\". (destacado: Assim como -> Sendo assim)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o termo em destaque pertença à mesma classe de palavras a que pertence o conectivo sublinhado em: \"A diferença fundamental é que 'Tubarão' se propõe como um longa de aventura e terror [...]\" (conectivo sublinhado: \"que\").",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"[...] para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\" (destacado: que)." },
+        { "letter": "B", "text": "\"E Marcelo [...] vai para uma comunidade de pessoas que se dizem 'refugiadas'.\" (destacado: que)." },
+        { "letter": "C", "text": "\"Muito pessoalmente, devo dizer que nunca me comoveu muito o prêmio do júri que 'Bacurau' ganhou alguns anos atrás.\" (destacado: primeiro \"que\", após \"dizer\")." },
+        { "letter": "D", "text": "\"Muito pessoalmente, devo dizer que nunca me comoveu muito o prêmio do júri que 'Bacurau' ganhou alguns anos atrás.\" (destacado: segundo \"que\", após \"júri\")." },
+        { "letter": "E", "text": "\"O prêmio foi dividido com 'Os Miseráveis', de Ladj Ly, que me parecia muito superior.\" (destacado: que)." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o trecho apresentado NÃO contenha algum elemento sendo usado em sentido figurado.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"É tão vasto o horizonte aberto por 'O Agente Secreto' que mais justo será fatiá-lo [...]\"." },
+        { "letter": "B", "text": "\"Ele começa em 1977, quando 'Tubarão', o longa de Steven Spielberg, estava na cabeça de todo mundo.\"." },
+        { "letter": "C", "text": "\"O tubarão do 'Tubarão' não era apenas um peixe. Ele matava suas vítimas.\"." },
+        { "letter": "D", "text": "\"Naquele ano, também, o Brasil já estava saindo da fase mais difícil [...]\"." },
+        { "letter": "E", "text": "\"Ele trata da violência que ora é oficial, ora é particular [...]. Essa máquina infernal existia no passado e não deixou de existir no presente.\"." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Observe os excertos que seguem.\n\nI. \"É tão vasto o horizonte aberto por 'O Agente Secreto' que mais justo será fatiá-lo [...]\" (destacado: lo).\nII. \"Ele começa em 1977, quando 'Tubarão', o longa de Steven Spielberg, estava na cabeça de todo mundo.\" (destacado: quando).\nIII. \"Nesse momento, Marcelo volta ao Recife para viver, bem discretamente, numa comunidade de 'refugiados' e para encontrar um documento de identificação que, de certa forma, pode comprovar para ele a existência de sua mãe.\" (destacados: que, ele, sua).\n\nNesses excertos, os termos destacados referem-se, respectivamente, a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"horizonte aberto\" / \"em 1977\" / \"um documento de identificação\" / \"Marcelo\" / \"Marcelo\"." },
+        { "letter": "B", "text": "\"O Agente Secreto\" / \"em 1977\" / \"numa comunidade de refugiados\" / \"um documento de identificação\" / \"mãe\"." },
+        { "letter": "C", "text": "\"O Agente Secreto\" / \"Tubarão\" / \"um documento de identificação\" / \"Marcelo\" / \"mãe\"." },
+        { "letter": "D", "text": "\"horizonte aberto\" / \"em 1977\" / \"identificação\" / \"Marcelo\" / \"existência\"." },
+        { "letter": "E", "text": "\"horizonte aberto\" / \"Tubarão\" / \"numa comunidade de refugiados\" / \"documento\" / \"Marcelo\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que apresenta apenas termos com sentido oposto ao do destacado em: \"Não passa vergonha diante de seu predecessor.\" (destacado: predecessor).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ascendente, ulterior." },
+        { "letter": "B", "text": "precursor, sucessivo." },
+        { "letter": "C", "text": "antecessor, posterior." },
+        { "letter": "D", "text": "subsequente, sucessor." },
+        { "letter": "E", "text": "antecedente, prenunciador." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise os excertos a seguir.\n\nI. \"E, quanto mais é perseguido, maior, mais ameaçador, mais horrendo e furioso se torna.\"\nII. \"A diferença fundamental é que 'Tubarão' se propõe como um longa de aventura e terror [...]\".\nIII. \"O cinema, como se sabe, sempre foi um lugar de refúgio [...]\".\nIV. \"E Marcelo, quando chega a Recife, logo no início do longa, vai para uma comunidade de pessoas que se dizem 'refugiadas'.\".\n\nA palavra destacada (\"se\") está empregada como pronome apassivador apenas em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e III." },
+        { "letter": "C", "text": "I e IV." },
+        { "letter": "D", "text": "III e IV." },
+        { "letter": "E", "text": "II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise os excertos que seguem.\n\n1. \"'O Agente Secreto' abarca imensidão e atualidade da violência brasileira.\" (destacado: abarca).\n2. \"'O Agente Secreto' é o longa onde mais evidentes são as ressonâncias de 'O Som ao Redor'.\" (destacado: ressonâncias).\n3. \"[...] o Brasil é o lugar onde práticas iníquas vão se perpetuando [...]\" (destacado: iníquas).\n4. \"E tudo isso é o que temos a deglutir, pouco a pouco [...]\" (destacado: deglutir).\n\nAssinale a alternativa que apresenta, respectivamente, palavras com sentidos equivalentes aos dos termos destacados.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Insurge / reflexões / cruéis / abstrair." },
+        { "letter": "B", "text": "Envolve / repercussões / injustas / engolir." },
+        { "letter": "C", "text": "Prescinde / retumbâncias / atrozes / absorver." },
+        { "letter": "D", "text": "Engloba / reverberações / imparciais / digerir." },
+        { "letter": "E", "text": "Compreende / restaurações / impiedosas / ingerir." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o termo destacado (\"para\") esteja empregado sem valor de finalidade.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"É tão vasto o horizonte aberto por 'O Agente Secreto' que mais justo será fatiá-lo para melhor compreensão.\"." },
+        { "letter": "B", "text": "\"Nesse momento, Marcelo volta ao Recife para viver, bem discretamente, numa comunidade de 'refugiados' [...]\"." },
+        { "letter": "C", "text": "\"Nesse momento, Marcelo volta ao Recife [...] para encontrar um documento de identificação [...]\"." },
+        { "letter": "D", "text": "\"[...] estamos no território de 'Tubarão', de uma boca cada vez mais imensa que se abre para apanhar o que vier.\"." },
+        { "letter": "E", "text": "\"E Marcelo, quando chega a Recife, [...] vai para uma comunidade de pessoas que se dizem 'refugiadas'.\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que apresenta, entre parênteses, o valor semântico correto para o termo destacado (\"como\").",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Como já se pode notar, estamos no território de 'Tubarão' [...]\" (Conformidade)." },
+        { "letter": "B", "text": "\"A diferença fundamental é que 'Tubarão' se propõe como um longa de aventura e terror [...]\" (Comparação)." },
+        { "letter": "C", "text": "\"Num banco de sangue, isto é, um lugar onde o sangue não existe como perda, [...] mas como regeneração e vida [...]\" (Exemplificação)." },
+        { "letter": "D", "text": "\"O cinema, como se sabe, sempre foi um lugar de refúgio [...]\" (Causa)." },
+        { "letter": "E", "text": "\"[...] um lugar de refúgio - tanto para fugitivos em geral como para namorados.\" (Modo)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa correta em relação aos processos de formação de palavras.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Em \"Foi difamado por um industrial paulista e é ameaçado de morte por ex-militares [...]\", o termo destacado (\"ex-militares\") formou-se por composição por justaposição." },
+        { "letter": "B", "text": "Os termos destacados no texto, \"regeneração\", \"refugiadas\" e \"ressonâncias\", apresentam o mesmo prefixo, com a mesma nuance de sentido nos três casos." },
+        { "letter": "C", "text": "Em \"[...] um elenco admiravelmente equilibrado em torno de um Wagner Moura assombroso.\", os termos destacados (\"admiravelmente\" e \"equilibrado\") apresentam sufixo formador de advérbio: respectivamente, \"mente\" e \"ado\"." },
+        { "letter": "D", "text": "Ainda em \"[...] um elenco admiravelmente equilibrado em torno de um Wagner Moura assombroso.\", o termo destacado (\"assombroso\") formou-se por derivação parassintética, já que apresenta acréscimo de prefixo e de sufixo simultaneamente." },
+        { "letter": "E", "text": "Em \"Não passa vergonha diante de seu predecessor.\", o termo destacado (\"predecessor\") apresenta um prefixo indicador de anterioridade e um sufixo formador de substantivos e adjetivos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa cujo sentido - apresentado entre parênteses - esteja INCORRETO em relação à(s) sentença(s) destacada(s) em cada excerto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"É tão vasto o horizonte aberto por 'O Agente Secreto' que mais justo será fatiá-lo [...]\" (destacado: que mais justo será fatiá-lo) (Causa)." },
+        { "letter": "B", "text": "\"E, quanto mais é perseguido, maior, mais ameaçador, mais horrendo e furioso se torna.\" (destacado: quanto mais ... maior, mais ameaçador...) (Proporção)." },
+        { "letter": "C", "text": "\"E Marcelo, quando chega a Recife, logo no início do longa, vai para uma comunidade de pessoas que se dizem 'refugiadas'.\" (destacado: quando chega a Recife) (Tempo)." },
+        { "letter": "D", "text": "\"Ele trata da violência que ora é oficial, ora é particular [...]\" (destacado: ora é oficial, ora é) (Alternância)." },
+        { "letter": "E", "text": "\"Essa máquina infernal existia no passado e não deixou de existir no presente.\" (destacado: e não deixou de existir no presente) (Adição)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Analise os seguintes excertos:\n\nI. \"E Marcelo, quando chega a Recife, logo no início do longa, vai para uma comunidade de pessoas que se dizem 'refugiadas'.\".\nII. \"Muito pessoalmente, devo dizer que nunca me comoveu muito o prêmio do júri [...]. O prêmio foi dividido com 'Os Miseráveis', de Ladj Ly, que me parecia muito superior.\".\n\nSobre tais excertos, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em I, se, em vez de \"Recife\", a cidade apresentada fosse \"Olinda\", haveria crase em \"quando chega à Olinda\"." },
+        { "letter": "B", "text": "em II, o termo \"muito\" não funciona sintaticamente da mesma forma nas três ocorrências destacadas, já que, em cada uma delas, refere-se a uma classe de palavras distinta. São elas, respectivamente: advérbio, verbo e adjetivo." },
+        { "letter": "C", "text": "\"muito\", em II, tem função adverbial de intensificação nas três ocorrências destacadas e, no primeiro caso em específico, reforça que a opinião apresentada é profundamente particular." },
+        { "letter": "D", "text": "o trecho \"O prêmio foi dividido\", em II, pode ser reescrito como \"Dividiu-se o prêmio\", mantendo-se tanto o sujeito passivo quanto o direcionamento de foco e ênfase." },
+        { "letter": "E", "text": "as aspas usadas em \"refugiadas\" (I) e em \"Os Miseráveis\" (II) foram empregadas pela mesma razão." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "A Diretoria de Tecnologia da Informação da UNIRIO realizou um censo com 220 servidores sobre a utilização dos sistemas institucionais: SIE, SEI e AVA. A pesquisa revelou que todos os servidores utilizam pelo menos um desses três sistemas. Os dados coletados foram:\n\n• 120 utilizam o SIE;\n• 100 utilizam o SEI;\n• 80 utilizam o AVA;\n• 40 utilizam SIE e SEI;\n• 30 utilizam SIE e AVA;\n• 25 utilizam SEI e AVA.\n\nCom base nesses dados, o número de servidores que utilizam exatamente dois desses sistemas é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "40." },
+        { "letter": "B", "text": "50." },
+        { "letter": "C", "text": "60." },
+        { "letter": "D", "text": "70." },
+        { "letter": "E", "text": "80." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um departamento com 50 servidores, 30 falam inglês, 20 falam espanhol e 10 não falam nenhum desses idiomas. Ao sortear ao acaso um servidor desse departamento para uma bolsa de intercâmbio, qual é a probabilidade de ele falar apenas um desses idiomas?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "10%." },
+        { "letter": "B", "text": "12%." },
+        { "letter": "C", "text": "15%." },
+        { "letter": "D", "text": "40%." },
+        { "letter": "E", "text": "60%." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Um capital inicial C foi aplicado a juros compostos com uma taxa que faz o dinheiro dobrar em um período P. Após quantos desses períodos o montante será igual a 16 vezes o capital inicial?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "4." },
+        { "letter": "B", "text": "5." },
+        { "letter": "C", "text": "3." },
+        { "letter": "D", "text": "2." },
+        { "letter": "E", "text": "6." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Analise a validade do argumento:\n\nP1: Se há investimento, a pesquisa avança.\nP2: A pesquisa não avançou.\nConclusão: Logo, não houve investimento.\n\nEsse raciocínio é um exemplo de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "negação do antecedente." },
+        { "letter": "B", "text": "modus ponens." },
+        { "letter": "C", "text": "silogismo hipotético." },
+        { "letter": "D", "text": "modus tollens." },
+        { "letter": "E", "text": "contradição lógica." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Duas impressoras, \"A\" e \"B\", têm capacidades diferentes. A impressora \"A\" imprime 3 páginas enquanto a \"B\" imprime 2. Se a impressora \"A\" levar 40 minutos para imprimir um lote de documentos sozinha, quanto tempo a impressora \"B\" levará para imprimir o mesmo lote sozinha?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Aproximadamente 27 minutos." },
+        { "letter": "B", "text": "Entre 30 e 40 minutos." },
+        { "letter": "C", "text": "60 minutos." },
+        { "letter": "D", "text": "70 minutos." },
+        { "letter": "E", "text": "Mais de 80 minutos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Observe a relação entre os pares de palavras seguindo uma lógica posicional das letras:\n\nAMOR - ORAM\nCASO - SOCA\nLAMA - MALA\n\nSeguindo a mesma regra de transposição, a palavra RITO se transformará em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TRIO." },
+        { "letter": "B", "text": "TIRO." },
+        { "letter": "C", "text": "TROI." },
+        { "letter": "D", "text": "TIOR." },
+        { "letter": "E", "text": "TORI." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Uma caixa d'água abastece o prédio de determinada reitoria. Aberta a torneira A, a caixa enche em 4 horas. Aberta a torneira B, enche em 6 horas. Se houver um ralo C aberto, a caixa cheia esvazia em 12 horas. Se as torneiras A e B e o ralo C forem abertos simultaneamente com a caixa vazia, em quanto tempo ela ficará cheia?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 horas." },
+        { "letter": "B", "text": "3 horas." },
+        { "letter": "C", "text": "4 horas." },
+        { "letter": "D", "text": "5 horas." },
+        { "letter": "E", "text": "6 horas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um almoxarifado de limpeza, há dois tipos de solução desinfetante. A Solução A tem 20% de álcool puro e a Solução B tem 50% de álcool puro. Deseja-se obter 12 litros de uma mistura com concentração final de 30% de álcool. Respeitadas essas condições, a diferença entre as quantidades (em litros) da Solução A e da Solução B que serão utilizadas é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 litros." },
+        { "letter": "B", "text": "3 litros." },
+        { "letter": "C", "text": "4 litros." },
+        { "letter": "D", "text": "6 litros." },
+        { "letter": "E", "text": "8 litros." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Determine quantos anagramas (sequências de letras, com ou sem sentido) podem ser formados com a palavra UNIRIO e assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "360." },
+        { "letter": "B", "text": "120." },
+        { "letter": "C", "text": "180." },
+        { "letter": "D", "text": "210." },
+        { "letter": "E", "text": "720." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Um setor da UNIRIO possui uma pilha com 10 processos pendentes de análise, sendo 6 referentes a compras de material e 4 referentes à gestão de pessoal. Um servidor retira dessa pilha, aleatoriamente e de uma só vez, 3 processos para dar andamento. Qual é a probabilidade de que, entre os processos retirados, haja pelo menos um referente à gestão de pessoal?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1/6." },
+        { "letter": "B", "text": "2/6." },
+        { "letter": "C", "text": "3/6." },
+        { "letter": "D", "text": "5/6." },
+        { "letter": "E", "text": "7/12." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Uma servidora pública federal, além do seu salário, percebeu nos meses de julho a dezembro de 2025 valores a título de auxílio-moradia. Ao observar sua folha de pagamento, ela verificou que esses valores a mais recebidos não foram incorporadas aos seus vencimentos. Considerando essa situação e o que dispõe o Regime Jurídico dos Servidores Públicos Civis da União, Lei nº 8.112/1990, assinale a alternativa correta sobre o auxílio-moradia.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Trata-se de uma gratificação e deve ser incorporado ao vencimento ou provento." },
+        { "letter": "B", "text": "É considerado um adicional e deve ser incorporado ao vencimento ou provento." },
+        { "letter": "C", "text": "Por ser uma indenização, o auxílio-moradia não se incorpora ao vencimento ou provento." },
+        { "letter": "D", "text": "É uma gratificação, quando o auxílio-moradia é pago por período indeterminado, portanto não deve ser incorporado ao vencimento ou provento." },
+        { "letter": "E", "text": "Por ser uma indenização de ajuda de custo, o auxílio-moradia deve ser incorporado ao vencimento ou provento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Analise as seguintes práticas dolosas:\n\nI. revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado;\nII. celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária, ou sem observar as formalidades previstas na lei;\nIII. frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros;\nIV. revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço;\nV. frustrar a licitude de processo licitatório ou de processo seletivo para celebração de parcerias com entidades sem fins lucrativos, ou dispensá-los indevidamente, acarretando perda patrimonial efetiva.\n\nNos termos da Lei nº 8.429/1992, caracterizam atos de improbidade administrativa que atentam contra os princípios da administração pública",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas I, III e IV." },
+        { "letter": "B", "text": "apenas II, IV e V." },
+        { "letter": "C", "text": "apenas I, II e III." },
+        { "letter": "D", "text": "apenas III, IV e V." },
+        { "letter": "E", "text": "apenas I, II e IV." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Geral de Proteção de Dados (LGPD), Lei nº 3.709/2018, dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural. Com base no que prevê a LGPD, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O controlador e o operador não estão obrigados a manter registro das operações de tratamento de dados pessoais que realizarem, ainda que com base no legítimo interesse." },
+        { "letter": "B", "text": "O operador deverá realizar o tratamento segundo as instruções fornecidas pelo controlador, que verificará a observância das próprias instruções e das normas sobre a matéria." },
+        { "letter": "C", "text": "A autoridade nacional poderá determinar ao controlador que elabore relatório de impacto à proteção de dados pessoais, exceto de dados sensíveis, referente a suas operações de tratamento de dados." },
+        { "letter": "D", "text": "É do controlador, e não do operador, a responsabilidade de reparar os danos causados a outrem, em razão do exercício de atividade de tratamento de dados pessoais." },
+        { "letter": "E", "text": "A transferência internacional de dados pessoais é vedada, devido a dificuldades de fiscalização do tratamento de dados, que será realizada em país estrangeiro." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Acerca dos deveres e direitos individuais e coletivos previstos na Constituição Federal de 1988, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "É livre a manifestação do pensamento e a proteção ao anonimato." },
+        { "letter": "B", "text": "As associações só poderão ser compulsoriamente dissolvidas e ter suas atividades suspensas por decisão administrativa de última instância ou decisão judicial, exigindo-se, no segundo caso, o trânsito em julgado." },
+        { "letter": "C", "text": "No caso de perigo, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização prévia como indenização de eventuais danos." },
+        { "letter": "D", "text": "a pena será cumprida em estabelecimentos distintos, de acordo com a preferência pessoal do apenado." },
+        { "letter": "E", "text": "o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor público federal cometeu ato de improbidade administrativa previsto na Lei nº 8.429/1992. Esse fato ocorreu no mês de junho de 2018, e, em dezembro de 2025, o processo administrativo para apuração dos ilícitos ainda não havia se encerrado. Considerando o disposto na referida lei, assinale a alternativa correta em relação à prescrição.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Como houve a instauração de processo administrativo para apuração do ato de improbidade, não corre o prazo prescricional." },
+        { "letter": "B", "text": "Não existe prazo prescricional para a aplicação das sanções previstas na lei, por se tratar de ato praticado em 2018." },
+        { "letter": "C", "text": "O prazo prescricional é de 5 (cinco) anos contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência." },
+        { "letter": "D", "text": "O processo administrativo suspende o curso do prazo prescricional por, no máximo, 180 (cento e oitenta) dias corridos." },
+        { "letter": "E", "text": "Durante o curso do processo administrativo, haverá a interrupção do prazo prescricional, iniciando-se nova contagem ao fim do processo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Agência Nacional X aplicou uma sanção administrativa pecuniária ao servidor aposentado Roberto, após processo administrativo disciplinar. Roberto foi devidamente cientificado da decisão em 11 de agosto de 2025, uma segunda-feira. Inconformado, Roberto apresentou recurso administrativo no dia 26 de agosto de 2025, uma terça-feira, sustentando ilegalidade na fundamentação da penalidade e pedindo efeito suspensivo, sob o argumento de que a cobrança poderia lhe gerar prejuízo econômico grave e imediato. Recebido o recurso, a autoridade que proferiu a decisão deixou de reconsiderá-la e remeteu os autos à autoridade superior. No mesmo prazo, outro interessado, uma associação de pensionistas que alegava possível repercussão coletiva, requereu a juntada de razões recursais, afirmando possuir legitimidade para recorrer de decisões que afetassem direitos difusos e coletivos. No decurso do período entre os dias 11 de agosto de 2025 e 26 de agosto de 2025, deve ser considerado que não existiram feriados locais. Com base na Lei nº 9.784/1999, assinale a alternativa correta sobre a situação descrita.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O recurso de Roberto é tempestivo, pois, salvo disposição legal específica, o prazo para interposição é de 15 (quinze) dias, contados da ciência da decisão." },
+        { "letter": "B", "text": "A autoridade competente para decidir o recurso pode confirmar, modificar, anular ou revogar a decisão recorrida, mas, se disso puder resultar agravamento da situação de Roberto, ele deverá ser previamente cientificado para apresentar alegações." },
+        { "letter": "C", "text": "A associação de pensionistas não possui legitimidade para participar, pois somente os titulares do direito discutido podem interpor recurso administrativo." },
+        { "letter": "D", "text": "O pedido de efeito suspensivo deve ser negado, pois a lei proíbe expressamente que recurso administrativo tenha efeito suspensivo, mesmo em hipóteses excepcionais." },
+        { "letter": "E", "text": "Ainda que o recurso fosse intempestivo, a Administração estaria proibida de revisar o ato sancionador de ofício, pois a preclusão administrativa impede qualquer revisão posterior." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o texto da Constituição Federal de 1988, o servidor público estável só perderá o cargo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "mediante processo disciplinar; após notificação extrajudicial e transcurso do prazo de resposta; ou mediante sentença judicial transitada em julgado." },
+        { "letter": "B", "text": "mediante sentença judicial transitada em julgado; diante de decisão colegiada de órgão administrativo, assegurado o contraditório e a ampla defesa; ou após a finalização do inquérito civil assegurada a ampla defesa." },
+        { "letter": "C", "text": "diante de processo administrativo disciplinar que apure falta grave ou reincidente, após notificação formal do servidor para regularização; mediante sentença judicial transitada em julgado; ou após determinação da junta médica oficial." },
+        { "letter": "D", "text": "após processo disciplinar, assegurada a ampla defesa em todas as fases; mediante processo judicial; ou mediante ordem superior hierárquica, com a devida justificativa prévia fundamentada." },
+        { "letter": "E", "text": "em virtude de sentença judicial transitada em julgado; mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa; ou mediante processo administrativo em que lhe seja assegurada ampla defesa." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Uma servidora pública federal, lotada em uma instituição de ensino, acessou a base de dados interna da instituição e consultou o cadastro de um aluno para obter informações sobre o endereço dele. A razão da consulta é o ajuizamento de ação da servidora em face do aluno para receber indenização de danos materiais de acidente de trânsito que envolvia as partes. Considerando o que dispõe a Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, a conduta da servidora",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "configura violação à LGPD, tendo em vista que a finalidade da consulta foi para uso particular e não para o uso das atividades da instituição de ensino." },
+        { "letter": "B", "text": "não caracteriza infração à LGPD, pois ela possui acesso autorizado ao sistema e, portanto, pode consultar os dados armazenados." },
+        { "letter": "C", "text": "configura um ato de improbidade, mas não uma violação da LGPD, sendo passível de advertência escrita." },
+        { "letter": "D", "text": "não apresenta irregularidade por se tratar de acesso à informação de sistema ao qual está autorizada e para fim específico de ajuizamento de ação reparatória, sendo esse um justo motivo." },
+        { "letter": "E", "text": "não é punível, em razão de inexistir prejuízo concreto para o aluno, que forneceu livremente seus dados para a instituição de ensino." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base no que dispõe a Lei nº 12.527/2011, que trata sobre os procedimentos a serem observados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, com o fim de garantir o acesso a informações previsto na Constituição Federal de 1988, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) No caso de indeferimento de acesso a informações ou às razões da negativa do acesso, poderá o interessado interpor recurso contra a decisão no prazo de 15 (quinze) dias a contar da sua ciência, dirigido à autoridade hierarquicamente superior que exarou a decisão impugnada, que deverá se manifestar no prazo de 10 (dez) dias.\n( ) A informação em poder dos órgãos e entidades públicas, observado o seu teor e em razão de sua imprescindibilidade à segurança da sociedade ou do Estado, poderá ser classificada como ultrassecreta, secreta ou reservada, podendo ficar restrita por 25 (vinte e cinco) anos se ultrassecreta, por 15 (quinze) anos se secreta e por 5 (cinco) anos se reservada.\n( ) As informações que puderem colocar em risco a segurança do Presidente e Vice-Presidente da República e respectivos cônjuges e filhos(as) serão classificadas como reservadas e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição.\n( ) A classificação do sigilo de informações no âmbito da administração pública federal é de competência, no grau de ultrassecreto, do Presidente e do Vice-Presidente da República, dos Ministros de Estado e das autoridades com as mesmas prerrogativas e dos titulares de autarquias, fundações ou empresas públicas e sociedades de economia mista.\n( ) As informações relativas à intimidade, vida privada, honra e imagem das pessoas terão seu acesso restrito, pelo prazo máximo de 100 (cem) anos a contar da sua data de produção, a agentes públicos legalmente autorizados e à pessoa a que elas se referirem, salvo previsão legal ou consentimento expresso da pessoa a que elas se referirem.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - V - F - F." },
+        { "letter": "B", "text": "F - V - F - V - F." },
+        { "letter": "C", "text": "F - F - V - V - F." },
+        { "letter": "D", "text": "F - V - V - F - V." },
+        { "letter": "E", "text": "V - V - F - F - V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base no que dispõe o Decreto nº 1.171/1994, que aprova o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, assinale a alternativa que NÃO apresenta uma regra deontológica prevista no referido código.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O servidor que trabalha em harmonia com a estrutura organizacional, respeitando seus colegas e cada concidadão, colabora e de todos pode receber colaboração, pois sua atividade pública é a grande oportunidade para o crescimento e o engrandecimento da Nação." },
+        { "letter": "B", "text": "Toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, o que quase sempre conduz à desordem nas relações humanas." },
+        { "letter": "C", "text": "A função pública deve ser tida como exercício profissional, contudo não se integra na vida particular de cada servidor público, não podendo os fatos e atos verificados na conduta do dia a dia em sua vida privada acrescer ou diminuir o seu bom conceito na vida funcional." },
+        { "letter": "D", "text": "O trabalho desenvolvido pelo servidor público perante a comunidade deve ser entendido como acréscimo ao seu próprio bem-estar, já que, como cidadão, integrante da sociedade, o êxito desse trabalho pode ser considerado como seu maior patrimônio." },
+        { "letter": "E", "text": "A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "A respeito do uso de ferramentas de Inteligência Artificial (IA) para auxiliar na elaboração de textos, relatórios ou estudos, uma prática ética fundamental ao usuário é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utilizar a IA como fonte primária do conteúdo, desde que o resultado final esteja tecnicamente correto, dispensando validação humana." },
+        { "letter": "B", "text": "utilizar a IA sem declarar seu uso, desde que não haja reprodução literal de textos protegidos por direitos autorais." },
+        { "letter": "C", "text": "utilizar a IA como instrumento de apoio, mantendo a responsabilidade humana pelo conteúdo final." },
+        { "letter": "D", "text": "utilizar a IA livremente sem necessidade de avaliar riscos, desde que não haja intenção de causar danos." },
+        { "letter": "E", "text": "inserir indiscriminadamente dados privados e sensíveis nas ferramentas de IA sempre que isso aumentar a precisão das respostas obtidas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Uma das alterações mais notáveis na usabilidade da Barra de Tarefas do Windows 11 foi a reorganização da Área de Notificação localizada no canto inferior direito. Sobre a interação com esses ícones, sem o uso de atalhos de teclado, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os ícones de rede (Wi-Fi/Ethernet), volume e bateria foram unificados em um botão interativo. Ao clicar com o botão esquerdo do mouse sobre qualquer um desses ícones, o sistema abre o painel de Configurações Rápidas, permitindo ajustar o brilho da tela, o volume e as conexões em um só lugar." },
+        { "letter": "B", "text": "Ao clicar sobre o campo de data e hora na Barra de Tarefas, o sistema exibe apenas o calendário mensal, tendo sido removida a visualização das notificações de aplicativos." },
+        { "letter": "C", "text": "O ícone de Microfone, que aparece na área de notificação quando um aplicativo está capturando áudio, serve apenas como alerta visual, não permitindo nenhuma interação ou acesso às configurações de privacidade ao ser clicado." },
+        { "letter": "D", "text": "Para acessar as propriedades de som e alterar o dispositivo de saída de áudio, o usuário deve obrigatoriamente abrir o Painel de Controle, pois a Barra de Tarefas não oferece mais o controle de mixer de volume." },
+        { "letter": "E", "text": "O botão \"Mostrar área de trabalho\", tradicionalmente localizado na extremidade mais à direita da Barra de Tarefas (após o relógio), foi permanentemente removido no Windows 11, exigindo que o usuário minimize as janelas uma a uma manualmente." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Ao finalizar o relatório mensal de atividades, você organizou em uma planilha todos os registros de sua rotina de trabalho. Nessa planilha, cada linha corresponde a um dia do mês, e, na coluna B, foram registrados os diferentes status de atuação diária, conforme se verifica a seguir:\n{{img:0}}\nPara compor o resumo mensal, é necessário contabilizar quantos dias foram trabalhados em \"Home Office\", utilizando apenas os dados presentes na coluna B. Considerando o uso do Microsoft Excel 365 (em português), qual função é adequada para realizar essa tarefa?",
+      "images": [
+        {
+          "src": "/data/exams/aocp-unirio-190-2025-analista-ti/assets/q43-planilha.png",
+          "alt": "Planilha do Excel com colunas A (Data), B (Justificativa) e C (Horas trabalhadas) de 1 a 9 de dezembro de 2025",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "CORRESP" },
+        { "letter": "B", "text": "CONT.SE" },
+        { "letter": "C", "text": "PROCX" },
+        { "letter": "D", "text": "SOMASE" },
+        { "letter": "E", "text": "CLASSIFICAR" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O navegador Google Chrome é amplamente utilizado na administração pública devido à sua compatibilidade com sistemas web, sincronização com serviços em nuvem e interface intuitiva. Considerando o seu funcionamento em uma instalação padrão, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A barra de endereços, denominada Omnibox, possui função híbrida: ela permite tanto a digitação direta de URLs quanto a realização de pesquisas." },
+        { "letter": "B", "text": "O navegador possui um visualizador nativo de arquivos PDF, permitindo ao usuário abrir, visualizar e imprimir documentos nesse formato diretamente na aba de navegação, sem a necessidade de instalar leitores externos." },
+        { "letter": "C", "text": "O modo de Navegação Anônima tem como função principal impedir que o Chrome salve o histórico de navegação, mas não garante anonimato perante o provedor de internet ou administradores de rede corporativa." },
+        { "letter": "D", "text": "O recurso de tradução integrado é capaz de detectar automaticamente quando uma página está escrita em um idioma diferente do sistema operacional e oferecer, através de uma barra ou ícone, a tradução instantânea do conteúdo para o português." },
+        { "letter": "E", "text": "Para utilizar o Google Chrome, é obrigatório que o usuário realize o login com uma Conta Google (Gmail) logo na primeira inicialização. Caso contrário, o navegador bloqueará o acesso a sites externos por motivos de segurança." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Ao acessar serviços online que exijam o envio de informações sigilosas, como dados bancários, senhas ou números de cartão de crédito, é essencial garantir que a página utilize uma conexão segura (HTTPS). Para isso, os navegadores exibem indicadores visuais que permitem ao usuário confirmar rapidamente se a comunicação está protegida. Tendo isso em vista, assinale a alternativa que apresenta corretamente esse indicativo de segurança.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O endereço começa com \"https://\" e aparece um cadeado fechado na barra de endereço." },
+        { "letter": "B", "text": "O endereço começa apenas com \"http://\", pois o HTTPS não é exibido ao usuário." },
+        { "letter": "C", "text": "O navegador mostra um cadeado com um X vermelho, indicando que está tudo seguro." },
+        { "letter": "D", "text": "A segurança só é garantida quando o endereço é digitado manualmente no navegador." },
+        { "letter": "E", "text": "A barra de endereço fica vermelha, indicando que não há risco para os dados enviados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe responsável pela manutenção de um sistema legado precisa realizar alterações em módulos altamente acoplados, nos quais pequenas modificações geram efeitos inesperados em componentes não relacionados. Considerando métodos e práticas da engenharia de software, qual abordagem contribui para reduzir esse comportamento e favorecer ciclos de manutenção mais previsíveis?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Implementar correções no módulo onde o defeito foi identificado, evitando revisões estruturais para não aumentar o tempo de manutenção." },
+        { "letter": "B", "text": "Aumentar o número de testes manuais exploratórios, pois esses testes substituem a necessidade de revisões estruturais no código legado." },
+        { "letter": "C", "text": "Aplicar refatorações estruturais orientadas à redução de dependências, promovendo modularidade e diminuindo o impacto colateral de alterações." },
+        { "letter": "D", "text": "Adotar versionamento semântico para os módulos alterados, pois isso garante o isolamento das modificações e reduz o acoplamento no sistema." },
+        { "letter": "E", "text": "Priorizar manutenções corretivas antes das adaptativas ou perfectivas, assegurando que o sistema permaneça estável ao longo do tempo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a manutenção de um sistema acadêmico interno, a equipe de TI de uma instituição federal identificou inconsistências em regras de negócio relacionadas ao cálculo de carga horária dos alunos. Para organizar o trabalho e reduzir retrabalhos, o coordenador solicitou que o time adotasse um método estruturado para registrar, discutir e documentar as atividades necessárias, assegurando que todos compreendessem o fluxo de trabalho e as ações a serem executadas. Considerando práticas reconhecidas de engenharia de software, o método que atende a essa necessidade é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o uso de um quadro Kanban para visualizar o fluxo das atividades e acompanhar o andamento das tarefas." },
+        { "letter": "B", "text": "a criação de logs internos do servidor para registrar automaticamente alterações na carga horária." },
+        { "letter": "C", "text": "a implementação de triggers no banco de dados para avisar sobre inconsistências antes da gravação." },
+        { "letter": "D", "text": "a substituição das regras do sistema por módulos externos com documentação robusta." },
+        { "letter": "E", "text": "a ampliação imediata da equipe de TI com estagiários e residentes para apoiar todas as atividades." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um arquiteto de software está revisando o design de uma aplicação corporativa e identificou a necessidade de aplicar padrões de projeto GoF para resolver problemas específicos de acoplamento e coesão. Assinale a alternativa que NÃO descreve adequadamente um uso coerente desses padrões no desenvolvimento de sistemas.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Utilizar o padrão Strategy para alternar, em tempo de execução, algoritmos distintos de cálculo sem alterar o código que invoca essas operações." },
+        { "letter": "B", "text": "Empregar o padrão Factory Method para permitir que subclasses decidam qual tipo concreto de objeto será criado, mantendo o código cliente desacoplado das classes concretas." },
+        { "letter": "C", "text": "Adotar o padrão Adapter para integrar componentes legados com interfaces incompatíveis, convertendo chamadas sem modificar o código existente." },
+        { "letter": "D", "text": "Aplicar o padrão Observer para notificar dinamicamente diversos módulos quando mudanças ocorrerem em um estado monitorado." },
+        { "letter": "E", "text": "Implementar o padrão Singleton para garantir que múltiplas instâncias independentes de um mesmo objeto coexistam e sejam acessadas simultaneamente em diferentes contextos da aplicação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de Analistas de TI de uma instituição federal está revisando a arquitetura de um sistema de gestão acadêmica que apresenta lentidão nas operações de matrícula. Durante a análise, a equipe verificou que múltiplos módulos da aplicação acessam diretamente as regras de negócio implementadas na camada de apresentação, e os serviços responsáveis pelo processamento estão distribuídos de maneira inconsistente entre cliente e servidor. O tech lead solicita uma revisão arquitetural que garanta organização das responsabilidades, isolamento das regras de negócio e controle adequado das interações entre camadas. Considerando princípios de arquiteturas multicamadas e cliente-servidor, assinale a alternativa que apresenta a abordagem que atende ao problema identificado.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Transferir toda a lógica de negócio para o cliente, reduzindo requisições ao servidor e simplificando as camadas internas da aplicação." },
+        { "letter": "B", "text": "Reestruturar o sistema para que a lógica de negócio permaneça isolada em uma camada intermediária, mediando as requisições entre apresentação e persistência." },
+        { "letter": "C", "text": "Integrar diretamente a camada de apresentação com o banco de dados, evitando o uso de serviços intermediários e reduzindo o acoplamento entre módulos." },
+        { "letter": "D", "text": "Implementar serviços independentes executados diretamente no servidor web, eliminando a necessidade de camadas separadas de lógica e persistência." },
+        { "letter": "E", "text": "Duplicar partes da lógica de negócio entre cliente e servidor para reduzir gargalos de processamento distribuído e agilizar a resposta para o usuário." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o desenvolvimento de um novo módulo de atendimento interno, a equipe de TI precisa identificar como os usuários realizam suas atividades diárias, quais informações consultam e quais dificuldades enfrentam ao usar o sistema atual. O analista responsável opta por observar diretamente o ambiente de trabalho para compreender o fluxo real das operações. Com base no exposto, assinale a alternativa que apresenta a técnica de levantamento que está sendo utilizada.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Criação de histórias que descrevem como o sistema será usado." },
+        { "letter": "B", "text": "Questionário distribuído aos usuários." },
+        { "letter": "C", "text": "Reuniões intensivas com usuários e desenvolvedores." },
+        { "letter": "D", "text": "Observação direta das atividades." },
+        { "letter": "E", "text": "Prototipação de telas para validação inicial." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de análise e verificação de requisitos, diversos critérios podem ser utilizados para avaliar a qualidade do conteúdo registrado. Considerando esse contexto, assinale a alternativa que NÃO corresponde a uma verificação adequada de requisitos.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Conferir se os requisitos estão compreensíveis para usuários e desenvolvedores." },
+        { "letter": "B", "text": "Avaliar se cada requisito possui consistência interna, sem contradições." },
+        { "letter": "C", "text": "Aceitar requisitos muito semelhantes para agilizar o desenvolvimento inicial do projeto." },
+        { "letter": "D", "text": "Verificar se os requisitos apresentam possibilidade de teste e validação futura." },
+        { "letter": "E", "text": "Revisar se há alinhamento entre requisitos funcionais e os objetivos do sistema." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A respeito do Test-Driven Development (TDD), informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O TDD segue um ciclo curto que envolve escrever um teste, fazê-lo falhar e implementar o código mínimo.\n( ) No TDD, os testes podem ser utilizados como documentação viva do comportamento esperado do código.\n( ) O TDD recomenda que o desenvolvedor escreva apenas o código suficiente para fazer o teste passar.\n( ) A utilização de TDD elimina totalmente a necessidade de testes automatizados adicionais no projeto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - V - F." },
+        { "letter": "B", "text": "V - F - V - F." },
+        { "letter": "C", "text": "F - V - V - V." },
+        { "letter": "D", "text": "V - V - F - V." },
+        { "letter": "E", "text": "F - V - V - F." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a análise de um módulo de autenticação, a equipe identificou trechos de código com responsabilidades misturadas, nomes pouco descritivos, funções extensas e duplicidade de regras de validação. O tech lead decidiu que as melhorias deveriam ocorrer sem alterar o comportamento externo do software, garantindo que o módulo permanecesse funcional durante as modificações. A equipe de testes já possui uma suíte ampla e automatizada para detectar qualquer desvio. Considerando boas práticas de refatoração, assinale a alternativa que apresenta a abordagem que se alinha ao objetivo descrito.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Reescrever o módulo por completo, substituindo todas as funções antigas e desconsiderando a estrutura atual do código." },
+        { "letter": "B", "text": "Alterar a lógica de autenticação para otimizar desempenho, mesmo que o comportamento observável do módulo seja modificado." },
+        { "letter": "C", "text": "Criar novos métodos e remover os existentes sem executar a suíte de testes, limitando-se a verificações manuais." },
+        { "letter": "D", "text": "Incorporar novas funcionalidades ao módulo, aproveitando a oportunidade para modificar a lógica de autenticação." },
+        { "letter": "E", "text": "Aplicar melhorias estruturais graduais e utilizando a suíte automatizada para validar cada alteração." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um Message Broker oferece diversos recursos que auxiliam a comunicação assíncrona entre sistemas distribuídos. Considerando esse contexto, são características associadas a um Message Broker, EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "roteamento de mensagens entre produtores e consumidores com base em filas ou tópicos." },
+        { "letter": "B", "text": "armazenamento definitivo de dados para consultas complexas, como em um sistema de banco de dados." },
+        { "letter": "C", "text": "garantia de entrega assíncrona, mesmo quando o consumidor está temporariamente indisponível." },
+        { "letter": "D", "text": "suporte a padrões de distribuição, como publish/subscribe, permitindo múltiplos consumidores." },
+        { "letter": "E", "text": "intermediação entre aplicações desacopladas, reduzindo dependências diretas entre serviços." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação ao uso do Git, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O comando git clone cria uma cópia completa do repositório remoto, incluindo todo o histórico de commits.\n( ) O comando git commit registra alterações no repositório local, mas não envia nada automaticamente para o repositório remoto.\n( ) O comando git merge integra o histórico de outra branch à branch atual, preservando os commits originais.\n( ) O comando git pull atualiza o repositório local trazendo alterações do repositório remoto, sem realizar merge automaticamente.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F - V." },
+        { "letter": "B", "text": "V - F - V - F." },
+        { "letter": "C", "text": "F - V - V - F." },
+        { "letter": "D", "text": "V - V - V - F." },
+        { "letter": "E", "text": "F - F - V - V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a análise de um script desenvolvido para automatizar consultas em um banco de dados, um analista percebe que determinadas operações estão produzindo erros intermitentes relacionados ao acesso a índices inexistentes em listas. Para investigar o problema, ele revisa o código e encontra trechos que manipulam coleções heterogêneas sem validações prévias, o que exige o uso adequado dos mecanismos de tratamento de exceções da linguagem. Considerando as funcionalidades de Python, assinale a alternativa que apresenta uma forma correta de capturar exceções desse tipo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Usar apenas except: sem especificar o tipo da exceção, garantindo que erros de índice sejam corrigidos silenciosamente." },
+        { "letter": "B", "text": "Declarar uma função com o comando handle IndexError, que intercepta automaticamente qualquer erro de índice." },
+        { "letter": "C", "text": "Criar uma estrutura monitor IndexError: para registrar e ignorar exceções durante a execução." },
+        { "letter": "D", "text": "Utilizar um bloco try seguido de except IndexError, tratando especificamente o erro de acesso a índices inválidos." },
+        { "letter": "E", "text": "Encapsular toda a manipulação de listas dentro de uma classe decorada com @exception_safe, que impede falhas de execução." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre XML e JSON, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) JSON utiliza estruturas baseadas em pares chave-valor, enquanto XML utiliza marcações hierárquicas definidas por elementos e atributos.\n( ) JSON permite comentários nativamente, seguindo padrão semelhante ao de linguagens como JavaScript.\n( ) XML possui suporte à validação por meio de esquemas como XML Schema (XSD), permitindo verificar estrutura e tipos de dados.\n( ) JSON não exige aspas para identificar nomes de chaves, desde que não contenham caracteres especiais.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - F - V." },
+        { "letter": "B", "text": "F - V - V - V." },
+        { "letter": "C", "text": "F - F - V - F." },
+        { "letter": "D", "text": "V - V - V - F." },
+        { "letter": "E", "text": "V - F - V - F." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Referente a comandos SQL, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O comando DELETE remove linhas de uma tabela, podendo ser condicionado por cláusula WHERE.\n( ) O comando TRUNCATE é uma operação DML que remove dados selecionados pela cláusula WHERE.\n( ) O comando JOIN permite combinar registros de duas ou mais tabelas com base em colunas relacionadas.\n( ) O comando GROUP BY agrupa registros e pode ser utilizado em conjunto com funções agregadoras, como SUM e COUNT.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F - V." },
+        { "letter": "B", "text": "F - F - V - V." },
+        { "letter": "C", "text": "V - F - F - F." },
+        { "letter": "D", "text": "F - V - V - F." },
+        { "letter": "E", "text": "V - F - V - V." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de TI responsável pela infraestrutura de sistemas acadêmicos observou que o servidor que executa um serviço de processamento intensivo apresenta períodos de grande oscilação no tempo de resposta. A análise do monitoramento revelou que processos menos prioritários estavam ocupando o processador por longos intervalos, impedindo que tarefas críticas fossem escalonadas de forma adequada. O administrador do sistema decidiu ajustar a política de escalonamento para garantir que processos essenciais recebam mais atenção do processador, sem prejudicar completamente a execução de demais processos. Considerando práticas relacionadas ao gerenciamento de processadores em sistemas operacionais, uma abordagem adequada ao cenário descrito é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permitir que o kernel distribua o tempo de CPU de forma aleatória entre todos os processos." },
+        { "letter": "B", "text": "alterar o mecanismo de time slicing para permitir que cada processo utilize a CPU pelo mesmo intervalo fixo." },
+        { "letter": "C", "text": "criar política de escalonamento baseada em prioridades dinâmicas." },
+        { "letter": "D", "text": "configurar o sistema para executar os processos críticos, suspendendo indefinidamente os demais." },
+        { "letter": "E", "text": "forçar que todos os processos sejam executados em modo cooperativo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de TI identificou que o número de acessos ao portal institucional aumentou significativamente durante períodos de matrícula. Para evitar indisponibilidade, deve-se ajustar o balanceamento de carga desse servidor. Considerando práticas relacionadas ao balanceamento de carga em ambientes clusterizados, assinale a alternativa que descreve a abordagem correta nesse contexto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Criar uma cópia completa do portal em cada computador do usuário, eliminando a necessidade de servidores de aplicação." },
+        { "letter": "B", "text": "Configurar um único servidor para atender todas as requisições, reduzindo a complexidade da infraestrutura." },
+        { "letter": "C", "text": "Concentrar o processamento apenas no servidor com maior capacidade, utilizando os demais apenas como reserva." },
+        { "letter": "D", "text": "Distribuir requisições entre múltiplos servidores para melhorar desempenho e disponibilidade do serviço." },
+        { "letter": "E", "text": "Encaminhar todas as requisições para o mesmo servidor até que ele atinja seu limite máximo de processamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de TI está avaliando dois servidores web amplamente utilizados no mercado: Apache HTTP Server e NGINX. Durante a análise, a equipe buscou identificar características básicas de cada um para auxiliar na escolha da tecnologia mais adequada para hospedar aplicações institucionais. Considerando conceitos sobre Apache e NGINX, assinale a alternativa que apresenta uma característica correta sobre esses servidores.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O NGINX utiliza arquitetura orientada a eventos, permitindo lidar com muitas conexões simultâneas com uso reduzido de recursos." },
+        { "letter": "B", "text": "O Apache exige que cada conexão estabelecida com o servidor crie um novo processo exclusivo, independentemente do modo de operação." },
+        { "letter": "C", "text": "O NGINX funciona como servidor web estático, não podendo atuar como proxy reverso." },
+        { "letter": "D", "text": "O Apache opera no modo multiprocessos, não oferecendo módulos configuráveis de funcionamento." },
+        { "letter": "E", "text": "O NGINX e o Apache podem ser executados em sistemas UNIX-like, não havendo suporte nativo para sistemas Windows." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma instituição federal está avaliando alternativas para modernizar seu ambiente de TI, reduzindo custos de infraestrutura física e ampliando a capacidade de atender picos de demanda durante períodos como matrículas e inscrições. A equipe de analistas de TI identificou que mover parte dos sistemas para uma solução de computação em nuvem permitiria maior elasticidade e agilidade no provisionamento de recursos. Considerando os fundamentos de computação em nuvem, qual benefício está diretamente associado ao cenário descrito?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A possibilidade de padronizar plataformas de desenvolvimento para facilitar a portabilidade de aplicações entre diferentes ambientes computacionais." },
+        { "letter": "B", "text": "A redução do tempo necessário para disponibilização de novos ambientes de teste e desenvolvimento, permitindo acelerar o ciclo de vida de software." },
+        { "letter": "C", "text": "A capacidade de alocar e liberar recursos sob demanda, aumentando ou reduzindo capacidade conforme necessidade." },
+        { "letter": "D", "text": "A otimização na utilização das memórias, primária e secundária, ao compartilhar áreas comuns para várias aplicações diferentes." },
+        { "letter": "E", "text": "A possibilidade de utilizar modelos de serviço como Multicamadas e Cliente-Servidor em ambientes governamentais." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma instituição federal planeja migrar seu ambiente de arquivos para uma solução corporativa de armazenamento a fim de melhorar a disponibilidade, facilitar o compartilhamento entre equipes e permitir expansão conforme o volume de documentos cresce. Durante a análise, a equipe de TI avaliou diferentes tecnologias e percebeu que algumas soluções oferecem acesso a arquivos por meio de protocolos de rede, enquanto outras fornecem blocos de armazenamento diretamente para servidores virtuais ou físicos. Considerando os conceitos de storage, assinale a alternativa que apresenta corretamente uma solução que entrega armazenamento no formato de blocos para os servidores.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Implementação de um repositório de arquivos baseado em DAS com interface web." },
+        { "letter": "B", "text": "Sistema de armazenamento simples baseado em dispositivos locais no servidor." },
+        { "letter": "C", "text": "Serviço NAS, acessado por protocolos como NFS ou SMB." },
+        { "letter": "D", "text": "Utilização de um compartilhamento de rede simples configurado em um servidor Windows." },
+        { "letter": "E", "text": "Solução SAN em blocos conectados aos servidores por rede dedicada." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos princípios da segurança da informação, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Confidencialidade refere-se à garantia de que somente pessoas autorizadas podem acessar determinadas informações.\n( ) Integridade está relacionada à proteção das informações contra modificações não autorizadas, preservando sua exatidão e completude.\n( ) Disponibilidade garante que a informação esteja acessível ao ser requisitada pelas partes autorizadas, sem interrupções indevidas.\n( ) Não repúdio assegura que um usuário possa negar legitimamente ter realizado uma ação ou transação, caso a operação não tenha sido devidamente registrada.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F - V." },
+        { "letter": "B", "text": "F - V - V - F." },
+        { "letter": "C", "text": "V - V - V - F." },
+        { "letter": "D", "text": "V - F - V - V." },
+        { "letter": "E", "text": "F - F - V - F." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o período de matrículas de uma universidade, o sistema acadêmico apresentou falhas intermitentes, impedindo alunos de concluírem suas solicitações. A equipe de TI recebeu diversos chamados e identificou que o problema estava impactando diretamente a entrega do serviço. O supervisor determinou que a equipe priorizasse a restauração rápida da operação normal, seguindo os procedimentos formais do processo de gerenciamento de incidentes. Considerando boas práticas de gerenciamento de incidentes, qual ação está alinhada ao procedimento adequado para esse cenário?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Identificar, registrar e classificar o incidente, trabalhando para restaurar o serviço e mantendo a comunicação com os usuários afetados." },
+        { "letter": "B", "text": "Abrir uma solicitação de mudança emergencial e iniciar imediatamente modificações estruturais no sistema." },
+        { "letter": "C", "text": "Direcionar o incidente para a equipe de problemas antes do registro formal, para que a causa raiz seja analisada imediatamente." },
+        { "letter": "D", "text": "Encerrar automaticamente o incidente após o primeiro contato com o usuário, para forçar que o problema seja resolvido." },
+        { "letter": "E", "text": "Adiar o tratamento do incidente até que todas as solicitações de serviço pendentes sejam concluídas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma instituição federal possui diversos sistemas internos acessados por servidores distribuídos em diferentes sub-redes privadas. Para otimizar o uso de endereços IPv4 públicos e permitir que múltiplos servidores acessem a internet utilizando um único endereço público, a equipe de infraestrutura configurou um roteador intermediário para realizar a tradução entre endereços internos e externos. Considerando o cenário descrito, qual funcionalidade do NAT está sendo utilizada?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Tradução estática de endereços, mapeando permanentemente um IP privado para um IP público distinto para cada serviço." },
+        { "letter": "B", "text": "NAT reverso, direcionando requisições recebidas da internet para servidores internos específicos, sem compartilhamento de IP." },
+        { "letter": "C", "text": "Tradução por encapsulamento, alterando o protocolo utilizado para comunicação entre redes internas e externas." },
+        { "letter": "D", "text": "NAT dinâmico com sobrecarga (PAT), permitindo que vários endereços privados utilizem simultaneamente um único endereço público por meio da diferenciação de portas." },
+        { "letter": "E", "text": "NAT hierárquico, dividindo automaticamente os blocos de rede pública entre várias sub-redes privadas distintas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma instituição federal está modernizando seus sistemas internos para permitir que diferentes departamentos possam acessar funcionalidades comuns - como consulta de dados cadastrais, verificação de regularidade e geração de relatórios - sem necessidade de duplicar código ou criar soluções isoladas. A equipe de TI decidiu adotar uma arquitetura orientada a serviços (SOA) para facilitar o compartilhamento desses componentes de forma padronizada e interoperável. Considerando os conceitos de SOA, assinale a alternativa que apresenta uma característica compatível com o objetivo descrito.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Implantar serviços totalmente acoplados à aplicação consumidora, garantindo que cada sistema tenha sua própria implementação interna." },
+        { "letter": "B", "text": "Disponibilizar serviços com contratos bem definidos, permitindo que diferentes sistemas utilizem funcionalidades comuns de forma padronizada e independente da tecnologia utilizada." },
+        { "letter": "C", "text": "Exigir que todos os sistemas do órgão utilizem a mesma linguagem de programação para consumir serviços expostos na arquitetura." },
+        { "letter": "D", "text": "Criar integrações diretas ponto a ponto entre cada departamento e os serviços necessários, favorecendo interdependências explícitas." },
+        { "letter": "E", "text": "Centralizar todo o processamento apenas em um único servidor, tornando desnecessário o uso de camadas de serviço." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A equipe de TI de uma instituição federal está desenvolvendo um sistema de processamento de documentos que exige alta capacidade de desacoplamento entre serviços. Para evitar sobrecarga no serviço principal, decidiu utilizar o RabbitMQ como mecanismo de mensageria. Durante os testes, a equipe percebeu que alguns consumidores deveriam receber apenas mensagens específicas, distribuídas de acordo com regras detalhadas, enquanto outros consumidores deveriam receber todas as mensagens de determinado tipo. Considerando os recursos oferecidos pelo RabbitMQ, assinale a alternativa que apresenta um mecanismo adequado para atender esse cenário.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Configurar filas do tipo FIFO, garantindo que todos os consumidores recebam as mesmas mensagens na ordem exata de envio." },
+        { "letter": "B", "text": "Criar uma fila compartilhada entre todos os consumidores, eliminando o uso de exchanges para simplificar a distribuição." },
+        { "letter": "C", "text": "Utilizar o default exchange, que não permite roteamento baseado em padrões ou chaves específicas." },
+        { "letter": "D", "text": "Configurar o RabbitMQ em modo mirror, replicando automaticamente as mensagens em várias filas." },
+        { "letter": "E", "text": "Utilizar topic exchanges para rotear mensagens com base em padrões de chave, permitindo distribuição seletiva." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de TI está revisando o desempenho do sistema acadêmico utilizado por uma instituição. Durante a análise, percebe-se que determinadas consultas estão lentas e que operações concorrentes estão causando bloqueios desnecessários. O administrador do banco de dados investigou e identificou que as tabelas envolvidas utilizam um mecanismo de armazenamento que não oferece controle de concorrência baseado em bloqueio por linha, além de não registrar transações de forma padronizada. Com base na arquitetura do MySQL, uma ação adequada para melhorar o comportamento observado seria",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "migrar as tabelas para o mecanismo CSV, que oferece melhor desempenho para transações complexas e maior controle de concorrência." },
+        { "letter": "B", "text": "alterar o mecanismo de armazenamento das tabelas para InnoDB, que oferece suporte a transações ACID e controle de concorrência com bloqueio por linha." },
+        { "letter": "C", "text": "recriar as tabelas no MySQL utilizando arquivos MyISAM comprimidos, eliminando o uso de logs de transações." },
+        { "letter": "D", "text": "habilitar replicação master-slave e deixar que os servidores replicados façam automaticamente o controle de bloqueios entre si." },
+        { "letter": "E", "text": "desabilitar completamente o controle de concorrência para evitar bloqueios entre transações simultâneas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A equipe de TI de uma instituição federal precisa conceder acesso temporário a um desenvolvedor contratado para atuar na correção de um módulo do sistema acadêmico. O administrador Linux deseja garantir que o acesso seja controlado, registrado e que o desenvolvedor execute apenas atividades permitidas, sem privilégios administrativos. Além disso, o gestor solicitou que o acesso seja desativado automaticamente ao final do contrato. Considerando as regras de administração de usuários em sistemas Linux, qual ação atende ao cenário descrito?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Criar um usuário comum com data de expiração configurada e associá-lo a grupos específicos, limitando permissões de acordo com as necessidades do desenvolvedor." },
+        { "letter": "B", "text": "Adicionar o desenvolvedor diretamente ao grupo root, garantindo total acesso ao sistema durante o período de manutenção." },
+        { "letter": "C", "text": "Criar uma conta sem senha e permitir acesso apenas via terminal físico, evitando registros de login remoto." },
+        { "letter": "D", "text": "Configurar o usuário como nologin desde a criação, para impedir conexões até que o contrato seja encerrado." },
+        { "letter": "E", "text": "Duplicar a conta root e fornecer uma cópia ao desenvolvedor, garantindo que o acesso seja facilmente removido ao final do contrato." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

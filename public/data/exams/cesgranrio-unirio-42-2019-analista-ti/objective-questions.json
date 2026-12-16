@@ -1,0 +1,2548 @@
+{
+  "examId": "cesgranrio-unirio-42-2019-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "Considere a oração em destaque no seguinte trecho do Texto I: “Obsolescência programada é exercida quando um produto tem vida útil menor do que a tecnologia permitiria, motivando a compra de um novo modelo” (. 1-3). A reescrita que mantém o mesmo valor semântico dessa oração é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "à medida que motive a compra de um novo modelo."
+        },
+        {
+          "letter": "B",
+          "text": "a menos que motive a compra de um novo modelo."
+        },
+        {
+          "letter": "C",
+          "text": "ainda que motive a compra de um novo modelo."
+        },
+        {
+          "letter": "D",
+          "text": "para que motive a compra de um novo modelo."
+        },
+        {
+          "letter": "E",
+          "text": "embora motive a compra de um novo modelo."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No Texto I, no período “Essa estratégia da indústria pode ser vista como inimiga do consumidor, uma vez que o incentiva a adquirir mais produtos sem realmente necessitar deles.” (. 8-11), o conector uma vez que poderia ser substituído, sem alteração do sentido, por",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "conforme"
+        },
+        {
+          "letter": "B",
+          "text": "quando"
+        },
+        {
+          "letter": "C",
+          "text": "como"
+        },
+        {
+          "letter": "D",
+          "text": "pois"
+        },
+        {
+          "letter": "E",
+          "text": "se"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "A frase em que a vírgula está empregada adequadamente é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A tela do computador, é a janela que descortina o mundo."
+        },
+        {
+          "letter": "B",
+          "text": "O investimento deve ser feito na área que, pode salvar vidas."
+        },
+        {
+          "letter": "C",
+          "text": "A vaga é para programador, que tem salário acima da média."
+        },
+        {
+          "letter": "D",
+          "text": "Concluíram, que não há mais como parar o avanço tecnológico."
+        },
+        {
+          "letter": "E",
+          "text": "É muito importante, que os investimentos na área tecnológica continuem."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "O Texto I, que aborda a obsolescência programada, busca",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "condenar a produção excessiva de lixo eletrônico."
+        },
+        {
+          "letter": "B",
+          "text": "denunciar o preço exorbitante das mercadorias modernas."
+        },
+        {
+          "letter": "C",
+          "text": "alertar sobre o consumo desenfreado de novas tecnologias."
+        },
+        {
+          "letter": "D",
+          "text": "destacar a queda vertiginosa na qualidade dos itens à venda."
+        },
+        {
+          "letter": "E",
+          "text": "analisar a suplantação dos produtos disponibilizados ao consumidor."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No Texto I, a tese defendida pelo autor pode ser resumida no seguinte trecho:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "“Obsolescência programada: inimiga ou parceira do consumidor?” (título)."
+        },
+        {
+          "letter": "B",
+          "text": "“Essa estratégia da indústria pode ser vista como inimiga do consumidor” (. 8-9)."
+        },
+        {
+          "letter": "C",
+          "text": "“Planejar inovação é extremamente importante para melhoria e aumento da capacidade técnica de um produto” (. 13-15)."
+        },
+        {
+          "letter": "D",
+          "text": "“Isso não significa que o consumidor está refém de trocas constantes de equipamento” (. 34-35)."
+        },
+        {
+          "letter": "E",
+          "text": "“O saldo geral é que as atualizações trazidas pela obsolescência programada trazem benefícios à sociedade” (. 64-66)."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "O fragmento do Texto I que comprova a estratégia argumentativa usada pelo autor para aproximar-se do leitor, buscando persuadi-lo, é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "“Uma câmera com uma resolução melhor pode motivar a compra de um novo celular” (. 5-7)"
+        },
+        {
+          "letter": "B",
+          "text": "“Já imaginou se um carro de hoje fosse igual a um carro dos anos 1970?” (.15-17)"
+        },
+        {
+          "letter": "C",
+          "text": "“Outro sinal é detectado quando não é possível repor acessórios como carregadores compatíveis” (. 29-31)"
+        },
+        {
+          "letter": "D",
+          "text": "“É preciso lembrar também que a obsolescência programada se dá de forma diferente em cada tipo de equipamento.” (. 49-51)"
+        },
+        {
+          "letter": "E",
+          "text": "“É por conta disso que membros de uma mesma família que moram em países diferentes podem conversar diariamente” (. 68-71)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "Nos seguintes trechos do Texto I, o adjetivo destacado apresenta valor discursivo de avaliação subjetiva, em relação ao substantivo a que se liga, em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "“um produto tem vida útil” (. 2)"
+        },
+        {
+          "letter": "B",
+          "text": "“exemplos evidentes dessa prática.” (. 5)"
+        },
+        {
+          "letter": "C",
+          "text": "“uso de reconhecimento facial” (. 25-26)"
+        },
+        {
+          "letter": "D",
+          "text": "“geração do lixo eletrônico” (. 58-59)"
+        },
+        {
+          "letter": "E",
+          "text": "“moram em países diferentes” (. 70)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No Texto I, em “Isso não significa que o consumidor está refém de trocas constantes de equipamento: é possível adiar a substituição de um produto” (. 34-36), a oração depois dos dois pontos acrescenta, ao trecho anterior, uma ideia de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "modo"
+        },
+        {
+          "letter": "B",
+          "text": "concessão"
+        },
+        {
+          "letter": "C",
+          "text": "explicação"
+        },
+        {
+          "letter": "D",
+          "text": "comparação"
+        },
+        {
+          "letter": "E",
+          "text": "consequência"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No Texto I, em “Já um celular tem maior taxa de obsolescência e pode ter de ser substituído em um ano ou dois” (. 53-55), a palavra Já apresenta o sentido de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "tempo"
+        },
+        {
+          "letter": "B",
+          "text": "exclusão"
+        },
+        {
+          "letter": "C",
+          "text": "oposição"
+        },
+        {
+          "letter": "D",
+          "text": "intensidade"
+        },
+        {
+          "letter": "E",
+          "text": "conformidade"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "Nas seguintes passagens do Texto I, a oração que apresenta estrutura de sujeito indeterminado é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "“No entanto, traz benefícios, como o acesso às novidades.” (. 11-12)"
+        },
+        {
+          "letter": "B",
+          "text": "“se trata de uma necessidade de sobrevivência no mercado.” (. 21-22)"
+        },
+        {
+          "letter": "C",
+          "text": "“se não quiser.” (. 44)"
+        },
+        {
+          "letter": "D",
+          "text": "“a obsolescência programada se dá de forma diferente” (. 49-50)"
+        },
+        {
+          "letter": "E",
+          "text": "“que pode desejar fotos de maior resolução ou tela mais brilhante.” (. 56-57)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "De acordo com o Texto I, obsolescência perceptiva (. 45) é aquela que é caracterizada pelo(a)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "aumento da vida útil dos produtos eletrônicos"
+        },
+        {
+          "letter": "B",
+          "text": "ampliação da capacidade técnica dos produtos"
+        },
+        {
+          "letter": "C",
+          "text": "necessidade de compra de produto recém-lançado"
+        },
+        {
+          "letter": "D",
+          "text": "renovação do modelo estético dos produtos"
+        },
+        {
+          "letter": "E",
+          "text": "queda de desempenho do produto antigo"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-1-pt"
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No Texto II, o sentido denotativo e o sentido conotativo convivem. O trecho do texto em que há somente denotação é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "“Noite dessas, ciscando num desses canais a cabo, vi uns caras oferecendo maravilhas eletrônicas” (. 1-3)"
+        },
+        {
+          "letter": "B",
+          "text": "“Minhas necessidades são mais modestas” (. 6)"
+        },
+        {
+          "letter": "C",
+          "text": "“contemporâneo das cavernas da informática”. (. 7-8)"
+        },
+        {
+          "letter": "D",
+          "text": "“retirei das entranhas de isopor o novo notebook e coloquei-o em cima da mesa.” (. 16-17)"
+        },
+        {
+          "letter": "E",
+          "text": "“houve um corte na memória e vi diante de mim o meu primeiro estojo escolar.” (. 19-20)"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "Com base na leitura de todo o Texto II, entende-se que ele tem como foco a contraposição entre",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "cheiro de notebook e cheiro de estojo"
+        },
+        {
+          "letter": "B",
+          "text": "requinte e simplicidade"
+        },
+        {
+          "letter": "C",
+          "text": "sociedade e indivíduo"
+        },
+        {
+          "letter": "D",
+          "text": "presente e passado"
+        },
+        {
+          "letter": "E",
+          "text": "trabalho e lazer"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "A partir da frase que finaliza o Texto II - “Acho que piorei de estojo e de vida” (. 41-42) -, constata-se que o autor",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "comportava-se de modo nostálgico."
+        },
+        {
+          "letter": "B",
+          "text": "era fortemente apegado ao objeto."
+        },
+        {
+          "letter": "C",
+          "text": "carregava consigo objetos inusitados."
+        },
+        {
+          "letter": "D",
+          "text": "tinha muito cuidado com seus pertences."
+        },
+        {
+          "letter": "E",
+          "text": "apresentava um perfil marcado pelo egoísmo."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "O termo mastodôntico, em “tenho um PC mastodôntico, contemporâneo das cavernas da informática” (. 6-8), pode ser substituído, sem prejuízo do sentido do trecho, por",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "enorme"
+        },
+        {
+          "letter": "B",
+          "text": "potente"
+        },
+        {
+          "letter": "C",
+          "text": "grotesco"
+        },
+        {
+          "letter": "D",
+          "text": "funcional"
+        },
+        {
+          "letter": "E",
+          "text": "imponente"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "No que diz respeito à norma-padrão da língua, a frase cujo verbo em destaque apresenta regência adequada é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "A lembrança da infância implica na volta de bons momentos."
+        },
+        {
+          "letter": "B",
+          "text": "Estojos de madeira e lápis coloridos eram os objetos que os alunos mais gostavam."
+        },
+        {
+          "letter": "C",
+          "text": "As minhas mais marcantes lembranças sempre chegam aonde vou."
+        },
+        {
+          "letter": "D",
+          "text": "Quando necessário, os instrutores assistem aos usuários da nova tecnologia, e essa ajuda é fundamental para muitos."
+        },
+        {
+          "letter": "E",
+          "text": "Os alunos de hoje preferem mais o laptop do que lápis e canetas."
+        }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo (alterado em 03/12/2019).",
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "A frase em que a colocação do pronome oblíquo obedece aos ditames da norma-padrão é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Abri o estojo, cheirando-o por um longo tempo."
+        },
+        {
+          "letter": "B",
+          "text": "Seria-lhe útil ter um notebook de última geração."
+        },
+        {
+          "letter": "C",
+          "text": "Me fascinou reviver o tempo de minha primeira infância."
+        },
+        {
+          "letter": "D",
+          "text": "O que lembrou-lhe o estojo escolar foi o novo notebook."
+        },
+        {
+          "letter": "E",
+          "text": "Conforme abria-o, sentia seu cheiro agradável cada vez mais forte."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "O trecho que tem seu sentido inviabilizado pela inversão na ordem de suas orações é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quando as velhas lembranças insistem em voltar, precisamos aceitar a realidade."
+        },
+        {
+          "letter": "B",
+          "text": "À medida que envelhecemos, valorizamos mais as lembranças do passado."
+        },
+        {
+          "letter": "C",
+          "text": "Para que possamos viver bem o presente, temos de valorizar o passado."
+        },
+        {
+          "letter": "D",
+          "text": "Como tudo aconteceu muito rapidamente, não notei sua ausência."
+        },
+        {
+          "letter": "E",
+          "text": "Embora seja sempre uma aliada, a tecnologia afasta as pessoas."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "A frase em que a concordância nominal do elemento em destaque se dá de acordo com as regras da norma-padrão é:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "As lembranças e o saudosismo são dolorosas."
+        },
+        {
+          "letter": "B",
+          "text": "As pessoas não deveriam ficar sós no final da vida."
+        },
+        {
+          "letter": "C",
+          "text": "Caixas de notebook não têm nada de encantadora."
+        },
+        {
+          "letter": "D",
+          "text": "É desnecessário a tristeza causada por boas lembranças."
+        },
+        {
+          "letter": "E",
+          "text": "Temos de ficar em alertas para não sofrermos com o saudosismo."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa II",
+      "statement": "O acento grave indicativo de crase é necessário e está empregado de acordo com a norma-padrão em:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "É bom manter-nos à distância de dez passos."
+        },
+        {
+          "letter": "B",
+          "text": "O sol estava à pino e precisamos nos proteger do calor."
+        },
+        {
+          "letter": "C",
+          "text": "A volta à Portugal, seu país natal, fez meu pai muito feliz."
+        },
+        {
+          "letter": "D",
+          "text": "Com muito esforço, os idosos acompanham às novas tecnologias."
+        },
+        {
+          "letter": "E",
+          "text": "Sempre reconhecemos àqueles que são nossos verdadeiros amigos."
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false,
+      "sharedContextId": "texto-2-pt"
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica II",
+      "statement": "Segundo a Microsoft, o Windows 8 disponibiliza a possibilidade de armazenar em cache os arquivos ou fazer backups de diferentes versões dos mesmos. Esse recurso se chama Histórico de Arquivos e vem desabilitado por default. Esse recurso exige um(a)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "disco em rede, não permitindo discos externos."
+        },
+        {
+          "letter": "B",
+          "text": "disco externo ou em rede, não sendo necessária uma conta OneDrive."
+        },
+        {
+          "letter": "C",
+          "text": "disco externo, não permitindo discos em rede."
+        },
+        {
+          "letter": "D",
+          "text": "disco externo, ou em rede, sendo necessária também uma conta OneDrive."
+        },
+        {
+          "letter": "E",
+          "text": "conta OneDrive, não permitindo discos externos ou em rede."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica II",
+      "statement": "A Figura abaixo mostra uma planilha Excel com duas tabelas. A primeira tabela representa uma escala de preços pagos por quilômetro até uma certa distância para o transporte de certo material. Por exemplo, se o transporte for de 54 km, serão pagos R$ 8,00 por quilômetro. A segunda tabela foi criada para calcular imediatamente o preço de um transporte, dada uma distância. Que fórmula pode ser usada na célula B5 para calcular o valor desejado?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q22-excel.png",
+          "alt": "Planilha Excel com tabela de distância máxima em km, preço por km e valor total.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "=HLOOKUP(A5;B1:E2;2;TRUE)*A5"
+        },
+        {
+          "letter": "B",
+          "text": "=HLOOKUP(B1:E2;A5; 2;TRUE)*A5"
+        },
+        {
+          "letter": "C",
+          "text": "=HLOOKUP(A5;B1:E2;2;FALSE)*A5"
+        },
+        {
+          "letter": "D",
+          "text": "=VLOOKUP(A5;B1:E2;2;TRUE)*A5"
+        },
+        {
+          "letter": "E",
+          "text": "=VLOOKUP(B1:E2;A5; 2;TRUE)*A5"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica II",
+      "statement": "Ao analisar uma reclamação sobre uma aplicação Web que não funcionava bem em um computador específico, cuja configuração de software é muito antiga, um atendente de Help Desk suspeitou que o problema fosse a versão do JavaScript disponível no navegador Chrome desse computador. Para obter um relatório que inclui a versão do JavaScript sendo executado (Como em “JavaScript: V8 7.5.288.30”), o que esse atendente deve digitar no campo destinado à URL?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "chrome://javascript"
+        },
+        {
+          "letter": "B",
+          "text": "chrome://process-internals"
+        },
+        {
+          "letter": "C",
+          "text": "chrome://settings"
+        },
+        {
+          "letter": "D",
+          "text": "chrome://status"
+        },
+        {
+          "letter": "E",
+          "text": "chrome://version"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica II",
+      "statement": "Um cliente de correio-eletrônico, como o Mozilla Thunderbird, pode acessar suas caixas de mensagem por dois protocolos básicos. Qual protocolo realiza o sincronismo entre o cliente e o servidor de e-mail, replicando as ações de leitura ou troca de diretório no servidor e permitindo que as mensagens sejam guardadas tanto na máquina local quanto no servidor?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "IMAP"
+        },
+        {
+          "letter": "B",
+          "text": "NNTP"
+        },
+        {
+          "letter": "C",
+          "text": "POP3"
+        },
+        {
+          "letter": "D",
+          "text": "SMTP"
+        },
+        {
+          "letter": "E",
+          "text": "TCP/IP"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "informatica-basica",
+      "subjectName": "Informática Básica II",
+      "statement": "A Autoridade Certificadora (AC) emite certificados digitais com o objetivo de atestar a associação entre uma chave pública e uma entidade que pode ser uma pessoa física, pessoa jurídica, cliente de rede ou servidor de rede. Quando um certificado é emitido para uma pessoa física, o certificado digital contém a assinatura digital apenas da(o)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "pessoa física."
+        },
+        {
+          "letter": "B",
+          "text": "AC."
+        },
+        {
+          "letter": "C",
+          "text": "pessoa física e da AC."
+        },
+        {
+          "letter": "D",
+          "text": "estação na qual o certificado será usado."
+        },
+        {
+          "letter": "E",
+          "text": "sevidor que exige o certificado digital."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação II",
+      "statement": "P obtém aprovação para ingressar no serviço público federal, tendo tomado posse e entrado em exercício nos prazos legais. Sendo profissional altamente qualificado na sua área de conhecimento, logo após entrar em exercício, também logra aprovação para cursar mestrado no exterior do país. o Baseado na Lei n 8.112/1990, P requer licença com vencimentos para manter seu vínculo com o serviço público. O referido estatuto do servidor, no caso de período em que ocorre o estágio probatório, veda a concessão de licença para",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "capacitação"
+        },
+        {
+          "letter": "B",
+          "text": "acompanhar cônjuge"
+        },
+        {
+          "letter": "C",
+          "text": "tratar doença"
+        },
+        {
+          "letter": "D",
+          "text": "serviço militar"
+        },
+        {
+          "letter": "E",
+          "text": "atividade política"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação II",
+      "statement": "F é servidor da UNIRIO e tem ciência de que ocorrerá vacância simultânea dos cargos de Reitor e de Vice-Reitor. Para emitir nota com informações para seus colegas, consulta o Estatuto da UNIRIO e verifica que o referido instrumento normativo determina que a indicação para responder pela reitoria cabe ao",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Conselho Acadêmico"
+        },
+        {
+          "letter": "B",
+          "text": "Conselho Docente"
+        },
+        {
+          "letter": "C",
+          "text": "Conselho Universitário"
+        },
+        {
+          "letter": "D",
+          "text": "Conselho de Extensão"
+        },
+        {
+          "letter": "E",
+          "text": "Conselho de Pesquisa"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação II",
+      "statement": "Q é servidor público e postulou readaptação por ter sofrido limitações que impediriam o exercício no cargo público originário que ocupava. Ao submeter-se à inspeção de saúde, foi diagnosticado como totalmente incapaz para o serviço público. o Nesse caso, nos termos da Lei n 8.112/1990, o servidor Q será",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "exonerado"
+        },
+        {
+          "letter": "B",
+          "text": "demitido"
+        },
+        {
+          "letter": "C",
+          "text": "disponibilizado"
+        },
+        {
+          "letter": "D",
+          "text": "aposentado"
+        },
+        {
+          "letter": "E",
+          "text": "retornado"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação II",
+      "statement": "O servidor público W foi demitido do serviço público, após processo administrativo disciplinar. Inconformado, ele propôs ação judicial, buscando o retorno ao serviço público, tendo obtido decisão favorável, após dez anos de duração do processo. o Nos termos da Lei n 8.112/1990, quando invalidada a demissão por decisão judicial, ocorre a denominada",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "reinclusão"
+        },
+        {
+          "letter": "B",
+          "text": "reintegração"
+        },
+        {
+          "letter": "C",
+          "text": "recondução"
+        },
+        {
+          "letter": "D",
+          "text": "revisão"
+        },
+        {
+          "letter": "E",
+          "text": "repristinação"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação II",
+      "statement": "K, cidadão no pleno exercício dos seus direitos políticos, requereu a um certo órgão público o reconhecimento de determinado benefício a que, no seu entender, faria jus. Ao procurar informações no órgão competente, recebeu a noticia de que seu requerimento tinha grande probabilidade de ser deferido, embora o agente público que havia fornecido tal informação já tivesse ciência de que houvera o seu indeferimento. Nesse caso, consoante as normas do Decreto o n 1.171/1994, o tal agente público que prestou essa informação a K violou o direito à",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "capacidade"
+        },
+        {
+          "letter": "B",
+          "text": "existência"
+        },
+        {
+          "letter": "C",
+          "text": "verdade"
+        },
+        {
+          "letter": "D",
+          "text": "fraternidade"
+        },
+        {
+          "letter": "E",
+          "text": "ambiência"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O servidor de nomes primário (authoritative name server) do domínio exemplo.com está registrado com o nome\nns.exemplo.com. O Mapa da zona exemplo.com é o seguinte:\n$ORIGIN .\n$TTL 86400 ; 1 day\nexemplo.com IN SOA ns.exemplo.com. suporte.exemplo.com. (\n2019032600 ; serial\n3600 ; refresh (1 hour)\n1800 ; retry (30 minutes)\n604800 ; expire (1 week)\n86400 ; minimum 1 day)\n)\nIN NS ns.exemplo.com.\nIN A 10.0.0.254\nIN MX 0 smtp.exemplo.com.\nIN TXT \"v=spf1 mx ip4:10.0.0.254 -all\"\n$ORIGIN exemplo.com.\nns IN A 10.0.0.254\nns2 IN A 10.0.0.253\nwww IN A 10.0.0.10\nO administrador do serviço DNS (Domain Name\nSystem) desse domínio quer delegar a zona do\nsubdomínio rh.exemplo.com para o servidor de nomes registrado com o nome ns2.exemplo.com. Para fazer essa\ndelegação, o administrador deve inserir um Resource Record (RR) específico para essa finalidade no mapa da zona\nexemplo.com.\nEsse RR específico é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "rh IN DELEGATE ns2.exemplo.com."
+        },
+        {
+          "letter": "B",
+          "text": "rh IN SUBDOMAIN ns2.exemplo.com."
+        },
+        {
+          "letter": "C",
+          "text": "rh IN NS ns2.exemplo.com."
+        },
+        {
+          "letter": "D",
+          "text": "rh CNAME ns2.exemplo.com."
+        },
+        {
+          "letter": "E",
+          "text": "rh ZONE ns2.exemplo.com."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O barramento é um dos meios de interconexão dos componentes de um sistema computacional. O barramento de dados pode consistir em 32, 64, 128 ou ainda mais linhas separadas que determinam a largura do barramento. Se o barramento de dados tiver 32 bits de largura, então o processador",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "estará limitado a operar apenas com instruções de 32 bits."
+        },
+        {
+          "letter": "B",
+          "text": "estará limitado a operar apenas com dados de 32 bits."
+        },
+        {
+          "letter": "C",
+          "text": "poderá operar apenas com instruções de dados de 32 bits."
+        },
+        {
+          "letter": "D",
+          "text": "precisará acessar o módulo de memória duas vezes durante cada ciclo de instrução para ler instruções de 64 bits."
+        },
+        {
+          "letter": "E",
+          "text": "precisará acessar o módulo de memória estendida uma vez para poder ler instruções de 64 bits."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O sistema operacional Windows evoluiu significativamente ao longo dos anos, e as novas versões apresentam uma nova shell conhecida como PowerShell. O comando utilitário (cmdlet) que pode ser executado nessa nova shell para listar os pacotes de software instalados com o PackageManagement no sistema operacional é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "List-Package"
+        },
+        {
+          "letter": "B",
+          "text": "Get-Package"
+        },
+        {
+          "letter": "C",
+          "text": "Show-Package"
+        },
+        {
+          "letter": "D",
+          "text": "List-AppxPackage"
+        },
+        {
+          "letter": "E",
+          "text": "Show-AppxPackage"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um formulário HTML é usado para coletar entradas do usuário e pode conter elementos <input> de vários tipos. Se o desenvolvedor Web desejar incluir um campo no formulário com dados que não fiquem visíveis na interface do usuário, ele deve usar o elemento <input> do tipo",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "blocked"
+        },
+        {
+          "letter": "B",
+          "text": "secret"
+        },
+        {
+          "letter": "C",
+          "text": "hidden"
+        },
+        {
+          "letter": "D",
+          "text": "encrypted"
+        },
+        {
+          "letter": "E",
+          "text": "invisible"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere-se uma lista L, criada em Python, da seguinte forma: L=[-20,-10,0,10,20,30] O comando print(L[-1::-2]) apresentará o resultado",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "[30, 10, -10]"
+        },
+        {
+          "letter": "B",
+          "text": "[30, 20]"
+        },
+        {
+          "letter": "C",
+          "text": "[-20, 10]"
+        },
+        {
+          "letter": "D",
+          "text": "[30]"
+        },
+        {
+          "letter": "E",
+          "text": "[20]"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O serviço de correio eletrônico ainda é um dos serviços mais importantes da internet. O protocolo de comunicação padronizado pelo IETF (Internet Engineering Task Force) para que o cliente de correio acesse a caixa postal de entrada mantida no servidor de correio é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "POP"
+        },
+        {
+          "letter": "B",
+          "text": "SMTP"
+        },
+        {
+          "letter": "C",
+          "text": "SNMP"
+        },
+        {
+          "letter": "D",
+          "text": "FTP"
+        },
+        {
+          "letter": "E",
+          "text": "SSH"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A inundação da rede é uma das ameaças mais difíceis de serem combatidas. Criminosos costumam formar uma armada composta de inúmeros equipamentos infectados com códigos maliciosos que permitem seu controle remoto. Essas armadas são conhecidas como",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "exploit"
+        },
+        {
+          "letter": "B",
+          "text": "botnet"
+        },
+        {
+          "letter": "C",
+          "text": "trojan"
+        },
+        {
+          "letter": "D",
+          "text": "open relay"
+        },
+        {
+          "letter": "E",
+          "text": "flooder"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O formato das instruções de alguns processadores é composto por um conjunto de bits para o código da operação e outro conjunto de bits para o operando, se houver. Considere uma máquina cujo tamanho das instruções é 16 bits, sendo o mesmo formato para todas as instruções: 5 bits para o código e 11 bits para o operando. Qual é o número máximo de operações diferentes que essa máquina é capaz de executar?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "5"
+        },
+        {
+          "letter": "B",
+          "text": "11"
+        },
+        {
+          "letter": "C",
+          "text": "16"
+        },
+        {
+          "letter": "D",
+          "text": "31"
+        },
+        {
+          "letter": "E",
+          "text": "32"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um código reentrante tem a seguinte característica:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "é gerado a partir da compilação de um código escrito em uma linguagem de programação."
+        },
+        {
+          "letter": "B",
+          "text": "é uma notação legível por humanos para o código de máquina que uma arquitetura de computador específica utiliza."
+        },
+        {
+          "letter": "C",
+          "text": "é um trecho de código escrito de forma que possa ser compartilhado por diversos programas ao mesmo tempo."
+        },
+        {
+          "letter": "D",
+          "text": "é o conjunto de palavras ou símbolos escritos de forma ordenada, contendo instruções em uma das linguagens de programação existentes, de maneira lógica."
+        },
+        {
+          "letter": "E",
+          "text": "é uma sequência de código entre a linguagem de alto nível e a linguagem assembly representando, de forma independente do processador para o qual o programa será gerado, todas as expressões do programa original."
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Deadlock, no contexto de um sistema operacional, é uma",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ação ou função implementada como uma sequência de uma ou mais instruções que são indivisíveis, ou seja, nenhum outro processo pode interromper a operação."
+        },
+        {
+          "letter": "B",
+          "text": "situação em que dois ou mais processos não podem continuar suas execuções, visto que cada um deles espera pelos recursos alocados entre eles."
+        },
+        {
+          "letter": "C",
+          "text": "situação em que um processo executável é esquecido\nindefinidamente pelo escalonador; embora esteja apto\na executar, nunca é escolhido."
+        },
+        {
+          "letter": "D",
+          "text": "seção de código dentro do processo que requisita acesso a recursos compartilhados, e que não deve ser executado se outro processo está na mesma seção de código."
+        },
+        {
+          "letter": "E",
+          "text": "condição na qual múltiplos threads ou processos leem e gravam em uma área de dados compartilhada, e o resultado final depende do tempo relativo a cada operação executada."
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual a instrução SQL capaz de atualizar uma tabela chamada ESTOQUE, de forma que todos os valores da coluna PRECO sejam aumentados em 10%?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "UPDATE ESTOQUE SET PRECO=PRECO*1.1"
+        },
+        {
+          "letter": "B",
+          "text": "UPDATE PRECO FROM ESTOQUE WHERE PRECO=PRECO*1.1"
+        },
+        {
+          "letter": "C",
+          "text": "UPDATE ESTOQUE SET NEW.PRECO=OLD.PRECO*1.1"
+        },
+        {
+          "letter": "D",
+          "text": "ALTER TABLE PRODUCTS ADD COLUMN PRECO=PRECO*1.1"
+        },
+        {
+          "letter": "E",
+          "text": "SELECT * FROM ESTOQUE WHERE PRECO = PRECO * 1.1"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de criação de um banco de dados dos computadores mantidos por um grupo de manutenção, é necessário criar uma tabela COMPUTADORES com os seguintes campos: • idComputador, a chave primária, um inteiro • Sala, uma string de até 30 caracteres que não pode ser nula • Responsável, uma string de até 255 caracteres • Status, uma string de até 10 caracteres O comando SQL correto para criar essa tabela é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "CREATE COMPUTADORES AS TABLE ( idComputador int PK, Sala varchar(30), Responsavel varchar(255) , Status varchar(10))"
+        },
+        {
+          "letter": "B",
+          "text": "CREATE TABLE COMPUTADORES ( idComputador PK, Sala varchar[30] NOTNULL,\nResponsavel varchar[255] , Status varchar[10])"
+        },
+        {
+          "letter": "C",
+          "text": "CREATE TABLE COMPUTADORES ( idComputador int PK, Sala varchar(30) NOT NULL,\nResponsavel varchar(255) , Status varchar(10))"
+        },
+        {
+          "letter": "D",
+          "text": "CREATE TABLE COMPUTADORES { idComputador int PK, Sala varchar(30),\nResponsavel varchar(255) , Status varchar(10)}"
+        },
+        {
+          "letter": "E",
+          "text": "NEW TABLE COMPUTADORES ( idComputador int, Sala varchar(30), Responsavel varchar(255) , Status varchar(10))"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um desenvolvedor recebeu a incumbência de construir uma Data Warehouse sobre as vendas da empresa. Para isso, teve acesso a um banco de dados relacional que incluía as seguintes tabelas, onde as chaves primárias estão sublinhadas: ITEMDEVENDA(itemid,vendaid,produtoid,quantidade,desconto,valorvendido) VENDA(vendaid,vendedorid,cpfcliente,valortotal,valorimposto,data,hora) PRODUTO(produtoid,fabricanteid,nomeproduto,valorunitario) CLIENTE(cpfcliente,nomecliente,idadecliente,enderecocliente,telefonecliente) VENDEDOR(vendedorid,CPFvendedor,nomevendedor) LOJA(lojaid,nomeloja,enderecoloja,cidadeid) CIDADE(cidadeid,nomecidade) FABRICANTE(fabricanteid,nomefabricante) Os diretores desejam estudar relatórios sobre a venda de produtos, como a quantidade de cada produto vendido em um dia, semana ou mês, ou que produtos são vendidos juntos. Para garantir a menor granularidade possível no modelo dimensional e alta flexibilidade nas consultas, em um modelo Estrela, a tabela fato deve registrar em cada linha o(a)",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "valor agregado de cada venda por dia"
+        },
+        {
+          "letter": "B",
+          "text": "agregado de cada venda de produto por dia, semana ou mês"
+        },
+        {
+          "letter": "C",
+          "text": "agregado de venda de cada produto por dia"
+        },
+        {
+          "letter": "D",
+          "text": "equivalente ao item de venda"
+        },
+        {
+          "letter": "E",
+          "text": "quantidade de produtos vendidos por fabricante"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Conhecer o uso de operadores em PHP pode significar a\ndiferença entre programas que funcionam corretamente\nou não.\nConsidere o seguinte trecho de código em PHP:\n$A = 3;\n$B = “2”;\necho $A+$B;\necho $B.$A;\necho $A|$B;\necho $A&$B;\necho “\\n”;\nQual será a saída desse trecho de código?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "5623"
+        },
+        {
+          "letter": "B",
+          "text": "5632"
+        },
+        {
+          "letter": "C",
+          "text": "52323"
+        },
+        {
+          "letter": "D",
+          "text": "52332"
+        },
+        {
+          "letter": "E",
+          "text": "332323"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de desenvolvimento adota o método SCRUM para gerenciar seu projeto. Para iniciar a reunião de planejamento da Sprint, deve(m)-se definir e atualizar",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "o Backlog do Produto"
+        },
+        {
+          "letter": "B",
+          "text": "o plano de revisão da Sprint"
+        },
+        {
+          "letter": "C",
+          "text": "o plano de retrospectiva da Sprint"
+        },
+        {
+          "letter": "D",
+          "text": "a função de cada membro da equipe de desenvolvimento"
+        },
+        {
+          "letter": "E",
+          "text": "as tarefas necessárias para cada história do usuário"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ciclo de vida de um projeto em cascata, para desenvolvimento de software de gestão de almoxarifado, teve escopo, prazo e custo rigidamente determinados, nas suas fases iniciais, pelo gestor de projeto e sua equipe, stackeholders e área solicitante. Dessa forma, conclui-se que esse projeto tem um ciclo de vida",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ágil"
+        },
+        {
+          "letter": "B",
+          "text": "iterativo"
+        },
+        {
+          "letter": "C",
+          "text": "integrado"
+        },
+        {
+          "letter": "D",
+          "text": "incremental"
+        },
+        {
+          "letter": "E",
+          "text": "preditivo"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador tentou executar o programa a seguir em um interpretador Python def f(x): def g(y): z=sum(range(x)) return z+y return g k = f(5) print(k(2)) O que aconteceu?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Houve um erro de sintaxe."
+        },
+        {
+          "letter": "B",
+          "text": "Houve um erro na execução."
+        },
+        {
+          "letter": "C",
+          "text": "Imprimiu o número 7."
+        },
+        {
+          "letter": "D",
+          "text": "Imprimiu o número 12."
+        },
+        {
+          "letter": "E",
+          "text": "Imprimiu o número 17."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das principais práticas de XP (Extreme Programming) é o Iteration Planning Game. Entre as atividades realizadas em uma sessão de Iteration Planning, está a",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "definição, pelos programadores, de quais story cards serão implementados em uma iteração."
+        },
+        {
+          "letter": "B",
+          "text": "estimação do esforço que será necessário para implementar cada story card."
+        },
+        {
+          "letter": "C",
+          "text": "estimação da data de entrega de um release baseado na estimativa de esforço de cada story card."
+        },
+        {
+          "letter": "D",
+          "text": "estimação, feita por cada programador, do tempo que será necessário para realizar cada tarefa sob sua responsabilidade."
+        },
+        {
+          "letter": "E",
+          "text": "designação, por parte do coach, dos programadores que irão realizar as tarefas contidas na lista de tarefas."
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Alguns requisitos não funcionais formam um grupo à parte, chamado “atributos de qualidade de software”. Nesse grupo se encontram atributos tais como a disponibilidade, a confiabilidade e a robustez. Alguns desses atributos são incompatíveis, isto é, a presença ou o aumento da relevância de um deles afeta adversamente outros. Qual atributo de qualidade é afetado negativamente pelo aumento da importância da portabilidade de software?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "flexibilidade"
+        },
+        {
+          "letter": "B",
+          "text": "interoperabilidade"
+        },
+        {
+          "letter": "C",
+          "text": "confiabilidade"
+        },
+        {
+          "letter": "D",
+          "text": "eficiência"
+        },
+        {
+          "letter": "E",
+          "text": "disponibilidade"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O diagrama E-R, exibido pela Figura abaixo, representa o modelo conceitual de um banco de dados.\nSuponha que os elementos do conjunto T a seguir sejam instâncias da entidade de mesmo nome, presente no diagrama\nE-R acima.\nT={t ,t ,t ,t ,t }\n1 2 3 4 5\nQuais conjuntos completam esse banco de dados de modo que as regras definidas no modelo E-R não sejam violadas?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q50-er.png",
+          "alt": "Diagrama E-R representando entidades T, K, L e M, relacionamento S e generalização exclusiva e total.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "K={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nL={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nM={ }\nS={(t ,k ),(t ,k ),(t ,k ),(t ,k )}\n1 1 2 1 3 1 4 1"
+        },
+        {
+          "letter": "B",
+          "text": "K={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nL={k ,k ,k ,k }\n1 2 3 4\nM={k ,k ,k }\n4 5 6\nS={ }"
+        },
+        {
+          "letter": "C",
+          "text": "K={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nL={k ,k ,k ,k }\n1 2 3 4\nM={k ,k ,k }\n4 5 6\nS={(t ,k ),(t ,k ),(t ,k )}\n1 1 2 2 4 6"
+        },
+        {
+          "letter": "D",
+          "text": "K={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nL={k ,k }\n1 2\nM={k ,k ,k ,k }\n3 4 5 6\nS={(t ,k ),(t ,k ),(t ,k ),(t ,k )}\n2 1 3 1 4 1 4 6"
+        },
+        {
+          "letter": "E",
+          "text": "K={k ,k ,k ,k ,k ,k }\n1 2 3 4 5 6\nL={k ,k }\n1 2\nM={k ,k ,k }\n4 5 6\nS={(t ,k ),(t ,k ),(t ,k ),(t ,k ),(t ,k )}\n1 6 2 5 3 4 4 3 5 2"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As classes Java a seguir ocupam arquivos distintos, situados no pacote default.\npublic class CX {\nint v1,v2;\npublic CX() {\nv1=v2=0;\n}\n{\nv1+=20;\nv2+=30;\n}\npublic void print() {\nSystem.out.println(v1+v2);\n}\n}\npublic class CY extends CX {\n{\nv1*=2;\nv2*=3;\n}\npublic CY() {\nv1+=10;\nv2+=20;\n}\n}\npublic class CZ extends CY {\npublic CZ(int c) {\nv1*=3+c;\nv2*=3+c;\n}\npublic static void main(String[] args) {\nCX p=new CZ(5);\np.print();\n}\n}\nO que será exibido no console quando o método main() for executado?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "100"
+        },
+        {
+          "letter": "B",
+          "text": "240"
+        },
+        {
+          "letter": "C",
+          "text": "640"
+        },
+        {
+          "letter": "D",
+          "text": "1280"
+        },
+        {
+          "letter": "E",
+          "text": "1680"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O software que controla a venda de títulos privados de um banco de investimentos tem de ser flexível o suficiente para\nacomodar as variações nos procedimentos de venda de CDBs, letras de câmbio e debêntures. Entretanto, a sequência na\nqual esses procedimentos são executados é a mesma para todos os tipos de títulos. Sendo assim, os projetistas desse\nsoftware adotaram o design descrito a seguir.\nEm primeiro lugar, criaram uma classe abstrata contendo um método concreto, chamado compra(), que implementa a\nsequência de execução dos procedimentos, que é comum a todos os tipos de títulos, mas deixaram em aberto, por meio\nde métodos abstratos, a implementação de cada procedimento. Essa classe, chamada TituloPrivado, é mostrada a seguir.\npublic abstract class TituloPrivado {\npublic final boolean compra(int qtd) {\nif(exibePropospectoInicial())\nif(realizaCadastro(qtd))\nreturn encerra();\nreturn false;\n}\npublic abstract boolean exibePropospectoInicial();\npublic abstract boolean realizaCadastro(\npublic abstract boolean encerra();\n}\nint qtd);\nO passo seguinte foi criar subclasses específicas para cada um dos três tipos de títulos. Cada subclasse implementa os seus\npróprios procedimentos, por meio da concretização dos métodos abstratos da classe TituloPrivado. Isso é exemplificado\npela classe Debenture, mostrada a seguir.\npublic class Debenture extends TituloPrivado {\npublic boolean exibePropospectoInicial() {\n// código irrelevante para a questão\n}\npublic boolean realizaCadastro(int qtd) {\n// código irrelevante para a questão\n}\npublic boolean encerra() {\n// código irrelevante para a questão\n}\n}\nA realização de uma compra será feita por meio da instanciação de uma das subclasses concretas da classe TituloPrivado\ne da posterior execução do método compra(), que irá acionar os métodos que implementam os procedimentos específicos\ndo tipo de título instanciado.\nQual padrão de projeto foi empregado nesse design?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prototype"
+        },
+        {
+          "letter": "B",
+          "text": "Template Method"
+        },
+        {
+          "letter": "C",
+          "text": "Interpreter"
+        },
+        {
+          "letter": "D",
+          "text": "Composite"
+        },
+        {
+          "letter": "E",
+          "text": "Proxy"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 14,
+      "sourcePages": [
+        14,
+        15
+      ],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As classes e interfaces Java a seguir ocupam arquivos distintos, situados no pacote default.\npublic interface ITA {\nvoid a_m01();\nvoid a_m02();\n}\npublic interface ITB extends ITA {\nvoid b_m01();\n}\npublic abstract class CA {\nprivate void a_ma02( ) {\n}\npublic final void a_m01() {\n}\nprotected void op02( ) {\n}\npublic abstract void op03();\n}\nQual versão da classe XY NÃO produzirá erros de compilação?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "public class XY extends CA implements ITB {\npublic void b_m01() {\n}\npublic void a_m01() {\n}\npublic void a_m02() {\n}\npublic void op03() {\n}\n}"
+        },
+        {
+          "letter": "B",
+          "text": "public class XY extends CA implements ITA {\npublic void b_m01() {\n}\npublic void a_m02() {\n}\nvoid op02( ) {\n}\npublic void op03() {\n}\n}"
+        },
+        {
+          "letter": "C",
+          "text": "public class XY extends CA implements ITA {\npublic void b_m01() {\n}\nprotected void op02( ) {\n}\npublic void op03() {\n}\n}"
+        },
+        {
+          "letter": "D",
+          "text": "public class XY extends CA implements ITA {\npublic void b_m01() {\n}\npublic void a_m02() {\n}\n}"
+        },
+        {
+          "letter": "E",
+          "text": "public abstract class XY extends CA implements ITB {\npublic void b_m01() {\n}\npublic void a_m02() {\n}\npublic void op02( ) {\n}\n}"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em qual diagrama E-R a relação R define uma função de E em F?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q54-a.png",
+            "alt": "Diagrama E-R da alternativa A com cardinalidades (0,n) em E e (0,1) em F.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q54-b.png",
+            "alt": "Diagrama E-R da alternativa B com cardinalidades (1,1) em E e (1,n) em F.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q54-c.png",
+            "alt": "Diagrama E-R da alternativa C com cardinalidades (1,n) em E e (1,n) em F.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q54-d.png",
+            "alt": "Diagrama E-R da alternativa D com cardinalidades (1,n) em E e (1,1) em F.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q54-e.png",
+            "alt": "Diagrama E-R da alternativa E com cardinalidades (1,1) em E e (0,n) em F.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 16,
+      "sourcePages": [
+        16,
+        17
+      ],
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O programa Java a seguir ordena um array com 64 números inteiros gerados aleatoriamente.\nimport java.util.Random;\npublic class Main {\nstatic int cont=0;\nstatic int nRep=10000;\nstatic int tam=64;\nstatic int particao(int arr[], int inicio,\nint pivot = arr[fim];\nint i = (inicio-1);\nfor (int j = inicio; j < fim; j++) {\ncont++; //PASSO 1\nif (arr[j] <= pivot) {\ni++;\nint trocaTemp = arr[i];\narr[i] = arr[j];\narr[j] = trocaTemp;\n}\n}\nint trocaTemp = arr[i+1];\narr[i+1] = arr[fim];\narr[fim] = trocaTemp;\nreturn i+1;\n}\nstatic void quickSort(int arr[], int\nif (inicio < fim) {\nint fim) {\ninicio, int fim) {\nint particaoIndex = particao(arr, inicio, fim);\nquickSort(arr, inicio, particaoIndex-1);\nquickSort(arr, particaoIndex+1, fim);\n}\n}\npublic static void main(String[] args) {\nRandom g=new Random();\nfor(int i=0;i<nRep;i++) {\nint vet[]=new int[tam];\nfor(int j=0;j<tam;j++)\nvet[j]=g.nextInt(100);\nquickSort(vet,0,tam-1);\n}\nSystem.out.println(cont/nRep); //PASSO 2\n}\n}\nNo interior do comando for do método particao(), foi inserido um comando (cont++) que incrementa a variável estática\ncont de uma unidade a cada iteração do comando for. Após a execução do método quickSort(), a variável cont irá conter\no número total de iterações realizadas para que o array fosse ordenado.\nA função de ordenação, de nome quickSort, é chamada 10000 vezes, com diferentes arrays de números inteiros, gerados\naleatoriamente, em cada chamada. Sendo assim, o valor exibido pelo método println(), ao término do programa, será a\nmédia do número de iterações das 10000 vezes em que o array foi ordenado.\nSeja p o número exibido pelo método println() em consequência da execução do programa acima. Seja t o número obtido a\npartir da complexidade do caso médio do algoritmo quicksort aplicada ao array do programa acima. Seja m o valor absoluto\nda diferença entre t e p, isto é, m=|t-p| .\nQual valor de p resulta no menor valor de m?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "361"
+        },
+        {
+          "letter": "B",
+          "text": "720"
+        },
+        {
+          "letter": "C",
+          "text": "1024"
+        },
+        {
+          "letter": "D",
+          "text": "2048"
+        },
+        {
+          "letter": "E",
+          "text": "4096"
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um grupo de desenvolvedores resolveu criar a sua própria biblioteca para compartilhar implementações de estruturas de\ndados típicas. A primeira dessas estruturas é uma pilha. Para tal, eles definiram a seguinte interface:\npublic interface Pilha<E> {\nE pop();\nvoid push(E o);\nboolean isEmpty();\n}\nPara não perderem muito tempo, resolveram reutilizar o máximo de código possível das bibliotecas nativas de Java. Assim\nsendo, decidiram utilizar a classe ArrayList do pacote java.util.\nPor último, criaram a seguinte classe para implementar a interface Pilha:\nimport java.util.ArrayList;\npublic class PilhaLib <E> extends ArrayList <E>\npublic void push(E o) {\nsuper.add(o);\n}\npublic E pop() {\nreturn super.remove(size()-1);\n}\npublic boolean isEmpty() {\nreturn super.isEmpty();\n}\n}\nimplements Pilha <E> {\nQual padrão de projeto foi empregado na implementação da classe PilhaLib?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Strategy"
+        },
+        {
+          "letter": "B",
+          "text": "AbstractFactory"
+        },
+        {
+          "letter": "C",
+          "text": "Class Adapter"
+        },
+        {
+          "letter": "D",
+          "text": "Mediator"
+        },
+        {
+          "letter": "E",
+          "text": "Object Adapter"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A notação a seguir é uma forma alternativa de descrever esquemas de bancos de dados relacionais, sem que seja necessário fazê-lo por meio de comandos SQL. • Uma tabela é descrita por meio de um nome e um conjunto de colunas, separadas por vírgulas. • Por serem irrelevantes para a questão, os tipos de dados das colunas não são especificados. • Colchetes são usados para representar colunas que admitem o valor nulo. • Colunas sublinhadas representam a chave primária de uma tabela. • Chaves estrangeiras são representadas por meio da cláusula REF: <lista_de_colunas> REF <nome_de_tabela> Um analista de banco de dados transformou um modelo conceitual de dados no seguinte esquema relacional, empregando, para isso, a notação descrita acima: E(e1,e2,g1,g2) F(f1,f2) R(e1,f1,r1) e1 REF E f1 REF F Sabendo-se que o esquema relacional preservou a semântica do modelo conceitual, qual diagrama E-R deu origem a esse esquema relacional?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q57-a.png",
+            "alt": "Diagrama E-R da alternativa A com entidades E, F e G e relacionamentos R e S.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q57-b.png",
+            "alt": "Diagrama E-R da alternativa B com entidades E, F e G e relacionamentos R e S.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q57-c.png",
+            "alt": "Diagrama E-R da alternativa C com entidades E, F e G e relacionamentos R e S.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q57-d.png",
+            "alt": "Diagrama E-R da alternativa D com entidades E, F e G e relacionamentos R e S.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q57-e.png",
+            "alt": "Diagrama E-R da alternativa E com entidades E, F e G e relacionamentos R e S.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os testes de integração determinam se as unidades de software desenvolvidas independentemente funcionam corretamente quando estão conectadas umas às outras. Dentre os tipos de teste que são comumente usados nos testes de integração, estão os testes de",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "matriz ortogonal e de análise de valor limite"
+        },
+        {
+          "letter": "B",
+          "text": "interfaces com o usuário e de cenários de uso"
+        },
+        {
+          "letter": "C",
+          "text": "usabilidade e de cenários de uso"
+        },
+        {
+          "letter": "D",
+          "text": "desempenho e os beta testes"
+        },
+        {
+          "letter": "E",
+          "text": "desempenho e usabilidade"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Figura a seguir exibe um Diagrama de Atividades da UML 2. O elemento [sem restrições], presente no diagrama acima, é um exemplo de",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q59-uml-atividades.png",
+          "alt": "Diagrama de Atividades da UML 2 com raias Empregado, Atendente de Usuários e Gerente de Segurança.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "partição"
+        },
+        {
+          "letter": "B",
+          "text": "guarda"
+        },
+        {
+          "letter": "C",
+          "text": "peso"
+        },
+        {
+          "letter": "D",
+          "text": "ação"
+        },
+        {
+          "letter": "E",
+          "text": "nó de decisão"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo de processo incremental é iterativo por natureza e produz a cada incremento uma versão operacional do produto, diferente de outros modelos, como, por exemplo, a prototipagem. Esse modelo incremental",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "gera incrementos logo nas primeiras etapas, mas estes não podem ser entregues ao cliente."
+        },
+        {
+          "letter": "B",
+          "text": "possui unicamente atividades de codificação e teste nos seus incrementos."
+        },
+        {
+          "letter": "C",
+          "text": "deve ter, no máximo, 1 a 5 sprints quando planejados e gerenciados com métodos ágeis."
+        },
+        {
+          "letter": "D",
+          "text": "possui atividades de teste fora do incremento, realizadas por outra equipe que vai integrando incrementalmente o produto a cada etapa do teste."
+        },
+        {
+          "letter": "E",
+          "text": "combina elementos do modelo cascata, aplicado de maneira iterativa, sendo também essa filosofia incremental usada em processos ágeis."
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual dos padrões 802.11 pode utilizar tanto a frequência 2.4 GHz quanto 5 GHz para redes sem fio?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "802.11"
+        },
+        {
+          "letter": "B",
+          "text": "802.11b"
+        },
+        {
+          "letter": "C",
+          "text": "802.11d"
+        },
+        {
+          "letter": "D",
+          "text": "802.11g"
+        },
+        {
+          "letter": "E",
+          "text": "802.11n"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "José é um desenvolvedor e acabou de fazer uma altera-\nção no código. O gerente de projeto definiu que serão re-\nalizados os seguintes testes: unitários/integração; de sis-\ntema; de aceitação. A empresa possui uma área de testes\nindependente da equipe de desenvolvimento.\nO Desenvolvedor, a equipe de teste e o usuário devem\nexecutar, respectivamente, os seguintes testes:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "de sistema; unitário/de integração; de aceitação"
+        },
+        {
+          "letter": "B",
+          "text": "de aceitação; de sistema; unitário/de integração"
+        },
+        {
+          "letter": "C",
+          "text": "unitário/de integração; de sistema; de aceitação"
+        },
+        {
+          "letter": "D",
+          "text": "unitário/de integração; de aceitação; de sistema"
+        },
+        {
+          "letter": "E",
+          "text": "de sistema; de aceitação; unitário/de integração"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Redes Locais têm características específicas, que motivaram o grupo IEEE 802 a publicar uma arquitetura própria, porém compatível com a arquitetura proposta pelo modelo de referência OSI, na qual uma camada do modelo OSI foi particionada em duas subcamadas. A camada do modelo OSI que foi particionada e as duas subcamadas, inferior e superior (nessa ordem), da arquitetura IEEE 802 são, respectivamente,",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Enlace, LLC e MAC"
+        },
+        {
+          "letter": "B",
+          "text": "Enlace, MAC e LLC"
+        },
+        {
+          "letter": "C",
+          "text": "Física, PMD e MDI"
+        },
+        {
+          "letter": "D",
+          "text": "Física, MAC e LLC"
+        },
+        {
+          "letter": "E",
+          "text": "MAC, LLC e PMD"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma estação terminal tem uma interface cujo endereço IPv4 é 198.171.137.14. A máscara da rede em que essa estação se encontra é 255.255.252.0. O endereço de broadcast da rede em que essa estação está é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "198.171.137.255"
+        },
+        {
+          "letter": "B",
+          "text": "198.171.139.255"
+        },
+        {
+          "letter": "C",
+          "text": "198.171.143.255"
+        },
+        {
+          "letter": "D",
+          "text": "198.171.151.255"
+        },
+        {
+          "letter": "E",
+          "text": "198.171.255.255"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O administrador de uma rede recebeu um equipamento para implantar uma rede local de sua empresa. Ao inspecioná-lo, percebeu que se tratava de um switch para uma rede Ethernet, no qual as interfaces podem funcionar no modo half-duplex ou full-duplex, podem ser configuradas para operar com taxas de 10 Mbps ou 100 Mbps e permitem a ligação das estações usando par trançado. Pela descrição, esse switch possui interfaces que obedecem ao padrão",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "IEEE 802.3 10BASE-T"
+        },
+        {
+          "letter": "B",
+          "text": "IEEE 802.3 100BASE-F"
+        },
+        {
+          "letter": "C",
+          "text": "IEEE 802.3 100BASE-T"
+        },
+        {
+          "letter": "D",
+          "text": "IEEE 802.5 100BASE-F"
+        },
+        {
+          "letter": "E",
+          "text": "IEEE 802.11 10BASE-T"
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das estratégias adotadas para proteger a rede interna é implantar um perímetro de segurança composto de elementos independentes que ofereçam proteção em vários níveis. Para impedir que estações da rede interna violem a política de segurança da empresa, um dos componentes do perímetro é responsável por intermediar a comunicação entre essas estações e os servidores da rede externa para poder fazer a inspeção do conteúdo das mensagens dos protocolos de comunicação da camada de aplicação. Esse componente é o",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gateway VPN"
+        },
+        {
+          "letter": "B",
+          "text": "IDS"
+        },
+        {
+          "letter": "C",
+          "text": "Firewall sem estado"
+        },
+        {
+          "letter": "D",
+          "text": "Firewall com estado"
+        },
+        {
+          "letter": "E",
+          "text": "Firewall Proxy"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para proteger a sua mensagem M assinada, que será enviada para a entidade B, a entidade A usará uma criptografia simétrica cuja chave é gerada a partir de um PRNG (Pseudo-Random Number Generator). Para que a entidade B possa decriptar M e verificar a assinatura digital, ela deve conhecer o algoritmo de PRNG usado pela entidade A e",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "apenas a semente da chave pública de A"
+        },
+        {
+          "letter": "B",
+          "text": "apenas a semente da chave privada de A"
+        },
+        {
+          "letter": "C",
+          "text": "apenas a semente do PRNG"
+        },
+        {
+          "letter": "D",
+          "text": "a chave pública de A e a semente do PRNG"
+        },
+        {
+          "letter": "E",
+          "text": "a chave privada de A e a semente do PRNG"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um grupo de programadores, trabalhando no projeto “Solução” decidiu controlar a versão de código por meio do software CVS. Para isso é necessário criar o repositório. Qual o comando correto para criar esse repositório, pela primeira vez, no diretório “/home/Solucao/CVS_root”?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "cvs -create /home/Solucao/CVS_root"
+        },
+        {
+          "letter": "B",
+          "text": "cvs -d /home/Solucao/CVS_root start"
+        },
+        {
+          "letter": "C",
+          "text": "cvs -d /home/Solucao/CVS_root create"
+        },
+        {
+          "letter": "D",
+          "text": "cvs -d /home/Solucao/CVS_root init"
+        },
+        {
+          "letter": "E",
+          "text": "cvs -init /home/Solucao/CVS_root"
+        }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Que linha de programação Java deve ser dada para obter, via JDBC, o resultado da consulta guardada na variável S, da classe String, sabendo-se que a variável st é da classe Statement?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "ResultSet rs = jdbc.executeQuery (S);"
+        },
+        {
+          "letter": "B",
+          "text": "ResultSet rs = st.executeQuery(S);"
+        },
+        {
+          "letter": "C",
+          "text": "ResultSet rs = st.runQuery(S);"
+        },
+        {
+          "letter": "D",
+          "text": "st = S.executeQuery();"
+        },
+        {
+          "letter": "E",
+          "text": "st = S.runQuery();"
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Figura a seguir exibe um diagrama de classes UML. Qual conjunto de classes Java é uma implementação semanticamente fidedigna ao diagrama acima?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-unirio-42-2019-analista-ti/assets/q70-uml-classes.png",
+          "alt": "Diagrama de classes UML entre as classes Ta e Ux com associação R1.",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        {
+          "letter": "A",
+          "text": "------------ arquivo Ux.java ----------\npublic class Ux {\nprivate int x1;\nprotected int x2;\nprivate Ta ta;\npublic abstract boolean opx();\n}\n------------ arquivo Ta.java ----------\nimport java.util.*;\npublic class Ta {\nprivate int a1;\nint a2;\nprivate List<Ux> ux;\npublic void opa4() {\n// código irrelevante\n}\n}"
+        },
+        {
+          "letter": "B",
+          "text": "------------ arquivo Ux.java ----------\npublic class Ux {\nprivate int x1;\nint x2;\npublic static boolean opx() {\n// código irrelevante\n}\n}\n------------ arquivo Ta.java ----------\npublic class Ta {\nprivate int a1;\nprotected int a2;\nprivate Ux[] ux;\npublic void opa4() {\n// código irrelevante\n}\n}"
+        },
+        {
+          "letter": "C",
+          "text": "------------ arquivo Ux.java ----------\npublic class Ux {\nprivate int x1;\nprotected int x2;\npublic static boolean opx() {\n// código irrelevante\n}\n}\n------------ arquivo Ta.java ----------\nimport java.util.*;\npublic class Ta {\nprivate int a1;\nint a2;\nprivate List<Ux> ux;\npublic void opa4() {\n// código irrelevante\n}\n}"
+        },
+        {
+          "letter": "D",
+          "text": "------------ arquivo Ux.java ----------\npublic class Ux {\nprivate int x1;\nint x2;\nprivate Ta ta;\npublic abstract boolean opx();\n}\n------------ arquivo Ta.java ----------\npublic class Ta {\nprivate int a1;\nprotected int a2;\nprivate Ux[] ux;\npublic void opa4() {\n// código irrelevante\n}\n}"
+        },
+        {
+          "letter": "E",
+          "text": "------------ arquivo Ux.java ----------\npublic class Ux {\nprivate int x1;\nint x2;\nprivate Ta ta;\npublic static boolean opx() {\n// código irrelevante\n}\n}\n------------ arquivo Ta.java ----------\npublic class Ta {\nprivate int a1;\nprotected int a2;\npublic void opa4() {\n// código irrelevante\n}\n}"
+        }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}
