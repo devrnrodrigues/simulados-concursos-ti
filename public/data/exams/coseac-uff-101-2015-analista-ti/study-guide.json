@@ -1,0 +1,195 @@
+{
+  "examId": "coseac-uff-101-2015-analista-ti",
+  "roleCode": "E-103",
+  "notice": "101/2015",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Programas do Edital nº 101/2015, Nível E, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão e estruturação de textos; coesão e coerência textual"
+            },
+            {
+              "id": "lp-2",
+              "title": "Semântica: sinônimos, antônimos, polissemia; vocábulos homônimos e parônimos; denotação, conotação e sentido figurado"
+            },
+            {
+              "id": "lp-3",
+              "title": "Sistema ortográfico em vigor: emprego das letras e acentuação gráfica; formação de palavras (prefixos e sufixos)"
+            },
+            {
+              "id": "lp-4",
+              "title": "Morfologia e flexão: flexão nominal de gênero e número; flexão verbal (verbos regulares e irregulares); vozes verbais; emprego dos modos e tempos verbais; pronomes pessoais, formas de tratamento e pronome relativo; emprego das conjunções e preposições"
+            },
+            {
+              "id": "lp-5",
+              "title": "Sintaxe e pontuação: sintaxe de colocação e colocação pronominal; concordância nominal e verbal; regência nominal e verbal; emprego do acento da crase; nexos semânticos e sintáticos entre as orações; emprego dos sinais de pontuação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções Básicas de Administração Pública",
+      "sourceReference": "Programas do Edital nº 101/2015, Nível E, p. 1",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "Noções de Direito Constitucional",
+              "subtopics": [
+                "Dos direitos e garantias fundamentais (art. 5º a 17, CF).",
+                "Da Administração Pública (art. 37 a 43, CF).",
+                "Da Ordem Social: Da Educação, da Cultura e do Desporto (art. 205 a 217, CF)."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "Noções de Direito Administrativo",
+              "subtopics": [
+                "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/90).",
+                "Processo Administrativo no âmbito da Administração Pública Federal (Lei nº 9.784/99).",
+                "Licitações e contratos na Administração Pública (Lei nº 8.666/93).",
+                "Código de Ética do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/94)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Programas do Edital nº 101/2015, Analista de Tecnologia da Informação, pp. 3-4",
+      "groups": [
+        {
+          "id": "esp-hw-so",
+          "title": "Hardware, Software e Sistemas Operacionais",
+          "items": [
+            {
+              "id": "esp-hw-1",
+              "title": "Hardware e Software",
+              "subtopics": [
+                "Hardware: conceitos, processadores, memórias, placa-mãe, barramentos, interfaces, chipset, impressoras e periféricos.",
+                "Software: conceitos, utilização, configurações, software livre, software básico, software utilitário, software aplicativo e interfaces.",
+                "Tecnologias de computação móvel e aplicativos móveis."
+              ]
+            },
+            {
+              "id": "esp-so-1",
+              "title": "Sistemas Operacionais",
+              "subtopics": [
+                "Fundamentos e tipos de sistemas operacionais, concorrência, estrutura, processos e threads.",
+                "Gerência do processador, gerência de memória e sistema de arquivos.",
+                "Segurança de computadores e sistemas operacionais multimídia.",
+                "Principais sistemas operacionais para usuários e servidores em rede: Linux, Unix e Windows."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-dev",
+          "title": "Orientação a Objetos, Estruturas de Dados e Programação",
+          "items": [
+            {
+              "id": "esp-oo-1",
+              "title": "Orientação a Objetos e UML 2.0",
+              "subtopics": [
+                "Identificação de objetos, classes, interfaces, métodos e assinatura.",
+                "Abstração, herança, encapsulamento, polimorfismo e sobrecarga.",
+                "Identificação e utilização da UML versão 2.0."
+              ]
+            },
+            {
+              "id": "esp-ed-1",
+              "title": "Estruturas de Dados e Algoritmos",
+              "subtopics": [
+                "Conceitos, elementos e estruturas de dados: pilhas, filas, listas, árvores.",
+                "Ordenação e pesquisa de dados, organização de arquivos, interpretação e escrita de algoritmos."
+              ]
+            },
+            {
+              "id": "esp-prog-1",
+              "title": "Linguagens de Programação Java, PHP e Tecnologias Web",
+              "subtopics": [
+                "Conceitos, variáveis, operadores, métodos, expressões, controle de fluxo, tipos enumerados, arrays, arraylists e orientação a objetos.",
+                "Componentes GUI, recursão, coleções, classes e métodos genéricos, applets, Java Web Start, multimídia, multithreading, redes e JDBC.",
+                "Aplicativos web JSF compatíveis com AJAX, formulários HTML, serviços web (SOAP).",
+                "Arquitetura Java J2EE, EJB, servlets, JSP, RichFaces, JBoss, Eclipse, CVS, Apache e Tomcat, WTP, Facelets, JPA e deploy em ambiente web/Java.",
+                "Linguagens de marcação, transformação e apresentação, intranets, extranets, mecanismos de busca, Web 2.0, Web Semântica e mídias sociais."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-bd",
+          "title": "Banco de Dados e Business Intelligence",
+          "items": [
+            {
+              "id": "esp-bd-1",
+              "title": "Bancos de Dados Relacionais e SQL",
+              "subtopics": [
+                "Padrão ANSI para arquitetura e tipos de SGBD; modelos de rede, hierárquico e relacional.",
+                "Álgebra relacional, cálculo relacional, formas normais, transações, modelagem E-R, generalização/especialização e mapeamento relacional.",
+                "Integridade, dependências funcionais, normalização e desnormalização.",
+                "SQL: comandos, operadores, cláusulas, JOIN, funções, SQL dinâmica, constraints, subqueries, SQL embutido e SQL*Plus, visões, triggers e stored procedures.",
+                "Concorrência, segurança, otimização e bancos de dados distribuídos."
+              ]
+            },
+            {
+              "id": "esp-bi-1",
+              "title": "BI, Data Warehouse e Sistemas Corporativos",
+              "subtopics": [
+                "Arquitetura OLAP, ETL, Data Mining e Data Warehouse.",
+                "Business Intelligence, suporte à decisão e sistemas de informação corporativos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "esp-es-gov-redes",
+          "title": "Engenharia de Software, Governança, Segurança e Redes",
+          "items": [
+            {
+              "id": "esp-es-1",
+              "title": "Engenharia de Software e Arquitetura",
+              "subtopics": [
+                "Engenharia de requisitos, processos de desenvolvimento, projeto orientado a objetos, testes e validação.",
+                "Medição e estimativas (contagem de pontos por função), Processo Unificado (RUP), ferramentas CASE e prototipação.",
+                "Projeto de arquitetura, projeto estruturado, software em tempo real, reuso, interface, sistemas críticos e V&V.",
+                "Gerência de projetos (PMBOK), implementação, distribuição, evolução, reengenharia, padrões de projeto, SOA e Web Services."
+              ]
+            },
+            {
+              "id": "esp-gov-1",
+              "title": "Segurança da Informação e Governança de TI",
+              "subtopics": [
+                "Governança corporativa e governança de TI.",
+                "Segurança em redes de computadores, vulnerabilidades e ataques, firewall, VPN, políticas de segurança, criptografia e assinatura eletrônica."
+              ]
+            },
+            {
+              "id": "esp-redes-1",
+              "title": "Redes de Computadores",
+              "subtopics": [
+                "Conceitos, componentes, padrões, interfaces, topologias, protocolos e serviços.",
+                "Tecnologias sem fio, gerenciamento e mobilidade de redes, modelo OSI, modelo TCP/IP e computação verde."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

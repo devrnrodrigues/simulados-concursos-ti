@@ -1,0 +1,152 @@
+{
+  "examId": "selecon-ifrj-03-2022-tecnico-ti",
+  "roleCode": "ND-02",
+  "notice": "03/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 36",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão, interpretação e tipologia textual",
+              "subtopics": [
+                "Norma culta da Língua Portuguesa, tipologia textual, normas gramaticais e ortográficas.",
+                "Coesão e coerência textual, estrutura frasal, pontuação, acentuação e adequação frente a textos atuais e clássicos literários.",
+                "Relações de intertextualidade e interdiscursividade, identificação de posicionamentos ou perspectivas, paráfrases, paródias e estilizações."
+              ]
+            },
+            {
+              "id": "lp-2",
+              "title": "Morfologia, sintaxe e semântica",
+              "subtopics": [
+                "Ortografia oficial, acentuação gráfica e emprego da crase.",
+                "Emprego das classes de palavras; emprego/correlação de tempos e modos verbais.",
+                "Valor semântico das preposições, conjunções, locuções e advérbios.",
+                "Sintaxe da oração e do período; orações coordenadas e subordinadas.",
+                "Pronomes e regras pronominais; formação de palavras; concordância e regência nominal e verbal; significação das palavras."
+              ]
+            },
+            {
+              "id": "lp-3",
+              "title": "Redação, gêneros e práticas de linguagem",
+              "subtopics": [
+                "Normas para elaboração de redações; adequação da linguagem ao tipo de documento e do formato ao gênero.",
+                "Recursos e variações linguísticas; oralidade, leitura/escuta, produção (escrita e multissemiótica) e análise linguística/semiótica."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao-e-etica",
+      "discipline": "Legislação e Ética",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 36",
+      "groups": [
+        {
+          "id": "le-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "le-1",
+              "title": "Legislação constitucional, estatutária e institucional",
+              "subtopics": [
+                "Constituição da República Federativa do Brasil: artigos 1º ao 15.",
+                "Lei nº 8.112/1990: Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais.",
+                "Lei nº 9.394/1996: Lei de Diretrizes e Bases da Educação.",
+                "Lei nº 8.069/1990: Estatuto da Criança e do Adolescente.",
+                "Lei nº 13.185/2015: Programa de Combate à Intimidação Sistemática (Bullying).",
+                "Resolução nº 16/2011 do Conselho Superior: Regimento Geral do IFRJ."
+              ]
+            },
+            {
+              "id": "le-2",
+              "title": "Ética no serviço público e Direito Administrativo",
+              "subtopics": [
+                "Lei nº 8.027/1990: Código de Ética dos Servidores Públicos.",
+                "Ética e moral; ética, princípios e valores; ética e democracia (exercício da cidadania); ética e função pública; princípios do Direito Administrativo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 36",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "Internet, intranet, sistemas operacionais e suítes de escritório",
+              "subtopics": [
+                "Conceito de internet e intranet; tecnologias, ferramentas, aplicativos e procedimentos associados.",
+                "Ferramentas e aplicativos de navegação, correio eletrônico, grupos de discussão, busca, pesquisa e redes sociais.",
+                "Noções de sistema operacional (ambiente Linux e Windows); acesso à distância, transferência de informação e arquivos, aplicativos de áudio, vídeo e multimídia.",
+                "Edição de textos, planilhas e apresentações (ambientes Microsoft Office e LibreOffice); planilhas (Excel: elaboração, fórmulas e conceitos); apresentações (PowerPoint: formatos, designs, comandos e conceitos)."
+              ]
+            },
+            {
+              "id": "inf-2",
+              "title": "Redes, segurança da informação, nuvem e fundamentos",
+              "subtopics": [
+                "Redes de computadores e redes de comunicação (redes sociais e telecomunicações); computação na nuvem (cloud computing).",
+                "Conceitos de proteção e segurança; noções de vírus, worms e pragas virtuais; aplicativos para segurança (antivírus, firewall, anti-spyware).",
+                "Conceitos de informação, dados, representação de dados, conhecimentos, segurança e inteligência; banco de dados, base de dados, documentação e prototipação; noções de software e hardware."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital IFRJ nº 03/2022, Anexo VIII, p. 42",
+      "groups": [
+        {
+          "id": "ce-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "Sistemas operacionais, virtualização e contêineres",
+              "subtopics": [
+                "Sistemas operacionais.",
+                "Conceitos básicos de virtualização: visão geral, objetivos, introdução à virtualização e benefícios da virtualização do servidor.",
+                "Conhecimentos básicos de Containers, Docker e Kubernetes."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "Redes de computadores e segurança da informação",
+              "subtopics": [
+                "Arquitetura de Redes, cabeamento, configurações de redes locais, gerenciamento de redes e redes sem fio.",
+                "Segurança de Redes.",
+                "Conceitos básicos de segurança da informação: instalação de certificados digitais, criptografias e assinaturas."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "Governança, gerenciamento de serviços e projetos de TI",
+              "subtopics": [
+                "Introdução aos conceitos de boas práticas para a área de TI: COBIT e ITIL.",
+                "Conceitos básicos de PMBOK: introdução."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

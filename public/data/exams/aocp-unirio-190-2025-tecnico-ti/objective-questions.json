@@ -1,0 +1,1463 @@
+{
+  "examId": "aocp-unirio-190-2025-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que apresenta corretamente entre parênteses a relação sintático-semântica estabelecida entre as orações e sinalizada pelo termo em destaque.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Entre eles, 86% dizem que brincar ou interagir com brinquedos ajuda a aliviar a tensão.\" (destacado: ou) (Adição)." },
+        { "letter": "B", "text": "\"Quando feito em grupo, o ato de brincar pode ser um antídoto contra a solidão.\" (destacado: Quando) (Consequência)." },
+        { "letter": "C", "text": "\"[...] o termo 'kidult' é usado hoje para definir os adultos que compram, colecionam e se envolvem com brinquedos [...]\" (destacado: para) (Finalidade)." },
+        { "letter": "D", "text": "\"Embora compartilhar nas redes o que tem feito você se divertir seja legal, inclusive para inspirar outras pessoas [...]\" (destacado: Embora) (Tempo)." },
+        { "letter": "E", "text": "\"[...] reservar um tempo para a brincadeira não só é difícil, como muitas vezes parece uma perda de tempo.\" (destacado: não só ... como) (Oposição)." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A respeito do uso da crase nos excertos: \"[...] os altos índices de melancolia de hoje [...] estão ligados à supressão do instinto natural de brincar.\" e \"[...] disse em entrevista à revista National Geographic.\", assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Se o termo \"revista\" for retirado, a crase será proibida." },
+        { "letter": "B", "text": "Se a expressão \"supressão do\" for substituída por \"suprimir o\", a crase será proibida." },
+        { "letter": "C", "text": "No primeiro excerto, a crase é uma exigência do verbo \"estão\"." },
+        { "letter": "D", "text": "Em ambos os excertos, o termo \"à\" pode ser substituído por \"para a\"." },
+        { "letter": "E", "text": "Se o termo \"revista\" for substituído por \"periódico\", a crase será facultativa." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que fornece uma reescrita gramatical e semanticamente adequada para o excerto \"À medida que a vida adulta se aproxima, cresce a pressão [...]\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Na medida em que a vida adulta se aproxima, cresce a pressão." },
+        { "letter": "B", "text": "A pressão cresce, visto que a vida adulta se aproxima." },
+        { "letter": "C", "text": "Enquanto cresce a pressão, a vida adulta se aproxima." },
+        { "letter": "D", "text": "A vida adulta se aproxima, conforme cresce a pressão." },
+        { "letter": "E", "text": "Quanto mais a vida adulta se aproxima, mais cresce a pressão." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que analisa corretamente o termo destacado em \"Na infância, a gente se sente livre para explorar esse lado lúdico [...]\" (destacado: a gente).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ele está inadequado ao registro do texto, devendo ser substituído por uma opção mais formal." },
+        { "letter": "B", "text": "Equivale semanticamente ao termo \"nós\", 1ª pessoa do plural, porém sintaticamente concorda com o verbo na terceira pessoa do singular." },
+        { "letter": "C", "text": "Apresenta o mesmo sentido e a mesma classificação morfológica que em \"Como estrangeiro, penso que a gente brasileira é um povo muito batalhador\"." },
+        { "letter": "D", "text": "De acordo com a norma-padrão do português, pode ser empregado tanto com a expressão \"se sente livre\" quanto com a expressão \"nos sentimos livres\"." },
+        { "letter": "E", "text": "Pode também ser grafado como \"agente\", pois é considerado uma única palavra que expressa o coletivo de \"pessoa\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Tendo em vista as regras de colocação pronominal da língua portuguesa, assinale a alternativa em que a reescrita proposta se mantém condizente com a norma-padrão.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"'[...] O déficit de brincadeiras entre adultos está se tornando uma crise de saúde pública' [...]\". Reescrita: O déficit de brincadeiras entre adultos está tornando-se uma crise de saúde pública." },
+        { "letter": "B", "text": "\"Bons motivos para não se levar tão a sério e fazer sua criança interior aflorar\". Reescrita: Bons motivos para não levar-se tão a sério e fazer sua criança interior aflorar." },
+        { "letter": "C", "text": "\"[...] 93% dos adultos afirmam se sentir estressados regularmente.\". Reescrita: 93% dos adultos se afirmam sentir estressados regularmente." },
+        { "letter": "D", "text": "\"[...] adultos que compram, colecionam e se envolvem com brinquedos [...]\". Reescrita: [...] adultos que compram, colecionam e envolvem-se com brinquedos [...]." },
+        { "letter": "E", "text": "\"Embora compartilhar nas redes o que tem feito você se divertir seja legal [...]\". Reescrita: Embora compartilhar nas redes o que tem feito você divertir-se seja legal [...]." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo (X)."
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que a locução verbal em destaque veicula a ideia de que a ação está se desenvolvendo de forma gradual.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"[...] os altos índices de melancolia de hoje [...] estão ligados à supressão do instinto natural de brincar.\" (destacado: estão ligados)." },
+        { "letter": "B", "text": "\"Pode ser algo tão simples quanto massinha de modelar, jogar stop com amigos ou correr atrás de uma bola no parque.\" (destacado: Pode ser)." },
+        { "letter": "C", "text": "\"Dedicar alguns minutos do dia a algo leve, só por prazer, pode ser justamente o que falta para sua rotina ficar um pouco mais solar.\" (destacado: pode ser)." },
+        { "letter": "D", "text": "\"O déficit de brincadeiras entre adultos está se tornando uma crise de saúde pública [...]\" (destacado: está se tornando)." },
+        { "letter": "E", "text": "\"Ao nos conectarmos com o presente, também conseguimos escutar melhor nós mesmos [...]\" (destacado: conseguimos escutar)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre a formação de algumas palavras presentes no texto, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As palavras \"palavras-cruzadas\", \"passatempo\" e \"norte-americano\" são formadas pelo processo de composição por justaposição." },
+        { "letter": "B", "text": "As palavras \"resolução\", \"monstrinhos\" e \"massinha\" são formadas com sufixos que expressam aumentativo, na primeira, e diminutivo, nas duas últimas." },
+        { "letter": "C", "text": "As palavras \"reencontrar\", \"recente\" e \"reforça\" são formadas por derivação prefixal, com a adição do prefixo \"re-\" ao radical." },
+        { "letter": "D", "text": "As palavras \"aflorar\", \"aliviar\" e \"abandonar\" são formadas pelo mesmo processo: derivação parassintética, com a adição simultânea de um prefixo e de um sufixo." },
+        { "letter": "E", "text": "As palavras \"regularmente\", \"eficiente\" e \"raramente\" são formadas por sufixação, com a adição do sufixo \"-ente\" ao radical." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que analisa corretamente o excerto \"[os brinquedos] funcionam como uma ponte de volta aos momentos leves da infância - e, por isso, têm ganhado espaço em um mercado cada vez mais guiado pela nostalgia.\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O termo \"como\" é empregado com a mesma função textual que em \"Filmes como Barbie e Lilo & Stitch são apenas alguns exemplos dessa tendência.\"." },
+        { "letter": "B", "text": "A palavra \"têm\" é grafada com acento circunflexo porque se trata se um monossílabo tônico." },
+        { "letter": "C", "text": "O travessão não é de uso obrigatório, podendo ser omitido sem que isso cause prejuízo sintático ao excerto." },
+        { "letter": "D", "text": "O termo \"pela\" introduz um adjunto adverbial de causa, como em \"Pela falta de dinheiro, não pôde comprar a comida dos filhos\"." },
+        { "letter": "E", "text": "A locução verbal \"têm ganhado\" indica que a oração está na voz passiva." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A palavra destacada em \"[...] viver uma experiência só para si pode ser um exercício bem poderoso.\" (destacado: bem) é empregada, nesse excerto,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "como antônimo de \"mal\"." },
+        { "letter": "B", "text": "como antônimo de \"mau\"." },
+        { "letter": "C", "text": "com o mesmo sentido e a mesma classificação morfológica que em \"O conhecimento é o bem mais poderoso da humanidade\"." },
+        { "letter": "D", "text": "para intensificar o adjetivo \"poderoso\", sendo, portanto, um advérbio." },
+        { "letter": "E", "text": "para atribuir um valor positivo ao substantivo \"exercício\", como o seu sinônimo \"bom\" em \"Esse exercício é bom para a saúde\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considere o seguinte excerto: \"Só nos Estados Unidos, pessoas entre 19 e 99 anos representaram 17,3% das vendas de brinquedos em 2023 [...]\". Assinale a alternativa em que a mudança de posição do advérbio \"só\" cria o sentido de que a porcentagem de vendas de brinquedos em 2023 foi baixa.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Nos Estados Unidos, só pessoas entre 19 e 99 anos representaram 17,3% das vendas de brinquedos em 2023." },
+        { "letter": "B", "text": "Nos Estados Unidos, pessoas entre 19 e 99 anos representaram só 17,3% das vendas de brinquedos em 2023." },
+        { "letter": "C", "text": "Nos Estados Unidos, pessoas entre 19 e 99 anos representaram 17,3% só das vendas de brinquedos em 2023." },
+        { "letter": "D", "text": "Nos Estados Unidos, pessoas entre 19 e 99 anos representaram 17,3% das vendas só de brinquedos em 2023." },
+        { "letter": "E", "text": "Nos Estados Unidos, pessoas entre 19 e 99 anos representaram 17,3% das vendas de brinquedos só em 2023." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que a função do \"que\" no excerto é introduzir uma oração que serve de complemento sintático para um verbo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"À medida que a vida adulta se aproxima, cresce a pressão [...]\"." },
+        { "letter": "B", "text": "\"Mais do que passatempo, os brinquedos oferecem refúgio.\"." },
+        { "letter": "C", "text": "\"[...] o termo 'kidult' é usado hoje para definir os adultos que compram, colecionam e se envolvem com brinquedos [...]\"." },
+        { "letter": "D", "text": "\"[...] e se envolvem com brinquedos, personagens e itens que normalmente seriam voltados para o público infantil.\"." },
+        { "letter": "E", "text": "\"Estudos recentes indicam que esse hábito pode trazer vários benefícios para a saúde [...]\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que apresenta a grafia INCORRETA para o plural de algumas das palavras presentes no texto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"aptidão\" - aptidãos." },
+        { "letter": "B", "text": "\"brincalhão\" - brincalhões." },
+        { "letter": "C", "text": "\"qualquer\" - quaisquer." },
+        { "letter": "D", "text": "\"norte-americano\" - norte-americanos." },
+        { "letter": "E", "text": "\"déficit\" - déficits." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Qual é a tipologia textual predominante no texto?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Expositiva, pois o intuito é informar, de forma neutra, o leitor sobre os estudos realizados acerca do tema \"brincadeiras infantis\"." },
+        { "letter": "B", "text": "Injuntiva, pois o autor instrui o leitor sobre como brincar." },
+        { "letter": "C", "text": "Narrativa, pois é possível identificar as seguintes categorias: narrador, tempo, espaço, personagem e enredo." },
+        { "letter": "D", "text": "Argumentativa, pois o autor defende uma tese a partir da explicitação de argumentos." },
+        { "letter": "E", "text": "Descritiva, pois o objetivo do autor é que o leitor consiga imaginar as brincadeiras." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o emprego das vírgulas é obrigatório porque elas separam uma sequência de itens de mesmo estatuto sintático.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"[...] e, por isso, têm ganhado espaço em um mercado cada vez mais guiado pela nostalgia [...]\"." },
+        { "letter": "B", "text": "\"[...] brincar ainda é uma forma eficiente de desenvolver a adaptabilidade, a inteligência, a criatividade [...]\"." },
+        { "letter": "C", "text": "\"[...] algo que, convenhamos, anda cada vez mais raro.\"." },
+        { "letter": "D", "text": "\"Embora compartilhar nas redes o que tem feito você se divertir seja legal, inclusive para inspirar outras pessoas, viver uma experiência [...]\"." },
+        { "letter": "E", "text": "\"[...] muitas vezes, durante essas atividades lúdicas, aprendemos a compartilhar [...]\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa que apresenta entre parênteses um sinônimo para o termo destacado no excerto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Mais do que passatempo, os brinquedos oferecem refúgio.\" (destacado: refúgio) (asilo)." },
+        { "letter": "B", "text": "\"Na infância, a gente se sente livre para explorar esse lado lúdico sem medo do julgamento.\" (destacado: lúdico) (infantil)." },
+        { "letter": "C", "text": "\"[...] e, por isso, têm ganhado espaço em um mercado cada vez mais guiado pela nostalgia.\" (destacado: nostalgia) (alegria)." },
+        { "letter": "D", "text": "\"[...] os altos índices de melancolia de hoje - refletidos no aumento de transtornos como depressão e ansiedade [...]\" (destacado: melancolia) (preguiça)." },
+        { "letter": "E", "text": "\"O déficit de brincadeiras entre adultos está se tornando uma crise de saúde pública [...]\" (destacado: déficit) (excesso)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale a alternativa que analisa corretamente o excerto \"Vai comer agora ou quer que embrulhe?\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A expressão \"que embrulhe\" pode ser substituída por \"levar\" sem que isso modifique o sentido geral da tirinha." },
+        { "letter": "B", "text": "A relação sintático-semântica sinalizada pela conjunção \"ou\" é comparação." },
+        { "letter": "C", "text": "A locução verbal \"vai comer\" pode ser substituída pelo verbo \"comerá\" sem que isso modifique o grau de formalidade do excerto." },
+        { "letter": "D", "text": "O \"que\" é um pronome relativo que retoma o referente \"coxinha\", explicitado na imagem do último quadro." },
+        { "letter": "E", "text": "O verbo \"embrulhe\" tem um sujeito oculto que pode ser recuperado tanto como \"eu\" quanto como \"ela\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "A partir da leitura do texto, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o verbo \"embrulhar\" foi empregado com o mesmo sentido pelas duas personagens." },
+        { "letter": "B", "text": "no segundo quadro, o referente textual do pronome \"ela\" é \"coxinha\"." },
+        { "letter": "C", "text": "a história não é apresentada na sequência cronológica em que os fatos narrados acontecem." },
+        { "letter": "D", "text": "a atendente já sabia de antemão que a coxinha faria mal ao cliente." },
+        { "letter": "E", "text": "o que gera o humor na tirinha é o fato de a personagem ter passado mal por causa da coxinha." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale a alternativa que apresenta uma reescrita gramatical e/ou semanticamente INCORRETA para o excerto \"Essa coxinha me embrulhou o estômago!\".",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Meu estômago está embrulhado por causa dessa coxinha." },
+        { "letter": "B", "text": "Esta coxinha me embrulhou o estômago!" },
+        { "letter": "C", "text": "Meu estômago embrulhou-se com essa coxinha!" },
+        { "letter": "D", "text": "Essa coxinha embrulhou-me o estômago!" },
+        { "letter": "E", "text": "Essa coxinha embrulhou meu estômago!" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Assinale a alternativa que analisa corretamente a expressão \"por isso\", presente no quarto quadro do texto.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ela veicula o mesmo sentido que \"porque\"." },
+        { "letter": "B", "text": "Ela é típica do uso informal da língua, visto que, de acordo com a norma-padrão, o correto seria utilizar \"por isto\"." },
+        { "letter": "C", "text": "Ela estabelece entre a fala do quarto quadro e a fala do terceiro quadro uma relação de adição." },
+        { "letter": "D", "text": "Ela pode ser substituída por \"por causa disso\" sem que isso modifique o sentido do texto." },
+        { "letter": "E", "text": "Além de ligar as partes do texto, a expressão também retoma, com a palavra \"isso\", o vocábulo \"sim\", presente na fala anterior." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "A partir da leitura do texto, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a personagem da direita não tem autoestima, visto que no primeiro quadro ela responde \"Não!\" à pergunta da personagem da esquerda." },
+        { "letter": "B", "text": "a personagem da direita achou a conversa que teve com a personagem da esquerda uma situação irritante." },
+        { "letter": "C", "text": "a personagem da direita não compreendeu a definição de autoestima dada pela personagem da esquerda." },
+        { "letter": "D", "text": "o segundo quadro apresenta uma justificativa coerente para a resposta dada à pergunta feita no primeiro quadro." },
+        { "letter": "E", "text": "no último quadro, a ausência da segunda personagem indica que ela não tem autoestima, pois não foi capaz de manter a conversa com a outra personagem." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Considere a proposição composta P dada por:\n\nP: \"Se o sistema cair e não houver backup, então os dados serão perdidos\".\n\nUma proposição logicamente equivalente a P é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Se os dados não forem perdidos, então o sistema não caiu ou houve backup\"." },
+        { "letter": "B", "text": "\"Se os dados forem perdidos, então o sistema caiu e não houve backup\"." },
+        { "letter": "C", "text": "\"O sistema caiu e houve backup, e os dados não foram perdidos\"." },
+        { "letter": "D", "text": "\"Se o sistema não cair ou houver backup, os dados não serão perdidos\"." },
+        { "letter": "E", "text": "\"Se houve backup, então os dados não foram perdidos\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "A Pró-reitora de Graduação realizou um censo com os calouros para saber quais idiomas eles dominavam. Dos 200 alunos entrevistados, 120 afirmaram que falam inglês, 80 afirmaram que falam espanhol e 50 afirmaram não falar nenhum desses dois idiomas. Entre os entrevistados, o percentual de alunos que falam ambos os idiomas (inglês e espanhol) é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "20%." },
+        { "letter": "B", "text": "22,5%." },
+        { "letter": "C", "text": "25%." },
+        { "letter": "D", "text": "27,5%." },
+        { "letter": "E", "text": "30%." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "O orçamento anual para compra de reagentes de um laboratório era de R$ 50.000. Devido a cortes, esse valor sofreu uma redução de 20%. No ano seguinte, a reitoria concedeu um aumento de 10% sobre o valor reduzido. Qual é o orçamento final do laboratório após essas duas alterações?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "R$ 42.000." },
+        { "letter": "B", "text": "R$ 44.000." },
+        { "letter": "C", "text": "R$ 45.000." },
+        { "letter": "D", "text": "R$ 47.000." },
+        { "letter": "E", "text": "R$ 50.000." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "O Conselho Universitário deve formar uma comissão especial composta por 3 servidores. Se há 7 servidores candidatos a compor essa comissão, e não há distinção de cargos dentro dela, quantas comissões diferentes podem ser formadas?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "840." },
+        { "letter": "B", "text": "210." },
+        { "letter": "C", "text": "42." },
+        { "letter": "D", "text": "40." },
+        { "letter": "E", "text": "35." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Os protocolos de atendimento na secretaria acadêmica são gerados com uma senha alfanumérica que segue um padrão:\n\nA-010D, C-013F, E-016H, G-019J, ...\n\nConsiderando as 26 letras do alfabeto, a próxima senha a ser gerada pelo sistema será",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "H-020K." },
+        { "letter": "B", "text": "H-022K." },
+        { "letter": "C", "text": "I-020L." },
+        { "letter": "D", "text": "I-022L." },
+        { "letter": "E", "text": "J-022M." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "A impressora de certo departamento imprime 45 páginas de um arquivo em 3 minutos. Mantendo essa mesma velocidade, quanto tempo ela levará para imprimir um relatório de 300 páginas?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "18 minutos." },
+        { "letter": "B", "text": "18,25 minutos." },
+        { "letter": "C", "text": "19,5 minutos." },
+        { "letter": "D", "text": "20 minutos." },
+        { "letter": "E", "text": "22 minutos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um almoxarifado, 3/5 do espaço das prateleiras estão ocupados com livros didáticos e 1/4 com material de escritório. A fração do espaço das prateleiras que ainda está livre para outros materiais é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3/20." },
+        { "letter": "B", "text": "3/10." },
+        { "letter": "C", "text": "17/20." },
+        { "letter": "D", "text": "7/20." },
+        { "letter": "E", "text": "7/10." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Um técnico precisa organizar 85 processos em duas pilhas sobre a mesa. A primeira pilha deve ter 15 processos a mais que a segunda pilha. Quantos processos haverá na primeira pilha?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "55." },
+        { "letter": "B", "text": "50." },
+        { "letter": "C", "text": "45." },
+        { "letter": "D", "text": "40." },
+        { "letter": "E", "text": "35." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em uma sala de reuniões, há 8 cadeiras indistinguíveis vazias. Sabe-se que 3 delas estão apresentando defeitos de instabilidade. Nessa sala, vão entrar 5 servidores, um após outro, os quais devem escolher aleatoriamente uma cadeira e se sentar. Qual é a probabilidade de nenhum deles escolher uma cadeira que esteja com defeito?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "15/4096." },
+        { "letter": "B", "text": "8/625." },
+        { "letter": "C", "text": "1/56." },
+        { "letter": "D", "text": "1/24." },
+        { "letter": "E", "text": "1/8." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Uma aplicação financeira destinada a fundos de pesquisa rende juros compostos de 10% ao ano. Se a universidade aplicar R$ 100.000, qual será o montante disponível após 2 anos?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "R$ 105.000." },
+        { "letter": "B", "text": "R$ 108.000." },
+        { "letter": "C", "text": "R$ 111.000." },
+        { "letter": "D", "text": "R$ 120.000." },
+        { "letter": "E", "text": "R$ 121.000." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando o que dispõe a Lei nº 8.429/1992, que trata sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O exercício da função ou desempenho de competências públicas, ainda que sem comprovação de ato doloso com fim ilícito, pode gerar responsabilidade por ato de improbidade administrativa." },
+        { "letter": "B", "text": "O sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido." },
+        { "letter": "C", "text": "As disposições da Lei de Improbidade não se aplicam a terceiro que não for agente público, ainda que induza ou concorra dolosamente para a prática do ato de improbidade." },
+        { "letter": "D", "text": "Para efeitos da Lei de Improbidade, não se considera agente público aquele que exerce, transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função públicos." },
+        { "letter": "E", "text": "Configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência não pacificada, exceto se, posteriormente, venha a ser prevalecente nas decisões dos órgãos de controle ou dos tribunais do Poder Judiciário." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Maria, servidora pública federal, da administração indireta, recebeu uma comunicação escrita interna de João, colega do mesmo departamento, solicitando uma providência administrativa que estava entre as suas atribuições. Na comunicação, João se referiu à Maria utilizando o pronome de tratamento \"Senhora\". Incomodada com o pronome de tratamento utilizado por João, Maria encaminhou a ele uma comunicação escrita exigindo que, quando fosse se referir a ela nas comunicações escritas, utilizasse o pronome de tratamento \"Vossa Senhoria\", devido ao alto cargo que exercia, o qual, inclusive, era superior hierarquicamente ao de João. Considerando a situação hipotética apresentada e as disposições do Decreto nº 9.758/2019, que trata sobre a forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O servidor público federal poderá negar a realização de ato administrativo ou admoestar o interlocutor nos autos do expediente caso haja erro na forma de tratamento empregada." },
+        { "letter": "B", "text": "O disposto no decreto mencionado no enunciado se aplica às cerimônias das quais o agente público federal participe e às comunicações entre agentes públicos federais e autoridades estrangeiras ou de organismos internacionais." },
+        { "letter": "C", "text": "O único pronome de tratamento utilizado na comunicação com agentes públicos federais é \"senhor\", independentemente do nível hierárquico, da natureza do cargo ou da função ou da ocasião." },
+        { "letter": "D", "text": "O agente público federal não poderá exigir o uso de pronome de tratamento específico, diferente daquele previsto na legislação, mediante invocação de normas especiais referentes ao cargo ou carreira, ainda que trate o interlocutor do mesmo modo." },
+        { "letter": "E", "text": "O único pronome de tratamento utilizado na comunicação com agentes públicos federais é \"Vossa Senhoria\", independentemente do nível hierárquico, da natureza do cargo ou da função ou da ocasião." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O Decreto nº 1.171/1994 aprova o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal. Segundo o referido decreto, estão entre os deveres dos funcionários públicos federais, EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "jamais retardar qualquer prestação de contas, condição essencial da gestão dos bens, direitos e serviços da coletividade a seu cargo." },
+        { "letter": "B", "text": "zelar, no exercício do direito de greve, pelas exigências específicas da defesa da vida e da segurança coletiva." },
+        { "letter": "C", "text": "manter-se atualizado com as instruções, as normas de serviço e a legislação pertinentes ao órgão onde exerce suas funções." },
+        { "letter": "D", "text": "ter respeito à hierarquia, com temor de representar contra qualquer comprometimento indevido da estrutura em que se funda o poder estatal." },
+        { "letter": "E", "text": "comunicar imediatamente a seus superiores todo e qualquer ato ou fato contrário ao interesse público, exigindo as providências cabíveis." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "José, servidor público federal, permitiu, com vontade livre e consciente, que seu primo, Rodrigo, utilizasse uma sala do prédio público onde desempenhava seu cargo público para exercer suas atividades profissionais, sem observar as formalidades legais ou regulamentares aplicáveis à espécie. Rodrigo permaneceu utilizando a sala por dois anos, sem pagar nenhum valor e sem que ninguém descobrisse a irregularidade. Devido à utilização da sala por Rodrigo, foi necessário que o órgão público em que José trabalhava locasse uma sala em outro local, devido à falta de espaço, e pagasse aluguel por dois anos inteiros. Na situação hipotética apresentada, considerando que José agiu com dolo específico, com base no que dispõe a Lei nº 8.429/1992, que trata sobre as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O ato praticado por José constitui ato de improbidade administrativa que importa enriquecimento ilícito." },
+        { "letter": "B", "text": "O ato praticado por José constitui ato de improbidade administrativa que atenta contra os princípios da administração pública." },
+        { "letter": "C", "text": "O ato praticado por José não constitui ato de improbidade administrativa porque José não auferiu nenhuma vantagem pecuniária para si." },
+        { "letter": "D", "text": "O ato praticado por José constitui ato de improbidade administrativa decorrente de concessão ou aplicação indevida de benefício financeiro ou tributário." },
+        { "letter": "E", "text": "O ato praticado por José constitui ato de improbidade administrativa que causa prejuízo ao erário." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Carlos foi aprovado em concurso público federal para o cargo de técnico administrativo. O ato de provimento foi publicado em 2 de abril de 2025. Na data da publicação, Carlos encontrava-se afastado para participar de programa de pós-graduação estrito sensu no país, hipótese prevista no art. 102, IV, da Lei nº 8.112/1990, com término programado para 20 de maio de 2025. A Administração informou que ele deveria aguardar o término do afastamento para tomar posse. Após o término do afastamento, Carlos realizou inspeção médica oficial e foi considerado apto física e mentalmente. Ele assinou o termo de posse em 22 de maio de 2025 e apresentou as declarações legais exigidas. Concluída a posse, Carlos foi informado de que deveria entrar em exercício no prazo legal. Porém, apenas três dias depois, foi publicado ato redistribuindo seu cargo para outro órgão federal localizado em município diverso, devendo ele se apresentar na nova sede. O servidor manifestou dúvidas sobre os prazos para o exercício e sobre as consequências de eventual atraso. À luz do que trata a Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O afastamento de Carlos não interfere no prazo de posse, que sempre é contado da data da publicação do ato de provimento." },
+        { "letter": "B", "text": "Após a posse, Carlos terá 30 dias para entrar em exercício no novo órgão, contados da data de publicação da redistribuição." },
+        { "letter": "C", "text": "A inspeção médica oficial não é requisito obrigatório para a posse, podendo ser suprida posteriormente pelo início do exercício." },
+        { "letter": "D", "text": "Carlos tem 15 dias, contados da posse, para entrar em exercício, mas, em razão da redistribuição para outro município, terá entre 10 e 30 dias para se apresentar na nova sede." },
+        { "letter": "E", "text": "Se Carlos não entrar em exercício no prazo legal, sofrerá suspensão disciplinar de até 30 dias." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base no que dispõe a Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando decidam recursos administrativos.\nII. O interessado poderá, mediante manifestação escrita, desistir total ou parcialmente do pedido formulado, sem que haja prejuízo para o prosseguimento do processo, se a Administração pública considerar que o interesse público assim o exige.\nIII. Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I, II e III." },
+        { "letter": "B", "text": "Apenas II." },
+        { "letter": "C", "text": "Apenas I e II." },
+        { "letter": "D", "text": "Apenas III." },
+        { "letter": "E", "text": "Apenas II e III." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando o que prevê a Lei nº 8.112/1990, que dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O retorno à atividade de servidor em disponibilidade far-se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado." },
+        { "letter": "B", "text": "Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, devendo haver mudança de sede." },
+        { "letter": "C", "text": "A exoneração de cargo efetivo de ofício dar-se-á quando satisfeitas as condições do estágio probatório ou quando, tendo tomado posse, o servidor não entrar em exercício no prazo estabelecido." },
+        { "letter": "D", "text": "A exoneração de cargo em comissão e a dispensa de função de confiança não poderá ocorrer a juízo da autoridade competente." },
+        { "letter": "E", "text": "A redistribuição ocorrerá ex officio para ajustamento de lotação e da força de trabalho às necessidades dos serviços, exceto nos casos de reorganização, extinção ou criação de órgão ou entidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Segundo a Constituição Federal, a administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. Considerando o exposto e segundo a Constituição Federal, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Os vencimentos dos cargos do Poder Executivo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Legislativo.\n( ) Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei e vedados aos estrangeiros.\n( ) É vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.\n( ) Os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - V - F." },
+        { "letter": "B", "text": "V - V - F - V." },
+        { "letter": "C", "text": "F - F - V - V." },
+        { "letter": "D", "text": "V - V - F - F." },
+        { "letter": "E", "text": "F - V - V - F." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 12.527/2011 dispõe sobre os procedimentos a serem observados pela União, Estados, Distrito Federal e Municípios, com a finalidade de garantir o acesso a informações previsto na Constituição Federal. À luz das disposições da referida Lei, a respeito do acesso à informação e sua divulgação, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Quando não for autorizado acesso integral à informação por ser ela parcialmente sigilosa, é vedado também o acesso à parte não sigilosa, em razão de se tratar da mesma informação." },
+        { "letter": "B", "text": "O acesso à informação compreende, entre outros, o direito de obter informação contida em registros ou documentos, produzidos ou acumulados por seus órgãos ou entidades, recolhidos ou não a arquivos públicos." },
+        { "letter": "C", "text": "O acesso à informação previsto na Lei compreende as informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos, ainda que o sigilo seja imprescindível à segurança da sociedade e do Estado." },
+        { "letter": "D", "text": "É dever dos órgãos e entidades públicas promover, independentemente de requerimentos, a divulgação em local de fácil acesso, no âmbito de suas competências, de informações de interesse coletivo ou geral por eles produzidas ou custodiadas, não sendo necessário constar registros das despesas." },
+        { "letter": "E", "text": "Os conselhos de fiscalização profissional não estão obrigados a divulgar, de forma nominal e individualizada, lista das parcelas remuneratórias e indenizatórias, ainda que eventuais, de seus empregados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Mariana protocolou requerimento administrativo junto a uma autarquia federal solicitando a revisão de um ato administrativo. O pedido foi formulado por escrito e continha identificação da interessada, exposição dos fatos, fundamentos, endereço para comunicações e assinatura. No momento do protocolo, o servidor responsável percebeu que faltava a indicação formal do setor destinatário (órgão competente) e recusou-se a receber a documentação, afirmando que sem esse item o processo não poderia sequer ser autuado. Após o protocolo finalmente ser aceito - após orientação de outro servidor - o processo foi distribuído ao setor técnico. Ocorre que o chefe da unidade designada para análise, o servidor João, mantinha notória amizade íntima com Mariana, circunstância amplamente conhecida no órgão. Apesar dessa relação íntima, João decidiu atuar normalmente no processo, deixando de comunicar a situação à autoridade superior. Considerando a situação narrada e a Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A recusa do servidor em receber o requerimento inicial foi legítima, pois pedidos sem todos os requisitos legais devem ser rejeitados integralmente, não havendo obrigação de orientação pelo servidor." },
+        { "letter": "B", "text": "O processo de Mariana não poderia ter sido iniciado por requerimento escrito, pois processo administrativo não pode ser iniciado a pedido do interessado." },
+        { "letter": "C", "text": "A amizade íntima entre João e Mariana configura hipótese de impedimento, devendo João, obrigatoriamente, se afastar do processo." },
+        { "letter": "D", "text": "A amizade íntima entre João e Mariana não configura hipótese de impedimento ou suspeição, eis que somente ocorreria caso houvesse vínculo de parentesco entre ambos." },
+        { "letter": "E", "text": "A situação envolvendo João não caracteriza impedimento, mas suspeição, que pode ser arguida e, se indeferida, é passível de recurso sem efeito suspensivo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em um ambiente institucional da UNIRIO, os computadores são utilizados por múltiplos servidores, que acessam o sistema por meio de contas individuais protegidas por credenciais próprias. Considerando o funcionamento do gerenciamento de perfis de usuário no Windows 11, assinale a alternativa que descreve corretamente o principal efeito operacional e de segurança proporcionado por esse modelo de acesso.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Centralizar a autenticação e as permissões de todos os usuários no perfil Administrador, permitindo auditoria e controle unificado dos acessos ao sistema." },
+        { "letter": "B", "text": "Garantir que arquivos, preferências e permissões de cada usuário sejam armazenados em perfis logicamente separados, reduzindo riscos de acesso indevido e de alterações não autorizadas entre usuários distintos." },
+        { "letter": "C", "text": "Aplicar automaticamente políticas de restrição de software e de acesso a recursos do sistema, independentemente das permissões associadas a cada conta de usuário." },
+        { "letter": "D", "text": "Impedir o compartilhamento de recursos do sistema operacional, como impressoras e pastas locais, entre diferentes contas configuradas na mesma máquina." },
+        { "letter": "E", "text": "Sincronizar dados e configurações do sistema operacional entre todos os perfis locais, assegurando padronização completa do ambiente de trabalho." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Com a chegada de novos servidores, deve-se reorganizar a planilha de cadastro dos servidores de determinado setor. A planilha contém as informações de Matrícula, Nome e Sobrenome em colunas separadas.\n{{img:0}}\nPara padronizar a apresentação dos dados, é necessário preencher a nova coluna chamada \"Identificação\", em que cada linha deve exibir o nome completo do servidor, formado pela junção dos valores das colunas Nome e Sobrenome. Considerando o uso do Microsoft Excel (versão 365, em português), a função adequada para realizar essa tarefa é",
+      "images": [
+        {
+          "src": "/data/exams/aocp-unirio-190-2025-tecnico-ti/assets/q42-planilha.png",
+          "alt": "Planilha do Excel com colunas A (Matrícula), B (Nome), C (Sobrenome) e D (Identificação)",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "CONCATENAR." },
+        { "letter": "B", "text": "PROCV." },
+        { "letter": "C", "text": "SE." },
+        { "letter": "D", "text": "SUBSTITUIR." },
+        { "letter": "E", "text": "ÉTEXTO." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Em uma das rotinas de trabalho, você precisa elaborar um relatório mensal consolidando as atividades realizadas no mês. Para garantir que o documento siga o padrão institucional, é necessário consultar a orientação de elaboração publicada no site oficial da UNIRIO. Para reduzir resultados irrelevantes, você decidiu pesquisar no Bing utilizando a frase exata \"orientação relatório mensal\" e restringindo os resultados ao domínio unirio.br. Considerando os conceitos de busca e pesquisa na web, qual consulta tende a retornar resultados mais precisos, por exigir a frase exata e limitar a pesquisa ao domínio informado?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"orientação relatório mensal\" site:unirio.br" },
+        { "letter": "B", "text": "orientação relatório mensal site:unirio.br" },
+        { "letter": "C", "text": "\"orientação\" \"relatório\" \"mensal\" unirio.br" },
+        { "letter": "D", "text": "orientação relatório mensal unirio.br" },
+        { "letter": "E", "text": "\"orientação relatório mensal unirio.br\"" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Um técnico da UNIRIO está utilizando o Google Chrome e percebe que o carregamento de algumas páginas da Web está lento. Suspeita-se que o navegador esteja sobrecarregado com dados temporários acumulados. Ele decide limpar os dados de navegação que armazenam temporariamente o conteúdo das páginas visitadas para acelerar o carregamento em visitas futuras. Qual termo técnico identifica esses dados temporários, essenciais para agilizar o carregamento de sites já visitados?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Cache." },
+        { "letter": "B", "text": "Cookies." },
+        { "letter": "C", "text": "Extensões." },
+        { "letter": "D", "text": "Histórico." },
+        { "letter": "E", "text": "Plugins." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Diversos golpes digitais se aproveitam da falta de atenção do usuário para capturar suas informações, sendo o phishing um dos métodos mais comuns. Para reconhecer esse tipo de ameaça, é essencial conhecer suas características e as principais formas de prevenção. Com base nesse contexto, em relação às características ou medidas corretas relacionadas ao phishing, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Mensagens fraudulentas podem simular comunicações de instituições conhecidas para enganar o usuário." },
+        { "letter": "B", "text": "O golpe busca obter informações confidenciais por meio de mensagens eletrônicas que funcionam como \"iscas\"." },
+        { "letter": "C", "text": "Uma medida preventiva é analisar com atenção o link apresentado, pois golpistas podem mascarar o endereço real." },
+        { "letter": "D", "text": "Filtros antiphishing e soluções de segurança ajudam a reduzir a chance de ataques desse tipo." },
+        { "letter": "E", "text": "O phishing funciona da mesma forma que um vírus de computador, pois ambos infectam o sistema e alteram arquivos automaticamente." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o suporte técnico prestado a um docente da UNIRIO, o técnico de tecnologia da informação verifica que o professor está com dificuldades para mover o cursor no notebook institucional utilizado para preparar materiais de aula. O usuário explica que não está utilizando mouse externo e que depende do dispositivo de entrada sensível ao toque que envia movimentos diretamente ao sistema, integrado ao equipamento. Considerando a situação descrita e o tipo de periférico mencionado, o dispositivo que está sendo utilizado pelo professor é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Joystick." },
+        { "letter": "B", "text": "Gamepad." },
+        { "letter": "C", "text": "Headset." },
+        { "letter": "D", "text": "Plotter." },
+        { "letter": "E", "text": "Touchpad." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O CSS3 (Cascading Style Sheets 3) introduz diversas pseudoclasses que permitem aplicar estilos com base no estado ou no comportamento de elementos da página. Essas pseudoclasses são especialmente úteis para melhorar a experiência do usuário, destacando campos, ações, interações e condições específicas durante a navegação. Nesse contexto, assinale a alternativa que apresenta a pseudoclasse do CSS3 utilizada para aplicar estilo a um campo que foi preenchido automaticamente pelo navegador.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": ":hover" },
+        { "letter": "B", "text": ":focus" },
+        { "letter": "C", "text": ":required" },
+        { "letter": "D", "text": ":checked" },
+        { "letter": "E", "text": ":autofill" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o atendimento a um setor administrativo da UNIRIO, o técnico de tecnologia da informação recebe a solicitação de conectar um teclado portátil a um notebook utilizado em atividades de ensino e elaboração de relatórios. O teclado não utiliza cabo e depende de uma interface sem fio para comunicação de curta distância, permitindo que o equipamento seja reconhecido rapidamente pelo sistema e funcione sem a necessidade de adaptadores adicionais. Considerando o tipo de interface mencionada no cenário, qual tecnologia está sendo utilizada?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SATA - Serial Advanced Technology Attachment." },
+        { "letter": "B", "text": "VGA - Video Graphics Array." },
+        { "letter": "C", "text": "Bluetooth." },
+        { "letter": "D", "text": "HDMI - High-Definition Multimedia Interface." },
+        { "letter": "E", "text": "NFC - Near Field Communication." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em linguagens de programação, operadores são símbolos utilizados para executar operações em valores ou expressões. Os operadores aritméticos realizam cálculos matemáticos; os lógicos permitem combinar condições booleanas; e os relacionais comparam valores, retornando verdadeiro ou falso conforme o resultado da comparação. Considerando esses conceitos, assinale a alternativa que apresenta um operador relacional.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "and" },
+        { "letter": "B", "text": "or" },
+        { "letter": "C", "text": "**" },
+        { "letter": "D", "text": "==" },
+        { "letter": "E", "text": "//" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o desenvolvimento de um módulo interno para a UNIRIO, o técnico de tecnologia da informação precisa implementar uma rotina que solicita ao usuário a inserção de um código de identificação até que um valor válido seja informado. No entanto, por exigência do sistema, o bloco de instruções deve ser executado pelo menos uma vez, já que a verificação da condição somente ocorre após a primeira execução do bloco. Considerando o tipo de estrutura de controle descrita, o comando que deve ser utilizado é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "If-Else" },
+        { "letter": "B", "text": "Do-While" },
+        { "letter": "C", "text": "While" },
+        { "letter": "D", "text": "Switch" },
+        { "letter": "E", "text": "For" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As funções agregadas são recursos importantes em Bancos de Dados, permitindo realizar cálculos sobre conjuntos de linhas para apoiar análises e sintetizar informações. No contexto dessas funções aplicadas em SQL (Structured Query Language), a função AVG() serve para",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "contar registros." },
+        { "letter": "B", "text": "somar valores." },
+        { "letter": "C", "text": "calcular média." },
+        { "letter": "D", "text": "retornar o maior valor." },
+        { "letter": "E", "text": "retornar o menor valor." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a atualização do portal institucional da UNIRIO, o técnico de tecnologia da informação responsável pela estruturação das páginas precisa organizar melhor o conteúdo apresentado aos estudantes e servidores. Para melhorar a acessibilidade e a semântica do site, ele deve utilizar um elemento do HTML5 (HyperText Markup Language 5) capaz de definir o conteúdo principal da página, diferenciando-o de menus, barras laterais e rodapés. Considerando essa necessidade, assinale a alternativa que apresenta o elemento que deve ser utilizado.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "<main>" },
+        { "letter": "B", "text": "<footer>" },
+        { "letter": "C", "text": "<header>" },
+        { "letter": "D", "text": "<nav>" },
+        { "letter": "E", "text": "<aside>" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os padrões de redes sem fio definidos pelo IEEE 802.11 evoluíram ao longo dos anos para oferecer maiores velocidades, menor latência e maior eficiência no uso do espectro. Cada geração de Wi-Fi recebe um número comercial (como Wi-Fi 4, 5 ou 6), mas também está associada a um padrão técnico específico dentro da família 802.11. Conhecer essas correspondências é essencial para compreender a capacidade e o desempenho das tecnologias sem fio atuais. Quais padrões representam, respectivamente, o Wi-Fi 5 e o Wi-Fi 6?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "802.11n e 802.11ac" },
+        { "letter": "B", "text": "802.11g e 802.11ax" },
+        { "letter": "C", "text": "802.11ax e 802.11ac" },
+        { "letter": "D", "text": "802.11ac e 802.11ax" },
+        { "letter": "E", "text": "802.11b e 802.11n" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Servidor DNS (Domain Name System) é responsável por traduzir nomes de domínio legíveis por humanos - como unirio.br - em endereços IP (Internet Protocol) utilizados pelos computadores para localizar recursos na internet. Dentro desse sistema, diferentes tipos de registros são utilizados para definir funções específicas, como apontamentos diretos, validações e redirecionamentos entre nomes. No contexto do DNS, o que representa um registro CNAME (Canonical Name)?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alias." },
+        { "letter": "B", "text": "E-mail." },
+        { "letter": "C", "text": "SPF (Sender Policy Framework)." },
+        { "letter": "D", "text": "DKIM (DomainKeys Identified Mail)." },
+        { "letter": "E", "text": "Reverse Lookup." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No contexto da Unidade Central de Processamento (CPU), Pipelining refere-se",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "à técnica que amplia o uso da memória cache para reduzir acessos à RAM (Random Access Memory)." },
+        { "letter": "B", "text": "ao método que utiliza múltiplos núcleos para executar tarefas de forma paralela." },
+        { "letter": "C", "text": "à técnica que divide instruções em etapas para processá-las simultaneamente em fases distintas." },
+        { "letter": "D", "text": "ao método que reorganiza instruções para evitar conflitos durante a execução." },
+        { "letter": "E", "text": "à estrutura que processa operações matemáticas em ponto flutuante de maneira dedicada." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um ambiente de rede, alguns dispositivos apresentam comportamento bastante limitado, recebendo um sinal que chega por uma porta e simplesmente replicando-o para todas as demais, sem interpretar endereços, sem reduzir colisões e atuando exclusivamente na camada física do modelo OSI (Open Systems Interconnection). Assinale a alternativa que apresenta o equipamento com esse funcionamento.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Switch." },
+        { "letter": "B", "text": "Hub." },
+        { "letter": "C", "text": "Bridge." },
+        { "letter": "D", "text": "Roteador." },
+        { "letter": "E", "text": "Access Point." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o desenvolvimento de um sistema interno para a UNIRIO, o técnico de tecnologia da informação precisa criar um módulo que calcule diferentes tipos de médias utilizadas em relatórios acadêmicos. No entanto, ele deseja utilizar o mesmo nome de método para realizar cálculos distintos, variando apenas a quantidade ou o tipo dos parâmetros recebidos (por exemplo, calcular média de dois valores, de três valores ou de uma lista). Essa abordagem facilita a legibilidade do código e torna a interface do módulo mais intuitiva. Considerando o conceito descrito, qual tipo de polimorfismo está sendo aplicado?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Herança." },
+        { "letter": "B", "text": "Encapsulamento." },
+        { "letter": "C", "text": "Sobrescrita." },
+        { "letter": "D", "text": "Abstração." },
+        { "letter": "E", "text": "Sobrecarga." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem Python é amplamente utilizada no desenvolvimento de aplicações devido à sua sintaxe simples, grande quantidade de bibliotecas e suporte a múltiplos paradigmas de programação. Além disso, destaca-se pela flexibilidade e dinamismo na definição de tipos de dados. A respeito da linguagem Python, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) \"Tuple\" é um tipo primitivo de dados dessa linguagem.\n( ) Python é um exemplo de linguagem de programação compilada.\n( ) Essa linguagem tem tipagem dinâmica. O tipo de dado é decidido em tempo de execução.\n( ) Python é uma linguagem multiparadigma.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F - F." },
+        { "letter": "B", "text": "F - V - V - F." },
+        { "letter": "C", "text": "V - F - V - F." },
+        { "letter": "D", "text": "F - F - V - V." },
+        { "letter": "E", "text": "V - F - F - V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na UNIRIO, um técnico de tecnologia da informação precisa elaborar uma consulta SQL para gerar um relatório interno. O objetivo é listar os nomes dos funcionários que sejam terceirizados, possuam ao menos um dependente registrado, residam no estado do Rio de Janeiro e recebam salário igual ou superior a R$ 3.000,00. As informações estão distribuídas nas tabelas Funcionarios, Dependentes e Enderecos, vinculadas por chaves estrangeiras. Considerando esses critérios, qual comando SQL (Structured Query Language) atende corretamente à solicitação?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "sql",
+            "content": "SELECT f.nome\nFROM Funcionarios f\nJOIN Dependentes d ON d.funcionario_id = f.id\nJOIN Enderecos e ON e.funcionario_id = f.id\nWHERE f.tipo_contratacao = 'Terceirizado'\n  AND e.estado = 'RJ'\n  AND f.salario >= 3000\nGROUP BY f.id, f.nome\nHAVING COUNT(d.id) >= 1;"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "sql",
+            "content": "SELECT f.nome\nFROM Funcionarios f\nJOIN Enderecos e ON e.funcionario_id = f.id\nWHERE f.salario > 3000\n  AND e.estado = 'RJ'\nORDER BY f.nome;"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "sql",
+            "content": "SELECT f.nome\nFROM Funcionarios f\nLEFT JOIN Dependentes d ON d.funcionario_id = f.id\nWHERE f.tipo_contratacao = 'Efetivo'\n  AND f.salario >= 3000\nGROUP BY f.nome;"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "sql",
+            "content": "SELECT f.nome\nFROM Funcionarios f\nJOIN Dependentes d ON d.funcionario_id = f.id\nWHERE f.tipo_contratacao = 'Terceirizado'\n  AND f.salario >= 3000\nGROUP BY f.nome;"
+          }
+        },
+        {
+          "letter": "E",
+          "codeBlock": {
+            "language": "sql",
+            "content": "SELECT f.nome\nFROM Funcionarios f\nJOIN Enderecos e ON e.funcionario_id = f.id\nJOIN Dependentes d ON d.funcionario_id = f.id\nWHERE e.estado = 'SP'\n  AND f.tipo_contratacao = 'Terceirizado'\nGROUP BY f.nome;"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Modelo OSI (Open Systems Interconnection) organiza a comunicação em redes por meio de sete camadas hierárquicas, cada uma com funções específicas e posição fixa dentro da pilha. A ordem correta das camadas é essencial para compreender o fluxo de dados entre dispositivos e a estrutura dos protocolos de rede. Nesse sentido, sobre o posicionamento das camadas, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) A camada Física está abaixo da camada de Enlace de Dados.\n( ) A camada de Aplicação está abaixo da camada de Sessão.\n( ) A camada de Transporte está acima da camada de Rede.\n( ) A camada de Rede está abaixo da camada Física.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - F - V." },
+        { "letter": "B", "text": "F - V - V - F." },
+        { "letter": "C", "text": "F - F - V - V." },
+        { "letter": "D", "text": "V - F - V - F." },
+        { "letter": "E", "text": "V - V - F - F." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No desenvolvimento de um novo sistema interno da UNIRIO, a equipe adota o Scrum, utilizando seus artefatos, seus eventos e seus papéis, cada um com responsabilidades específicas. Para que o framework funcione corretamente, é necessário um profissional responsável por orientar a equipe, remover impedimentos, facilitar os eventos e garantir que o Scrum seja entendido e aplicado de forma adequada. Considerando essas funções, qual é o papel mencionado?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Product Owner." },
+        { "letter": "B", "text": "Development Team." },
+        { "letter": "C", "text": "Scrum Master." },
+        { "letter": "D", "text": "Gerente de Projetos." },
+        { "letter": "E", "text": "Stakeholder." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de modelagem lógica em banco de dados, a normalização é utilizada para reduzir redundâncias, aumentar a consistência e evitar anomalias de inserção, exclusão e atualização. Cada forma normal possui um objetivo específico dentro dessa organização estrutural. A Terceira Forma Normal (3FN) é uma etapa importante para garantir que a estrutura final das tabelas seja mais estável e livre de relações indevidas entre atributos. Nesse contexto, a função da 3FN é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "transformar o modelo lógico diretamente em modelo físico." },
+        { "letter": "B", "text": "criar índices automáticos para otimizar consultas SQL." },
+        { "letter": "C", "text": "garantir que todas as tabelas possuam apenas uma chave candidata." },
+        { "letter": "D", "text": "eliminar dependências transitivas." },
+        { "letter": "E", "text": "unificar tabelas relacionadas para facilitar o armazenamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Git é um sistema de controle de versão distribuído amplamente utilizado para gerenciar alterações em projetos de software, permitindo colaboração, rastreamento de histórico e organização do desenvolvimento. A respeito dos comandos do Git, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) O comando git push serve para enviar commits para o repositório remoto.\n( ) O comando git pull serve para desfazer alterações em arquivos.\n( ) O comando git fetch serve para remover um arquivo do staging area.\n( ) O comando git stash serve para criar um novo commit desfazendo outro, sem apagar histórico.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - V - F - F." },
+        { "letter": "B", "text": "V - F - V - F." },
+        { "letter": "C", "text": "V - F - F - F." },
+        { "letter": "D", "text": "F - V - F - V." },
+        { "letter": "E", "text": "F - F - V - V." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018, estabelece diretrizes para o tratamento de dados pessoais no Brasil. No Capítulo VII, Seção I, Art. 48, essa lei determina que o controlador deve comunicar à autoridade nacional e ao titular qualquer incidente de segurança que possa acarretar risco ou dano relevante aos titulares. O §1º do artigo define que essa comunicação deve ocorrer em prazo razoável e mencionar, no mínimo, alguns elementos obrigatórios. Com base no Art. 48, são elementos mínimos exigidos pela LGPD na comunicação de um incidente de segurança, EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o tempo estimado para a recuperação completa dos sistemas afetados." },
+        { "letter": "B", "text": "a descrição da natureza dos dados pessoais afetados." },
+        { "letter": "C", "text": "as informações sobre os titulares envolvidos." },
+        { "letter": "D", "text": "os riscos relacionados ao incidente." },
+        { "letter": "E", "text": "os motivos da demora, quando a comunicação não for imediata." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o levantamento de requisitos para um novo sistema de apoio às atividades administrativas da UNIRIO, o técnico de tecnologia da informação responsável pelo projeto percebe que os documentos formais não representam com precisão a forma como os servidores realmente executam suas tarefas diárias. Para compreender o fluxo real de trabalho, ele decide utilizar uma técnica de observação na qual realiza uma imersão no ambiente, acompanha o dia a dia dos funcionários, observa tarefas reais, registra anotações e identifica necessidades que não aparecem nos processos oficiais, mas que são essenciais para o sistema a ser desenvolvido. Essa abordagem permite descobrir requisitos implícitos, baseados no trabalho real e não apenas em procedimentos formais. Considerando o cenário apresentado, qual técnica está sendo utilizada?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Prototipação." },
+        { "letter": "B", "text": "Brainstorming." },
+        { "letter": "C", "text": "Questionários." },
+        { "letter": "D", "text": "Entrevistas." },
+        { "letter": "E", "text": "Etnografia." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q66",
+      "number": 66,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As topologias de redes representam a forma como os dispositivos estão organizados e interligados, influenciando diretamente o desempenho, a segurança e a facilidade de manutenção da infraestrutura de comunicação. Entre as topologias mais utilizadas, algumas se destacam pela simplicidade de gerenciamento e pela capacidade de isolar falhas. Nesse sentido, assinale a alternativa que apresenta a topologia de rede caracterizada por possuir um dispositivo central responsável por interligar todos os outros equipamentos, facilitando o gerenciamento e a identificação de falhas.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Anel." },
+        { "letter": "B", "text": "Estrela." },
+        { "letter": "C", "text": "Barramento." },
+        { "letter": "D", "text": "Malha." },
+        { "letter": "E", "text": "Árvore." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q67",
+      "number": 67,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de garantia da qualidade, determinados testes são executados para verificar se uma nova alteração no código não introduziu falhas em funcionalidades que já estavam funcionando corretamente. Esse processo é essencial após correções, melhorias ou novas implementações, garantindo que o comportamento previamente validado permaneça íntegro. Considerando essa descrição, o tipo de teste mencionado é o de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "integração." },
+        { "letter": "B", "text": "regressão." },
+        { "letter": "C", "text": "portabilidade." },
+        { "letter": "D", "text": "desempenho." },
+        { "letter": "E", "text": "compatibilidade." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q68",
+      "number": 68,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante uma auditoria interna na UNIRIO, o técnico de tecnologia da informação responsável pela segurança da infraestrutura de rede detecta um aumento expressivo de tentativas de acesso não autorizado vindas de redes externas. Para proteger sistemas essenciais utilizados em atividades de ensino, pesquisa e extensão, ele precisa configurar um recurso capaz de controlar o tráfego entre redes com diferentes níveis de confiança, aplicando regras que permitam, bloqueiem ou filtrem pacotes com base em critérios como endereço IP (Internet Protocol), porta, protocolo ou aplicação, garantindo que apenas comunicações autorizadas ocorram. Considerando esse cenário, assinale a alternativa que apresenta a tecnologia que atende a essa função.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Balanceador de carga." },
+        { "letter": "B", "text": "Antivírus." },
+        { "letter": "C", "text": "Sistema de arquivos distribuído." },
+        { "letter": "D", "text": "Firewall." },
+        { "letter": "E", "text": "Servidor DNS (Domain Name System)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q69",
+      "number": 69,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A norma ISO/IEC 27002 estabelece boas práticas para a gestão da segurança da informação, orientando organizações na implementação de controles que protegem ativos, reduzem riscos e fortalecem políticas internas. Referente aos conceitos associados à segurança da informação presentes nesse conjunto de diretrizes, informe se é verdadeiro (V) ou falso (F) o que se afirma a seguir e assinale a alternativa com a sequência correta.\n\n( ) Whitelisting é uma prática usada para impedir que programas não autorizados sejam executados em determinado ambiente.\n( ) Tokens são sistemas de comunicação que não requerem fios para transportar sinais.\n( ) Sniffer é uma ferramenta utilizada para capturar e opcionalmente analisar tráfego de rede, sem interferir no seu funcionamento.\n( ) Patches são mecanismos pelos quais uma única ação de autenticação do usuário pode permitir que ele acesse vários ambientes, sistemas e aplicações.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V - F - V - F." },
+        { "letter": "B", "text": "V - V - V - F." },
+        { "letter": "C", "text": "F - F - V - V." },
+        { "letter": "D", "text": "V - F - F - F." },
+        { "letter": "E", "text": "F - V - F - V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q70",
+      "number": 70,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante uma rotina de manutenção em sistemas internos da UNIRIO, o técnico de tecnologia da informação responsável percebe que diversos servidores deixaram de responder e que arquivos essenciais utilizados em projetos de ensino, pesquisa e extensão foram substituídos por mensagens informando que todo o conteúdo foi criptografado. O aviso exige o pagamento de um valor em criptomoedas para que o acesso aos dados seja restabelecido. Como consequência, a equipe não consegue acessar aplicações acadêmicas nem realizar a manutenção dos sistemas que o cargo exige, como desenvolvimento, implantação e suporte às aplicações institucionais. Considerando a descrição do incidente e o tipo de ameaça que sequestra informações, geralmente por meio de criptografia, impedindo o acesso aos dados até que um \"resgate\" seja pago, qual malware foi utilizado no ataque?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Spyware." },
+        { "letter": "B", "text": "Engenharia Social." },
+        { "letter": "C", "text": "Adware." },
+        { "letter": "D", "text": "Ransomware." },
+        { "letter": "E", "text": "Botnet." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

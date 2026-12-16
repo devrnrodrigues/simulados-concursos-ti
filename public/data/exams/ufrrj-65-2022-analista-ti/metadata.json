@@ -1,0 +1,180 @@
+{
+  "id": "ufrrj-65-2022-analista-ti",
+  "title": "UFRRJ - Analista de Tecnologia da Informação",
+  "institution": "Universidade Federal Rural do Rio de Janeiro (UFRRJ)",
+  "institutionAcronym": "UFRRJ",
+  "board": "UFRRJ",
+  "boardAcronym": "UFRRJ",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "02",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFRRJ nº 65/2022, Item 1.1 e Quadro 1",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi Seropédica, Nova Iguaçu, Três Rios e Campos dos Goytacazes",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência (distribuição a critério da Administração Central)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRRJ nº 65/2022, Anexo 1, Analista de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas informatizados: Estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; realizar levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
+    "Administrar ambientes informatizados: Monitorar performance do sistema; administrar recursos de rede, ambiente operacional e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",
+    "Prestar suporte técnico ao usuário: Orientar áreas de apoio; consultar documentação técnica; consultar fontes alternativas de informações; simular problemas em ambiente controlado; acionar suporte de terceiros; instalar e configurar software e hardware.",
+    "Treinar usuário: Consultar referências bibliográficas; preparar conteúdo programático, material didático e instrumentos para avaliação de treinamento; determinar recursos audiovisuais, hardware e software; configurar ambiente de treinamento; ministrar treinamento.",
+    "Elaborar documentação para ambientes informatizados: Descrever processos; desenhar diagrama de fluxos de informações; elaborar dicionário de dados, manuais do sistema e relatórios técnicos; emitir pareceres técnicos; inventariar software e hardware; documentar estrutura da rede, níveis de serviços, capacidade e performance e soluções disponíveis; divulgar documentação; elaborar estudos de viabilidade técnica e econômica e especificação técnica.",
+    "Estabelecer padrões para ambientes informatizados: Estabelecer padrão de hardware e software; criar normas de segurança; definir requisitos técnicos para contratação de produtos e serviços; padronizar nomenclatura; instituir padrão de interface com usuário; divulgar utilização de novos padrões; definir metodologias a serem adotadas; especificar procedimentos para recuperação de ambiente operacional.",
+    "Coordenar projetos em ambientes informatizados: Administrar recursos internos e externos; acompanhar execução do projeto; realizar revisões técnicas; avaliar qualidade de produtos gerados; validar produtos junto a usuários em cada etapa.",
+    "Oferecer soluções para ambientes informatizados: Propor mudanças de processos e funções; prestar consultoria técnica; identificar necessidade do usuário; avaliar proposta de fornecedores; negociar alternativas de solução com usuário; adequar soluções a necessidade do usuário; negociar com fornecedor; demonstrar alternativas de solução; propor adoção de novos métodos e técnicas; organizar fóruns de discussão.",
+    "Pesquisar tecnologias em informática: Pesquisar padrões, técnicas e ferramentas disponíveis no mercado; identificar fornecedores; solicitar demonstrações de produto; avaliar novas tecnologias por meio de visitas técnicas; construir plataforma de testes; analisar funcionalidade do produto; comparar alternativas tecnológicas; participar de eventos para qualificação profissional.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "65/2022",
+  "noticeYear": 2022,
+  "examYear": 2023,
+  "noticePublishedAt": "2022-12-28",
+  "examAppliedAt": "2023-04-16",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    29,
+    38
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "ingles",
+      "name": "Inglês",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "TEXTO I - UTILIDADES DEMAIS",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15
+      ],
+      "text": "Flanando outro dia pela avenida Rio Branco, vi-me sem querer numa galeria formada por camelôs na cidade do Rio de Janeiro. E, como estava ali, caí na tentação de procurar um objeto: uma lanterninha, daquelas micro, de plástico, a pilha. O camelô me mostrou uma pequena peça, que acoplou a seu celular, e produziu um jatinho de luz. Agradeci e respondi que não me servia - \"Não uso celular\", expliquei.\n\nO camelô se escandalizou: \"Não usa celular???\", perguntou, com vários pontos de interrogação e num volume que o fez ser ouvido por todo mundo em volta. A frase se espalhou pelos demais camelôs e, em segundos, à medida que eu passava pelo corredor humano, podia sentir os dedos apontados para mim e a frase: \"Não usa celular!!!\". Para eles, eu devia equivaler a alguém que ainda não tinha aderido ao banho quente ou à luz elétrica. Acho até que um camelô me fotografou, talvez para mostrar a algum amigo incrédulo - como pode haver, em 2017, quem não use celular?\n\nConsciente de ser um anacronismo ambulante, confesso-me esta pessoa e me atrevo a dizer que o celular nunca me fez falta - e continua não fazendo. Para me comunicar, vivo hoje mais ou menos como em 1990, quando o treco ainda não existia e nem se pensava no assunto.\n\nNinguém deixa de falar comigo por falta de telefone. Se estou em casa, atendo àquele aparelho que hoje chamam, com desprezo, de \"fixo\". Se tiver de sair, faço as ligações de que preciso e vou alegremente para a rua. Se eu estiver fora e alguém me telefonar, paciência - se for importante, ligará de novo.\n\nPor que não uso celular? Porque, com suas 1001 utilidades, tipo Bombril, ele é capaz de me escravizar. O único jeito é manter-me à distância - até o dia em que, com ou sem ele, provavelmente ficarei inviável de vez.\n\nCASTRO, Ruy. Folha de São Paulo. Disponível em http://www1.folha.uol.com.br/colunas/ruycastro/2017/07/1905766-utilidades-demais.shtml. Acesso em 03/01/2022. Adaptado."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "TEXTO II - Tirinha (Arionauro)",
+      "questionNumbers": [
+        13,
+        14,
+        15
+      ],
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-65-2022-analista-ti/assets/texto-2-tirinha.png",
+          "alt": "Tirinha em dois quadros onde um pesquisador com prancheta pergunta a um homem com celular qual é o seu maior medo, e ele responde assustado: Ficar desconectado das redes sociais!"
+        }
+      ],
+      "text": "Disponível em http://www.arionaurocartuns.com.br/2019/05/. Acesso em 03/01/2022."
+    },
+    {
+      "id": "texto-1-en",
+      "title": "TEXTO I - REAL ESTATE AGENTS SAY THEY CAN'T IMAGINE WORKING WITHOUT CHATGPT NOW",
+      "questionNumbers": [
+        16,
+        17
+      ],
+      "text": "By Samantha Murphy Kelly, CNN Business - Updated 1:47 PM EST, Sat January 28, 2023\n\nIf you came across a four bedroom, 3.5 bathroom home listed for sale recently on a quiet cul-de-sac in Cedar Rapids, Iowa, you might not think twice about the online listing. It included typical real estate descriptions like \"ideal for entertaining\" and \"ample space for relaxation.\"\n\nBut JJ Johannes, the realtor for the home, created the description in less than five seconds by typing a few keywords into ChatGPT, a viral new AI chatbot tool that can generate elaborate responses to user prompts. It's a task, he said, that would otherwise have taken him an hour or more to write on his own.\n\n\"It saved me so much time,\" Johannes told CNN, noting he made a few tweaks and edits to ChatGPT's work before publishing it. \"It's not perfect but it was a great starting point. My background is in technology and writing something eloquent takes time. This made it so much easier.\"\n\nJohannes is among the real estate agents experimenting with ChatGPT since it was released publicly in late November. Some residential and commercial agents told CNN it has already changed the way they work, from writing listings and social media posts to drafting legal documents. It could also be used to automate repetitive tasks such as answering frequently asked questions and doing complex calculations. [...]\n\nAdapted from: https://edition.cnn.com/2023/01/28/tech/chatgpt-real-estate. (Acesso em Jan 28, 2023)"
+    },
+    {
+      "id": "texto-2-en",
+      "title": "TEXTO II - AMBIENT SOUND TO PLANT FINDER APPS: WHAT HIDDEN FEATURES DOES MY PHONE HAVE?",
+      "questionNumbers": [
+        18,
+        19,
+        20
+      ],
+      "text": "Jennifer Jolly Special to USA TODAY. Published 5:35p.m. ET Jan. 24,2023 | Updated 12:25 p.m. ET Jan. 26, 2023\n\nSmartphones are the obvious must-have tech gadget in 2023. More than 85% of us have one. We use it for several hours a day for just about everything from texting, talking, and taking photos or videos - to shopping, working, social media-ing, and so much more.\n\nStill, are we getting the most out of our magical little do-everything devices? Probably not.\n\nGadget-makers add handy new tricks all the time. For instance, did you know that many smartphones now come with a built-in white noise machine? I didn't, until I happened upon the feature buried in my accessibility settings a few days ago.\n\nTake a look at that little bit of genius, plus a handful of other fun and useful tips to help you save time, money, and sanity. [...]\n\nHow can I use my phone to identify a plant?\nUse your camera or photos to identify plants, landmarks, wine, and more.\nJust last year, I paid a pretty penny to identify plants in my own backyard with a special app. Now, my phone does it for free.\nFor iPhones, this feature's called Visual Look Up. For Androids, you can keep using Google Lens.\n\nOn an iPhone: Go to your Camera app, snap the photo, then look for the small \"i\" icon at the bottom, in the middle of a circle. As long as it has two small stars at its top-left corner, you're in luck. Visual Look Up information is available for that photo.\nYou can also go back through your Photo app and find this on an older photo. You're good to go as long as the small \"i\" icon with the two stars is there.\nSwipe up on the photo or tap that icon to see more of what the AI \"sees\" in the photo.\nEither tap Look Up in the middle of your screen or tap that little \"pin\" icon to see what Siri can figure out about it.\nUsually, it takes you to a Wikipedia page and shows other similar photos.\nOn most Androids: I usually use Google Lens for this as well. Bixby Vision is easy for Samsung devices too - and it's all super similar to how it works for iPhones.\nOpen the Google Lens Camera app, tap the shutter button, and it automatically searches.\nIf you're looking through a photo or video you already took - tap that photo and tap the little eye icon for Bixby Vision.\n\nAdaptado de: https://www.usatoday.com/story/tech/2023/01/24/hidden-smartphone-features-iphone-android/11113779002/ Acesso em 26.01.2023"
+    }
+  ],
+  "sources": {
+    "examFile": "ufrrj-65-2022-analista-ti-prova.pdf",
+    "answerKeyFile": "ufrrj-65-2022-gabarito.pdf",
+    "noticeFile": "ufrrj-edital-65-2022-completo.pdf",
+    "answerKeyRoleIdentifier": "CARGO: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação na soma de Conhecimentos Gerais (Língua Portuguesa + Inglês + Legislação)",
+      "Maior idade"
+    ],
+    "notes": "Gabarito definitivo consolidado a partir do gabarito oficial (p. 1) e do resultado dos recursos (Q29 anulada, Q33 alterada para D, Q38 anulada).",
+    "sourcePages": "p. 7 (Quadro 6 e item 6.1.2), p. 8 (item 6.10.1 d, e, f e item 8.3) e p. 9 (item 9.5)"
+  }
+}

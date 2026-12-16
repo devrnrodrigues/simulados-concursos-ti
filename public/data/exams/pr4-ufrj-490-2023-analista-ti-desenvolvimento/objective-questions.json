@@ -1,0 +1,889 @@
+{
+  "examId": "pr4-ufrj-490-2023-analista-ti-desenvolvimento",
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A leitura do TEXTO 1 permite concluir que seu escopo é:",
+      "options": [
+        { "letter": "A", "text": "posicionar a ciência brasileira como celeiro de pesquisas de ponta em meio à produção de ciência no mundo." },
+        { "letter": "B", "text": "apresentar estudo coordenado pela Universidade Federal do Rio de Janeiro, que estremece teoria de Édouard Roche." },
+        { "letter": "C", "text": "expor que a educação pública é potente enquanto que, implicitamente, mostra a necessidade de mais recursos para uma educação de qualidade no Brasil." },
+        { "letter": "D", "text": "revelar que o astro Quaoar pode ser classificado como candidato a planeta-anão, primo de Plutão." },
+        { "letter": "E", "text": "indicar que a técnica de ocultação estelar, já utilizada em outros experimentos, possibilitou o achado científico." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Segundo o TEXTO 1, o espaço que um objeto pode estar do astro principal, no qual ele orbita, sem ser estilhaçado, é definido pelo conceito de:",
+      "options": [
+        { "letter": "A", "text": "Weywot." },
+        { "letter": "B", "text": "Quaoar." },
+        { "letter": "C", "text": "Limite de Roche." },
+        { "letter": "D", "text": "Chariklo." },
+        { "letter": "E", "text": "anel." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considerando o TEXTO 1, uma das possíveis explicações levantadas para o fenômeno discutido é:",
+      "options": [
+        { "letter": "A", "text": "a influência gravitacional da lua existente." },
+        { "letter": "B", "text": "o cenário de irregularidades geográficas no planeta-anão." },
+        { "letter": "C", "text": "a mutação veloz do anel." },
+        { "letter": "D", "text": "o intercâmbio com outros corpos celestes próximos." },
+        { "letter": "E", "text": "a formação de um novo anel." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O TEXTO 1 apresenta marca linguística que demonstra presença de autoria. Considerando o contexto, é possível identificar essa marca na seguinte passagem:",
+      "options": [
+        { "letter": "A", "text": "“Considerada mais uma conquista para a ciência brasileira, a pesquisa abriu caminho para uma possível revolução do conceito”. (10º parágrafo)" },
+        { "letter": "B", "text": "“Isso tudo está relacionado com formação, em como a gente espera que os satélites naturais, chamados de luas, sejam formados”. (4º parágrafo)" },
+        { "letter": "C", "text": "“Eu faço parte de um grupo colaborativo com pesquisadores do Brasil e de outros países”. (9º parágrafo)" },
+        { "letter": "D", "text": "“O depoimento do pesquisador nos lembra que professores e estudantes brasileiros fazem esforço diário, semanal, mensal”. (11º parágrafo)" },
+        { "letter": "E", "text": "“Em um primeiro momento, o questionamento levantado pelos cientistas foi caso eles estivessem presenciando um satélite natural”. (5º parágrafo)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre o TEXTO 1, é INCORRETO afirmar que:",
+      "options": [
+        { "letter": "A", "text": "a expressão “quotidiano” é grafia alternativa de “cotidiano”." },
+        { "letter": "B", "text": "o termo “semanal” apresenta relação de sinonímia com “hebdomadário”." },
+        { "letter": "C", "text": "em “primo de Plutão”, perfaz-se linguagem de teor denotativo." },
+        { "letter": "D", "text": "em “entre 10 a 20 anos”, a não aplicação de acento grave indicativo de crase está correta." },
+        { "letter": "E", "text": "a palavra “ciência” pode ser considerada uma proparoxítona acidental." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O terceiro parágrafo do TEXTO 1 pode ser reescrito sem prejuízos de sentido, EXCETO por:",
+      "options": [
+        { "letter": "A", "text": "De acordo com o cálculo do Limite, estabelecido em 1.750 km, o anel em torno do ‘primo de Plutão’, situado a 4.100 km de Quaoar, deveria ser classificado como uma lua. Todavia, surpreendentemente, essa expectativa não se concretizou. Essa formação desafia o conhecimento teórico estabelecido." },
+        { "letter": "B", "text": "Conforme estipulado pelo cálculo do Limite, com valor de 1.750 km, o anel ao redor do ‘primo de Plutão’, localizado a 4.100 km de distância de Quaoar, deveria ser considerado uma lua. No entanto, infaustamente, essa formação não ocorreu, colocando em questão o conhecimento prévio baseado na teoria." },
+        { "letter": "C", "text": "Seguindo as diretrizes do cálculo do Limite, que é de 1.750 km, era esperado que o anel ao redor do ‘primo de Plutão’, localizado a 4.100 km de distância de Quaoar, fosse categorizado como uma lua. Porém, inesperadamente, isso não ocorreu, contradizendo o que se conhecia com base na teoria." },
+        { "letter": "D", "text": "Conforme determinado pelo cálculo do Limite, com valor de 1.750 km, o anel em torno do ‘primo de Plutão’, que está a uma distância de 4.100 km de Quaoar, deveria ter a característica de uma lua. Porém, inopinadamente, essa formação não se concretizou, contrariando as informações teóricas prévias." },
+        { "letter": "E", "text": "Com base no cálculo do Limite, cujo valor é de 1.750 km, esperava-se que o anel ao redor do ‘primo de Plutão’, que se encontra a 4.100 km de Quaoar, tivesse a natureza de uma lua. Entretanto, inesperadamente, isso não se confirmou, desafiando as expectativas teóricas estabelecidas anteriormente." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Considerando o emprego de aspas no TEXTO 1, é INCORRETO afirmar que:",
+      "options": [
+        { "letter": "A", "text": "A utilização de aspas duplas no quinto parágrafo realça forma figurativa." },
+        { "letter": "B", "text": "O uso de aspas duplas no primeiro parágrafo enfatiza expressão." },
+        { "letter": "C", "text": "A aplicação de aspas simples é devida para sinalizar conteúdo conotativo." },
+        { "letter": "D", "text": "Em vez de usar aspas para marcar discurso, há emprego de travessão." },
+        { "letter": "E", "text": "Não há observância de aspas para estrangeirismos ou neologismos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "No sétimo parágrafo do TEXTO 1, a expressão “candidato a planeta-anão” desempenha _________ por _________. O mesmo termo estabelece _________ por _________ em relação à palavra “crateras”.\n\nAs lacunas podem ser preenchidas correta e respectivamente por:",
+      "options": [
+        { "letter": "A", "text": "coesão referencial – substituição – coesão lexical – holonímia." },
+        { "letter": "B", "text": "coesão anafórica – hiponímia – coerência intratextual – referenciação." },
+        { "letter": "C", "text": "coerência extratextual – fatualidade – coesão referencial – meronímia." },
+        { "letter": "D", "text": "coerência intratextual – catáfora – coesão referencial – hiperonímia." },
+        { "letter": "E", "text": "coesão lexical – sinonímia – coesão referencial – hiperonímia." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre o oitavo parágrafo do TEXTO 1 são feitas as seguintes assertivas.\n\nI - Não há incorreções quanto à ortografia.\nII - Não há falhas no que refere à pontuação.\nIII - Não há erros no que tange à coerência e à coesão.\nIV - O parágrafo vai de encontro à conjuntura discursiva do texto.\n\nEstão corretas:",
+      "options": [
+        { "letter": "A", "text": "I, II e IV, apenas." },
+        { "letter": "B", "text": "I, II, III e IV." },
+        { "letter": "C", "text": "I, II e III, apenas." },
+        { "letter": "D", "text": "I e II, apenas." },
+        { "letter": "E", "text": "III e IV, apenas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre o último parágrafo do TEXTO 1, é INCORRETO afirmar que:",
+      "options": [
+        { "letter": "A", "text": "o termo “isso” faz referência à compreensão de valorizar a ciência e instituições nacionais." },
+        { "letter": "B", "text": "há ocorrência de adjunto adverbial, elemento oracional integrante." },
+        { "letter": "C", "text": "o vocábulo “porque” opera como conjunção subordinativa causal." },
+        { "letter": "D", "text": "todos os verbos empregados estão conjugados no modo indicativo." },
+        { "letter": "E", "text": "a expressão “nós” compreende uma coletividade de cientistas brasileiros, e não o autor e o interlocutor." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "A poética do TEXTO 2 centra-se:",
+      "options": [
+        { "letter": "A", "text": "na performance extasiada da UFRJ sempre à dianteira, como se ressalta em “Na vanguarda desta nação” (v. 16) e em “Em pesquisa, pioneira,” (v. 19)." },
+        { "letter": "B", "text": "na figuração axiomática da UFRJ como ente desembaraçador de nós, como se vislumbra em “A chave da vitória” (v. 11) e em “Do país, a solução” (v. 14)." },
+        { "letter": "C", "text": "no enlevo semeado da UFRJ não como universidade-ilha, mas como universidade-mundo, como se percebe em “Abro o coração ao mundo inteiro” (v. 7) e em “Abrindo fronteira à globalização” (v. 18)." },
+        { "letter": "D", "text": "no antonomasiar figurativamente a UFRJ sob termos que, relativamente, exigem conhecimento prévio da instituição, como em “Oh, deusa da sabedoria!” (v. 1) e em “Universidade do Brasil” (v. 15)." },
+        { "letter": "E", "text": "no lirismo de adesão identitária à UFRJ, como se observa em “Tu és a minha inspiração!” (v. 2) e em “O sonho encantado, do povo brasileiro” (v. 10)." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Sobre o TEXTO 2 são feitas as seguintes assertivas.\n\nI - Em “Oh, deusa da sabedoria!” (v. 1), a expressão “deusa da sabedoria” equivale a vocativo, termo oracional acessório.\n\nII - Em “Abro o coração ao mundo inteiro!” (v. 7), o eu-lírico é a própria UFRJ, o que é revelado momentos antes, em “Sou UFRJ! A educação é a minha rota!” (v. 5).\n\nIII - Há emprego de rima como recurso estilístico como metodologização de sonoridade, ritmicidade e musicalidade, como ocorre em “Formação do cidadão,” (v. 20) em relação a “Incansável e mais forte a cada geração!” (v. 21).\n\nIV - As estruturas das estrofes I e II apresentam igualdade de construção linguística e emprestam ao conjunto paralelismo rítmico.\n\nEstá(ão) correta(s):",
+      "options": [
+        { "letter": "A", "text": "I, II, III e IV." },
+        { "letter": "B", "text": "II e IV, apenas." },
+        { "letter": "C", "text": "I, II e III, apenas." },
+        { "letter": "D", "text": "III, apenas." },
+        { "letter": "E", "text": "I e III, apenas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale a opção que mostra uma das figuras de linguagem presentes nos quatro primeiros versos do TEXTO 2.",
+      "options": [
+        { "letter": "A", "text": "Zeugma." },
+        { "letter": "B", "text": "Litotes." },
+        { "letter": "C", "text": "Polissíndeto." },
+        { "letter": "D", "text": "Pleonasmo." },
+        { "letter": "E", "text": "Gradação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Em “Abrindo fronteira à globalização.” (v. 18), há uso correto do acento grave indicativo de crase. Analise as frases abaixo quanto à correção do emprego ou não de crase.\n\nI - A sociedade precisa compreender que a humanidade em muito deve a casa de ciência.\nII - As pesquisas tradicionais em educação estão alinhadas àquele grande pensador de quem você tanto admira.\nIII - É uma universidade muito similar à outra no que se refere a seu porte e objetivos gerais.\nIV - As autoridades devem a organismos de pesquisas um orçamento adequado para seu funcionamento regular.\nV - Às universidades públicas, gratuitas e de qualidade cabem o ensino, a pesquisa e a extensão de qualidade.\n\nEstá(ão) INCORRETA(s):",
+      "options": [
+        { "letter": "A", "text": "III, apenas." },
+        { "letter": "B", "text": "I e III, apenas." },
+        { "letter": "C", "text": "I, apenas." },
+        { "letter": "D", "text": "I, II, III e IV, apenas." },
+        { "letter": "E", "text": "V, apenas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "textos-1-e-2",
+      "statement": "Pode-se afirmar que a tipologia do TEXTO 1 e o gênero do TEXTO 2 são, respectivamente:",
+      "options": [
+        { "letter": "A", "text": "reportagem e narração." },
+        { "letter": "B", "text": "dissertativo e música." },
+        { "letter": "C", "text": "dissertativo e narração." },
+        { "letter": "D", "text": "notícia e música." },
+        { "letter": "E", "text": "reportagem e poesia." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Federal nº 8.112/1990 dispõe sobre o regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais. Estabelece os direitos, deveres, garantias, proibições, regime disciplinar e outros aspectos relacionados ao serviço público federal.\n\nDe acordo com esta lei, é correto afirmar que a:",
+      "options": [
+        { "letter": "A", "text": "investidura em cargo público ocorrerá com a nomeação." },
+        { "letter": "B", "text": "nomeação far-se-á sempre em caráter efetivo." },
+        { "letter": "C", "text": "nomeação e o aproveitamento são formas de provimento de cargo público." },
+        { "letter": "D", "text": "posse ocorrerá no prazo de 5 dias contados da publicação do ato de provimento." },
+        { "letter": "E", "text": "posse em cargo público não dependerá de prévia inspeção médica oficial." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O principal objetivo da Lei Federal nº 12.527/2011, também conhecida como Lei de Acesso à Informação, é garantir o direito de acesso dos cidadãos às informações públicas. Ela visa promover a participação cidadã e combater a corrupção, permitindo que os cidadãos exerçam seu direito de conhecer as ações e decisões dos órgãos públicos.\n\nPara os efeitos desta lei, é INCORRETO afirmar que:",
+      "options": [
+        { "letter": "A", "text": "É dever do Estado controlar o acesso e a divulgação de informações sigilosas produzidas por seus órgãos e entidades, assegurando a sua proteção." },
+        { "letter": "B", "text": "O interessado não poderá interpor recurso contra decisão que indeferiu o acesso a informações ou contra às razões de negativa de acesso." },
+        { "letter": "C", "text": "O tratamento das informações pessoais deve ser feito de forma transparente e com respeito à intimidade, vida privada, honra e imagem das pessoas, bem como às liberdades e garantias individuais." },
+        { "letter": "D", "text": "Aquele que obtiver acesso às informações pessoais será responsável pelo seu uso indevido." },
+        { "letter": "E", "text": "A restrição de acesso à informação relativa à vida privada, honra e imagem de pessoa não poderá ser invocada com o intuito de prejudicar processo de apuração de irregularidades em que o titular das informações estiver envolvido, bem como em ações voltadas para a recuperação de fatos históricos de maior relevância." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Federal nº 13.709/2018 dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural.\n\nNos termos desta lei, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "O tratamento de dados pessoais poderá ser realizado sem o fornecimento de consentimento pelo titular, em qualquer caso." },
+        { "letter": "B", "text": "Dado pessoal sensível é relativo à origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural." },
+        { "letter": "C", "text": "Esta lei se aplica ao tratamento de dados pessoais realizado para fins exclusivos de segurança pública e defesa nacional." },
+        { "letter": "D", "text": "Os dados pessoais serão armazenados somente por meio eletrônico, seguro e idôneo para esse fim." },
+        { "letter": "E", "text": "Dado anonimizado é relativo a titular que possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A ética na Administração Pública envolve tomar decisões baseadas no bem comum e no benefício da sociedade, colocando interesses públicos acima dos interesses pessoais ou privados. Isso inclui evitar conflitos de interesse, combater a corrupção, promover a equidade e prestar contas de forma adequada.\n\nO Decreto nº 1.171/1994 aprova o Código de Ética do Servidor Público Civil do Poder Executivo Federal. De acordo com este código, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "É dever fundamental do servidor público jamais retardar qualquer prestação de contas, condição essencial da gestão dos bens, direitos e serviços da coletividade a seu cargo." },
+        { "letter": "B", "text": "A ausência do servidor ao seu local de trabalho, ainda que justificada, é fator de desmoralização do serviço público, o que conduz à desordem nas relações humanas." },
+        { "letter": "C", "text": "O servidor pode omitir a verdade nos casos em que a situação exigir, para o bem da Administração Pública." },
+        { "letter": "D", "text": "Não é vedado ao servidor público deixar de utilizar os avanços técnicos e científicos, ainda que ao seu alcance." },
+        { "letter": "E", "text": "É permitido ao servidor retirar documentos da repartição pública, em qualquer caso." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Os princípios da Administração Pública estão previstos na Constituição Federal Brasileira de 1988 e são essenciais para garantir uma gestão pública eficiente e transparente. São diretrizes fundamentais que norteiam o funcionamento e a atuação dos órgãos e servidores públicos.\n\nConsideram-se Princípios Explícitos na Constituição Federal Brasileira de 1988.",
+      "options": [
+        { "letter": "A", "text": "Legalidade, autotutela, indisponibilidade e publicidade." },
+        { "letter": "B", "text": "Publicidade, proporcionalidade, autotutela e razoabilidade." },
+        { "letter": "C", "text": "Legalidade, impessoalidade, moralidade, publicidade e eficiência." },
+        { "letter": "D", "text": "Moralidade, autonomia, eficiência e pessoalidade." },
+        { "letter": "E", "text": "Segurança jurídica, supremacia do interesse público e autotutela." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Administração Pública Indireta refere-se ao conjunto de entidades, que desempenham atividades de interesse público; possuem personalidade jurídica própria e autonomia administrativa e financeira em relação à administração direta. Essas entidades são criadas pelo Estado para exercer funções específicas e complementares ao Poder Executivo, visando à eficiência e à descentralização da gestão pública.\n\nSobre as entidades da Administração Pública Indireta, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "A Sociedade de Economia Mista é uma entidade que tem personalidade jurídica de direito público e demanda autonomia técnica e administrativa, como as Universidades, os Institutos de Pesquisa e as Agências Reguladoras." },
+        { "letter": "B", "text": "Empresa Pública é Pessoa Jurídica de Direito Público, criadas pelo Estado para executar atividades de interesse público nas áreas de educação, cultura, saúde e assistência social." },
+        { "letter": "C", "text": "As autarquias são entidades criadas por lei, com personalidade jurídica, patrimônio e receita próprios para executar atividades típicas de Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada." },
+        { "letter": "D", "text": "As Fundações Públicas são instituições que não têm personalidade jurídica, criadas para explorar atividades econômicas de interesse privado, como prestação de serviços, produção de bens ou execução de obras." },
+        { "letter": "E", "text": "O Ministério Público é uma entidade da administração pública indireta, com personalidade jurídica de direito privado e responsável pela defesa dos direitos e interesses sociais e individuais disponíveis." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": true
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com o Estatuto da Universidade Federal do Rio de Janeiro, a Instituição destina-se a completar a educação integral do estudante, à busca e ampliação dos conhecimentos e à preservação e difusão da cultura. Em cumprimento ao disposto neste Estatuto, constituem objetivos da UFRJ, EXCETO:",
+      "options": [
+        { "letter": "A", "text": "Prestar serviços especializados à comunidade e estabelecer com esta uma relação de reciprocidade." },
+        { "letter": "B", "text": "Estimular a criação cultural e o desenvolvimento do espírito científico e do pensamento reflexivo." },
+        { "letter": "C", "text": "Estimular o conhecimento de problemas do mundo presente, em particular os nacionais e regionais." },
+        { "letter": "D", "text": "A educação em nível fundamental, médio e superior." },
+        { "letter": "E", "text": "O fortalecimento da paz e da solidariedade universal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Federal n° 8.666/1993 foi criada para estabelecer normas gerais sobre licitações e contratos administrativos no âmbito dos poderes da União, dos Estados, do Distrito Federal e dos Municípios. Algumas das principais razões para sua relevência são: transparência, combate à corrupção, eficiência na gestão pública, proteção ao patrimônio público e desenvolvimento econômico. Esta lei é essencial para promover a boa governança, garantindo que os recursos públicos sejam utilizados de forma responsável em benefício da sociedade como um todo.\n\nPara os efeitos desta lei, é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "Compra é toda aquisição de bens, remunerada ou não remunerada, para o fornecimento de uma só vez ou parceladamente." },
+        { "letter": "B", "text": "Execução direta é aquela que o órgão ou entidade contrata com terceiros sob qualquer regime jurídico." },
+        { "letter": "C", "text": "Execução indireta é aquela feita pelos órgãos e entidades da Administração, pelos próprios meios." },
+        { "letter": "D", "text": "Obra é toda contrução, reforma, fabricação, recuperação ou ampliação, realizada somente por execução direta." },
+        { "letter": "E", "text": "Alienação é toda transferência de domínio de bens a terceiros." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque a alternativa que NÃO caracteriza uma etapa do processo de compilação.",
+      "options": [
+        { "letter": "A", "text": "Análise Sintática: realiza a análise da estrutura gramatical do código-fonte e constrói uma árvore de análise sintática." },
+        { "letter": "B", "text": "Análise Léxica: responsável por identificar os diferentes tokens no código-fonte, como palavras-chave, identificadores e operadores." },
+        { "letter": "C", "text": "Análise Semântica: verifica a conformidade do código-fonte com as regras da linguagem e realiza otimizações para melhorar o desempenho." },
+        { "letter": "D", "text": "Geração de Código: traduz a representação intermediária em código de máquina específico da plataforma de destino." },
+        { "letter": "E", "text": "Otimização de Código: aplica técnicas para melhorar a eficiência do código gerado pelo compilador, como eliminação de código redundante e reordenamento de instruções." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos do paradigma de orientação a objetos analise os itens a seguir:\n\nI - Uma classe define o modelo de um objeto, ou seja, todas as características que o objeto contém foram definidas na classe. É importante considerar que uma classe não representa nenhum objeto em particular, pois é só um modelo.\n\nII - O termo objeto e o termo instância são sinônimos e para usar um objeto após sua criação, devemos enviar mensagens, onde uma mensagem é a forma de comunicação entre objetos.\n\nIII - O encapsulamento é o processo de proteger os membros de uma classe (atributos e métodos), permitindo que somente os membros necessários (públicos) sejam acessados pelos usuários da classe.\n\nIV - A sobrecarga de métodos é a capacidade de definir mais de um método com o mesmo nome, mas com assinaturas diferentes em duas classes.\n\nEm relação aos itens analisados, podemos afirmar que:",
+      "options": [
+        { "letter": "A", "text": "somente o item IV é falso." },
+        { "letter": "B", "text": "os itens I, II e III são falsos." },
+        { "letter": "C", "text": "o item II e IV são falsos." },
+        { "letter": "D", "text": "os itens II, III e IV são verdadeiros." },
+        { "letter": "E", "text": "somente o item I é verdadeiro." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O “Conjunto de computadores independentes que se apresenta a seus usuários como um sistema único e coerente” é denominado:",
+      "options": [
+        { "letter": "A", "text": "Sistema Software." },
+        { "letter": "B", "text": "Sistema de Aplicação." },
+        { "letter": "C", "text": "Sistema de Distribuído." },
+        { "letter": "D", "text": "Sistema Complexo." },
+        { "letter": "E", "text": "Sistema Interdependente." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de linguagens de programação analise os itens a seguir:\n\nI - As linguagens de scripting são mais unidas entre si por seu método de implementação, do que por um projeto de linguagem comum.\n\nII - Em uma linguagem imperativa, um algoritmo é especificado em muitos detalhes, e a ordem de execução específica das instruções ou sentenças não deve ser incluída.\n\nIII - Uma linguagem de programação lógica é um exemplo de uma linguagem baseada em regras, onde há várias ordens em particular, e o sistema de implementação da linguagem deve escolher algumas ordens na qual elas são usadas para produzir os resultados desejados.\n\nIV - As linguagens visuais fornecem uma maneira simples de gerar interfaces gráficas de usuário para os programas.\n\nEm relação aos itens acima, podemos afirmar que:",
+      "options": [
+        { "letter": "A", "text": "somente os itens II e III são falsos." },
+        { "letter": "B", "text": "somente o item II é verdadeiro." },
+        { "letter": "C", "text": "os itens III e IV são verdadeiros." },
+        { "letter": "D", "text": "os itens I, II e III são falsos." },
+        { "letter": "E", "text": "os itens I e II são verdadeiros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com as Responsabilidades e Procedimentos da seção de Gestão de Incidentes de Segurança da Informação da norma ABNT NBR ISO/IEC 27002:2013, o trecho “referência a um processo disciplinar formal estabelecido para tratar com funcionários que cometam violações de segurança da informação.” refere-se às(aos):",
+      "options": [
+        { "letter": "A", "text": "procedimentos específicos." },
+        { "letter": "B", "text": "procedimentos estabelecidos." },
+        { "letter": "C", "text": "informações adicionais." },
+        { "letter": "D", "text": "procedimentos de notificação." },
+        { "letter": "E", "text": "procedimentos conclusivos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos fundamentos sobre assinatura digital e certificação digital analise os itens a seguir:\n\nI - Um certificado digital pode ser visto como uma carteira de identidade para uso na internet.\n\nII - Tecnicamente, um certificado digital é um conjunto de dados (um arquivo), assinado digitalmente pela autoridade certificadora.\n\nIII - Um certificado digital contém a chave pública referente a chave privada da entidade especificada no certificado.\n\nEm relação aos itens apontados, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "os itens I, II e III são falsos." },
+        { "letter": "B", "text": "somente o item II é verdadeiro." },
+        { "letter": "C", "text": "somente os itens I e II são verdadeiros." },
+        { "letter": "D", "text": "os itens II e III são falsos." },
+        { "letter": "E", "text": "os itens I, II e III são verdadeiros." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao lidar com atividades em projetos de banco de dados relacionais concernentes às interpretações conceituais de comparações envolvendo NULL e lógica de três valores, sob a perspectiva da linguagem SQL, considere os seguintes significados de NULL:\n\nI - Valor desconhecido.\nII - Valor disponível ou retido.\nIII - Atributo não aplicável.\n\nEm relação aos itens expostos, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "os itens I e II são verdadeiros." },
+        { "letter": "B", "text": "os itens II e III são verdadeiros." },
+        { "letter": "C", "text": "apenas o item II é verdadeiro." },
+        { "letter": "D", "text": "apenas o item I é verdadeiro." },
+        { "letter": "E", "text": "os itens I e III são verdadeiros." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentro do conceito de modelo matemático, ao se empregar uma estrutura de dados, um algoritmo é um processo sistemático para a resolução de um problema, sob essa perspectiva, as árvores constituem estruturas não sequenciais com maior aplicação em computação, logo, toda árvore com n nós que possui exatamente n + 1 subárvores vazias entre suas subárvores esquerdas e direitas é denominada:",
+      "options": [
+        { "letter": "A", "text": "árvore unária." },
+        { "letter": "B", "text": "árvore balanceada." },
+        { "letter": "C", "text": "árvore recursiva." },
+        { "letter": "D", "text": "estrutura em pilhas e filas." },
+        { "letter": "E", "text": "árvore binária." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre Desenvolvimento Guiado pelos Testes pelo qual a prática é começar a implementação pelo teste e, deve o tempo todo, fazer de tudo para que seu código seja simples e com qualidade. O entendimento que o desenvolvedor deve buscar pela solução mais simples, e não pela modificação mais simples, observando que a modificação mais simples não é necessariamente a solução mais simples, está relacionado ao conceito de:",
+      "options": [
+        { "letter": "A", "text": "testes de sistema." },
+        { "letter": "B", "text": "testes de unidade." },
+        { "letter": "C", "text": "objetos simulados." },
+        { "letter": "D", "text": "passos de bebê." },
+        { "letter": "E", "text": "integração." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre características dos bancos de dados relacionais, uma visão ou view, em terminologia SQL, é uma única tabela que é derivada de outras tabelas. Dentre duas técnicas principais sugeridas para problema muito complexo de implementação de uma visão de forma eficiente para consulta, a que envolve criar fisicamente uma tabela de visão temporária quando a visão for consultada pela primeira vez e manter essa tabela na suposição de que outras consultas a visões acontecerão em seguida está relacionada ao conceito de:",
+      "options": [
+        { "letter": "A", "text": "materialização da visão." },
+        { "letter": "B", "text": "modificação de consulta." },
+        { "letter": "C", "text": "concretização da visão." },
+        { "letter": "D", "text": "criação de consulta." },
+        { "letter": "E", "text": "atualização de consulta." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre as atividades de análise, parte do processo de entender a necessidade do usuário consiste em ser claro quanto ao objetivo principal. No entendimento do contexto interface homem-máquina, a usabilidade é geralmente considerada como o fator que assegura que os produtos são fáceis de usar, eficientes e agradáveis. Acerca do conceito de design de interação, dentre as metas nas quais a usabilidade é dividida, assinale a que NÃO tem relação ao conceito apresentado:",
+      "options": [
+        { "letter": "A", "text": "Ser segura no uso (segurança)." },
+        { "letter": "B", "text": "Ser emocionalmente adequado (adequável)." },
+        { "letter": "C", "text": "Ser de boa utilidade (utilidade)." },
+        { "letter": "D", "text": "Ser eficiente no uso (eficiência)." },
+        { "letter": "E", "text": "Ser eficaz no uso (eficácia)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Acerca das ferramentas de apoio ao desenvolvimento em projetos de software, a utilização de uma tecnologia, que permita uma organização mais segura e facilitadora de arquivos de código, documentação e outros pertinentes ao desenvolvimento, pode garantir a qualidade das entregas e integração entre os atores participantes. Em casos em que envolvam projetos complexos, que já têm várias entregas e com diversas novas funcionalidades em desenvolvimento, nos quais a equipe envolvida já deva ter um bom domínio do Git, são características da utilização do sistema de controle de versão distribuído com:",
+      "options": [
+        { "letter": "A", "text": "branch master com um repositório central." },
+        { "letter": "B", "text": "branches por funcionalidade com um repositório central." },
+        { "letter": "C", "text": "branches por etapa de desenvolvimento com um repositório central." },
+        { "letter": "D", "text": "branches por funcionalidade com repositórios distribuídos." },
+        { "letter": "E", "text": "branch master com repositório distribuído." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Utilizar práticas simples a fim de facilitar o entendimento do que um usuário deseja como produto final pode ser crucial em um projeto de software e tentar experimentar ideias construindo protótipos, experimentando iterativamente várias versões, melhora o resultado alcançado. Sob essa perspectiva, analise as afirmativas acerca da prototipação de baixa-fidelidade:\n\nI - Se assemelha muito ao produto final e é útil porque tende a ser simples, barata e de rápida produção.\n\nII - Seu custo é baixo de desenvolvimento, abordando questões de leiaute de tela, sendo um instrumento útil de comunicação.\n\nIII - Não serve para coleta de requisitos e sua criação demanda tempo.\n\nIV - Tem verificação limitada de erros e limitações de fluxo e navegação.\n\nMarque a opção correta.",
+      "options": [
+        { "letter": "A", "text": "Os itens II, III e IV são verdadeiros." },
+        { "letter": "B", "text": "Os itens I e II são verdadeiros." },
+        { "letter": "C", "text": "Somente os itens II e IV são verdadeiros." },
+        { "letter": "D", "text": "Somente o item I é verdadeiro." },
+        { "letter": "E", "text": "Todos os itens são verdadeiros." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O processo de desenvolvimento de um software envolve etapas importantes a fim de garantir uma entrega final com qualidade. A realização de testes na cadeira de desenvolvimento do produto é uma etapa das mais importantes. Dentre as técnicas aplicadas nesta etapa, acerca das classes do teste de ciclo da técnica de caixa-branca, analise os itens a seguir:\n\nI - Os nós representam passos em alguma transação e as arestas representam conexões lógicas.\n\nII - O seguinte conjunto de teste pode ser aplicado a ciclos simples em que n é o número máximo de passagens permitidas no ciclo.\n\nIII - Os nós representam diferentes estados do software observáveis pelo usuário e as arestas representam as transições.\n\nEm relação aos itens apresentados, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "Somente o item II é verdadeiro." },
+        { "letter": "B", "text": "Somente o item III é verdadeiro." },
+        { "letter": "C", "text": "Os itens I e II são verdadeiros." },
+        { "letter": "D", "text": "Os itens I e III são verdadeiros." },
+        { "letter": "E", "text": "Todos os itens são verdadeiros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sob o conceito da análise de requisitos é uma atividade de engenharia de software que visa estabelecer um conjunto acordado de requisitos consistentes e sem ambiguidades, que possa ser usado como base para o desenvolvimento do projeto, construindo modelos de domínio que fornecem ao projetista uma visão do software. Ainda sobre o olhar aqui apresentado, marque a opção que apresenta características que NÃO devem ser relacionadas às atividades do processo de licitação e análise.",
+      "options": [
+        { "letter": "A", "text": "Declarações de serviços que o sistema deve fornecer, de como o sistema deve reagir a entradas específicas e de como o sistema deve se comportar em determinadas situações." },
+        { "letter": "B", "text": "Interação com os stakeholders do sistema para descobrir seus requisitos." },
+        { "letter": "C", "text": "Toma a coleção de requisitos não estruturados, agrupa requisitos relacionados e os organiza em grupos coerentes." },
+        { "letter": "D", "text": "Encontrar e resolver os conflitos por meio da negociação de requisitos." },
+        { "letter": "E", "text": "Os requisitos são documentados e inseridos no próximo ciclo da espiral. Documentos formais ou informais de requisitos podem ser produzidos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na modelagem de um projeto de banco de dados é importante destacar o entendimento que normalização pode ser considerada um processo de analisar os esquemas de relação de dados com base em suas dependências funcionais e chaves primárias para conseguir as propriedades desejadas de minimização de redundância e minimização das anomalias de inserção, exclusão e atualização. No modelo relacional, considerada parte da definição formal de uma relação e afirma que o domínio de um atributo deve incluir apenas valores atômicos (simples, indivisíveis) e que o valor de qualquer atributo em uma tupla deve ser único valor do domínio desse atributo, é conhecida como:",
+      "options": [
+        { "letter": "A", "text": "quarta forma normal." },
+        { "letter": "B", "text": "segunda forma normal." },
+        { "letter": "C", "text": "terceira forma normal." },
+        { "letter": "D", "text": "primeira forma normal." },
+        { "letter": "E", "text": "quinta forma normal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No contexto da criação de aplicações distribuídas usando web services, a arquitetura de software orientada a serviços (SOA, do inglês Service-Oriented Architecture) é uma opção no desenvolvimento de sistemas distribuídos em que os componentes de sistema são serviços autônomos, sendo executados em computadores geograficamente distribuídos. Dentre os principais padrões para SOA, NÃO é correto afirmar que:",
+      "options": [
+        { "letter": "A", "text": "WS-Reliable Messaging é um padrão para troca de mensagens que garante que elas serão entregues uma vez e apenas uma vez." },
+        { "letter": "B", "text": "um padrão para uma linguagem de workflow, que é usada para definir programas de processo que envolvem vários serviços diferentes, dentro da arquitetura monolítica, é conhecido como WS-BPEL." },
+        { "letter": "C", "text": "um conjunto de padrões que apoiam a proteção de web services, incluindo padrões que especificam a definição de políticas de proteção e padrões que cobrem o uso de assinaturas digitais, é conceito de WS-Security." },
+        { "letter": "D", "text": "WS-Addressing define como as informações de endereço devem ser representadas em uma mensagem SOAP." },
+        { "letter": "E", "text": "o conceito que define como as transações através de serviços distribuídos devem ser coordenadas está relacionado ao padrão WS-Transactions." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A utilização de metodologias ágeis em projetos de desenvolvimento de sistemas da informação é uma boa prática recomendada e o framework Scrum é uma opção que, por meio de facilitadores adaptativos, dentro da uma perspectiva de abordagem iterativa e incremental, permite o atingimento de metas para soluções de problemas complexos. Acerca do conceito dos pilares empíricos do Scrum. Neste contexto, analise os itens a seguir:\n\nI - O processo emergente e o trabalho devem ser visíveis tanto para quem executa o trabalho quanto para quem recebe o trabalho é um conceito identificado no pilar da transparência.\n\nII - Os artefatos e o progresso em direção às metas acordadas devem ser inspecionados com frequência e diligência para detectar variações ou problemas potencialmente indesejáveis são conceitos ligados ao pilar da inspeção.\n\nIII - Se algum aspecto de um processo se desviar fora dos limites aceitáveis ou se o produto resultante for inaceitável, o processo que está sendo aplicado ou os materiais que estão sendo produzidos devem ser ajustados é uma orientação contida no conceito do pilar da adaptação.\n\nEm relação aos itens apresentados, pode-se afirmar que:",
+      "options": [
+        { "letter": "A", "text": "somente os itens II e III são verdadeiros." },
+        { "letter": "B", "text": "todos os itens são verdadeiros." },
+        { "letter": "C", "text": "somente os itens I e II são verdadeiros." },
+        { "letter": "D", "text": "somente o item III é verdadeiro." },
+        { "letter": "E", "text": "somente o item I é verdadeiro." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "HTML5 é uma abreviação de Hypertext Markup Language (Linguagem de Marcação de Hipertexto). Ela é uma linguagem de marcação usada para definir a estrutura do seu conteúdo e que consiste em uma série de elementos. Um elemento HTML é separado de outro texto em um documento por “tags”, que consistem no nome do elemento entre “<” e “>”. Assinale a alternativa que apresenta uma forma correta para destacar um texto com negrito.",
+      "options": [
+        { "letter": "A", "text": "<p><bold>Negrito</bold></p>" },
+        { "letter": "B", "text": "<p style=\"font:bold\">Negrito</p>" },
+        { "letter": "C", "text": "<p style=\"font-style:bold;\">Negrito</p>" },
+        { "letter": "D", "text": "<p><b>Negrito</b></p>" },
+        { "letter": "E", "text": "<p><mark>Negrito</mark></p>" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A injeção de dependência é uma técnica de design usada para obter a inversão de controle. O Spring Framework oferece um recurso de injeção de dependência que permite aos objetos definir suas próprias dependências que o contêiner Spring posteriormente injeta nelas. Assinale a alternativa que NÃO faz parte dos recursos de injeção de dependência do Spring mais recente.",
+      "options": [
+        { "letter": "A", "text": "@Autowired" },
+        { "letter": "B", "text": "@Ioc" },
+        { "letter": "C", "text": "@Qualifier" },
+        { "letter": "D", "text": "@DependsOn" },
+        { "letter": "E", "text": "@Inject" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Wordpress foi lançado em 2003 e logo se tornou uma das mais utilizadas ferramentas para gerenciar conteúdo na web. Em grande parte o seu sucesso é devido à facilidade e versatilidade no gerenciamento de conteúdo, além de permitir a criação e personalização de recursos de acordo com a necessidade dos usuários. Várias configurações do Wordpress são feitas a partir de arquivos de configurações e você como responsável pelo portal recebeu um chamado para mudar os dados de conexão com o banco de dados, considerando que isso deva ser feito editando diretamente o arquivo de configuração. Assinale a alternativa que aponta o nome do arquivo que precisa ser editado.",
+      "options": [
+        { "letter": "A", "text": "wp-load.php" },
+        { "letter": "B", "text": "wp-config.php" },
+        { "letter": "C", "text": "wp-settings.php" },
+        { "letter": "D", "text": "wp-database.php" },
+        { "letter": "E", "text": "wp-properties.php" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A classe Avaliacao foi executada com o Java 8. Assinale a alternativa que apresenta o resultado exibido após a execução do método public static void main(String[] args).",
+      "codeBlock": {
+        "language": "java",
+        "code": "import java.util.LinkedHashMap;\nimport java.util.Map;\nimport java.util.function.BiConsumer;\nimport java.util.function.Consumer;\n\npublic class Avaliacao {\n\n    public static void main(String[] args) {\n        Map<String, Integer> map = new LinkedHashMap<>();\n        map.put(\"Jose\", 1);\n        map.put(\"Paulo\", 2);\n        map.put(\"Maria\", 3);\n        map.put(\"Antonia\", 4);\n        map.computeIfAbsent(\"Antonia\", k -> k.length());\n        map.computeIfAbsent(\"Joao\", k -> k.length() + 1);\n\n        map.forEach((k, v) -> {\n            if (v % 2 > 0) {\n                facaAlgo(v, 2, (x, y) -> System.out.println(x + y));\n            } else {\n                facaAlgo(k, (z) -> System.out.println(z));\n            }\n        });\n    }\n\n    static <T> void facaAlgo(T a1, T a2, BiConsumer<T, T> c) {\n        c.accept(a1, a2);\n    }\n\n    static <T> void facaAlgo(T a1, Consumer<T> b) {\n        b.accept(a1);\n    }\n}"
+      },
+      "options": [
+        { "letter": "A", "text": "3, Paulo, Maria, Antonia, 7" },
+        { "letter": "B", "text": "3, Paulo, 5, Antonia, 7" },
+        { "letter": "C", "text": "3, Paulo, 3, Antonia, Antonia" },
+        { "letter": "D", "text": "Jose, Paulo, Maria, Antonia, Antonia, Joao" },
+        { "letter": "E", "text": "Jose, 4, Maria, 6, Antonia, Joao" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O angular é um framework de desenvolvimento baseado em TypeScript que inclui uma estrutura baseada em componentes, que são trechos de código reutilizáveis escritos em HTML, TypeScript e CSS, para criar aplicativos da Web. Utilizando o angular cli, assinale a alternativa correta para criar um novo componente.",
+      "options": [
+        { "letter": "A", "text": "ng build component <component-name>" },
+        { "letter": "B", "text": "ng create component <component-name>" },
+        { "letter": "C", "text": "ng new component <component-name>" },
+        { "letter": "D", "text": "ng generate component <component-name>" },
+        { "letter": "E", "text": "ng append component <component-name>" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista de segurança da informação é encarregado de avaliar um sistema de gestão empresarial e seu ambiente operacional. Durante a avaliação, ele identifica uma vulnerabilidade que pode comprometer a confidencialidade dos dados. Assinale dentre as alternativas a seguir qual representa a melhor medida a ser adotada para promover a confidencialidade dos dados.",
+      "options": [
+        { "letter": "A", "text": "Realizar backup em unidades fisicamente distantes, para garantir a segurança física dos dados." },
+        { "letter": "B", "text": "Implementar uma política de controle de acesso baseada em perfis de usuário, restringindo o acesso apenas a usuários autorizados e limitando as permissões de visualização de dados sensíveis." },
+        { "letter": "C", "text": "Permitir a replicação dos dados em plataformas de armazenamento em nuvem de terceiros, que utilizem políticas permissivas de segurança." },
+        { "letter": "D", "text": "Manter os dados dos clientes em um servidor interno sem medidas adicionais de segurança." },
+        { "letter": "E", "text": "Implementar políticas de senhas simples e com poucos caracteres para facilitar o acesso aos dados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com a utilização dos webservices podemos manter a interoperabilidade entre sistemas na web, para isso os clientes precisam encontrar a descrição dos serviços no Registro de Serviços. A etapa em que o webservice registra seus serviços para serem localizados é feita por meio do:",
+      "options": [
+        { "letter": "A", "text": "BINDING" },
+        { "letter": "B", "text": "UDDI" },
+        { "letter": "C", "text": "INVOCAÇÃO" },
+        { "letter": "D", "text": "ENVELOPE" },
+        { "letter": "E", "text": "TYPE" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false
+    }
+  ]
+}

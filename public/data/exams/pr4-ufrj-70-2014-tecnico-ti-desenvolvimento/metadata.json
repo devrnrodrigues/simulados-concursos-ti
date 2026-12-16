@@ -1,0 +1,143 @@
+{
+  "id": "pr4-ufrj-70-2014-tecnico-ti-desenvolvimento",
+  "title": "UFRJ - Técnico de Tecnologia da Informação - Desenvolvimento",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "PR-4/UFRJ - Coordenação de Políticas de Pessoal",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "A-136 / A-137 / A-138",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.039,89",
+  "totalVacancies": 7,
+  "vacanciesSource": "Edital UFRJ nº 70/2014, Anexo I (atualizado em 24/04/2014), Códigos A-136, A-137 e A-138",
+  "vacanciesByLocation": [
+    {
+      "location": "Duque de Caxias (Xerém)",
+      "vacancies": 1,
+      "details": "Código A-136, Anexo I do Edital nº 70/2014 (QAC: 1, QPD: 0, QTV: 1)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Macaé",
+      "vacancies": 1,
+      "details": "Código A-137, Anexo I do Edital nº 70/2014 (QAC: 1, QPD: 0, QTV: 1)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 5,
+      "details": "Código A-138, Anexo I do Edital nº 70/2014 (QAC: 4, QPD: 1, QTV: 5)",
+      "modalities": {
+        "broadCompetition": 4,
+        "ppp": 0,
+        "pcdAndOthers": 1
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 70/2014, Anexo IV, Técnico de Tecnologia da Informação (todas as áreas)",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "70/2014",
+  "noticeYear": 2014,
+  "examYear": 2014,
+  "noticePublishedAt": "2014-04-01",
+  "examAppliedAt": "2014-07-27",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    23,
+    28
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "regime-juridico",
+      "name": "Regime Jurídico",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "nocoes-informatica",
+      "name": "Noções de Informática",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30,
+      "minimumPercentage": 50
+    }
+  ],
+  "sources": {
+    "examFile": "pr4-ufrj-70-2014-tecnico-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-70-2014-tecnico-ti-desenvolvimento-gabarito.pdf",
+    "noticeFile": "pr4-ufrj-edital-70-2014-consolidado.pdf",
+    "answerKeyRoleIdentifier": "A-136, A-137 e A-138 - Técnico de Tecnologia da Informação - Desenvolvimento",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 90,
+    "passingScore": 45,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais completos até o último dia de inscrição",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Regime Jurídico (RJU)",
+      "Maior pontuação nas questões de Noções de Informática",
+      "Maior idade dentre os com idade inferior a 60 anos",
+      "Sorteio em sessão pública (persistindo o empate)"
+    ],
+    "notes": "Conforme itens 7.2.2 e 12.1.a do Edital nº 70/2014 e Anexo III, todas as disciplinas exigem mínimo de 50% de acertos para aprovação (5 pts em Língua Portuguesa, 5 pts em Regime Jurídico, 5 pts em Noções de Informática e 30 pts em Conhecimentos Específicos). Para fins de classificação, aplica-se NF = NE (pontuação da disciplina específica, máx. 60 pts), usando-se as demais disciplinas para desempate.",
+    "sourcePages": "Edital pp. 9, 14-16; Anexo III p. 1"
+  }
+}

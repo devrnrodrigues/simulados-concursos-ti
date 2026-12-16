@@ -1,0 +1,125 @@
+{
+  "id": "aocp-iff-197-2022-tecnico-ti",
+  "title": "IFF - Técnico de Tecnologia da Informação",
+  "institution": "Instituto Federal de Educação, Ciência e Tecnologia Fluminense (IFF)",
+  "institutionAcronym": "IFF",
+  "board": "Instituto AOCP",
+  "boardAcronym": "AOCP",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "206",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital REIT/IFFLU nº 197/2022 (Retificado em 05/10/2022), Tabela 2.1, p. 2",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do IFFluminense",
+      "vacancies": 3,
+      "details": "Lotação em quaisquer dos campi do IFFluminense (item 1 e Tabela 2.1 do Edital nº 197/2022).",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital REIT/IFFLU nº 197/2022, Anexo I, Cargo 206, p. 26",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "197/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "noticePublishedAt": "2022-10-05",
+  "examAppliedAt": "2022-12-11",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 21,
+      "endQuestion": 25,
+      "questionCount": 5,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 26,
+      "endQuestion": 50,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "Texto de apoio (questões 1 a 10): Ativistas do clima jogam sopa nos 'Girassóis' de Van Gogh (...)",
+      "text": "Ativistas do clima jogam sopa nos 'Girassóis' de Van Gogh (...)\nMovimento Just Stop Oil usa transgressão para protestar contra novos projetos de petróleo e gás, e disse saber que a pintura não seria danificada\n\nAtivistas do clima do Reino Unido jogaram sopa sobre a pintura \"Girassóis\", de Vincent van Gogh, na National Gallery de Londres, nesta sexta-feira, 14, causando pequenos danos à moldura.\n\nUm vídeo postado pelo movimento Just Stop Oil, que realiza protestos similares desde o início do ano, mostrou duas mulheres jogando duas latas de sopa de tomate Heinz sobre a pintura, uma das cinco versões expostas em museus e galerias em todo o mundo.\n\n\"O que vale mais, arte ou vida?\", disse Phoebe Plummer, uma das ativistas, 21, de Londres. Ela estava acompanhada por Anna Holland, de 20 anos, de Newcastle. \"Vale mais do que comida? Mais do que justiça? Você está mais preocupado com a proteção de uma pintura ou com a proteção do nosso planeta e das pessoas?\". Plummer completou que a crise inflacionária mundial é parte do custo da crise do petróleo, porque \"o combustível é inacessível para milhões de famílias com frio e fome. Eles não podem nem aquecer uma lata de sopa.\".\n\nDepois disso, as manifestantes colaram as mãos em uma parede. \"Há alguns pequenos danos na moldura, mas a pintura está ilesa\", disse a National Gallery em comunicado. O quadro tela é protegido por uma tela de vidro, um fator que o Just Stop Oil disse ter levado em consideração.\n\nA polícia disse que as duas mulheres foram presas por danos criminais e transgressão agravada. \"Autoridades especializadas agora as descolaram [da parede] e elas foram levadas sob custódia a uma delegacia de polícia no centro de Londres\", disse um comunicado no Twitter.\n\nA National Gallery, que abriga uma das maiores coleções de pinturas do mundo, disse que o \"Girassóis\", de 1888, era uma das mais populares. \"É a pintura mais reproduzida em cartões, pôsteres, canecas, panos de prato e materiais de papelaria. Era também a imagem da qual Van Gogh mais se orgulhava.\" diz a galeria em seu site.\n\nO movimento Just Stop Oil disse que a pintura tem um valor estimado de mais de US$ 84 milhões. Este é o mais recente protesto do grupo de ativistas, e ocorre dias depois que eles bloquearam estradas ao redor do parlamento, pedindo que o governo interrompa todos os novos projetos de petróleo e gás. Nas últimas duas semanas, mais protestos foram realizados pelo grupo nas ruas do centro de Londres, enfurecendo motoristas e passageiros.\n\nA polícia disse que, no dia 09/10, mais de 100 pessoas foram presas após um fim de semana de atividades relacionadas a protestos feitos por grupos ambientalistas.\n\nAdaptado de: https://veja.abril.com.br/mundo/ativistas-do-clima-jogam-sopa-nos-girassois-de-van-gogh-veja-video. Acesso em: 20 out. 2022.",
+      "images": [],
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    }
+  ],
+  "sources": {
+    "examFile": "aocp-2022-iff-tecnico-ti-prova-tipo-1.pdf",
+    "answerKeyFile": "aocp-2022-iff-tae-gabarito-definitivo.pdf",
+    "noticeFile": "aocp-2022-iff-edital-197-2022.pdf",
+    "answerKeyRoleIdentifier": "206 - Técnico de Tecnologia da Informação - CAMPOS DOS GOYTACAZES/RJ (PROVA : 1)",
+    "answerKeyPage": 5
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "passingScore": 60,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade dentre os candidatos com idade igual ou superior a 60 anos (Estatuto do Idoso)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Legislação",
+      "Maior idade (considerando dia, mês, ano e, se necessário, hora e minuto do nascimento)"
+    ],
+    "notes": "Para aprovação, o candidato deve obter no mínimo 60% da pontuação máxima possível (60 pontos de 100) e não obter 0 ponto em quaisquer das áreas de conhecimento (item 10.4 do Edital).",
+    "sourcePages": "Edital pp. 14, 15, 18-19"
+  }
+}

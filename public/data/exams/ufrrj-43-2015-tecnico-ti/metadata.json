@@ -1,0 +1,159 @@
+{
+  "id": "ufrrj-43-2015-tecnico-ti",
+  "title": "UFRRJ - Técnico em Tecnologia da Informação",
+  "institution": "Universidade Federal Rural do Rio de Janeiro (UFRRJ)",
+  "institutionAcronym": "UFRRJ",
+  "board": "UFRRJ",
+  "boardAcronym": "UFRRJ",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": "14",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.175,17",
+  "totalVacancies": 4,
+  "vacanciesSource": "Edital UFRRJ nº 43/2015, Item 1.2 e Quadro 2",
+  "vacanciesByLocation": [
+    {
+      "location": "Seropédica",
+      "vacancies": 4,
+      "details": "3 Ampla Concorrência e 1 Negros (Lei nº 12.990/2014)",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRRJ nº 43/2015, Item 1.8 (atribuições disponibilizadas externamente em www.ufrrj.br/concursos, não inclusas no PDF do edital)",
+  "roleDuties": [],
+  "notice": "43/2015",
+  "noticeYear": 2015,
+  "examYear": 2015,
+  "examAppliedAt": "2015-08-16",
+  "durationMinutes": 270,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    14
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico",
+      "startQuestion": 11,
+      "endQuestion": 15,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "direitos-e-deveres",
+      "name": "Direitos e Deveres",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 60,
+      "questionCount": 40,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "TEXTO I - MOLHO BÉCHAMEL",
+      "questionNumbers": [
+        2,
+        3,
+        4
+      ],
+      "text": "Texto de Silvio Lancellotti (Cozinha clássica, Porto Alegre: L&PM, 2003). Consulte o texto integral na página 3 do caderno de prova (ufrrj-43-2015-tecnico-ti-prova.pdf)."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "TEXTO II - BRASILEIRO ECONOMIZA NO BÁSICO E MANTÉM 'LUXO' NAS COMPRAS",
+      "questionNumbers": [
+        5,
+        6
+      ],
+      "text": "Reportagem publicada na Folha de S. Paulo (20/07/2015). Consulte o texto integral nas páginas 3 e 4 do caderno de prova (ufrrj-43-2015-tecnico-ti-prova.pdf)."
+    },
+    {
+      "id": "texto-3-pt",
+      "title": "TEXTO III",
+      "questionNumbers": [
+        7,
+        8
+      ],
+      "text": "Editorial do jornal O Dia (27/04/2006). Consulte o texto integral na página 4 do caderno de prova (ufrrj-43-2015-tecnico-ti-prova.pdf)."
+    },
+    {
+      "id": "texto-4-pt",
+      "title": "TEXTO IV - AUMENTAM TEMORES DE GENOCÍDIO DA ETNIA ROHINGYA EM MIANMAR",
+      "questionNumbers": [
+        9,
+        10
+      ],
+      "text": "Matéria de Solly Boussidan publicada na Folha de S. Paulo (24/05/2015). Consulte o texto integral nas páginas 4 e 5 do caderno de prova (ufrrj-43-2015-tecnico-ti-prova.pdf)."
+    },
+    {
+      "id": "listagem-unix-q52-54",
+      "title": "Fragmento de listagem de diretório (Questões 52, 53 e 54)",
+      "questionNumbers": [
+        52,
+        53,
+        54
+      ],
+      "text": "Use o fragmento da listagem de diretório a seguir para responder às questões 52, 53 e 54.\n\ndrwxr-xr-x   2 root  wheel   2560  3 Abr 17:20 sbin\nlrwxr-xr-x   1 root  wheel     11  3 Abr 17:19 sys -> usr/src/sys\ndrwxrwxrwt 960 root  wheel  52736 25 Abr 18:38 tmp\ndrwxr-xr-x  16 root  wheel    512 26 Fev 21:04 usr"
+    }
+  ],
+  "sources": {
+    "examFile": "ufrrj-43-2015-tecnico-ti-prova.pdf",
+    "answerKeyFile": "ufrrj-43-2015-gabarito.pdf",
+    "noticeFile": "ufrrj-edital-43-2015-completo.pdf",
+    "answerKeyRoleIdentifier": "Cargo: Técnico em Tecnologia da Informação",
+    "answerKeyPage": 10
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação na prova escrita objetiva, no rol de questões que se referem ao conteúdo específico",
+      "Maior pontuação na soma da prova escrita objetiva, no rol de questões que se referem a conhecimentos gerais (Língua Portuguesa + Raciocínio Lógico + Legislação)",
+      "Maior idade"
+    ],
+    "notes": "Gabarito oficial definitivo (p. 10) com Q14 anulada. Na prova e no gabarito, a disciplina de Legislação aparece nomeada como Direitos e Deveres.",
+    "sourcePages": "Edital pp. 2, 10, 11, 14; Gabarito p. 10"
+  }
+}

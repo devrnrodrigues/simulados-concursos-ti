@@ -50,6 +50,7 @@ export interface ObjectiveQuestion {
   id: string;
   number: number;
   format?: string;
+  sourceFile?: string;
   sourcePage?: number;
   sourcePages?: number[];
   validationStatus: ValidationStatus;
@@ -84,6 +85,7 @@ export interface DiscursiveItem {
 export interface DiscursiveQuestion {
   id: string;
   number: number;
+  sourceFile?: string;
   sourcePage?: number;
   sourcePages?: number[];
   validationStatus: ValidationStatus;
@@ -123,6 +125,7 @@ export interface ExamSubject {
   pointsPerQuestion?: number;
   minimumScore?: number;
   minimumPercentage?: number;
+  minimumNote?: string;
   mustNotZero?: boolean;
 }
 
@@ -144,6 +147,7 @@ export interface ScoringRules {
 
 export interface ExamSources {
   examFile: string;
+  basicExamFile?: string | null;
   answerKeyFile?: string | null;
   noticeFile?: string | null;
   answerKeyRoleIdentifier?: string;

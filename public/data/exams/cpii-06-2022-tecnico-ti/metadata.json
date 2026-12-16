@@ -1,0 +1,128 @@
+{
+  "id": "cpii-06-2022-tecnico-ti",
+  "title": "CPII: Técnico em Tecnologia da Informação",
+  "institution": "Colégio Pedro II (CPII)",
+  "institutionAcronym": "CPII",
+  "board": "Banca Própria (CPII)",
+  "boardAcronym": "CPII",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": null,
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio Técnico",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital CPII nº 06/2022, Tabela 1 (p. 2)",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do Colégio Pedro II e Reitoria (RJ, Niterói e Duque de Caxias)",
+      "vacancies": 3,
+      "details": "Lotação conforme necessidade e conveniência do Colégio Pedro II nos campi Engenho Novo I e II, Humaitá I e II, Realengo I e II, São Cristóvão I, II e III, Tijuca I e II, Centro, Duque de Caxias, Niterói, Centro de Referência em Educação Infantil ou Reitoria.",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital CPII nº 06/2022, Anexo 2, Técnico de Tecnologia da Informação (p. 28)",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando a interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "06/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "noticePublishedAt": "2022-03-18",
+  "examAppliedAt": "2022-05-29",
+  "durationMinutes": 240,
+  "objectiveCount": 65,
+  "discursiveCount": 1,
+  "discursiveMaxScore": 100,
+  "annulledQuestions": [
+    32
+  ],
+  "answerKeyStatus": "official_definitive",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 41,
+      "endQuestion": 65,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    }
+  ],
+  "sources": {
+    "examFile": "PROVA_TEC_TI.pdf",
+    "answerKeyFile": "GABARITO_DEFINITIVO_02062022.pdf",
+    "noticeFile": "edital_no_06_TAE_2022.pdf",
+    "answerKeyRoleIdentifier": "CLASSE D / ESPECÍFICA TÉCNICO EM TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 100,
+    "passingScore": 70,
+    "passingPercentage": 70,
+    "discursiveCorrectionRule": "São corrigidas as redações dos candidatos aprovados na prova objetiva em número 5x maior que o número máximo de aprovados do Anexo 2 do Decreto nº 9.739/2019 (45 na Ampla Concorrência e 25 na Cota Étnico-Racial, respeitados empates na última posição, conforme Retificação nº 03). Aprovação na redação exige mínimo de 60 pontos de 100.",
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação na redação",
+      "Maior pontuação nas questões de Conhecimentos Específicos relativos à área de atuação",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Legislação",
+      "Maior pontuação nas questões de Informática",
+      "Maior idade",
+      "Exercício da função de jurado"
+    ],
+    "notes": "Pontuação total da objetiva varia de 0 a 100 pontos, exigindo aproveitamento igual ou superior a 70 pontos e não zerar nenhuma disciplina. A redação vale 100 pontos, exigindo mínimo de 60 pontos.",
+    "sourcePages": "Edital pp. 1, 2, 14, 15, 16, 20, 28; Retificação nº 03 p. 1"
+  }
+}

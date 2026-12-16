@@ -1,0 +1,1217 @@
+{
+  "examId": "coseac-uff-101-2015-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Leia com atenção as afirmativas abaixo a respeito do texto.\n\nI - A graça do mundo está na própria condição humana de cada pessoa, em razão de suas desconfianças, petulâncias, inquietações, grosserias, crenças, etc.\nII - As notícias de jornal, embora pareçam tristes, são engraçadas: os acontecimentos, as ponderações, os juízos levariam a muitas horas de riso, caso houvesse momentos de desocupação.\nIII - Os mentirosos são muito engraçados, não obstante sejam capazes de inventar as mais disparatadas situações, mas sempre com a maior lisura.\nIV - A inconveniência de se conviver com o mentiroso é o tempo gasto para se fazer sua identificação; uma vez feita, tornam-se agradáveis, se bem que o que falam seja comparável a uma ficção.\nV - Os posudos são mais engraçados que os mentirosos, isso porque conseguem dar solenidade à mentira, a ponto de a comicidade pronunciada em tom mais grave, mesmo fazendo rir por dentro, produz no ouvinte uma barafunda emocional, levando-o à inércia e à dubiedade.\nVI - Os posudos não são tão agradáveis quanto os mentirosos porque, sempre acompanhados de comitiva formada por outros posudos, usam de meios pouco transparentes para se enriquecer.\n\nSobre as afirmativas acima em relação ao texto, pode-se dizer que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas I, III, IV e V estão corretas." },
+        { "letter": "B", "text": "apenas II, IV e V estão corretas." },
+        { "letter": "C", "text": "apenas I, II, V e VI estão corretas." },
+        { "letter": "D", "text": "apenas III, IV e VI estão corretas" },
+        { "letter": "E", "text": "todas estão corretas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"O mentiroso conhece as maiores personalidades do Mundo - trata-as até por tu!\" (3º §)\n\nAo afirmar que o mentiroso trata as maiores personalidades do Mundo por \"tu\", o texto está destacando na figura do mentiroso o seguinte traço:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "formalidade." },
+        { "letter": "B", "text": "coerência." },
+        { "letter": "C", "text": "subserviência." },
+        { "letter": "D", "text": "descontração." },
+        { "letter": "E", "text": "autenticidade." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Dos exageros atribuídos ao mentiroso no 3º parágrafo, fica claro, por suas características discursivas, que o mais narcisista de todos é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"queixa-se de algumas perseguições (que, aliás, profundamente despreza)\"." },
+        { "letter": "B", "text": "\"às vezes conta-nos que foi roubado em algum quadro célebre ou numa pedra preciosa, oferecida à sua bisavó pelo Primeiro Ministro da Cochinchina\"." },
+        { "letter": "C", "text": "\"Seus amores são a coisa mais poética do século\"." },
+        { "letter": "D", "text": "\"Suas futuras viagens prometem ser as mais sensacionais, depois dessas banalidades de Ulisses e Simbad...\"." },
+        { "letter": "E", "text": "\"Certamente escreverá o seu diário, mas não o publicará jamais, porque é preciso um papel que não existe, um editor que ainda não nasceu e um leitor que terá de sofrer várias encarnações para ser digno de o entender\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Que coisas dizem! As coisas que dizem são poemas épicos com a fita posta ao contrário. Não se entende nada - mas que diapasão!\" (5º §)\n\nA fina ironia do trecho transcrito acima foi usada para caracterizar o posudo como um ser capaz de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "seduzir seu interlocutor com um discurso repleto de figuras de linguagem." },
+        { "letter": "B", "text": "levar seus ouvintes ao delírio, com um discurso longo, mas comovente." },
+        { "letter": "C", "text": "introduzir no discurso elementos figurativos cujos resultados são o convencimento e, por consequência, o aplauso." },
+        { "letter": "D", "text": "produzir discursos incoerentes, mas numa tonalidade que causa profunda impressão nos ouvintes." },
+        { "letter": "E", "text": "declamar poemas épicos que os ouvintes não entendem, mas que acompanham com atenção e respeito." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"ou numa pedra preciosa, oferecida à sua bisavó pelo Primeiro Ministro da Cochinchina.\" (3º §)\n\nReescrita na voz ativa, a oração do verbo \"oferecer\" terá a seguinte redação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ou numa pedra preciosa, que à sua bisavó foi oferecida pelo Primeiro Ministro da Cochinchina." },
+        { "letter": "B", "text": "ou numa pedra preciosa, que o Primeiro Ministro da Cochinchina ofereceu à sua bisavó." },
+        { "letter": "C", "text": "ou numa pedra preciosa, que tinha sido oferecida à sua bisavó pelo Primeiro Ministro da Cochinchina." },
+        { "letter": "D", "text": "ou numa pedra preciosa, que a sua bisavó teria oferecido ao Primeiro Ministro da Cochinchina." },
+        { "letter": "E", "text": "ou numa pedra preciosa, que seria oferecida pelo Primeiro Ministro da Cochinchina à sua bisavó." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Certamente escreverá o seu diário, mas não o publicará jamais, porque é preciso um papel que não existe\" (3º §).\n\nDas alterações feitas na redação do enunciado acima, houve flagrante alteração de sentido em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Não publicará jamais o diário que certamente escreverá, de modo que será preciso um papel que não existe." },
+        { "letter": "B", "text": "Por ser preciso um papel que não existe, não publicará jamais o diário, que, com certeza, escreverá." },
+        { "letter": "C", "text": "Certamente escreverá o seu diário, contudo não o publicará jamais, visto que é preciso um papel que não existe." },
+        { "letter": "D", "text": "Com certeza irá escrever o seu diário, contudo, porquanto é preciso um papel que não existe, não o publicará jamais." },
+        { "letter": "E", "text": "Certamente escreverá o seu diário, mas, como é preciso um papel que não existe, não o publicará jamais." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Em geral os mentirosos são muito agradáveis, desde que não se tome como verdade nada do que dizem\" (4º §).\n\nA relação semântica entre a oração principal e a subordinada no enunciado acima é de sentido:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "comparativo." },
+        { "letter": "B", "text": "consecutivo." },
+        { "letter": "C", "text": "proporcional." },
+        { "letter": "D", "text": "causal." },
+        { "letter": "E", "text": "condicional." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Está INCORRETA a indicação do antecedente do termo em destaque em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"fala-nos de SEUS planos\" (3º §) / o mentiroso." },
+        { "letter": "B", "text": "\"O mentiroso conhece as maiores personalidades do Mundo - trata-AS até por tu!\" (3º §) / as maiores personalidades do Mundo." },
+        { "letter": "C", "text": "\"um leitor que terá de sofrer várias encarnações para ser digno de O entender.\" (3º §) / o mentiroso." },
+        { "letter": "D", "text": "\"E ESSE é o inconveniente\" (4º §) / tomar-se por verdade o que dizem." },
+        { "letter": "E", "text": "\"O que OS torna mais engraçados\" (5º §) / os posudos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Como CONSERTAM os óculos!\" (5º §).\n\nPelo sentido da frase acima, tem de ser usado o verbo CONSERTAR, e não o seu homônimo CONCERTAR (harmonizar, participar de concerto).\n\nDas frases abaixo, aquela em que a lacuna deve ser preenchida pelo segundo elemento do par de homônimos entre parênteses é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O mentiroso era ____ de uma das pernas (coxo / cocho)." },
+        { "letter": "B", "text": "O posudo trabalhava na ____ de licitações (sessão / seção)." },
+        { "letter": "C", "text": "Mentirosos e posudos não têm o ____ do ridículo (senso / censo)." },
+        { "letter": "D", "text": "O lojista deveria ____ as portas quando percebesse o tumulto na rua (cerrar / serrar)." },
+        { "letter": "E", "text": "O posudo recebia em ____ as suas propinas (cheque / xeque)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"Como se sentam à sua mesa!\" (5º §)\n\nO acento indicativo da crase na frase acima foi empregado em situação de crase facultativa. É facultativo também o emprego do acento indicativo da crase em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O mentiroso falava de seus planos às suas amigas." },
+        { "letter": "B", "text": "Seu amor às coisas poéticas era imenso." },
+        { "letter": "C", "text": "As coisas que os posudos dizem às claras deveriam ser ditas às escondidas." },
+        { "letter": "D", "text": "O posudo dizia que ia até à Itália a serviço." },
+        { "letter": "E", "text": "O que ele dizia era agradável às nossas fantasias." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Hipótese de grave perturbação da ordem; hipótese de exclusividade quanto ao fornecimento do produto por representante comercial, observadas as demais prescrições legais: no tocante à licitação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nenhuma das hipóteses é de dispensa nem de inexigibilidade." },
+        { "letter": "B", "text": "aquela hipótese é de dispensa; esta, de inexigibilidade." },
+        { "letter": "C", "text": "ambas as hipóteses são de inexigibilidade." },
+        { "letter": "D", "text": "ambas as hipóteses são de dispensa." },
+        { "letter": "E", "text": "esta hipótese é de dispensa; aquela, de inexigibilidade." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O prazo para conclusão da sindicância, de acordo com a Lei nº 8.112/90, é de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "60 (sessenta) dias, improrrogável." },
+        { "letter": "B", "text": "30 (trinta) dias, improrrogável." },
+        { "letter": "C", "text": "30 (trinta) dias, prorrogável por igual período." },
+        { "letter": "D", "text": "90 (noventa) dias, prorrogável por igual período." },
+        { "letter": "E", "text": "60 (sessenta) dias, prorrogável por mais 30 (trinta) dias." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo."
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Servidor que tenha amizade íntima ou inimizade notória com cônjuge do interessado no processo administrativo; servidor que tenha interesse direto ou indireto na matéria. De acordo com a Lei nº 9.784/99:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a primeira hipótese é de suspeição; a segunda, de impedimento." },
+        { "letter": "B", "text": "ambas são hipóteses de suspeição." },
+        { "letter": "C", "text": "a primeira hipótese é de impedimento; a segunda, de suspeição." },
+        { "letter": "D", "text": "ambas as hipóteses são de impedimento." },
+        { "letter": "E", "text": "nenhuma das hipóteses é de suspeição nem de impedimento." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "No processo administrativo disciplinar, a fase de inquérito administrativo compreende as seguintes fases:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sindicância, defesa e julgamento." },
+        { "letter": "B", "text": "instrução, defesa e sindicância." },
+        { "letter": "C", "text": "instrução, relatório e julgamento." },
+        { "letter": "D", "text": "sindicância, instrução e relatório." },
+        { "letter": "E", "text": "instrução, defesa e relatório." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Para fins de apuração de comprometimento ético, é considerado servidor, de acordo com o Decreto nº 1.171/94 (Código de Ética do Servidor Público):\n\nI - Aquele que presta serviço de natureza permanente, temporária ou excepcional, em sociedade de economia mista.\nII - O voluntário em autarquia, sem retribuição financeira.\nIII - O servidor investido em concurso para cargo efetivo da Administração Pública.\n\nDos itens acima, estão corretos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apenas I e III." },
+        { "letter": "B", "text": "apenas II e III." },
+        { "letter": "C", "text": "apenas I e II." },
+        { "letter": "D", "text": "apenas I." },
+        { "letter": "E", "text": "I, II e III." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Constituição Federal, servidor público que se elege deputado estadual:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ficará afastado de seu cargo, emprego ou função, recebendo a remuneração do cargo de deputado estadual." },
+        { "letter": "B", "text": "só será afastado se for servidor público de outro ente federativo que não o estado pelo qual se elegeu." },
+        { "letter": "C", "text": "ficará afastado, podendo optar pela remuneração de deputado estadual ou a remuneração do cargo." },
+        { "letter": "D", "text": "poderá continuar no cargo, em havendo compatibilidade de horários, percebendo as duas remunerações." },
+        { "letter": "E", "text": "continuará no cargo, recebendo as duas remunerações." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Constituição prevê a possibilidade de critérios diferenciados para a concessão de aposentadoria a determinadas classes de servidores, EXCETO aos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "que exercem atividades de risco." },
+        { "letter": "B", "text": "portadores de deficiência." },
+        { "letter": "C", "text": "professores que comprovem exclusivamente tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio." },
+        { "letter": "D", "text": "juízes." },
+        { "letter": "E", "text": "servidores cujas atividades sejam exercidas sob condições especiais que prejudiquem a saúde ou a integridade física." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Acerca das disposições constitucionais sobre Administração Pública, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o servidor público, tanto civil quanto militar, não possui direito de greve e de associação sindical." },
+        { "letter": "B", "text": "a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão." },
+        { "letter": "C", "text": "poderá haver vinculação da remuneração dos servidores ao salário-mínimo." },
+        { "letter": "D", "text": "os cargos, empregos e funções públicas não são acessíveis a estrangeiros, em nenhuma hipótese." },
+        { "letter": "E", "text": "as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos não responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Constituição da República veda as seguintes penas:\n\nI - Perda de bens, privativa de liberdade e restritiva de direitos.\nII - De caráter perpétuo, cruéis, de banimento.\nIII - Morte, salvo em casos de guerra declarada, nos termos do art. 84, XIX; banimento; e trabalhos forçados.\nIV - Multa, perda de bens e prestação social alternativa.\n\nDos itens acima, estão corretos apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "II e IV." },
+        { "letter": "C", "text": "I e III." },
+        { "letter": "D", "text": "II e III." },
+        { "letter": "E", "text": "I e IV." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O servidor em estágio probatório, de acordo com a Lei nº 8.112/90, faz jus às seguintes licenças e afastamentos, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "serviço militar." },
+        { "letter": "B", "text": "estudo ou missão no exterior." },
+        { "letter": "C", "text": "tratamento de interesses particulares." },
+        { "letter": "D", "text": "tratamento de saúde de pessoa da família." },
+        { "letter": "E", "text": "exercício de mandato eletivo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O chipset contém dois chips: ponte norte e ponte sul. São exemplos de componentes que estão conectados na ponte norte e componentes conectados na ponte sul, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "disco rígido e memória principal." },
+        { "letter": "B", "text": "teclado e vídeo." },
+        { "letter": "C", "text": "mouse e memória principal." },
+        { "letter": "D", "text": "vídeo e disco rígido." },
+        { "letter": "E", "text": "memória principal e vídeo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos microcomputadores o PCI é um barramento:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de dados." },
+        { "letter": "B", "text": "de controle." },
+        { "letter": "C", "text": "local." },
+        { "letter": "D", "text": "de expansão." },
+        { "letter": "E", "text": "de endereços." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma característica da porta USB:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aceitar conexões hot swap." },
+        { "letter": "B", "text": "realizar conexões paralelas." },
+        { "letter": "C", "text": "ser utilizada geralmente para a conexão de discos rígidos internos." },
+        { "letter": "D", "text": "conectar no máximo 24 dispositivos." },
+        { "letter": "E", "text": "ser muito utilizada para a ligação dos microcomputadores na rede local." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É a principal vantagem dos sistemas multiprogramáveis e multitarefas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permitir que os recursos do sistema fiquem dedicados a várias tarefas e a um único usuário." },
+        { "letter": "B", "text": "possuir implementação simples quando comparado aos demais tipos de sistemas operacionais." },
+        { "letter": "C", "text": "permitir a pouca utilização da memória e seus periféricos." },
+        { "letter": "D", "text": "reduzir os custos devido ao compartilhamento de recursos entre as aplicações." },
+        { "letter": "E", "text": "poder ser monousuário ou multiusuário." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os sistemas de tempo real são exemplos de sistemas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de tempo compartilhado não preemptivos." },
+        { "letter": "B", "text": "do tipo monoprocessadores." },
+        { "letter": "C", "text": "monoprogramáveis e monotarefa." },
+        { "letter": "D", "text": "multiprogramáveis e multitarefas." },
+        { "letter": "E", "text": "batch." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos sistemas operacionais, o conceito de ambiente simulado, criado quando a aplicação do usuário interage diretamente com o sistema operacional, como se o hardware não existisse, é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "máquina virtual." },
+        { "letter": "B", "text": "multiprogramação." },
+        { "letter": "C", "text": "sistema batch." },
+        { "letter": "D", "text": "sistemas distribuídos." },
+        { "letter": "E", "text": "memória virtual." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na orientação a objetos, a descrição ou especificação do objeto que fica visível apenas para o usuário construtor do tipo de objeto, é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "implementação." },
+        { "letter": "B", "text": "interface." },
+        { "letter": "C", "text": "método." },
+        { "letter": "D", "text": "classe." },
+        { "letter": "E", "text": "supertipo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Algumas visões utilizadas na notação UML estão disponibilizadas na coluna I. Estabeleça a correta correspondência com seus significados disponibilizados na coluna II.\n\nColuna I\n1. Visão de caso de uso\n2. Visão de projeto\n3. Visão de processo\n4. Visão de implementação\n5. Visão de implantação\n\nColuna II\n( ) Focaliza a topologia do hardware.\n( ) Focaliza a estrutura lógica do sistema.\n( ) Focaliza os comportamentos de um sistema e deve ser transparente a todos os envolvidos no projeto.\n( ) Focaliza a estrutura física para a efetiva construção do sistema.\n( ) Focaliza nas questões de desempenho e escalabilidade do sistema.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5, 3, 4, 1, 2." },
+        { "letter": "B", "text": "4, 1, 3, 5, 2." },
+        { "letter": "C", "text": "5, 4, 2, 3, 1." },
+        { "letter": "D", "text": "4, 2, 1, 5, 3." },
+        { "letter": "E", "text": "5, 2, 1, 4, 3." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Alguns diagramas utilizados na notação UML estão disponibilizados na coluna I. Estabeleça a correta correspondência com seus significados disponibilizados na coluna II.\n\nColuna I\n1. Diagrama de casos de uso\n2. Diagrama de classes\n3. Diagrama de sequência\n4. Diagrama de máquina de estados.\n5. Diagrama de componentes.\n\nColuna II\n( ) Serve de apoio para todos os outros diagramas, definindo os atributos e métodos das classes.\n( ) Está muitas vezes associado à linguagem de programação que será utilizada.\n( ) Acompanha as mudanças sofridas pelas instâncias de uma classe, de um caso de uso ou de um subsistema ou sistema completo.\n( ) Auxilia o levantamento e análise de requisitos, bem como da compreensão do sistema como um todo.\n( ) Preocupa-se com a ordem temporal em que as mensagens são trocadas entre os objetos envolvidos em um processo.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 4, 5, 2, 3." },
+        { "letter": "B", "text": "2, 4, 5, 1, 3." },
+        { "letter": "C", "text": "1, 5, 4, 2, 3." },
+        { "letter": "D", "text": "2, 5, 4, 1, 3." },
+        { "letter": "E", "text": "1, 3, 4, 2, 5." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte vetor:\n\n[45, 58, 86, 104, 134, 250, 315, 367, 408, 410, 502, 510, 600, 785, 846, 901]\n\nUtilizando-se uma pesquisa binária, o número máximo de buscas para encontrar a chave 600 será:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5 acessos." },
+        { "letter": "B", "text": "10 acessos." },
+        { "letter": "C", "text": "4 acessos." },
+        { "letter": "D", "text": "13 acessos." },
+        { "letter": "E", "text": "3 acessos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos algoritmos de pesquisa em um vetor de N elementos, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a pesquisa binária não necessita que o vetor esteja previamente ordenado." },
+        { "letter": "B", "text": "a busca por interpolação é mais adequada quando existe uma distribuição não uniforme nas chaves." },
+        { "letter": "C", "text": "a busca sequencial possui tempo médio da ordem de log2N (log N na base 2)." },
+        { "letter": "D", "text": "a pesquisa binária possui uma quantidade máxima de buscas da ordem de N/2." },
+        { "letter": "E", "text": "o hashing é considerado tanto um método de busca quanto um método de ordenação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem Java, são considerados erros de compilação os abaixo relacionados, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "esquecer o parênteses em uma condição if." },
+        { "letter": "B", "text": "colocar uma declaração import dentro do corpo de uma declaração de classe ou depois da declaração de classe." },
+        { "letter": "C", "text": "utilizar linhas e espaços em branco no meio do código para aprimorar a legibilidade." },
+        { "letter": "D", "text": "omitir o ponto e vírgula no final de uma instrução." },
+        { "letter": "E", "text": "utilizar incorretamente letras maiúsculas e minúsculas para um identificador." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nas estruturas de controle da linguagem Java, são instruções de repetição e de seleção, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "while e for." },
+        { "letter": "B", "text": "if e switch." },
+        { "letter": "C", "text": "do...while e if...else." },
+        { "letter": "D", "text": "break e continue." },
+        { "letter": "E", "text": "switch e for." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere a seguinte linha de comando escrita em um código Java:\n\nSystem.out.println (Math.ceil (9.2));\n\nO valor de saída é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "9.0" },
+        { "letter": "B", "text": "9.20" },
+        { "letter": "C", "text": "9.3" },
+        { "letter": "D", "text": "10.0" },
+        { "letter": "E", "text": "9.1" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte trecho de código na linguagem Java:\n\npublic class TestArray\n{\n public static void main (String [ ] args)\n int[ ] array = { 87, 68, 94, 109, 83, 78, 85, 91, 76, 87};\n int x = 0;\n for (int counter = 0; counter < array.lenght; counter ++)\n x += array [counter];\n system.out.printf (\"valor = \", x);\n }\n}\n\nO valor impresso para x é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "10." },
+        { "letter": "B", "text": "849." },
+        { "letter": "C", "text": "45." },
+        { "letter": "D", "text": "87." },
+        { "letter": "E", "text": "56." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo devido a erros de grafia no código Java que impediriam a execução."
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma interface da linguagem Java que implementa a técnica de multithreading:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Comparable." },
+        { "letter": "B", "text": "Runnable." },
+        { "letter": "C", "text": "Serializable." },
+        { "letter": "D", "text": "Swing Constants." },
+        { "letter": "E", "text": "Queue." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação ao tratamento de exceções na linguagem Java, estão corretas as seguintes afirmativas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pelo menos um bloco catch ou um bloco finally deve seguir imediatamente o bloco try." },
+        { "letter": "B", "text": "se houver múltiplos blocos catch correspondentes quando uma exceção ocorrer, somente o primeiro é executado." },
+        { "letter": "C", "text": "o tratamento de exceções processa erros síncronos, que ocorrem quando uma instrução é executada." },
+        { "letter": "D", "text": "todas as classes de exceção do Java herdam direta ou indiretamente da classe error." },
+        { "letter": "E", "text": "o bloco finally é o meio preferido de liberar recursos para impedir vazamentos de recursos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte trecho de código escrito na linguagem Java:\n\npublic class StringConstructors\n{\n public static void main (String [ ] args)\n {\n char [ ] CharArray = {'b', 'i', 'r', 't', 'h', '&', 'd', 'a', 'y'};\n string s = new string (\"happy\");\n string s1 = new string (CharArray, 6, 3);\n system.out.printf (s1);\n }\n}\n\nA saída desse trecho de código é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "birthday." },
+        { "letter": "B", "text": "day." },
+        { "letter": "C", "text": "th day." },
+        { "letter": "D", "text": "birth&day." },
+        { "letter": "E", "text": "happy birthday." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em Java existem métodos que operam com listas, ou seja, coleção que podem conter elementos duplicados. O método que ordena aleatoriamente os elementos de uma lista é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reverse ( )" },
+        { "letter": "B", "text": "fill ( )" },
+        { "letter": "C", "text": "shuffle ( )" },
+        { "letter": "D", "text": "frequency ( )" },
+        { "letter": "E", "text": "disjoint ( )" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere uma tabela AUTHORS contendo colunas FIRSTNAME, LASTNAME, ISBN e AUTHORID, referentes respectivamente ao primeiro nome, ao último nome, ao ISBN da obra e a identificação do autor da obra. Das instruções em SQL seguintes, aquela que é uma instrução válida:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SELECT AUTORID, FIRSTNAME, LASTNAME FROM AUTHORS WHERE LASTNAME LIKE \"SUZAN\";" },
+        { "letter": "B", "text": "SELECT AUTHORID, FIRSTNAME, LASTNAME FROM AUTHORS ASC ORDER BY \"LASTNAME\";" },
+        { "letter": "C", "text": "SELECT FIRSTNAME, LASTNAME, ISBN FROM AUTHORS ORDER BY LASTNAME, FIRSTNAME;" },
+        { "letter": "D", "text": "INSERT INTO AUTHORS (FIRSTNAME, LASTNAME) VALUES FOR ('SUE'; 'SMITH');" },
+        { "letter": "E", "text": "UPDATE AUTHORS ON LASTNAME = 'JONES' WHERE LASTNAME = 'SMITH' AND FIRSTNAME = 'SUE';" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São componentes-chave para JavaServer Pages (JSP):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "diretivas, ações, elementos de script e bibliotecas de tags." },
+        { "letter": "B", "text": "servlets, diretivas, ações e bibliotecas de servlets." },
+        { "letter": "C", "text": "javabeans, servlets, diretivas e ações." },
+        { "letter": "D", "text": "bibliotecas de tags, javabeans, servlets e ações." },
+        { "letter": "E", "text": "elementos de script, servlets, javabeans e bibliotecas de servlets." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos aplicativos JSF na web, avalie as afirmativas a seguir.\n\nI - Trata-se de um framework que simplifica o design da interface com o usuário de um aplicativo e separa ainda mais a apresentação de um aplicativo web da sua lógica de negócio.\nII - Não permitem escrever bibliotecas de componentes personalizados.\nIII - São suportados por servidores compatíveis com o Java Enterprise Edition 5 mas não são compatíveis com nenhuma versão do servidor GlassFish.\n\nDas afirmativas acima, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I está correta." },
+        { "letter": "B", "text": "II está correta." },
+        { "letter": "C", "text": "III está correta." },
+        { "letter": "D", "text": "I e II estão corretas." },
+        { "letter": "E", "text": "I e III estão corretas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No tocante aos padrões de tecnologia web, são características dos documentos XML as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são compostos por elementos denominados tags." },
+        { "letter": "B", "text": "diferenciam letras maiúsculas das letras minúsculas." },
+        { "letter": "C", "text": "suas estruturas podem ser vistas como uma hierarquia em formato de lista." },
+        { "letter": "D", "text": "utilizam o DTD para definir suas regras de composição." },
+        { "letter": "E", "text": "permitem comentários de forma análoga aos documentos HTML." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos SGBDs, a manipulação de dados solicitada pelos usuários para buscar, atualizar, acrescentar ou excluir dados existentes nos bancos de dados é realizada pelo componente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "compilador de DDL." },
+        { "letter": "B", "text": "otimizador." },
+        { "letter": "C", "text": "gerenciador de transações." },
+        { "letter": "D", "text": "compilador de DML." },
+        { "letter": "E", "text": "dicionário de dados." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos bancos de dados, a diferença básica entre processamento distribuído e processamento paralelo, baseia-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "na proximidade das máquinas." },
+        { "letter": "B", "text": "no tipo de rotina que está rodando no banco de dados." },
+        { "letter": "C", "text": "na arquitetura da rede e no tipo de aplicação que está rodando no banco de dados." },
+        { "letter": "D", "text": "no tipo de cliente ou usuário do banco de dados." },
+        { "letter": "E", "text": "no tempo de processamento no cliente." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A forma normal que trabalha o conceito de dependência funcional multivalorada é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1FN." },
+        { "letter": "B", "text": "2FN." },
+        { "letter": "C", "text": "3FN." },
+        { "letter": "D", "text": "BCNF." },
+        { "letter": "E", "text": "4FN." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando existe uma restrição de integridade que não pode ser garantida pelo SGBD, tal como a de um empregado do departamento de finanças que não pode pertencer à categoria funcional engenheiro, isso pode ser classificado como uma restrição de integridade:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de domínio." },
+        { "letter": "B", "text": "semântica." },
+        { "letter": "C", "text": "de vazio." },
+        { "letter": "D", "text": "referencial." },
+        { "letter": "E", "text": "de chave." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Algumas formas normais estão disponibilizadas na coluna I. Estabeleça a correta correspondência com suas definições ou aplicações disponibilizadas na coluna II.\n\nColuna I\n1. 1FN\n2. 2FN\n3. 3FN\n4. BCFN\n5. 5FN\n\nColuna II\n( ) Seus únicos determinantes são chaves candidatas.\n( ) Não contém tabelas aninhadas.\n( ) Evitar dependências parciais.\n( ) Combater a dependência de junção.\n( ) Evitar dependências transitivas.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 3, 4, 5, 2." },
+        { "letter": "B", "text": "4, 1, 2, 5, 3." },
+        { "letter": "C", "text": "1, 3, 2, 5, 4." },
+        { "letter": "D", "text": "4, 5, 3, 2, 1." },
+        { "letter": "E", "text": "1, 2, 3, 5, 4." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos procedimentos triggers, avalie as afirmativas a seguir.\n\nI - É invocado na ocorrência de algum evento especificado ou de uma condição de gatilho.\nII - Está sempre condicionado a uma atualização do banco de dados.\nIII - As ações referenciais CASCADE são um exemplo de um procedimento trigger.\n\nDas afirmativas acima, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I está correta." },
+        { "letter": "B", "text": "II está correta." },
+        { "letter": "C", "text": "III está correta." },
+        { "letter": "D", "text": "I e II estão corretas." },
+        { "letter": "E", "text": "I e III estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura ANSI/SPARC dos bancos de dados, o modo como os registros e campos conceituais são representados no nível interno, é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "árvore." },
+        { "letter": "B", "text": "mapeamento conceitual/interno." },
+        { "letter": "C", "text": "pilha." },
+        { "letter": "D", "text": "esquema interno." },
+        { "letter": "E", "text": "lista." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Algumas ferramentas de ataque e de defesa utilizados na segurança da informação estão disponibilizadas na coluna I. Estabeleça a correta correspondência com seus conceitos disponíveis na coluna II.\n\nColuna I\n1. Phishing\n2. DoS\n3. IPS\n4. IDS\n5. PKI\n\nColuna II\n( ) Sistema baseado na encriptação para identificar e autenticar usuários.\n( ) Ataque de negação de serviço.\n( ) Artifício que induz o usuário a clicar em um link que o levará para uma página clonada.\n( ) Sistema de detecção de invasão.\n( ) Sistema de prevenção de invasão.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "5, 3, 4, 1, 2." },
+        { "letter": "B", "text": "4, 1, 3, 5, 2." },
+        { "letter": "C", "text": "5, 4, 2, 3, 1." },
+        { "letter": "D", "text": "4, 2, 1, 5, 3." },
+        { "letter": "E", "text": "5, 2, 1, 4, 3." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São linguagens ou recursos presentes no padrão de tecnologia AJAX utilizado na web 2.0:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Javascript, XML, HTML e CSS." },
+        { "letter": "B", "text": "PHP, Java, XML e CSS." },
+        { "letter": "C", "text": "CGI, Perl, HTML e XML." },
+        { "letter": "D", "text": "HTML, DHTML, JPS e RSS." },
+        { "letter": "E", "text": "Podcasts, Java, PHP e CSS." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características do processo OLTP as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as transações são processadas assim que ocorrem." },
+        { "letter": "B", "text": "os dados podem ser acessados diretamente a partir de um banco de dados operacional." },
+        { "letter": "C", "text": "os arquivos da transação são armazenados em arquivos online até que não sejam mais necessários." },
+        { "letter": "D", "text": "os dados da transação permanecem disponíveis para todos os aplicativos, sendo necessário se manterem atualizados." },
+        { "letter": "E", "text": "os dados são processados em lote de maneira tempestiva." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os algoritmos podem ser classificados em três tipos: gráficos, narrativos e de detalhes. São exemplos de algoritmos gráficos e algoritmos narrativos, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "gráficos de estrutura e tabela de decisão." },
+        { "letter": "B", "text": "árvore de decisão e portugol." },
+        { "letter": "C", "text": "fluxogramas e português estruturado." },
+        { "letter": "D", "text": "tabela de decisão e diagramas hierárquicos de fluxo." },
+        { "letter": "E", "text": "portugol e diagramas hierárquicos de fluxo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características normalmente encontradas nos programas estruturados, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuir código monolítico." },
+        { "letter": "B", "text": "apresentar recuo nas instruções." },
+        { "letter": "C", "text": "ser bem documentado." },
+        { "letter": "D", "text": "apresentar boa legibilidade." },
+        { "letter": "E", "text": "utilizar estruturas de controle." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à linguagem PHP, avalie as afirmativas a seguir.\n\nI - Não é necessário fazer declaração de variáveis, basta atribuir diretamente um valor a ela, e, a partir desse momento, a variável já está criada e associada a um tipo.\nII - Podem-se criar variáveis dinamicamente, ou seja, em tempo de execução. Para isso, utiliza-se o valor de uma variável para servir de identificador precedido pelo símbolo & na frente dessa variável.\nIII - Trabalha com variáveis dos tipos numéricas, alfanuméricas, arrays e objetos.\n\nDas afirmativas acima, apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I está correta." },
+        { "letter": "B", "text": "II está correta." },
+        { "letter": "C", "text": "III está correta." },
+        { "letter": "D", "text": "I e II estão corretas." },
+        { "letter": "E", "text": "I e III estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem PHP existem dois comandos que podem ser usados em conjunto com as estruturas de controle para forçar a saída do laço. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exit e quit." },
+        { "letter": "B", "text": "continue e break." },
+        { "letter": "C", "text": "foreach e continue." },
+        { "letter": "D", "text": "break e foreach." },
+        { "letter": "E", "text": "get e post." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem PHP contempla variáveis que existem apenas em escopo local e não perdem o seu valor quando a execução do programa sair desse escopo. Essas variáveis são conhecidas como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "globais." },
+        { "letter": "B", "text": "privadas." },
+        { "letter": "C", "text": "estáticas." },
+        { "letter": "D", "text": "protegidas." },
+        { "letter": "E", "text": "públicas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos sistemas de tempo real, são fatores a serem considerados antes do desenvolvimento da aplicação, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a fatia de tempo disponibilizada pelo processador." },
+        { "letter": "B", "text": "o hardware que suportará a aplicação." },
+        { "letter": "C", "text": "o tempo de resposta exigido no processamento." },
+        { "letter": "D", "text": "a linguagem de programação a ser utilizada." },
+        { "letter": "E", "text": "o sistema operacional que irá suportar a aplicação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No banco de dados PostgreSQL, existe um gerenciador de conexões que deve estar rodando para que o banco aceite as conexões solicitadas. Este recurso é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pg_connect." },
+        { "letter": "B", "text": "postmaster." },
+        { "letter": "C", "text": "pg_result." },
+        { "letter": "D", "text": "psql." },
+        { "letter": "E", "text": "pg_query." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

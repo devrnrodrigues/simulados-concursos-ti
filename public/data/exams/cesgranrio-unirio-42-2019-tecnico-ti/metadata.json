@@ -1,0 +1,174 @@
+{
+  "id": "cesgranrio-unirio-42-2019-tecnico-ti",
+  "title": "UNIRIO - Edital nº 42/2019 - Técnico em Tecnologia da Informação",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "Fundação Cesgranrio",
+  "boardAcronym": "CESGRANRIO",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": "Prova 6",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital nº 42/2019 - UNIRIO, Anexo I (página 16); vencimento retificado no DOU de 10/07/2019 (seção 3, página 106).",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 1,
+      "details": "1 vaga de ampla concorrência; sem reserva imediata para PcD e PPP devido ao quantitativo, mantido cadastro de reserva",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital nº 42/2019 - UNIRIO, Anexo II (página 18).",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "42/2019",
+  "noticeYear": 2019,
+  "examYear": 2019,
+  "noticePublishedAt": "2019-07-04",
+  "examAppliedAt": "2019-11-17",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "discursiveMaxScore": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa I",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "informatica-basica",
+      "name": "Informática Básica I",
+      "startQuestion": 21,
+      "endQuestion": 25,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação I",
+      "startQuestion": 26,
+      "endQuestion": 30,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 1,
+      "minimumNote": "Mínimo 1 acerto na disciplina e 60% em Conhecimentos Básicos (18 pts)"
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 18,
+      "minimumPercentage": 60
+    }
+  ],
+  "sources": {
+    "examFile": "cesgranrio-2019-unirio-tecnico-em-tecnologia-da-informacao-prova.pdf",
+    "answerKeyFile": "cesgranrio-2019-unirio-tecnico-em-tecnologia-da-informacao-gabarito.pdf",
+    "noticeFile": "unirio-2019-edital-n-42-completo.pdf",
+    "rectificationFile": "unirio-2019-edital-n-42-retificacao.pdf",
+    "answerKeyRoleIdentifier": "PROVA 6 - TÉCNICO(A) EM TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 2
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 60,
+    "discursiveMaxScore": 0,
+    "passingScore": 36,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos completos até o último dia de inscrição (Estatuto do Idoso, Lei nº 10.741/2003, art. 27, parágrafo único).",
+      "Maior pontuação na prova de Conhecimentos Específicos.",
+      "Maior pontuação na prova de Língua Portuguesa I.",
+      "Maior pontuação na prova de Legislação I.",
+      "Maior idade."
+    ],
+    "notes": "Prova objetiva com 60 questões de 1,0 ponto cada (30 de Conhecimentos Básicos e 30 de Conhecimentos Específicos). É eliminado o candidato que não acertar pelo menos uma questão de cada disciplina de Conhecimentos Básicos, ou obtiver aproveitamento inferior a 60% em Conhecimentos Básicos (18 pontos) ou inferior a 60% em Conhecimentos Específicos (18 pontos).",
+    "sourcePages": "Edital nº 42/2019, subitens 8.1.1 a 8.1.1.4.1 e 9.1 (páginas 9 e 11)."
+  },
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto I",
+      "text": "Projetos urbanísticos, patrimônios e conflitos O Porto do Rio - Plano de Recuperação e Revitalização da Região Portuária do Rio de Janeiro foi divulgado pela Prefeitura em 2001 e concentrou diferentes projetos, visando a incentivar o desenvol- 5 vimento habitacional, econômico e turístico dos bairros portuários da Saúde, Gamboa e Santo Cristo. Em meados de 2007, quando se iniciou esse estudo sobre o Plano e seus efeitos sociais, a Zona Portuária já passava por um rápido processo de ressignificação 10 perante a cidade: nos imaginários construídos pelas diferentes mídias, não era mais associada apenas à prostituição, ao tráfico de drogas e às habitações “favelizadas”, despontando narrativas que positivavam alguns de seus espaços, habitantes e “patrimônios 15 culturais”. Dentro do amplo território portuário, os planejadores urbanos que idealizaram o Plano Porto do Rio haviam concentrado investimentos simbólicos e materiais nos arredores da praça Mauá, situada na 20 convergência do bairro da Saúde com a avenida Rio Branco, via do Centro da cidade ocupada por estabelecimentos financeiros e comerciais. GUIMARÃES, R. A Utopia da Pequena África. Rio de Janeiro: FGV, 2014, p. 16-7. Adaptado.",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto II",
+      "text": "Serviu suas famosas bebidas para Vinicius, Carybé e Pelé Os pedaços de coco in natura são colocados no liquidificador e triturados. O líquido resultante é coado com uma peneira de palha e recolocado no aparelho, onde é batido com açúcar e leite condensado. Ao fim, 5 adiciona-se aguardente. A receita de Diolino Gomes Damasceno, ditada à Folha por seu filho Otaviano, parece trivial, mas a conhecida batida de coco resultante não é. Afinal, não é possível que uma bebida qualquer tenha encantado 10 um time formado por Jorge Amado (diabético, tomava sem açúcar), Pierre Verger, Carybé, Mussum, João Ubaldo Ribeiro, Angela Rô Rô, Wando, Vinicius de Moraes e Pelé (tomava dentro do carro). Baiano nascido em 1931 na cidade de Ipecaetá, 15 interior do estado, Diolino abriu seu primeiro estabelecimento em 1968, no bairro do Rio Vermelho, reduto boêmio de Salvador. Localizado em uma garagem, ganhou o nome de MiniBar. A batida de limão - feita com cachaça, suco de 20 limão galego, mel de abelha de primeiríssima qualidade e açúcar refinado, segundo o escritor Ubaldo Marques Porto Filho - chamava a atenção dos homens, mas Diolino deu por falta das mulheres da época. É que elas não queriam ser vistas bebendo em 25 público, e então arranjavam alguém para comprar as batidas e bebiam dentro do automóvel. Diolino bolou então o sistema de atendimento direto aos veículos, em que os garçons iam até os carros que apenas encostavam e saíam em disparada. A 30 novidade alavancou a fama do bar. No auge, chegou a produzir 6.000 litros de batida por mês. SETO, G. Folha de S.Paulo. Caderno “Cotidiano”. 17 maio 2019, p. B2. Adaptado.",
+      "questionNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "texto-3-pt",
+      "title": "Texto III",
+      "text": "Beira-mar Quase fim de longa tarde de verão. Beira do mar no Aterro do Flamengo próximo ao Morro da Viúva, frente para o Pão de Açúcar. Com preguiça, o sol começava a esconder-se atrás dos edifícios. Parecia re- 5 sistir ao chamado da noite. Nas pedras do quebra-mar caniços de pesca moviam-se devagar, ao lento vai e vem do calmo mar de verão. Cercados por quatro ou cinco pescadores de trajes simples ou ordinários, e toscas sandálias de dedo. 10 Bermuda bege de fino brim, tênis e camisa polo de marcas célebres, Ricardo deixara o carro em estacionamento de restaurante nas imediações. Nunca fisgara peixe ali. Olhado com desconfiança. Intruso. Bolsa a tiracolo, balde e vara de dois metros na mão. 15 A boa técnica ensina que o caniço deve ter no máximo dois metros e oitenta centímetros para a chamada pesca de molhes, nome sofisticado para quebra-mar. Ponta de agulha metálica para transmitir à mão do pescador maior sensibilidade à fisgada do peixe. É 20 preciso conhecimento de juiz para enganar peixes. A uma dezena de metros, olhos curiosos viam o intruso montar o caniço. Abriu a bolsa de utensílios. Entre vários rolos de linha, selecionou os de espessura entre quinze e dezoito centésimos de milímetro, 25 ainda fiel à boa técnica. - Na nossa profissão vivemos sempre preocupados e tensos: abertura do mercado, sobe e desce das cotações, situação financeira de cada país mundo afora. Poucas coisas na vida relaxam mais do que 30 pescaria, cheiro de mar trazido pela brisa, e a paisagem marítima - costuma confessar Ricardo na roda dos colegas da financeira onde trabalha. LOPES, L. Nós do Brasil. Rio de Janeiro: Ponteio, 2015, p. 101. Adaptado.",
+      "questionNumbers": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "ctx-natacao-sql",
+      "title": "Considere as informações a seguir para responder às questões de n 56 e 57.",
+      "text": "O esquema relacional a seguir define um banco de dados, que contém os resultados das provas de natação dos Jogos\nPan-americanos de 2019. Os nomes das tabelas e dos campos são autoexplicativos, permitindo, assim, entender a\norganização dos dados. As únicas exceções são os campos TEMPO_INDV e TEMPO, presentes na tabela RESULTADO.\nEles existem porque em provas de revezamento são registrados os tempos (TEMPO_INDV) de cada um dos 4 membros da\nequipe e o tempo total (TEMPO) gasto pela equipe para completar a prova. Em provas individuais, o campo TEMPO_INDV\nrecebe o valor nulo (NULL), enquanto o tempo gasto pelo atleta para completar a prova é registrado no campo TEMPO.\nCREATE TABLE ATLETA (\nNUMERO NUMBER(5,0) NOT NULL,\nNOME VARCHAR2(50) NOT NULL,\nPAIS CHAR(3) NOT NULL,\nCONSTRAINT ATLETA_PK PRIMARY KEY (NUMERO))\nCREATE TABLE PROVA (\nCODIGO CHAR(5) NOT NULL,\nDESCRICAO VARCHAR2(30) NOT NULL,\nCONSTRAINT PROVA_PK PRIMARY KEY (CODIGO))\nCREATE TABLE RESULTADO (\nNUM_ATL NUMBER(5,0) NOT NULL,\nCOD_PRV CHAR(5) NOT NULL,\nCOLOCACAO NUMBER(2,0) NOT NULL,\nTEMPO_INDV VARCHAR2(8),\nTEMPO VARCHAR2(8) NOT NULL,\nCONSTRAINT RESULTADO_PK PRIMARY KEY (NUM_ATL,COD_PRV),\nCONSTRAINT RES_FK1 FOREIGN KEY (NUM_ATL)\nREFERENCES ATLETA (NUMERO),\nCONSTRAINT RES_FK2 FOREIGN KEY (COD_PRV)\nREFERENCES PROVA (CODIGO))",
+      "questionNumbers": [
+        56,
+        57
+      ]
+    }
+  ]
+}

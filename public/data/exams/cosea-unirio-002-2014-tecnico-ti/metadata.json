@@ -1,0 +1,112 @@
+{
+  "id": "cosea-unirio-002-2014-tecnico-ti",
+  "title": "UNIRIO - Técnico em Tecnologia da Informação",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "COSEA/UNIRIO - Coordenação de Seleção e Acesso",
+  "boardAcronym": "COSEA/UNIRIO",
+  "role": "Técnico em Tecnologia da Informação",
+  "roleCode": null,
+  "careerClass": "Classe D (D I 01)",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 1.942,75",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital UNIRIO nº 002/2014, item 1.3.2 (p. 3)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 3,
+      "details": "Edital nº 002/2014, item 1.3.2 (Curso Técnico com ênfase em Sistemas Computacionais)",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "notice": "002/2014",
+  "noticeYear": 2014,
+  "examYear": 2014,
+  "noticePublishedAt": "2014-01-17",
+  "examAppliedAt": "2014-05-25",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    25,
+    42,
+    45
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 1,
+      "endQuestion": 40,
+      "questionCount": 40,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 24,
+      "minimumPercentage": 60
+    },
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 41,
+      "endQuestion": 60,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 12,
+      "minimumPercentage": 60
+    },
+    {
+      "id": "lei-8112",
+      "name": "Lei nº 8.112/90",
+      "startQuestion": 61,
+      "endQuestion": 70,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 6,
+      "minimumPercentage": 60
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-demarcacao-terras-indigenas",
+      "title": "Demarcação das Terras Indígenas (Márcio Santilli)",
+      "text": "O Instituto Socioambiental (ISA) vem alertando para a lentidão na demarcação das terras indígenas e para o baixo grau de efetividade nos processos de consulta aos grupos cujas terras estão sujeitas ao impacto de grandes obras públicas.\n\nNos governos eleitos sob a égide da Constituição de 1988, foram identificados e demarcados cerca de dois terços das terras indígenas. Grandes batalhas foram travadas e o reconhecimento das terras avançou de forma desigual.\n\nHoje, a maior parte dos conflitos está no Sul, Sudeste, Nordeste e em Mato Grosso do Sul, na metade não amazônica do país, onde vivem 40% da população indígena em 1,5% da extensão total das terras dos índios. Nessa metade se concentrou o processo de colonização e é onde estão 85% da população brasileira. A aplicação do artigo 231 da Constituição resultaria no reconhecimento de terras indígenas em extensão suficiente para garantir a reprodução física e cultural de seus ocupantes. Já há e ainda haverá situações em que sua aplicação não será suficiente para prover terras em extensão mínima que garanta a sobrevivência e a reprodução cultural de grupos específicos. Não faz sentido desprover de direitos as pessoas que dispõem de títulos legítimos e às quais não se pode atribuir responsabilidades por políticas impostas aos índios no passado pela União ou pelos estados.\n\nAssim como na Amazônia, também é maior a extensão das propriedades, dos assentamentos, das unidades de conservação ou de áreas destinadas à defesa nacional.\n\nNo resto do país, diante do denso processo de ocupação econômica e demográfica, o reconhecimento de terras indígenas enfrentou mais dificuldades, assim como tende a afetar mais pessoas e interesses econômicos. Pior ficou a situação de povos, como os Guarani-Kaiowá do Mato Grosso do Sul, que permaneceram invisíveis ao Estado brasileiro por longo tempo, sendo que hoje se sabe tratar-se da mais populosa etnia no Brasil, mas que não dispõe de terras nem sequer na dimensão destinada aos assentados da reforma agrária.\n\nHá equívoco quando é advogada a revisão pela Embrapa dos laudos antropológicos que embasam as demarcações. O critério de \"produtividade\", evocado para excluir áreas com potencial produtivo dos limites das terras a serem demarcados, além de inconstitucional e discriminatório, deixaria a Embrapa na situação de ter que responder, judicialmente, por prejuízos causados aos índios.\n\nPior ainda é a iniciativa da bancada ruralista, que pretende emendar a Constituição para exigir a homologação das terras pelo Congresso, que tem exercido com dificuldade a sua função legislativa e não teria como produzir juízo técnico sobre a destinação de terras, tarefa típica do Executivo. O resultado seria a paralisação das demarcações e a transferência das decisões para o Congresso.\n\nNos casos em que a aplicação do artigo 231 forem insuficientes, como é o caso dos Guarani-Kayowá, uma solução justa e legal é a desapropriação de áreas, indenizando-se os proprietários pelo valor das terras, o que poderá representar um custo menor do que suportar processos conflitivos, com recurso à violência ou à justiça e com resultados menos efetivos para todos.\n\nNão é preciso burocratizar o procedimento administrativo para a demarcação, que já foi juridicamente saneado em 1996. É preciso dotar a Funai de instrumentos para desapropriar e indenizar com presteza com títulos de efetivo valor (como os títulos da dívida agrária), para enfrentar situações específicas que geram conflitos e perpetuam injustiças.\n\nO bater de cabeças entre ministros e parlamentares não resolve a questão. Cabe ao ministro da Justiça a responsabilidade de retomar o processo demarcatório, provendo os instrumentos para que a União conclua, de forma ágil e justa, o resgate de direitos que se espera há 25 anos.\n\nMárcio Santilli. O Globo Amanhã. P.29 28-05-2013. (Adaptado)",
+      "questionNumbers": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+    }
+  ],
+  "sources": {
+    "examFile": "cosea-2014-unirio-tecnico-ti-prova.pdf",
+    "answerKeyFile": "cosea-2014-unirio-tecnico-ti-gabarito.pdf",
+    "noticeFile": "cosea-unirio-edital-002-2014-completo.pdf",
+    "answerKeyRoleIdentifier": "Técnico em Tecnologia da Informação",
+    "answerKeyPage": 26
+  },
+  "scoring": {
+    "type": "simple",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "passingScore": 42,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Para candidatos amparados pela Lei nº 10.741/2003 (Estatuto do Idoso): o mais idoso",
+      "Maior número de acertos na prova de Conhecimentos Específicos",
+      "Maior número de acertos na prova de Língua Portuguesa",
+      "Maior idade (para os demais candidatos)"
+    ],
+    "notes": "Pontuação e mínimos por disciplina obtidos do item 6 do Edital nº 002/2014 (60% em cada conteúdo). Gabarito pós-recurso obtido da página 26 do arquivo oficial de gabaritos (questões 25, 42 e 45 anuladas).",
+    "sourcePages": "Edital pp. 3, 10, 13-14; Gabarito Pós-Recurso p. 26"
+  }
+}

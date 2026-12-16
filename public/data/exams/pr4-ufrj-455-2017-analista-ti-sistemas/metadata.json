@@ -1,0 +1,235 @@
+{
+  "id": "pr4-ufrj-455-2017-analista-ti-sistemas",
+  "title": "UFRJ - Analista de Tecnologia da Informação (Desenvolvimento Java/PHP e PostgreSQL)",
+  "institution": "Universidade Federal do Rio de Janeiro",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Analista de Tecnologia da Informação - Desenvolvimento Linguagem JAVA e PHP - Banco de Dados PostGre",
+  "roleCode": "A-101",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital nº 455/2017 - Anexo I",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "total": 3,
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "notice": "455/2017",
+  "noticeYear": 2017,
+  "examYear": 2018,
+  "noticePublishedAt": "2017-07-31",
+  "examAppliedAt": "2018-02-04",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [5, 17, 20, 41, 50],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1 - As Caravanas",
+      "sourcePage": 3,
+      "questionRange": "1 a 4",
+      "caption": "Chico Buarque | 2017. ¹ Parque Arará é uma comunidade popular localizada no bairro carioca de Benfica.",
+      "paragraphs": [
+        "É um dia de real grandeza, tudo azul\nUm mar turqueza à la Istambul enchendo os olhos\nUm sol de torrar os miolos\nQuando pinta em Copacabana",
+        "A caravana do Arará¹ — do Caxangá, da Chatuba\nA caravana do Irajá, o comboio da Penha\nNão há barreira que retenha esses estranhos\nSuburbanos tipo muçulmanos do Jacarezinho\nA caminho do Jardim de Alá — é o bicho,\né o buchicho é a charanga",
+        "Diz que malocam seus facões e adagas\nEm sungas estufadas e calções disformes\nDiz que eles têm picas enormes\nE seus sacos são granadas\nLá das quebradas da Maré",
+        "Com negros torsos nus deixam em polvorosa\nA gente ordeira e virtuosa que apela\nPra polícia despachar de volta\nO populacho pra favela\nOu pra Benguela, ou pra Guiné",
+        "Sol, a culpa deve ser do sol\nQue bate na moleira, o sol\nQue estoura as veias, o suor\nQue embaça os olhos e a razão",
+        "E essa zoeira dentro da prisão\nCrioulos empilhados no porão\nDe caravelas no alto mar\nTem que bater, tem que matar, engrossa a gritaria",
+        "Filha do medo, a raiva é mãe da covardia\nOu doido sou eu que escuto vozes\nNão há gente tão insana\nNem caravana do Arará"
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2 - Impostos e Impostores",
+      "sourcePage": 3,
+      "questionRange": "5",
+      "caption": "Sérgio Rodrigues, em “Viva a Língua Brasileira!”",
+      "paragraphs": [
+        "Nestes tempos de imposturas, de impositores, imprecações, impolidez, impudência, imprevisão; as semelhanças e diferenças semântico-linguísticas ensinadas por Sérgio Rodrigues em “Viva a Língua Brasileira!” valem nossa reflexão.",
+        "“IMPOSTOS E IMPOSTORES\nJá parou pra pensar na semelhança entre as palavras imposto (tributo) e impostor (farsante)? Seria gratuita, casual? Não. As duas vieram do verbo latino imponere, isto é, ‘impor, sobrepor, aplicar, encarregar de, obrigar a’, mas também ‘ludibriar, iludir’. Imposto é aquilo que se impõe de forma legítima, um dever. Impostor é aquele que impõe algo aos outros sem ter o direito de fazê-lo, passando-se pelo que não é. Parentes próximos, os dois vocábulos desembarcaram em português na mesma época, no século XVII, trazendo na bagagem o estranhamento semântico cultivado desde o latim: o primeiro tinha ares solenes e respeitáveis, enquanto o segundo sempre arrastou pelos cantos sua sombra escusa como sinônimo de ‘enganador, estelionatário’”."
+      ]
+    },
+    {
+      "id": "texto-3",
+      "title": "TEXTO 3 - Carolina Maria de Jesus",
+      "sourcePage": 4,
+      "questionRange": "6 a 9",
+      "caption": "(trechos extraídos do livro Quarto de despejo – diário de uma favelada, 1960, de CAROLINA MARIA DE JESUS).",
+      "paragraphs": [
+        "“[...] em 1948, quando começaram a demolir as casas térreas para construir os edifícios, nós, os pobres que residíamos nas habitações coletivas, fomos despejados e ficamos residindo debaixo das pontes. É por isso que eu denomino que a favela é o quarto de despejo de uma cidade. Nós, os pobres, somos os trastes velhos. [...]” “[...] Eu classifico São Paulo assim: o Palácio é a sala de visita, a Prefeitura é a sala de jantar e a cidade é o seu jardim. A favela é o quintal onde jogam os lixos. [...]” “Quando estou na cidade, tenho a impressão que estou na sala de visita, com seus lustres de cristais, seus tapetes de veludo, almofadas de cetim. E quando estou na favela, tenho a impressão que sou um objeto fora de uso, digno de estar num quarto de despejo.” “[...] nós somos pobres, viemos para as margens do rio. As margens do rio são os lugares do lixo e dos marginais. Gente da favela é considerada marginal. Não mais se vê os corvos voando às margens dos rios, perto dos lixos. Os homens desempregados substituíram os corvos.” “Os políticos sabem que eu sou poetisa. E que o poeta enfrenta a morte quando vê o seu povo oprimido.” “O Brasil devia ser dirigido por quem passou fome.” “Não digam que fui rebotalho, que vivi à margem da vida. Digam que eu procurava trabalho, mas fui sempre preterida. Digam ao povo brasileiro que meu sonho era ser escritora, mas eu não tinha dinheiro para pagar uma editora.”",
+        "A primeira edição saiu com 30 mil exemplares. A obra foi reimpressa sete vezes em 1960. No total, vendeu 80 mil exemplares. “Quarto de Despejo” foi traduzido para 14 línguas em 20 países. Carolina de Jesus lançou mais três livros: “Casa de Alvenaria”, “Pedaços de Fome” e “Provérbios”. Postumamente, em 1982, foi lançado na França, “Diário de Bitita”, que chegou ao Brasil pela Nova Fronteira em 1986."
+      ]
+    },
+    {
+      "id": "texto-4",
+      "title": "TEXTO 4 - Pérola Negra",
+      "sourcePage": 5,
+      "questionRange": "10",
+      "caption": "Pérola Negra, Luiz Melodia, 1973. Fonte: UOL Música.",
+      "paragraphs": [
+        "Tente passar pelo que estou passando\nTente apagar este teu novo engano\nTente me amar, pois estou te amando\nBaby, te amo, nem sei se te amo",
+        "Tente usar a roupa que estou usando\nTente esquecer em que ano estamos\nArranje algum sangue, escreva num pano\nPérola Negra, te amo, te amo"
+      ]
+    },
+    {
+      "id": "texto-5",
+      "title": "TEXTO 5 - O triste fim de Policarpo Quaresma",
+      "sourcePage": 5,
+      "questionRange": "11 e 12",
+      "caption": "LIMA BARRETO (1881 – 1922). O triste fim de Policarpo Quaresma. Fonte: Portal Vermelho.",
+      "paragraphs": [
+        "“IV – Desastrosas conseqüências de um requerimento (...)",
+        "‘Policarpo Quaresma, cidadão brasileiro, funcionário público, certo de que a língua portuguesa é emprestada ao Brasil; certo também de que, por esse fato, o falar e o escrever em geral, sobretudo no campo das letras, se vêem na humilhante contingência de sofrer continuamente censuras ásperas dos proprietários da língua; sabendo, além, que, dentro do nosso país, os autores e os escritores, com especialidade os gramáticos, não se entendem no tocante à correção gramatical, vendo-se, diariamente, surgir azedas polêmicas entre os mais profundos estudiosos do nosso idioma — usando do direito que lhe confere a Constituição, vem pedir que o Congresso Nacional decrete o tupi-guarani, como língua oficial e nacional do povo brasileiro.",
+        "O suplicante, deixando de parte os argumentos históricos que militam em favor de sua idéia, pede vênia para lembrar que a língua é a mais alta manifestação da inteligência de um povo, é a sua criação mais viva e original; e, portanto, a emancipação política do país requer como complemento e consequência a sua emancipação idiomática. (...)”"
+      ]
+    },
+    {
+      "id": "texto-6",
+      "title": "TEXTO 6 - Mama África",
+      "sourcePage": 5,
+      "questionRange": "13 a 15",
+      "caption": "Mama África, Chico César (1995). Fonte: Chico César. Divulgação.",
+      "paragraphs": [
+        "Mama África, / a minha mãe é mãe solteira / e tem que fazer / mamadeira todo dia / além de trabalhar / como empacotadeira / nas Casas Bahia / (...) /",
+        "Mama África tem tanto o que fazer / além de cuidar neném / além de fazer denguim / filhinho tem que entender / mama África vai e vem / mas não se afasta de você / (...) /",
+        "Quando mama sai de casa / seus filhos se olodunzam / rola o maior jazz / mama tem calo nos pés / mama precisa de paz / mama não quer brincar mais / filhinho dá um tempo / é tanto contratempo / no ritmo de vida / de mama /",
+        "Deve ser legal / ser negão no Senegal / deve ser legal / ser negão no Senegal / deve ser legal / ser negão no Senegal / Mama África / a minha mãe / a minha mãe"
+      ]
+    },
+    {
+      "id": "texto-7",
+      "title": "TEXTO 7 - Antonico",
+      "sourcePage": 6,
+      "questionRange": "16 e 17",
+      "caption": "Letra do samba ANTONICO, de Ismael Silva, gravado em 1950 por Alcides Gerardi.",
+      "paragraphs": [
+        "Leia atentamente o texto adiante. Trata-se da letra do samba ANTONICO, de Ismael Silva, gravado em 1950 por Alcides Gerardi. Conforme registra Ricardo Cravo Albim, em seu Dicionário Cravo Albim da Música Popular, o samba de Ismael foi “inspirado em uma carta de Pixinguinha para Mozart de Araújo na qual o maestro pedia ao amigo um emprego para um sambista em dificuldade.”",
+        "ANTONICO\nÔ Antonico\nVou lhe pedir um favor\nQue só depende da sua boa vontade\nÉ necessário uma viração pro Nestor\nQue está vivendo em grande dificuldade\nEle está mesmo dançando na corda bamba\nEle é aquele que na escola de samba\nToca cuíca, toca surdo e tamborim\nFaça por ele como se fosse por mim\nAté muamba já fizeram pro rapaz\nPorque no samba ninguém faz o que ele faz\nMas hei de vê-lo bem feliz, se Deus quiser\nE agradeço pelo que você fizer"
+      ]
+    },
+    {
+      "id": "texto-8",
+      "title": "TEXTO 8 - Nota da Plenária de Decanos e Diretores da UFRJ",
+      "sourcePage": 6,
+      "questionRange": "18",
+      "caption": "Trecho inicial do documento “Futuro da universidade federal ameaçado, futuro da nação ameaçado: nota da Plenária de Decanos e Diretores da UFRJ”, de 31 de julho de 2017.",
+      "paragraphs": [
+        "“Os decanos e diretores presentes à 102ª Reunião da Plenária de Decanos e Diretores da UFRJ reafirmam a defesa da plena gratuidade nos estabelecimentos oficiais, nos termos do Art. 206, IV, da Constituição Federal, um requisito para a democracia e o desenvolvimento nacional comprometido com o bem viver de todo o povo. A gratuidade é uma conquista republicana que assegura o direito de todos à educação e estabelece o dever do Estado no fomento da educação, cultura, ciência e tecnologia, tal como ocorre nos países que possuem elevada qualidade de vida.(...)”"
+      ]
+    },
+    {
+      "id": "texto-9",
+      "title": "TEXTO 9 - Milton Santos",
+      "sourcePage": 7,
+      "questionRange": "19",
+      "caption": "Fragmento de Por uma outra globalização: do pensamento único à consciência universal, 2015, de MILTON SANTOS.",
+      "paragraphs": [
+        "“(...) De fato, se desejamos escapar à crença de que esse mundo assim apresentado é verdadeiro, e não queremos admitir a permanência de sua percepção enganosa, devemos considerar a existência de pelo menos três mundos num só. O primeiro seria o mundo tal como nos fazem vê-lo: a globalização como fábula; o segundo sertia o mundo tal com ele é: a globalização como perversidade; e o terceiro, o mundo como ele pode ser: uma outra globalização. (...) Considerando o que atualmente se verifica no plano empírico, podemos, em primeiro lugar, reconhecer um certo número de fatos novos indicativos da emergência de uma nova história. O primeiro desses fenômenos é a enorme mistura de povos, raças, culturas, gostos, em todos os continentes. A isso se acrescente, graças aos progressos da informação, a ‘mistura’ de filosofias, em detrimento do racionalismo europeu. (...) Trata-se da existência de uma verdadeira sociodiversidade”, historicamente muito mais significativa que a própria biodiversidade. (...)”"
+      ]
+    },
+    {
+      "id": "texto-10",
+      "title": "TEXTO 10 - O País da Casa Grande",
+      "sourcePage": 7,
+      "questionRange": "20",
+      "caption": "Fragmento do artigo O PAÍS DA CASA GRANDE, por Luiz Gonzaga Beluzzo, Carta Capital, 16 de agosto de 2017. Notas: ¹ criados, empregado, indivíduo subserviente; ² comer à vontade, grande quantidade ou abundância, fartamente, até não poder mais; ³ enriquecer, encher(-se), abarrotar(-se).",
+      "paragraphs": [
+        "“Desde a transição democrática de meados dos anos 80, o povo brasileiro contempla, entre perplexo e cada vez mais desencantado, o espetáculo da mudança sem esperança ou, como dizia um crítico de Adorno, ‘a realização das esperanças do passado’. Assim os senhores da terra concebem o progresso. As eleições diretas sucumbiram diante do Colégio Eleitoral. A nau de Ulysses encalhou nas praias do transformismo e os náufragos do regime militar saltaram alegremente para bordo. Na eleição de 1989, o Caçador de Marajás saiu do quase anonimato para ser promovido como mercadoria nova, produzida nas retortas dos marqueteiros e exposta nas vitrines da mídia de resultados, sob os aplausos e a chuva de grana despejada pelo patriciado nativo.",
+        "Em 2017, os senhores da Casa-grande e seus fâmulos¹ apostam na reconstrução das esperanças do passado: acenam com candidaturas habilitadas a empurrar, outra vez, o País para a modernidade dos marqueteiros. Nesse barco navegam os cosmopolitas da finança e dos negócios, uma fração majoritária das classes médias – ilustrada, semi-ilustrada e deslustrada –, as velhas oligarquias regionais e a cambada da tripa-forra² que quer sempre se locupletar³ sem esforço. (...)”"
+      ]
+    },
+    {
+      "id": "java-seufrj",
+      "title": "Código Java - Classe SEUFRJ",
+      "sourcePage": 10,
+      "questionRange": "37 a 39",
+      "paragraphs": [
+        "Considere o código implementado em Java, a seguir, para responder às questões 37, 38 e 39:\n\npublic class SEUFRJ {\n    public static void main(String[] args) {\n        List<Aluno> alunos = new ArrayList<>();\n        alunos.add(new Aluno(\"Aluno Um\"));\n        alunos.add(new Aluno(\"\"));\n        Alunos al = new Alunos(alunos);\n        al.addNota((float) 9.0, aluno -> !aluno.getNome().isEmpty());\n        al.getAlunos().forEach(System.out::println);\n    }\n}"
+      ]
+    },
+    {
+      "id": "php-padrao",
+      "title": "Código PHP - Interface Padrao e Classe Alunos",
+      "sourcePage": 15,
+      "questionRange": "59 e 60",
+      "paragraphs": [
+        "Considere o trecho de código em PHP a seguir, para responder às questões 59 e 60:\n\ninterface Padrao{ function conferencia($aluno); }\nclass Alunos{\n    public $alunos = array(), $listen = array();\n    public function addAluno($aluno){\n        $this->alunos[] = $aluno;\n        $this->notificar($aluno);\n    }\n    public function notificar($aluno){\n        foreach ($this->listen as $l)\n            $l->conferencia($aluno);\n    }\n    public function addPadrao($l){\n        $this->listen[] = $l;\n    }\n}\nclass AlunoListenNota implements Padrao{\n    public function conferencia($aluno){\n        if ($aluno->nota < 5.0)\n            echo $aluno->nome.\" Reprovado (\".$aluno->nota.\")! \";\n    }\n}\nclass AlunoListenNome implements Padrao{\n    function conferencia($aluno){\n        if (strlen($aluno->nome) == 0)\n            echo \"Propriedade Nome vazia! \";\n    }\n}"
+      ]
+    }
+  ],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/images/455/edital-455-consolidado.pdf",
+    "examUrl": "https://concursos.pr4.ufrj.br/images/455/provas/A-101.pdf",
+    "answerKeyUrl": "https://concursos.pr4.ufrj.br/images/455/gabaritos/GFPO---A-101---retificado2.pdf",
+    "noticeFile": "pr4-ufrj-edital-455-2017-consolidado.pdf",
+    "examFile": "pr4-ufrj-455-2017-analista-ti-sistemas-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-455-2017-analista-ti-sistemas-gabarito.pdf"
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 90,
+    "discursiveMaxScore": 0,
+    "passingScore": 45,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos",
+      "Maior pontuação nas questões específicas",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em RJU (Legislação)",
+      "Maior idade (abaixo de 60 anos)"
+    ],
+    "notes": "Prova Objetiva com 60 questões (90 pontos, mínimo de 45 pontos e mínimos por disciplina: 10 em LP, 5 em Legislação e 30 em Específicos). Nota Final: NF = (3 × NE + NLP + NL) / 5. Gabarito Final (retificado 2) para A-101 com 5 questões anuladas (5, 17, 20, 41 e 50).",
+    "sourcePages": "Edital nº 455/2017 (Anexo III e item 12.6.1)"
+  }
+}

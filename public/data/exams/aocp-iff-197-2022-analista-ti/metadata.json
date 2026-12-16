@@ -1,0 +1,131 @@
+{
+  "id": "aocp-iff-197-2022-analista-ti",
+  "title": "IFF - Analista de Tecnologia da Informação",
+  "institution": "Instituto Federal de Educação, Ciência e Tecnologia Fluminense (IFF)",
+  "institutionAcronym": "IFF",
+  "board": "Instituto AOCP",
+  "boardAcronym": "AOCP",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "401",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital REIT/IFFLU nº 197/2022 (Retificado em 05/10/2022), Tabela 2.1, p. 2",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do IFFluminense",
+      "vacancies": 3,
+      "details": "Lotação em quaisquer dos campi do IFFluminense (item 1 e Tabela 2.1 do Edital nº 197/2022).",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital REIT/IFFLU nº 197/2022, Anexo I, Cargo 401, p. 26",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados.",
+    "Prestar treinamento e suporte técnico ao usuário.",
+    "Elaborar documentação técnica.",
+    "Estabelecer padrões.",
+    "Coordenar projetos e oferecer soluções para ambientes informatizados.",
+    "Pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "197/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "noticePublishedAt": "2022-10-05",
+  "examAppliedAt": "2022-12-11",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    15
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 21,
+      "endQuestion": 25,
+      "questionCount": 5,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 26,
+      "endQuestion": 50,
+      "questionCount": 25,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "Texto de apoio (questões 1 a 10): Solidão e infelicidade envelhecem mais rápido que o cigarro, revela novo estudo; entenda",
+      "text": "Solidão e infelicidade envelhecem mais rápido que o cigarro, revela novo estudo; entenda\nAs duas emoções negativas ajudam a acelerar o relógio biológico em até 1 ano e oito meses; o tabagismo acelera o envelhecimento em um ano e três meses\n\nSolidão e não ser feliz podem envelhecer o relógio biológico das pessoas em até um ano e oito meses mais velho, segundo estudo feito pela Universidade de Standford nos Estados Unidos em parceria com a Deep Longevity, uma empresa chinesa. Como medida de comparação, as duas emoções negativas são piores à saúde de uma pessoa do que fumar, visto que o tabagismo acelera o envelhecimento em um ano e três meses.\n\nO estudo se baseou nos dados de mais de 12 mil adultos chineses, todos eram de meia-idade, e cerca de um terço tinham condições subjacentes importantes como doenças pulmonares, câncer e chegaram a sobreviver a acidentes vasculares cerebrais. Os participantes foram então pareados por idade cronológica e sexo, e tiveram seus resultados comparados para estabelecer quais estavam envelhecendo mais rápido.\n\nSentir-se solitário ou infeliz aumentava a idade biológica em até um ano e oito meses, o que foi o maior preditor de um declínio biológico mais rápido. Em seguida, veio o tabagismo, apenas cinco meses de diferença. Ser do sexo masculino também era uma predisposição para envelhecer mais rápido. Assim como morar em uma área rural, devido às condições mais duras dos trabalhadores, como fábricas e menos hospitais e consultórios médicos. (...)\n\n- A solidão nada mais é do que a percepção de falta de conexão social com outras pessoas. Se somos seres sociais, essa escassez de interação gera processos inflamatórios crônicos no nosso corpo e altera a nossa capacidade cognitiva. Quando estamos sozinhos, nosso cérebro nos deixa em estado de hiperalerta, mediado pelo aumento na produção do cortisol, como uma resposta inata de nos proteger de uma potencial situação de ameaça à sobrevivência. (...) O estado de hipervigilância também prejudica a qualidade do sono, ao prejudicar o relaxamento necessário para uma boa noite de sono, impedindo a adequada restauração do corpo após um dia acordado. (...)\n\nA pesquisa também mostrou que danos ao relógio biológico do corpo aumentam os riscos de Alzheimer, diabetes, doenças cardíacas e câncer. Especialistas acreditam que a inflamação crônica causada pela infelicidade causa danos às células e aos órgãos vitais.\n\n- Os estados mentais e psicológicos são alguns dos preditores mais robustos de resultados de saúde, e qualidade de vida, no entanto, foram omitidos dos cuidados de saúde modernos - afirma Manuel Faria, autor do estudo.\n\nO estudo analisou apenas adultos de meia a idade avançada, o que significa que não está claro se os resultados são transferidos para grupos etários mais jovens. Entretanto, com a pandemia do coronavírus, é nítido que há mais pessoas infelizes, solitárias e com altos níveis de ansiedade e depressão.\n\n- Já há estudos que mostram mulheres deprimidas têm mais chances de infartar do que aquelas com colesterol alto ou pressão arterial, por exemplo. Isso acontece em razão do aumento dos mediadores de resposta do estresse. Eles abaixam nossa imunidade, aumentam a produção de cortisol e insulina, aumentam a arterioesclerose, que é o acúmulo de placas de gordura, cálcio e outras substâncias nas artérias assim como podem levar à atrofia cerebral. Esses depósitos dificultam a passagem de sangue dos vasos, o que chega a causar infartos, derrames e até morte súbita. (...)\n\nNúmeros da depressão\n\nSegundo a Organização Mundial da Saúde (OMS), cerca de 322 milhões de pessoas no mundo sofrem de depressão atualmente. Nos Estados Unidos, um terço dos americanos diz se sentir \"seriamente\" solitário, de acordo com uma pesquisa da Harvard, enquanto cerca de 8% afirmam sofrer de depressão todos os anos.\n\nNo Brasil, estima-se que 11 milhões de pessoas sofram da doença. De acordo com a Pesquisa Vigitel 2021, um dos mais amplos inquéritos de saúde do país, em média, 11,3% dos brasileiros relataram ter recebido um diagnóstico médico de depressão.\n\nDisponível em: https://oglobo.globo.com/saude/medicina/noticia/2022/09/solidao-e-infelicidade-envelhecem-mais-rapido-que-o-cigarro-revela-novo-estudo-entenda.ghtml. Acesso em: 20 out. 2022.",
+      "images": [],
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    }
+  ],
+  "sources": {
+    "examFile": "aocp-2022-iff-analista-ti-prova-tipo-1.pdf",
+    "answerKeyFile": "aocp-2022-iff-tae-gabarito-definitivo.pdf",
+    "noticeFile": "aocp-2022-iff-edital-197-2022.pdf",
+    "answerKeyRoleIdentifier": "401 - Analista de Tecnologia da Informação - CAMPOS DOS GOYTACAZES/RJ (PROVA : 1)",
+    "answerKeyPage": 5
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "passingScore": 60,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Maior idade dentre os candidatos com idade igual ou superior a 60 anos (Estatuto do Idoso)",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior pontuação em Legislação",
+      "Maior idade (considerando dia, mês, ano e, se necessário, hora e minuto do nascimento)"
+    ],
+    "notes": "Para aprovação, o candidato deve obter no mínimo 60% da pontuação máxima possível (60 pontos de 100) e não obter 0 ponto em quaisquer das áreas de conhecimento (item 10.4 do Edital).",
+    "sourcePages": "Edital pp. 14-15, 18-19"
+  }
+}

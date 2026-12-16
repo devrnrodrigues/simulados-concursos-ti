@@ -1,0 +1,154 @@
+{
+  "id": "ufrrj-05-2009-analista-ti",
+  "title": "UFRRJ - Analista da Tecnologia da Informação",
+  "institution": "Universidade Federal Rural do Rio de Janeiro (UFRRJ)",
+  "institutionAcronym": "UFRRJ",
+  "board": "UFRRJ",
+  "boardAcronym": "UFRRJ",
+  "role": "Analista da Tecnologia da Informação",
+  "roleCode": "02",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 1.747,83",
+  "totalVacancies": 5,
+  "vacanciesSource": "Edital UFRRJ nº 05/2009, Item 1.2 e Quadro 1",
+  "vacanciesByLocation": [
+    {
+      "location": "Seropédica",
+      "vacancies": 3,
+      "details": "3 Ampla Concorrência",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Nova Iguaçu",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Três Rios",
+      "vacancies": 1,
+      "details": "1 Ampla Concorrência",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRRJ nº 05/2009, Item 1.8 (Anexo 01 não incluso no PDF do edital)",
+  "roleDuties": [],
+  "notice": "05/2009",
+  "noticeYear": 2009,
+  "noticePublishedAt": "2009-02-19",
+  "examYear": 2009,
+  "examAppliedAt": "2009-06-28",
+  "durationMinutes": 270,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "matematica",
+      "name": "Matemática",
+      "startQuestion": 11,
+      "endQuestion": 15,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "direitos-e-deveres",
+      "name": "Direitos e Deveres",
+      "startQuestion": 16,
+      "endQuestion": 20,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 50,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "TEXTO I - COMPRA UMA CADEIRA",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "text": "Crônica de Carlos Drummond de Andrade (Cadeira de Balanço. In: Poesia Completa e Prosa. Rio de Janeiro: Aguilar, 1973, p. 1091). Consulte o texto integral na página 4 do caderno de prova (ufrrj-05-2009-analista-ti-prova.pdf)."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "TEXTO II - A DIFÍCIL ARTE DE SER FELIZ",
+      "questionNumbers": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "text": "Texto de Rubem Alves (Revista Psique. Ciência & vida. São Paulo: Editora Escala, n. 28, 2009, p. 82). Consulte o texto integral na página 5 do caderno de prova (ufrrj-05-2009-analista-ti-prova.pdf)."
+    }
+  ],
+  "sources": {
+    "examFile": "ufrrj-05-2009-analista-ti-prova.pdf",
+    "answerKeyFile": "ufrrj-05-2009-analista-ti-gabarito.pdf",
+    "noticeFile": "ufrrj-edital-05-2009-completo.pdf",
+    "answerKeyRoleIdentifier": "Analista de Tecnologia da Informação",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 80,
+    "discursiveMaxScore": 0,
+    "passingScore": 35,
+    "tieBreakers": [
+      "Maior idade (Parágrafo único do Art. 27 da Lei nº 10.741/2003)",
+      "Maior pontuação na Prova Escrita Objetiva, no rol de questões que se referem a conteúdo específico",
+      "Maior pontuação na Prova de Títulos, quando for o caso"
+    ],
+    "notes": "Edital nº 05/2009 prevê prova objetiva de 80 pontos (Quadro 5) e prova discursiva de redação (20 pontos, não incluída neste simulado). Eliminação com nota zero em Língua Portuguesa ou Conhecimentos Específicos, soma inferior a 4 nas demais disciplinas ou inferior a 30 em Conhecimentos Específicos.",
+    "sourcePages": "Edital pp. 1, 3, 5, 6, 7; Gabarito p. 1"
+  }
+}

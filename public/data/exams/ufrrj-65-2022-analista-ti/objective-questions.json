@@ -1,0 +1,1242 @@
+{
+  "examId": "ufrrj-65-2022-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O texto lido pertence ao gênero textual",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "editorial- apresenta argumentos sobre aspectos da vida social." },
+        { "letter": "B", "text": "sinopse- informa a opinião do narrador sobre o assunto abordado." },
+        { "letter": "C", "text": "resenha- traz reflexões do personagem sobre um tema corriqueiro." },
+        { "letter": "D", "text": "artigo de opinião- é um texto descritivo acerca de um tema da atualidade." },
+        { "letter": "E", "text": "crônica- aborda questões comuns relacionadas a aspectos do cotidiano." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O primeiro parágrafo do texto \"Utilidades demais\" é predominantemente",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "narrativo." },
+        { "letter": "B", "text": "injuntivo." },
+        { "letter": "C", "text": "descritivo." },
+        { "letter": "D", "text": "dissertativo." },
+        { "letter": "E", "text": "argumentativo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O uso da 1ª pessoa pode ser comprovado com o seguinte fragmento retirado do texto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) num volume que o fez ser ouvido por todo mundo em volta\". (2°§)" },
+        { "letter": "B", "text": "\"A frase se espalhou pelos demais camelôs (...)\". (2º§)" },
+        { "letter": "C", "text": "\"(...) o treco ainda não existia e nem se pensava no assunto\". (3°§)" },
+        { "letter": "D", "text": "\"(...) aparelho que hoje chamam, com desprezo, de fixo\". (4°§)" },
+        { "letter": "E", "text": "\"Se tiver de sair, faço as ligações de que preciso e vou alegremente\". (4º§)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na frase \"Consciente de ser um anacronismo ambulante\" (3º§), o narrador admite ser uma pessoa",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pávida." },
+        { "letter": "B", "text": "temerosa." },
+        { "letter": "C", "text": "amofinada." },
+        { "letter": "D", "text": "retrógrada." },
+        { "letter": "E", "text": "ponderada." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Leia: \"A frase se espalhou pelos demais camelôs e, em segundos, À MEDIDA QUE eu passava pelo corredor humano, podia sentir os dedos apontados para mim e a frase: 'Não usa celular!!!'\". (2°§)\n\nNo trecho acima, a locução conjuntiva em destaque, além de unir as orações, estabelece entre os períodos relação semântica de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "condição." },
+        { "letter": "C", "text": "proporção." },
+        { "letter": "D", "text": "concessão." },
+        { "letter": "E", "text": "consequência." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"Se estou em casa, atendo àquele aparelho que hoje chamam, com desprezo, de 'fixo'\" (4°§), o acento indicativo de crase se deve à exigência da preposição \"A\" por parte da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "regência verbal de \"atender\"." },
+        { "letter": "B", "text": "regência verbal de \"estar\"." },
+        { "letter": "C", "text": "regência verbal de \"chamar\"." },
+        { "letter": "D", "text": "concordância nominal de \"aquele\"." },
+        { "letter": "E", "text": "concordância nominal de \"aparelho\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Assinale a alternativa em que todas as palavras são acentuadas pela mesma razão.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "até- caí." },
+        { "letter": "B", "text": "único- inviável." },
+        { "letter": "C", "text": "camelôs- ligará." },
+        { "letter": "D", "text": "alguém- plástico." },
+        { "letter": "E", "text": "ciência- ninguém." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A alternativa que apresenta, respectivamente, a tese defendida pelo autor e o seu argumento é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"'Não uso celular', expliquei\". / \"O camelô se escandalizou: 'Não usa celular???'\"." },
+        { "letter": "B", "text": "\"O celular nunca me fez falta\". / \"Como pode haver, em 2017, quem não use celular?\"." },
+        { "letter": "C", "text": "\"O único jeito é manter-me à distância\". / \"'Não uso celular', expliquei\"." },
+        { "letter": "D", "text": "\"'Não uso celular', expliquei\". / \"Ele é capaz de me escravizar\"." },
+        { "letter": "E", "text": "\"O celular nunca me fez falta\". / \"Vivo hoje mais ou menos como em 1990\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"Ninguém deixa de falar comigo por falta de telefone\" (4º§), o sujeito da oração é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "oculto." },
+        { "letter": "B", "text": "simples." },
+        { "letter": "C", "text": "composto." },
+        { "letter": "D", "text": "inexistente." },
+        { "letter": "E", "text": "indeterminado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"O camelô ME mostrou uma pequena peça\" (1°§), o termo em destaque classifica-se morfossintaticamente como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pronome indefinido e objeto indireto." },
+        { "letter": "B", "text": "pronome indefinido e adjunto adnominal." },
+        { "letter": "C", "text": "pronome pessoal reto e adjunto adnominal." },
+        { "letter": "D", "text": "pronome pessoal oblíquo e objeto indireto." },
+        { "letter": "E", "text": "pronome pessoal oblíquo e complemento nominal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em \"Se eu estiver fora e alguém me TELEFONAR, paciência - se FOR importante, LIGARÁ de novo\" (4°§), a alteração da forma verbal \"estiver\" por \"estivesse\" acarreta alteração nas formas verbais destacadas, que passam a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "telefona/ é/ liga." },
+        { "letter": "B", "text": "telefonasse/ é/ liga." },
+        { "letter": "C", "text": "telefonava/ era/ ligaria." },
+        { "letter": "D", "text": "telefonava/ fosse/ ligaria." },
+        { "letter": "E", "text": "telefonasse/ fosse/ ligaria." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No quarto parágrafo, considerando o contexto do texto, a palavra FIXO está entre aspas, por se tratar de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "gíria." },
+        { "letter": "B", "text": "ênfase." },
+        { "letter": "C", "text": "neologismo." },
+        { "letter": "D", "text": "abreviação." },
+        { "letter": "E", "text": "metalinguagem." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "A tirinha acima exemplifica a linguagem mista, pois",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utiliza a linguagem verbal e não verbal." },
+        { "letter": "B", "text": "aborda o tema de maneira formal e culta." },
+        { "letter": "C", "text": "apresenta imagens descritivas e narrativas." },
+        { "letter": "D", "text": "ilustra com detalhes uma cena do cotidiano." },
+        { "letter": "E", "text": "altera minimamente as imagens dos quadrinhos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Em \"Estou FAZENDO uma pesquisa\", a forma nominal do verbo em destaque é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "infinitivo." },
+        { "letter": "B", "text": "gerúndio." },
+        { "letter": "C", "text": "particípio." },
+        { "letter": "D", "text": "indicativo." },
+        { "letter": "E", "text": "subjuntivo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Com base nos textos I e II, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "No texto I, o homem não usava celular, pois devido às 1001 utilidades do aparelho, tinha medo de usar descontroladamente e ficar abatido." },
+        { "letter": "B", "text": "Nos textos I e II, o camelô e o agente de pesquisa reagem com indiferença ante a resposta recebida de seus interlocutores." },
+        { "letter": "C", "text": "No texto II, o personagem entrevistado é ilustrado como uma pessoa com dificuldades nos relacionamentos sociais e baixa autoestima." },
+        { "letter": "D", "text": "Nos textos I e II, o narrador personagem e o entrevistado compactuam da mesma opinião em relação ao uso da tecnologia." },
+        { "letter": "E", "text": "No texto II, a resposta e a imagem revelam dependência e angústia do personagem ao se imaginar distante das redes sociais." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-1-en",
+      "statement": "De acordo com o texto, é possível afirmar que o ChatGPT é uma ferramenta que gera",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inscrições ideais para entreter o usuário." },
+        { "letter": "B", "text": "respostas elaboradas às solicitações dos usuários." },
+        { "letter": "C", "text": "economia de tempo ao elaborar ajustes à publicação." },
+        { "letter": "D", "text": "tarefas que levam uma hora ou mais para serem elaboradas." },
+        { "letter": "E", "text": "textos imperfeitos porque são eloquentes em decorrência de sua eloquência." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-1-en",
+      "statement": "Sobre o título do texto, é correto afirmar que os",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "corretores de imóveis enfatizam a essencialidade do ChatGPT." },
+        { "letter": "B", "text": "agentes do estado não imaginam o que possa fazer o ChatGPT." },
+        { "letter": "C", "text": "agentes do estado afirmam que trabalham sem o ChatGPT agora." },
+        { "letter": "D", "text": "agentes reais não imaginam como trabalhar com o ChatGPT agora." },
+        { "letter": "E", "text": "corretores de imóveis dizem que o ChatGPT auxilia a imaginação no trabalho." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-2-en",
+      "statement": "Sobre o texto II, pode-se afirmar que o autor",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ajuda os leitores a tomar cuidado com os novos usos dos aparelhos de celular." },
+        { "letter": "B", "text": "questiona a utilidade das novidades escondidas nos aparelhos de celular." },
+        { "letter": "C", "text": "sugere novos usos para as novidades presentes nos aparelhos de celular." },
+        { "letter": "D", "text": "apresenta incoerências dos novos usos para os aparelhos de celular." },
+        { "letter": "E", "text": "exemplifica os usos desconhecidos dos aparelhos do celular." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-2-en",
+      "statement": "Na sentença: \"Now, my phone does it for free.\", o pronome \"it\" se refere à palavra",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fazer." },
+        { "letter": "B", "text": "pagar." },
+        { "letter": "C", "text": "plantas." },
+        { "letter": "D", "text": "centavo." },
+        { "letter": "E", "text": "identificar." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "ingles",
+      "subjectName": "Inglês",
+      "sharedContextId": "texto-2-en",
+      "statement": "No trecho \"On an iPhone: Go to your Camera app, snap the photo, then look for the small \"i\" icon at the bottom, in the middle of a circle. As long as it has two small stars at its top-left corner, you're in luck. Visual Look Up information is available for that photo.\", pode-se afirmar que o fragmento acima é instrucional por causa do uso dos verbos no",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "presente contínuo." },
+        { "letter": "B", "text": "presente simples." },
+        { "letter": "C", "text": "passado simples." },
+        { "letter": "D", "text": "imperativo." },
+        { "letter": "E", "text": "particípio." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O conjunto de atribuições e responsabilidades previstas na estrutura organizacional, cometido a um servidor, é denominado, pela Lei 8.112/90, de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "função." },
+        { "letter": "B", "text": "exercício." },
+        { "letter": "C", "text": "provimento." },
+        { "letter": "D", "text": "cargo público." },
+        { "letter": "E", "text": "comissionamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Constituição Federal determina que são estáveis, após três anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. Dessa forma, o servidor público estável só perderá o cargo por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "procedimento de avaliação de desempenho realizado pelo Conselho Superior do órgão de lotação." },
+        { "letter": "B", "text": "decisão fundamentada de autoridade competente em processo administrativo, em que lhe seja assegurada ampla defesa." },
+        { "letter": "C", "text": "sentença judicial, ainda que não transitada em julgado, devendo ser observado a ampla defesa e o contraditório." },
+        { "letter": "D", "text": "decisão de extinção do cargo público pela autoridade competente, sem que lhe seja assegurada ampla defesa e contraditório." },
+        { "letter": "E", "text": "reprovação em avaliação anual de desempenho, mediante procedimento contraditório, porém sem o exercício de ampla defesa." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor público estadual, ocupando o cargo de provimento efetivo de analista judiciário, foi aprovado em concurso público para o cargo de procurador federal. Após entrada em exercício neste novo cargo, requereu que fosse reconhecido o seu direito a acumular ambos os cargos públicos, bem como que o tempo de contribuição previdenciária estadual fosse computado na esfera federal. Segundo as regras dispostas na Constituição Federal, o requerimento deste servidor deve ser",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "parcialmente rejeitado, pois ele pode acumular os cargos, mas não contar o tempo de contribuição previdenciária em outro ente federativo." },
+        { "letter": "B", "text": "rejeitado, pois não é possível acumular cargo público ou contar o tempo de contribuição previdenciária em outro ente federativo." },
+        { "letter": "C", "text": "parcialmente rejeitado, pois ele não pode acumular os cargos, mas pode contar o tempo de contribuição previdenciária em outro ente federativo." },
+        { "letter": "D", "text": "acolhido em sua totalidade, pois ele tanto pode acumular os cargos quanto contar o tempo de contribuição previdenciária em outro ente federativo." },
+        { "letter": "E", "text": "parcialmente rejeitado, pois ele somente poderia contar o tempo de contribuição previdenciária no cargo estadual no período em que acumulasse o cargo federal." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor público federal, visando ocultar irregularidades, de forma livre e consciente, não prestou contas quando era obrigado a fazê-lo e dispunha de condições para isso. Considerando a previsão da Lei 8.429/92, o servidor descrito agiu contra",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os princípios da Administração Pública descritos na Lei de Improbidade Administrativa." },
+        { "letter": "B", "text": "a Administração Pública mediante ato de improbidade administrativa descrito como fato atípico." },
+        { "letter": "C", "text": "a Administração Pública, gerando prejuízo ao erário ao ofender a Lei de Improbidade Administrativa." },
+        { "letter": "D", "text": "a Administração Pública mediante ato de improbidade administrativa descrito como gerador de enriquecimento ilícito." },
+        { "letter": "E", "text": "os princípios da Administração Pública, além de gerar prejuízo ao erário por ato descrito na Lei de Improbidade Administrativa." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre o Comitê Interministerial de Governança - CIG - previsto no Decreto nº 9.203/2017, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as reuniões acontecem, em caráter ordinário, bimestralmente, e em caráter extraordinário, sempre que for necessário." },
+        { "letter": "B", "text": "a coordenação será exercida pelo Ministro da Controladoria-Geral da União, que possui voto de qualidade em caso de empate, além do voto ordinário." },
+        { "letter": "C", "text": "os representantes de outros órgãos e entidades da administração pública federal poderão ser convidados a participar de reuniões do Comitê, com direito a voto." },
+        { "letter": "D", "text": "o Ministro Chefe da Casa Civil da Presidência da República, o Ministro da Economia e o Ministro da Controladoria-Geral da União são membros titulares." },
+        { "letter": "E", "text": "o Presidente, Governadores, Prefeitos e Vereadores, na condução da política de governança e economia na administração pública, são assessorados pelo CIG." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal elenca, dentre outros assuntos, os principais deveres que um servidor deve ter. Baseando-se exclusivamente no Decreto 1.171/94, assinale a única opção que descreve um dever fundamental do servidor público.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Dar o seu concurso a qualquer instituição que atente contra a moral, a honestidade ou a dignidade da pessoa humana." },
+        { "letter": "B", "text": "Zelar, no exercício do direito de greve, pelas exigências específicas da defesa da vida e da segurança coletiva." },
+        { "letter": "C", "text": "Usar de artifícios para procrastinar ou dificultar o exercício regular de direito por qualquer pessoa, causando-lhe dano moral ou material." },
+        { "letter": "D", "text": "Ser, em função de seu espírito de solidariedade, conivente com erro ou infração a este Código de Ética ou ao Código de Ética de sua profissão." },
+        { "letter": "E", "text": "Fazer uso de informações privilegiadas obtidas no âmbito interno de seu serviço, em benefício próprio, de parentes, de amigos ou de terceiros." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um servidor público federal foi responsabilizado administrativamente por um ato cometido nos exercícios de suas atribuições funcionais. De acordo com a Lei 8.112/90, marque a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A responsabilidade do servidor perante terceiros, se comprovado dano, pode ser ação objetiva." },
+        { "letter": "B", "text": "A responsabilidade do servidor decorre de ato comissivo, doloso ou culposo, mas não do omissivo." },
+        { "letter": "C", "text": "A obrigação de servidor em reparar o dano causado cessa com a morte, não sendo possível se estender aos seus sucessores." },
+        { "letter": "D", "text": "O servidor poderá responder civil e administrativamente, mas não criminalmente pelo exercício irregular de suas atribuições." },
+        { "letter": "E", "text": "A responsabilidade administrativa de servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Com base na Constituição Federal, marque a única alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os vencimentos dos cargos do Poder Executivo deverão ser inferiores aos pagos pelo Poder Judiciário." },
+        { "letter": "B", "text": "As parcelas de caráter indenizatório previstas em lei são consideradas para efeitos de limites remuneratórios." },
+        { "letter": "C", "text": "A criação de autarquia, empresa pública e sociedade de economia mista poderá ser autorizada somente por lei específica." },
+        { "letter": "D", "text": "Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas." },
+        { "letter": "E", "text": "A vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público é possível." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 16,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Quanto às regras de estabilidade do servidor público previstas na Constituição Federal, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o servidor estável poderá perder o cargo por sentença judicial em caráter de liminar." },
+        { "letter": "B", "text": "a avaliação especial de desempenho por comissão, instituída para essa finalidade, é condição para a aquisição da estabilidade." },
+        { "letter": "C", "text": "o servidor em estágio probatório ficará em disponibilidade, se extinto o cargo ou declarada a sua desnecessidade." },
+        { "letter": "D", "text": "os servidores nomeados para cargo de provimento efetivo e cargo em comissão poderão adquirir a estabilidade após 2 anos de efetivo exercício." },
+        { "letter": "E", "text": "o servidor estável, com demissão invalidada por sentença judicial, será reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no resultado definitivo dos recursos (Edital 65/2022)."
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Segundo a Lei 8.112/90, a alternativa que descreve corretamente um dos requisitos básicos de investidura do cargo público é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "gozo dos direitos políticos." },
+        { "letter": "B", "text": "nível superior de escolaridade." },
+        { "letter": "C", "text": "idade mínima de vinte e um anos." },
+        { "letter": "D", "text": "aptidão física, mental e psicológica." },
+        { "letter": "E", "text": "quitação das obrigações militares, eleitorais, tributárias e fiscais." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 17,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Processos e threads são unidades de execução de tarefas dentro do sistema operacional. Sobre as características das threads, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o escalonador do sistema operacional conhece e gerencia todas as threads de usuário." },
+        { "letter": "B", "text": "as trocas de contexto das threads de usuário são executadas pelo sistema operacional sem o conhecimento do aplicativo." },
+        { "letter": "C", "text": "as trocas de contexto das threads de núcleo são executadas por uma biblioteca de aplicativos, sem o conhecimento do sistema operacional." },
+        { "letter": "D", "text": "as threads de um mesmo processo compartilham o mesmo espaço de endereçamento de memória, arquivos abertos e outros recursos que compõem o contexto global do processo." },
+        { "letter": "E", "text": "as threads de um mesmo processo compartilham o mesmo contexto de execução, o qual inclui o identificador único da thread, o estado da pilha de execução e os valores no apontador de instrução e nos registradores de uso geral." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte programa em Python.\n\nÉ correto afirmar que ele imprime",
+      "images": [],
+      "codeBlock": {
+        "language": "python",
+        "content": "a=[1,2,3];\nb=a;\nb[1]=20;\nprint(a,b);"
+      },
+      "options": [
+        { "letter": "A", "text": "[1, 2, 3] [20, 2, 3]" },
+        { "letter": "B", "text": "[1, 2, 3] [1, 20, 3]" },
+        { "letter": "C", "text": "[1, 20, 3] [1, 2, 3]" },
+        { "letter": "D", "text": "[1, 20, 3] [1, 20, 3]" },
+        { "letter": "E", "text": "[20, 2, 3] [20, 2, 3]" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A expressão lógica A implica B é equivalente a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A ou B." },
+        { "letter": "B", "text": "A e B." },
+        { "letter": "C", "text": "A e não B." },
+        { "letter": "D", "text": "não A ou B." },
+        { "letter": "E", "text": "não A e não B." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito alterado de E para D no resultado definitivo dos recursos."
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 18,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na orientação a objetos, o princípio que restringe o acesso ao comportamento interno de um objeto é conhecido como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança." },
+        { "letter": "B", "text": "abstração." },
+        { "letter": "C", "text": "código fonte." },
+        { "letter": "D", "text": "polimorfismo." },
+        { "letter": "E", "text": "encapsulamento." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre padrões arquiteturais de sistemas de software, apresentados por Sommerville em seu livro \"Engenharia de Software\", podemos afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o padrão MVC estrutura o sistema em três componentes lógicos, separando a apresentação e a interação dos dados do sistema." },
+        { "letter": "B", "text": "o padrão arquitetural deve especificar quando seu uso é mais apropriado, bem como as linguagens de programação que o suportam." },
+        { "letter": "C", "text": "o padrão cliente-servidor possui todos os dados de um sistema gerenciados em um repositório central acessível aos seus componentes." },
+        { "letter": "D", "text": "o padrão em camadas é recomendado para aplicações com pouca interação com usuários e que são centradas em processamento de dados em lote." },
+        { "letter": "E", "text": "o padrão de dutos e filtros (pipe and filter) possui como vantagem a padronização do formato de transferência de dados, dispensando a transformação entre formatos (parse/unparse)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 19,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O conjunto redundante de discos independentes usa vários discos para aumentar a performance, a disponibilidade ou a confiabilidade dos dados armazenados. Assinale a única alternativa correta em relação ao RAID.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O RAID 0 é composto pelo espelhamento, sem paridade ou fatiamento, da informação gravada nos discos do arranjo." },
+        { "letter": "B", "text": "O RAID 1 é feito por retalhamento ou fatiamento (do inglês stripping) dos dados, sem espelhamento ou paridade." },
+        { "letter": "C", "text": "O RAID 5 é composto por fatiamento dos dados em nível de bloco com paridade dupla distribuída e precisa de um mínimo de 4 discos." },
+        { "letter": "D", "text": "O RAID 6 consiste de fatiamento dos dados em nível de bloco com paridade simples distribuída e precisa de um mínimo de 3 discos." },
+        { "letter": "E", "text": "O RAID 10 ou RAID 1+0 requer um mínimo de 4 discos, que são agrupados em pares, com espelhamento dentro de cada grupo e fatiamento entre os grupos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em redes sem fio, o protocolo CSMA/CA é mais adequado que o protocolo CSMA/CD porque",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o CSMA/CA detecta colisões depois que elas ocorrem em redes sem fio." },
+        { "letter": "B", "text": "a detecção de colisão nem sempre é possível ser implementada em redes sem fio." },
+        { "letter": "C", "text": "o funcionamento do CSMA/CA acomoda possíveis colisões em redes sem fio, enquanto CSMA/CD é capaz de evitá-las." },
+        { "letter": "D", "text": "a lei de Shannon garante que a vazão é proporcional à banda, favorecendo \"collision avoidance\" (CA) sobre \"collision damping\" (CD)." },
+        { "letter": "E", "text": "a colisão é evitada em redes sem fio, via \"collision avoidance\" (CA), favorecendo a diminuição da colisão, via \"collision damping\" (CD)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma rede de comunicação é construída com diversos dispositivos que permitem o roteamento adequado da informação. Nessas condições, é correto afirmar que o roteador opera",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "na camada de enlace de dados, mas sem realizar a filtragem de pacotes." },
+        { "letter": "B", "text": "na camada de transporte e oferece serviços como NAT, NetFlow, e QoS." },
+        { "letter": "C", "text": "na camada de rede e armazena o endereço MAC em uma tabela de busca." },
+        { "letter": "D", "text": "na camada de aplicação como um conversor de protocolos, traduzindo um protocolo no outro." },
+        { "letter": "E", "text": "nas camadas de transporte e aplicação, impedindo o acesso não autorizado a uma rede privada com a filtragem de pacotes." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no resultado definitivo dos recursos (Edital 65/2022)."
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 20,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O objetivo dos testes de software é encontrar erros a fim de gerar produtos de qualidade. A partir disso e focado na análise da interface de um componente com outros componentes e com outros sistemas, o teste que examina alguns aspectos fundamentais de um sistema, com baixa atenção à estrutura lógica interna do software, é o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Teste estrutural." },
+        { "letter": "B", "text": "Teste caixa-preta." },
+        { "letter": "C", "text": "Teste caixa-branca." },
+        { "letter": "D", "text": "Teste de validação." },
+        { "letter": "E", "text": "Teste de integração descendente." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um projeto de desenvolvimento de software foi dividido em 6 atividades e para cada uma delas foi estimado o número de semanas para a sua execução, conforme imagem abaixo. No entanto, A4 teve um atraso de mais duas semanas além do previsto, e A5, um atraso de uma semana.\n\nO tempo de execução final do projeto foi de",
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-65-2022-analista-ti/assets/q40-diagrama-atividades.png",
+          "alt": "Diagrama de rede de atividades do projeto: A1 (2 sem) ramifica para A2 (1 sem), A3 (5 sem) e A4 (4 sem), que convergem para A5 (3 sem) seguido de A6 (1 sem)."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "8 semanas" },
+        { "letter": "B", "text": "9 semanas" },
+        { "letter": "C", "text": "10 semanas" },
+        { "letter": "D", "text": "12 semanas" },
+        { "letter": "E", "text": "13 semanas" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 21,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando que a UML (Unified Modeling Language) 2.5 prevê 14 diagramas organizados em estruturais e comportamentais, assinale a única alternativa que apresenta apenas diagramas comportamentais da UML.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Diagrama perfil, diagrama de casos de uso, diagrama de instalação, diagrama de pacotes." },
+        { "letter": "B", "text": "Diagrama de casos de uso, diagrama de perfil, diagrama de pacotes, e diagrama de colaboração." },
+        { "letter": "C", "text": "Diagrama de classes, diagrama de sequência, diagrama de máquina de estados e diagrama de objetos." },
+        { "letter": "D", "text": "Diagrama de transição de estados, diagrama de sequência, diagrama de atividade e diagrama de tempo." },
+        { "letter": "E", "text": "Diagrama de comunicação, diagrama de casos de uso, diagrama de sequência e diagrama de estrutura composta." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O manifesto ágil surgiu nos anos 2000 com o objetivo de atuar em forma contrária às metodologias prescritivas de desenvolvimento de software, e sem corromper a sólida prática da engenharia de software. Neste sentido, a única alternativa que atende um dos aspectos da definição clara do manifesto ágil é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "execução de um plano mais que negociar contratos." },
+        { "letter": "B", "text": "execução de um plano mais que documentação abrangente." },
+        { "letter": "C", "text": "processos e ferramentas mais que documentação abrangente." },
+        { "letter": "D", "text": "documentação abrangente mais que processos e ferramentas." },
+        { "letter": "E", "text": "colaboração com o cliente mais que negociação de contratos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Diagrama de casos de uso da UML (Unified Modeling Language), prevê em sua estrutura tipos distintos de relacionamentos. A única alternativa que apresenta relacionamentos permitidos entre casos de uso no diagrama é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "include, extend, agregação." },
+        { "letter": "B", "text": "include, extend, associação." },
+        { "letter": "C", "text": "include, extend, generalização." },
+        { "letter": "D", "text": "include, generalização, associação." },
+        { "letter": "E", "text": "associação, generalização, agregação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 22,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista recebeu a demanda de realizar a manutenção de um caso de uso complexo, cuja implementação envolve trocas de mensagens entre objetos de várias classes de um sistema de software orientado a objetos. Considerando esse cenário, um diagrama que o analista pode utilizar para modelar o comportamento dessa implementação é o diagrama de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "classes." },
+        { "letter": "B", "text": "objetos." },
+        { "letter": "C", "text": "estados." },
+        { "letter": "D", "text": "sequência." },
+        { "letter": "E", "text": "casos de uso." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O acrônimo ACID traduz um conjunto de propriedades importantes que garantem a integridade das transações em um banco de dados, sendo a consistência e o isolamento duas dessas propriedades. Sobre elas, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a consistência garante que todas as transações sejam executadas em sua totalidade e havendo erro, as operações da transação deverão ser descartadas." },
+        { "letter": "B", "text": "o isolamento garante que toda transação deve respeitar as regras de integridade dos dados." },
+        { "letter": "C", "text": "a consistência garante que toda operação deve ser atômica, levando o banco de dados para uma transação posterior bem-sucedida." },
+        { "letter": "D", "text": "o isolamento tem por objetivo evitar que as transações em paralelo em sistemas multiusuários interfiram uma nas outras." },
+        { "letter": "E", "text": "a consistência afirma que os efeitos de uma transação são permanentes e só podem ser desfeitos desde que sejam resultados de uma transação posterior e bem-sucedida." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 23,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os modelos de processo prescritivos definem um conjunto conhecido de elementos de processo além de definirem um fluxo de trabalho estável e previsível. Um desses modelos é o Modelo Cascata, conhecido como Modelo Clássico, que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "prevê instrumentos de detecção de erros graves antes de o programa operacional ser revisto." },
+        { "letter": "B", "text": "produz entregáveis de projetos funcionais em marcos definidos ao longo do desenvolvimento." },
+        { "letter": "C", "text": "prevê o detalhamento dos requisitos em diferentes etapas do processo de desenvolvimento do software." },
+        { "letter": "D", "text": "é indicado para solucionar problemas bem compreendidos e com baixa expectativa de mudança ao longo do desenvolvimento." },
+        { "letter": "E", "text": "apresenta um fluxo incremental e sistemático, em que a fase anterior do ciclo de vida do software deverá ser finalizada para iniciar a seguinte dentro do mesmo incremento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo Pressman e Maxin, um repositório central de dados é acessado frequentemente por outros componentes que atualizam, acrescentam, excluem ou modificam de alguma outra maneira os dados contidos neste repositório. De acordo com os estilos arquiteturais de software, é correto afirmar que a sentença acima diz respeito às",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "arquiteturas em camadas." },
+        { "letter": "B", "text": "arquiteturas de fluxo de dados." },
+        { "letter": "C", "text": "arquiteturas orientadas a objetos." },
+        { "letter": "D", "text": "arquiteturas de chamada e retorno." },
+        { "letter": "E", "text": "arquiteturas centralizadas em dados." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 24,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O scrum estabelece em seu processo de desenvolvimento do produto tipos distintos de reuniões, onde cada uma delas tem um objetivo bem definido. O esperado pelo scrum em reuniões de retrospectiva do sprint é que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a equipe se auto-organize e o scrum master aceite o incremento como completo ou não." },
+        { "letter": "B", "text": "a equipe se encontre em um evento de 15 minutos programado no planejamento do sprint." },
+        { "letter": "C", "text": "a equipe analisa as histórias de usuário programadas para incremento corrente e se auto aloque para o desenvolvimento das tarefas." },
+        { "letter": "D", "text": "a equipe seja ajudada pelo scrum master a revelar problemas em potencial o mais cedo possível, a fim de que o incremento seja entregue." },
+        { "letter": "E", "text": "a equipe debata o que deu certo na sprint, o que pode melhorar, e qual pode ser o comprometimento de melhora da equipe para a próxima sprint." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 25,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A modelagem ER prevê a descrição dos dados, os seus relacionamentos ou os aspectos de informação de um domínio de conhecimento. Considerando o diagrama ER abaixo, assinale a única alternativa correta.",
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-65-2022-analista-ti/assets/q49-diagrama-er.png",
+          "alt": "Diagrama Entidade-Relacionamento com as entidades EMPREGADO, DEPENDENTE e DEPARTAMENTO, relacionamento recursivo gerencia em EMPREGADO, relacionamento possui (1,1) para (0,N) com DEPENDENTE e relacionamento atua (1,N) para (0,N) com DEPARTAMENTO."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Uma entidade EMPREGADO é fraca e apresenta um autorrelacionamento." },
+        { "letter": "B", "text": "Uma instância da entidade EMPREGADO pode existir sem possuir um dependente associado." },
+        { "letter": "C", "text": "Um autorrelacionamento entre as entidades EMPREGADO e DEPARTAMENTO é possível." },
+        { "letter": "D", "text": "Uma ou múltiplas instâncias de EMPREGADO atuam em uma ou múltiplas instâncias de DEPARTAMENTO." },
+        { "letter": "E", "text": "Uma entidade EMPREGADO gerencia apenas um EMPREGADO e atua em pelo menos um DEPARTAMENTO." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista de requisitos está alocado na etapa de descoberta dos requisitos de um novo sistema. Para tal, ele terá acesso aos futuros usuários desse sistema, bem como acompanhará a rotina diária desses usuários. Esse cenário indica que para descoberta de requisitos, o analista deve considerar a aplicação das técnicas de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "entrevistas e revisões." },
+        { "letter": "B", "text": "etnografia e revisões." },
+        { "letter": "C", "text": "entrevistas e etnografia." },
+        { "letter": "D", "text": "revisões e código limpo." },
+        { "letter": "E", "text": "entrevistas e código limpo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um time de desenvolvimento identificou que, ao final de cada sprint semanal, os artefatos de software trabalhados encontram-se frequentemente dessincronizados, gerando retrabalho de programação. Nesse sentido, uma recomendação para esse time seria adotar a prática ágil de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "histórias do usuário." },
+        { "letter": "B", "text": "integração contínua." },
+        { "letter": "C", "text": "jogo do planejamento." },
+        { "letter": "D", "text": "programação em pares." },
+        { "letter": "E", "text": "desenvolvimento orientado a testes (TDD)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 26,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um diagrama de atividades da UML (Unified Modeling Language), um analista precisa indicar a execução em paralelo de três ações, gerando três fluxos de controle distintos. Após a realização das três ações, a atividade deverá voltar a apresentar um fluxo único. Para representar este comportamento, o analista deverá fazer uso de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "barra de junção e raia." },
+        { "letter": "B", "text": "ponto de ramificação e barra de junção." },
+        { "letter": "C", "text": "barra de bifurcação e barra de junção." },
+        { "letter": "D", "text": "ponto de ramificação e ponto de união." },
+        { "letter": "E", "text": "barra de bifurcação e raia." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre os algoritmos para ordenação de dados, é correto afirmar que o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "heapsort é considerado um algoritmo estável, fundamentado na estratégia de divisão e conquista." },
+        { "letter": "B", "text": "mergesort é considerado um algoritmo instável, apresentando uma complexidade de O(n²) comparações no melhor caso." },
+        { "letter": "C", "text": "bubblesort é considerado um algoritmo estável, apresentando uma complexidade de O(n²) comparações no pior caso." },
+        { "letter": "D", "text": "insertion sort é considerado um algoritmo instável, apresentando uma complexidade de O(n) comparações no pior caso." },
+        { "letter": "E", "text": "quicksort é considerado um algoritmo estável, fundamentado em uma estratégia de inserção de dados em lista." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre o uso de quadros de interação em diagramas da UML, podemos afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um quadro de interação do tipo loop indica que o fluxo de controle inserido no quadro é iterativo." },
+        { "letter": "B", "text": "um quadro de interação do tipo alt deve ser especificado para cada diagrama de sequência elaborado." },
+        { "letter": "C", "text": "um quadro de interação do tipo opt indica um conjunto de fluxos alternativos a determinado fluxo de controle." },
+        { "letter": "D", "text": "um quadro de interação do tipo extend tem como objetivo principal representar a interação dos atores com o sistema." },
+        { "letter": "E", "text": "um quadro de interação do tipo ref indica que o fluxo de controle inserido no quadro corresponde a um tratamento de exceção." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 27,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na análise da profundidade média de um nó em uma árvore de pesquisa binária construída aleatoriamente com n nós, temos como resultado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O (lg n)" },
+        { "letter": "B", "text": "O (n lg n)" },
+        { "letter": "C", "text": "1 + (n lg n)" },
+        { "letter": "D", "text": "1 + O (lg n)" },
+        { "letter": "E", "text": "1 + O (lg n/(1+n))" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a implementação das associações entre as classes de um sistema de software orientado a objetos, pode-se afirmar que para implementar uma associação do",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tipo 1:N entre as classes A e B, é definido um atributo do tipo B na classe A e um atributo do tipo A na classe B." },
+        { "letter": "B", "text": "tipo 1:1 com navegabilidade unidirecional da classe A para a classe B, é definido um atributo do tipo B na classe A." },
+        { "letter": "C", "text": "tipo N:M entre as classes A e B, é definido um atributo do tipo A na classe B e um atributo do tipo B na classe A." },
+        { "letter": "D", "text": "tipo 1:1 com navegabilidade unidirecional da classe A para a classe B, é definida uma coleção de objetos a partir da classe A." },
+        { "letter": "E", "text": "tipo 1:1 com navegabilidade bidirecional entre as classes A e B, é definido uma coleção de objetos a partir de uma classe parametrizada." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere uma tabela de nome Pessoa, composta pelas colunas id (bigint) e nome (character varying). Uma instrução de SELECT correta, considerando a sintaxe empregada no PostgreSQL, é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SELECT tb.id FROM pessoa tb GROUP BY tb.nome;" },
+        { "letter": "B", "text": "SELECT tb.id FROM pessoa WHERE tb.id>2 GROUP BY tb.id;" },
+        { "letter": "C", "text": "SELECT tb.id,tb.nome FROM pessoa tb ORDER BY tb.nome,tb.id;" },
+        { "letter": "D", "text": "SELECT * FROM pessoa tb GROUP BY tb.nome ORDER BY tb.id;" },
+        { "letter": "E", "text": "SELECT * FROM pessoa tb WHERE tb.id= \"1\" ORDER BY tb.nome;" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 28,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista deseja construir uma consulta SQL que retorne exclusivamente os dados relacionados das tabelas A e B, com base na correspondência da chave primária da tabela A, com a chave estrangeira da tabela B que referencia A. Nesse caso, o analista deverá construir uma consulta SQL, adotando a seguinte cláusula:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "LEFT JOIN" },
+        { "letter": "B", "text": "INNER JOIN" },
+        { "letter": "C", "text": "RIGHT JOIN" },
+        { "letter": "D", "text": "CROSS JOIN" },
+        { "letter": "E", "text": "OUTER JOIN" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um programa Python, foi declarada uma variável do seguinte modo: frase=\"João da Silva é casado e mora numa casa. A casa do casal é bonita\" . Em seguida, foi declarada a seguinte instrução: print(type(frase.find(\"casa\",43,56))). O resultado exibido da execução desta instrução é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "43" },
+        { "letter": "B", "text": "casa" },
+        { "letter": "C", "text": "<class 'int'>" },
+        { "letter": "D", "text": "<class 'str'>" },
+        { "letter": "E", "text": "casa do casal" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 29,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre testes de software, é correto afirmar que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a partição por equivalência é uma técnica que contribui para a identificação dos casos de teste de um sistema." },
+        { "letter": "B", "text": "os testes de sistema são realizados de modo automatizado e visam verificar cada método de um sistema isoladamente." },
+        { "letter": "C", "text": "a análise do valor limite visa identificar a quantidade máxima de testes que poderão ser cobertos por um plano de testes." },
+        { "letter": "D", "text": "os testes de integração são realizados pelos usuários finais e visam verificar cada componente de um sistema isoladamente." },
+        { "letter": "E", "text": "os testes de aceitação são realizados pelos analistas e visam verificar se a interface do componente se comporta de acordo com sua especificação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

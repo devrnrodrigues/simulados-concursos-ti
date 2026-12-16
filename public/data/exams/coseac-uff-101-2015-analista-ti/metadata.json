@@ -1,0 +1,135 @@
+{
+  "id": "coseac-uff-101-2015-analista-ti",
+  "title": "UFF - Analista de Tecnologia da Informação (E-103)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "E-103",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 3.666,54",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital UFF nº 101/2015, Subitem 2.2.2",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 3,
+      "details": "2 Ampla Concorrência · 0 PcD · 1 Negros",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 101/2015, Subitem 3.1, Analista de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas informatizados: estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; realizar levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
+    "Administrar ambientes informatizados: monitorar performance do sistema; administrar recursos de rede, ambiente operacional e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",
+    "Prestar suporte técnico ao usuário: orientar áreas de apoio; consultar documentação técnica; consultar fontes alternativas de informações; simular problema em ambiente controlado; acionar suporte de terceiros; instalar e configurar software e hardware.",
+    "Treinar usuário: consultar referências bibliográficas; preparar conteúdo programático, material didático e instrumentos para avaliação de treinamento; determinar recursos audiovisuais, hardware e software; configurar ambiente de treinamento; ministrar treinamento.",
+    "Elaborar documentação para ambientes informatizados: descrever processos; desenhar diagrama de fluxos de informações; elaborar dicionário de dados, manuais do sistema e relatórios técnicos; emitir pareceres técnicos; inventariar software e hardware; documentar estrutura da rede, níveis de serviços, capacidade e performance e soluções disponíveis; divulgar documentação; elaborar estudos de viabilidade técnica e econômica e especificação técnica.",
+    "Estabelecer padrões para ambientes informatizados: estabelecer padrão de hardware e software; criar normas de segurança; definir requisitos técnicos para contratação de produtos e serviços; padronizar nomenclatura; instituir padrão de interface com usuário; divulgar utilização de novos padrões; definir metodologias a serem adotadas; especificar procedimentos para recuperação de ambiente operacional.",
+    "Coordenar projetos em ambientes informatizados: administrar recursos internos e externos; acompanhar a execução do projeto; realizar revisões técnicas; avaliar a qualidade de produtos gerados; validar produtos junto a usuários em cada etapa.",
+    "Oferecer soluções para ambientes informatizados: propor mudanças de processos e funções; prestar consultoria técnica; identificar necessidade do usuário; avaliar proposta de fornecedores; negociar alternativas de solução com usuário; adequar soluções a necessidade do usuário; negociar com fornecedor; demonstrar alternativas de solução; propor adoção de novos métodos e técnicas; organizar fóruns de discussão.",
+    "Pesquisar tecnologias em informática: pesquisar padrões, técnicas e ferramentas disponíveis no mercado; identificar fornecedores; solicitar demonstrações de produto; avaliar novas tecnologias por meio de visitas técnicas; construir plataforma de testes; analisar funcionalidade do produto; comparar alternativas tecnológicas; participar de eventos para qualificação profissional.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade, associadas ao ambiente organizacional."
+  ],
+  "notice": "101/2015",
+  "noticeYear": 2015,
+  "examYear": 2015,
+  "noticePublishedAt": "2015-04-14",
+  "examAppliedAt": "2015-06-14",
+  "durationMinutes": 270,
+  "objectiveCount": 60,
+  "discursiveCount": 1,
+  "discursiveMaxScore": 100,
+  "annulledQuestions": [
+    20
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 60,
+      "questionCount": 40,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto de Língua Portuguesa (Renato Janine Ribeiro)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "text": "1 (...) a democracia moderna, regime que admite conflitos, também gera um certo teor de conflito que poderia não existir. Quando um cargo é colocado em disputa, no âmbito público, aparecem candidatos. Ora, não é óbvio que sempre haja divergências, justificando candidaturas opostas. Mas é o que acontece. E, desde que os partidos foram considerados pilares da democracia representativa, a tendência deles é se diferenciarem, oporem-se. Então, a democracia não se limita a retratar divergências existentes na sociedade: ela aprofunda algumas, acentua-as, até mesmo as agrava.\n\n2 Crítica parecida, por sinal, foi feita por sucessivos inimigos da \"democracia dos partidos\", que é a principal forma moderna de democracia, desde os totalitários até o presidente francês de Gaulle e pensadores marxistas não autoritários. Mas o regime democrático também cumpre um papel mais reconhecido, mais alardeado, que é a menina dos olhos de quem o defende: ele aceita um teor de conflito na sociedade. Admite como normal que haja tensões entre pessoas ou grupos. Pela primeira vez na história do mundo, desobriga os humanos de viver num todo harmônico, equilibrado. Porque a harmonia é uma empulhação. Na Ásia, o discurso confuciano, assentado na ideia de que a sociedade se organiza como uma família, leva a entender a discórdia como traição. No Ocidente, a comparação do Estado a um corpo harmônico e saudável autorizou considerar o divergente um membro gangrenado ou doente, que deve ser amputado. Quem não obedece ao amor do príncipe não é apenas um divergente, uma pessoa livre para pensar de outra forma: é um traidor, um ingrato, um infame.\n\n3 Diante dessa representação hipócrita das relações sociais como amorosas e da conversão do amor em autoritarismo, porque quem não retribui o amor do ditador obedecendo-lhe em todas as coisas atrai o castigo, a democracia simplesmente deixa as coisas acontecerem. Discorda? É um direito seu. Haverá regras para dizer a discordância e, mesmo, submetê-las ao voto. A democracia cria procedimentos para garantir o direito de oposição, que também reduzem o teor dos confrontos.\n\n4 Isso quer dizer que o conflito político não pode ser excessivo, e geralmente não o é. Primeiro, porque a política é a substituição da guerra. Em vez de armas, brigamos com votos. Eles não matam. O adversário não é inimigo. Não está em jogo, ao contrário do que pretendia Carl Schmidt, a extinção do outro. Pelo menos não se quer sua eliminação física, como na guerra, como com o inimigo. Segundo, porque a política se dá com palavras, que manejam emoções que se expressam no voto. Lembremos o que é \"voto\": o significado deste termo se vê em \"votos de felicidade\" ou de \"feliz ano-novo\". Votos são desejos. Expressamos nosso desejo em palavras, as do debate político, elaborando a decisão de votar em Fulano ou Beltrano.\n\n5 Assim, a democracia representativa de partidos gera necessariamente conflitos, mas não os deixa transbordar para a forma bélica. Ela exige um certo teor de conflito, mas não excessivo. Não vive sem conflitos, mas morre se o conflito se exacerbar.\n\n(RIBEIRO, Renato Janine. Rev. Filosofia: set., 2014, p. 82.)"
+    }
+  ],
+  "sources": {
+    "examFile": "UFF-Edital-101-2015-AnalistaTecnologiaIinformacao.pdf",
+    "answerKeyFile": "UFF-Edital-101-2015-GabaritoAlterado-AnalistaTecnologiaIinformacao.pdf",
+    "noticeFile": "UFF-Edital-101-2015-Tecnico-Administrativos.pdf",
+    "answerKeyRoleIdentifier": "Cargo: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 100,
+    "discursiveCorrectionRule": "A prova de Redação (100 pontos, mínimo maior que zero) é corrigida para os candidatos habilitados nas Partes I, II e III classificados na proporção de 10 candidatos por vaga de cada cargo/área por município (considerando empates na última colocação). Nota Final: NF = (2 * (P1 + P2 + P3) + PR) / 3.",
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos completos até o último dia de inscrição (Lei nº 10.741/2003, art. 27, parágrafo único)",
+      "Maior número de pontos em Conhecimentos Específicos",
+      "Maior número de pontos em Redação",
+      "Maior número de pontos em Língua Portuguesa",
+      "Maior número de pontos em Noções Básicas de Administração Pública",
+      "Candidato de mais idade"
+    ],
+    "notes": "Pontuação das Partes I, II e III totaliza 100 pontos: Língua Portuguesa (10 questões x 1 pt, mínimo 5), Noções Básicas de Administração Pública (10 questões x 1 pt, mínimo 5) e Conhecimentos Específicos (40 questões x 2 pts, mínimo 40). Questão 20 anulada e questão 25 alterada de D para A conforme gabarito oficial definitivo.",
+    "sourcePages": "Edital pp. 2, 7-8, 24, 27-28, 30-32, 39; Gabarito Definitivo p. 1"
+  }
+}

@@ -1,0 +1,1320 @@
+{
+  "examId": "coseac-uff-216-2018-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Considerando-se a organização do texto, a autora utiliza",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os tempos do presente, na maior parte, aproximando-se dos fatos, como se tivesse recorrido a uma câmara de zoom, e aumentando, portanto, a tensão narrativa." },
+        { "letter": "B", "text": "um narrador onisciente, em 3ª pessoa, na maior parte do texto, tendo em vista que revela ao leitor uma visão mais aproximada da narrativa, com detalhes da relação de um cão com o seu dono." },
+        { "letter": "C", "text": "um narrador em 1ª pessoa, a que corresponde o papel de personagem e a não onisciência da narrativa, como fica claro na passagem \"Mas eu avisei que o tempo era de guerra\" (linha 14)." },
+        { "letter": "D", "text": "o tipo textual descritivo, predominantemente, com o objetivo de qualificar, nomear e situar os seres do mundo, sob um ponto de vista estático, como se verifica na passagem \"Foi na França, durante a Segunda Grande Guerra\" (linhas 1-2)." },
+        { "letter": "E", "text": "o discurso direto, predominantemente, como é possível verificar na passagem: \"As pessoas estranhavam, mas quem esse cachorro está esperando?\" (linhas 37-38)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra \"disciplina\" presente no título do texto faz referência",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ao relógio preso à pata do cachorro." },
+        { "letter": "B", "text": "à pontualidade dos animais domésticos." },
+        { "letter": "C", "text": "à fidelidade de um cachorro a seu dono." },
+        { "letter": "D", "text": "ao amor que existe entre o cão e o jovem." },
+        { "letter": "E", "text": "à atitude das pessoas de irem todos os dias ao trabalho." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A partir da leitura da passagem \"Então, disciplinadamente, como se tivesse um relógio preso à pata (...)\" (linhas 22-23), é possível inferir que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o cachorro, assim que anoitecia, voltava para casa e levava sua vida normal de cachorro, até chegar o dia seguinte quando o dono retornava." },
+        { "letter": "B", "text": "o cachorro tinha um relógio preso ao corpo para esperar o dono sempre no mesmo horário." },
+        { "letter": "C", "text": "os animais, apesar de irracionais, são muito espertos e conseguem saber reconhecer as horas." },
+        { "letter": "D", "text": "as pessoas da vila conheciam o cachorro e faziam-lhe festinhas sempre no mesmo horário, para que ele soubesse a hora de esperar pelo dono." },
+        { "letter": "E", "text": "o cachorro sempre esperava seu dono no mesmo horário." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A passagem \"Uma tarde (era inverno), ele lá ficou, o focinho voltado para aquela direção.\" (linhas 38-39) revela que o cachorro",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "morreu esperando o dono." },
+        { "letter": "B", "text": "pressentia que o dono estava voltando." },
+        { "letter": "C", "text": "continuou a esperar pelo dono todos os dias, no mesmo horário." },
+        { "letter": "D", "text": "gostava de receber os afagos das pessoas que passavam por ele." },
+        { "letter": "E", "text": "não queria perder cada movimento do retorno de seu dono." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra \"festinhas\", no texto, significa uma",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pequena festa." },
+        { "letter": "B", "text": "reunião divertida." },
+        { "letter": "C", "text": "brincadeira alegre." },
+        { "letter": "D", "text": "reunião de cachorros." },
+        { "letter": "E", "text": "brincadeira sem importância." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A expressão \"aquela direção\" da passagem \"(...) o focinho voltado para aquela direção.\" (linha 39) refere-se",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "à esquina." },
+        { "letter": "B", "text": "à praça da vila." },
+        { "letter": "C", "text": "ao ponto de onde o jovem vinha." },
+        { "letter": "D", "text": "ao lugar onde aconteceu a guerra." },
+        { "letter": "E", "text": "à casa onde o jovem e o cão moravam." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O termo destacado em \"Casou-se **a noiva** com um primo\" (linha 32) exerce a função sintática de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sujeito." },
+        { "letter": "B", "text": "objeto direto." },
+        { "letter": "C", "text": "adjunto adnominal." },
+        { "letter": "D", "text": "complemento nominal." },
+        { "letter": "E", "text": "objeto indireto." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho \"... **acompanhava**-o com seu passinho saltitante de volta à casa\", a forma verbal destacada encontra-se no mesmo tempo verbal que a seguinte também sublinhada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Uma tarde (era inverno), ele lá **ficou**...\"" },
+        { "letter": "B", "text": "\"A vila inteira já **conhecia** o cachorro...\"" },
+        { "letter": "C", "text": "\"Pensa que o cachorro **deixou** de esperá-lo?\"" },
+        { "letter": "D", "text": "\"Os familiares **voltaram-se** para outros familiares.\"" },
+        { "letter": "E", "text": "\"(...) como se **tivesse** um relógio preso à pata (...)\"" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O trecho \"O jovem morreu num bombardeio, mas no pequeno coração do cachorro, não morreu a esperança.\" pode ser reescrito da seguinte forma, sem perda de sentido:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Como o jovem morreu num bombardeio, no pequeno coração do cachorro, não morreu a esperança." },
+        { "letter": "B", "text": "Já que o jovem morreu num bombardeio, no pequeno coração do cachorro, não morreu a esperança." },
+        { "letter": "C", "text": "O jovem morreu num bombardeio, portanto no pequeno coração do cachorro, não morreu a esperança." },
+        { "letter": "D", "text": "O jovem morreu num bombardeio, embora no pequeno coração do cachorro, não tenha morrido a esperança." },
+        { "letter": "E", "text": "O jovem morreu num bombardeio, entretanto no pequeno coração do cachorro, não morreu a esperança." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho \"Só o cachorro já velhíssimo (era jovem quando o jovem partiu) continuou a esperá-lo na sua esquina\", as duas ocorrências do termo \"jovem\" exercem, respectivamente, as funções sintáticas de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "predicativo e sujeito." },
+        { "letter": "B", "text": "sujeito e objeto direto." },
+        { "letter": "C", "text": "objeto direto e predicativo." },
+        { "letter": "D", "text": "sujeito e adjunto adnominal." },
+        { "letter": "E", "text": "adjunto adnominal e objeto direto." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "É correto afirmar que o Texto 2",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "elenca vários benefícios entre o ser humano e os animais, dentre eles, a diminuição da pressão arterial em pessoas propensas à hipertensão." },
+        { "letter": "B", "text": "defende que os animais são solitários e, por isso, precisam da companhia dos humanos." },
+        { "letter": "C", "text": "contextualiza o Texto 1, ao asseverar que os animais domésticos evitam casos de depressão entre humanos." },
+        { "letter": "D", "text": "vai de encontro ao tema do Texto 1, ao considerar que há efeitos terapêuticos na relação entre seres humanos e animais." },
+        { "letter": "E", "text": "ratifica que é possível uma relação de amizade entre animal e ser humano." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Sob ponto de vista da Morfologia, a palavra formada pelo mesmo processo de formação do termo \"tratamento\" é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ajuda." },
+        { "letter": "B", "text": "cerebral." },
+        { "letter": "C", "text": "hipertenso." },
+        { "letter": "D", "text": "autoestima." },
+        { "letter": "E", "text": "estresse" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Dentre as ocorrências da palavra \"que\", em destaque nos trechos a seguir, todas são classificadas como pronome relativo, EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) ficaram claros os benefícios **que** são gerados nessa interação.\"" },
+        { "letter": "B", "text": "\"(...) pesquisas **que** demonstrem a importância dos animais de estimação para a qualidade de vida das pessoas.\"" },
+        { "letter": "C", "text": "\"(...) foi criada a Terapia Assistida por Animais, **que** pode ser aplicada em diferentes casos médicos, com grandes melhorias para os pacientes.\"" },
+        { "letter": "D", "text": "\"(...) ficou comprovado **que**, em geral, as famílias que têm animais de estimação gastam menos com remédios.\"" },
+        { "letter": "E", "text": "\"(...) ficou comprovado que, em geral, as famílias **que** têm animais de estimação gastam menos com remédios.\"" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "No trecho \"Além disso, foi criada a Terapia Assistida por Animais, **que** pode ser aplicada em diferentes casos médicos, com grandes melhorias para os pacientes\", a palavra sublinhada pode ser substituída por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "onde." },
+        { "letter": "B", "text": "cuja." },
+        { "letter": "C", "text": "aonde." },
+        { "letter": "D", "text": "a qual." },
+        { "letter": "E", "text": "na qual." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "As palavras \"pesquisa\", \"capaz\" e \"social\", ao serem flexionadas em número, passam por processos ligeiramente diferentes. Outras formas nominais flexionadas da mesma maneira são, respectivamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"cerebral\", \"ser\" e \"vida\"." },
+        { "letter": "B", "text": "\"vida\", \"ser\" e \"animal\"." },
+        { "letter": "C", "text": "\"cão\", \"paciente\" e \"animal\"." },
+        { "letter": "D", "text": "\"cão\", \"cerebral\" e \"paciente\"." },
+        { "letter": "E", "text": "\"paciente\", \"vida\" e \"cão\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O ato de orçar dentro do serviço público é caracterizado pelo programa de trabalho, que define qualitativamente a programação orçamentária e deve responder, de maneira clara e objetiva, às perguntas clássicas que caracterizam esse ato. Sendo assim, dentro da programação qualitativa, no bloco da estrutura Classificação por Esfera, item da estrutura Esfera Orçamentária, a pergunta clássica a ser respondida é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "quem é o responsável por fazer?" },
+        { "letter": "B", "text": "em que áreas de despesa a ação governamental será realizada?" },
+        { "letter": "C", "text": "qual é o tema da política pública?" },
+        { "letter": "D", "text": "o que será entregue pela política pública?" },
+        { "letter": "E", "text": "em qual orçamento?" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A estimativa do montante necessário para o desenvolvimento da ação orçamentária, no Orçamento Público, é uma atribuição da dimensão:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "do capital." },
+        { "letter": "B", "text": "física." },
+        { "letter": "C", "text": "financeira." },
+        { "letter": "D", "text": "patrimonial." },
+        { "letter": "E", "text": "contábil." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a classificação funcional da despesa, o maior nível de agregação das diversas áreas de atuação do setor público e que reflete a competência institucional do órgão, como, por exemplo, cultura, educação, saúde, defesa, que guarda relação com os respectivos Ministérios, é a definição de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "esfera." },
+        { "letter": "B", "text": "programa." },
+        { "letter": "C", "text": "ação." },
+        { "letter": "D", "text": "função." },
+        { "letter": "E", "text": "elemento de despesa." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "É da iniciativa do Poder Executivo a Lei Orçamentária Anual que compreenderá os orçamentos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fiscal, de investimento e da seguridade social." },
+        { "letter": "B", "text": "de outras despesas correntes e de capital." },
+        { "letter": "C", "text": "de pessoal, outras despesas correntes e de capital." },
+        { "letter": "D", "text": "federal, estadual e municipal." },
+        { "letter": "E", "text": "monetário e econômico." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Universidade Federal Fluminense - UFF, no seu orçamento anual, tem fixadas as despesas com aquisição de auxílio-alimentação e auxílio-transporte que, no Grupo de Natureza de Despesas (GND), são classificadas como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pessoal e encargos sociais." },
+        { "letter": "B", "text": "outras despesas correntes." },
+        { "letter": "C", "text": "investimentos." },
+        { "letter": "D", "text": "inversões financeiras." },
+        { "letter": "E", "text": "vantagens e direitos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei de Diretrizes Orçamentárias (LDO) apresentará a orientação para a elaboração da Lei Orçamentária Anual (LOA), mas suas faculdades vão além dessa orientação. A seguir estão elencadas algumas outras atribuições da LDO, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dispor sobre as alterações na legislação tributária." },
+        { "letter": "B", "text": "expressar as metas da administração pública federal." },
+        { "letter": "C", "text": "estabelecer a estrutura e organização dos órgãos públicos." },
+        { "letter": "D", "text": "estabelecer a política de aplicação das agências financeiras oficiais de fomento." },
+        { "letter": "E", "text": "expressar as prioridades da administração pública federal." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada poder. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "do Ministério Público Federal." },
+        { "letter": "B", "text": "do Tribunal de Contas da União." },
+        { "letter": "C", "text": "do Supremo Tribunal de Justiça." },
+        { "letter": "D", "text": "da Controladoria Geral da União." },
+        { "letter": "E", "text": "da Secretaria de Orçamento e Finanças." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O Ministério Público (MP) é uma instituição permanente, essencial à função jurisdicional do Estado. Os princípios institucionais do MP são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a unidade, a indivisibilidade e a independência funcional." },
+        { "letter": "B", "text": "a pluralidade, a divisibilidade e a dependência." },
+        { "letter": "C", "text": "a liberdade, a igualdade e a fraternidade." },
+        { "letter": "D", "text": "a universalidade, a exclusividade e a periodicidade." },
+        { "letter": "E", "text": "a responsabilidade, a eficiência e a eficácia." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com o princípio orçamentário da periodicidade, o período de tempo ao qual se referem a previsão das receitas e a fixação das despesas é denominado de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ano civil." },
+        { "letter": "B", "text": "intervalo orçamentário e financeiro." },
+        { "letter": "C", "text": "ano orçamentário." },
+        { "letter": "D", "text": "exercício financeiro." },
+        { "letter": "E", "text": "período contábil." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A etapa da receita orçamentária que, além de ser base para se estimarem as necessidades de financiamento do governo, antecede a fixação do montante de despesas que irá constar nas leis de orçamento, consiste na etapa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "da arrecadação." },
+        { "letter": "B", "text": "do recolhimento." },
+        { "letter": "C", "text": "da execução." },
+        { "letter": "D", "text": "do lançamento." },
+        { "letter": "E", "text": "da previsão." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "As receitas do Governo Federal podem ser divididas em primárias e financeiras de acordo com a classificação por identificador de resultado primário. As receitas primárias advêm dos tributos, das contribuições sociais, das concessões, dos dividendos recebidos pela União, doações e convênios e outras receitas primárias. Esse tipo de receita refere-se, predominantemente, às:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "receitas de capital." },
+        { "letter": "B", "text": "receitas correntes." },
+        { "letter": "C", "text": "transferências de capital." },
+        { "letter": "D", "text": "operações de crédito." },
+        { "letter": "E", "text": "receitas de capital intraorçamentárias." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "É permitida, de acordo com a legislação, para as despesas contratuais e outras, sujeitas a parcelamento, a emissão de empenho do tipo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "global." },
+        { "letter": "B", "text": "estimativo." },
+        { "letter": "C", "text": "ordinário." },
+        { "letter": "D", "text": "simples." },
+        { "letter": "E", "text": "desmembrado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Na codificação: 3.3.90.18.00, pode-se identificar uma determinada classificação da despesa por natureza, sendo sua identificação pelos dígitos e seus correspondentes níveis. O 1° digito identifica a Categoria Econômica, o 2° digito identifica o Grupo de Despesa, o 3° e 4° dígitos identificam a Modalidade de Aplicação, o 7° e 8° dígitos identificam o Subelemento da Despesa. O 5° e 6° dígitos são responsáveis por indicar o nível de despesa denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "função da despesa." },
+        { "letter": "B", "text": "aplicação da despesa." },
+        { "letter": "C", "text": "elemento de despesa." },
+        { "letter": "D", "text": "execução da despesa." },
+        { "letter": "E", "text": "fonte da despesa." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Receitas públicas, em sentido amplo, são ingressos de recursos financeiros nos cofres públicos, que se desdobram em receitas orçamentárias, quando representam disponibilidades de recursos financeiros para o erário, e ingressos extraorçamentários, quando representam:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "receitas de serviços." },
+        { "letter": "B", "text": "transferências correntes." },
+        { "letter": "C", "text": "contribuições." },
+        { "letter": "D", "text": "receitas correntes intraorçamentárias." },
+        { "letter": "E", "text": "apenas entradas compensatórias." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a Lei 4.320/64, o ato da repartição competente verificar a procedência do crédito fiscal e a pessoa que lhe é devedora, e inscrever o débito desta, é a definição para o estágio da receita pública denominado de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "recolhimento" },
+        { "letter": "B", "text": "recebimento." },
+        { "letter": "C", "text": "previsão" },
+        { "letter": "D", "text": "lançamento." },
+        { "letter": "E", "text": "arrecadação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos projetos, quando o time quebra o produto em vários pedaços menores, trabalhando e entregando uma parte de cada vez, sem se preocupar com agilidade, e somente quando esta parte estiver pronta o time parte para outro pedaço, iniciando uma nova fase, constata-se um ciclo de vida:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "preditivo." },
+        { "letter": "B", "text": "iterativo e incremental." },
+        { "letter": "C", "text": "adaptativo." },
+        { "letter": "D", "text": "RUP." },
+        { "letter": "E", "text": "cascata." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos métodos ágeis, o responsável por garantir que a equipe está aderindo aos valores do Scrum é representado por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "product owner." },
+        { "letter": "B", "text": "time." },
+        { "letter": "C", "text": "scrum master." },
+        { "letter": "D", "text": "gerente de projetos." },
+        { "letter": "E", "text": "stakeholders." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos conceitos utilizados no Scrum. Estabeleça a correta correspondência com seus significados, conforme apresentado na Coluna II:\n\nColuna I\n1 Sprint\n2 Backlog\n3 Time Boxed\n4 Artefato não oficial\n5 Kanban\n\nColuna II\n( ) principal artefato do Scrum\n( ) eventos com duração fixa no Scrum\n( ) iteração e um evento com duração fixa\n( ) quadro que compõe o painel de controle do time\n( ) burndown\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2, 1, 5, 4 e 3." },
+        { "letter": "B", "text": "4, 2, 3, 5 e 1." },
+        { "letter": "C", "text": "1, 2, 4, 5 e 3." },
+        { "letter": "D", "text": "4, 5, 3, 2 e 1." },
+        { "letter": "E", "text": "2, 3, 1, 5 e 4." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Existem várias formas de estimar custos em projetos. As mais utilizadas são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "paramétrica, bottom-up e estimativa de três pontos." },
+        { "letter": "B", "text": "análise de reservas, paramétrica e valor monetário esperado." },
+        { "letter": "C", "text": "estimativa análoga, valor monetário esperado e análise de reservas." },
+        { "letter": "D", "text": "bottom-up, análise de reservas e análise de sensibilidade." },
+        { "letter": "E", "text": "análise de sensibilidade, estimativa de três pontos e análise de contingência." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No hardware dos microcomputadores, é um padrão com transmissão de dados em paralelo e um padrão com transmissão de dados serial, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "USB e SAS." },
+        { "letter": "B", "text": "PCI e USB." },
+        { "letter": "C", "text": "SAS e PCI." },
+        { "letter": "D", "text": "SCSI e SAS." },
+        { "letter": "E", "text": "Firewire e SCSI." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As fitas DLT e DAT são exemplos de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "memórias RAM estáticas de alta velocidade." },
+        { "letter": "B", "text": "BIOS." },
+        { "letter": "C", "text": "memórias EPROM com apagamento por UV." },
+        { "letter": "D", "text": "discos óticos que permitem leitura e gravação." },
+        { "letter": "E", "text": "memórias com acesso sequencial." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de licenças ou direitos de permissão relacionados com softwares proprietários:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "freeware e shareware." },
+        { "letter": "B", "text": "copyleft e open source." },
+        { "letter": "C", "text": "software livre e copyright." },
+        { "letter": "D", "text": "copyright e opensource." },
+        { "letter": "E", "text": "freeware e software livre." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características dos discos rígidos SSD as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "utilizar memória flash." },
+        { "letter": "B", "text": "poder ser conectado a uma porta SATA." },
+        { "letter": "C", "text": "possuir baixo consumo de energia." },
+        { "letter": "D", "text": "poder ser conectado a uma porta IDE." },
+        { "letter": "E", "text": "possuir pouca durabilidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O RSS e o Skype são serviços, respectivamente, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "E-mail e Feeds." },
+        { "letter": "B", "text": "FTP e videoconferência." },
+        { "letter": "C", "text": "Feeds e VoIP." },
+        { "letter": "D", "text": "Mashups e chat." },
+        { "letter": "E", "text": "ADSL e Streamer." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos modelos de processos de software, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\nI O modelo de desenvolvimento orientado a reuso tem a vantagem da redução de riscos e de custos.\nII O modelo de desenvolvimento incremental possui a vantagem da facilidade de mapear os requisitos dos clientes dentro de incrementos de tamanho correto.\nIII O modelo em cascata deve ser utilizado somente quando os requisitos forem bem compreendidos.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e V." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dos endereços IP seguintes, aquele que representa um endereço de broadcast da rede é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "127.0.0.1" },
+        { "letter": "B", "text": "10.0.40.290" },
+        { "letter": "C", "text": "192.168.0.0." },
+        { "letter": "D", "text": "200.151.14.152." },
+        { "letter": "E", "text": "192.168.0.255." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A principal razão para a substituição do IPv4 pelo IPv6 é a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possibilidade de utilização na intranet." },
+        { "letter": "B", "text": "escassez de endereços IP." },
+        { "letter": "C", "text": "utilização no IPv6 de notação decimal." },
+        { "letter": "D", "text": "utilização de criptografia de dados." },
+        { "letter": "E", "text": "possibilidade de transmissão de VoIP." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na criptografia simétrica a mensagem é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "decodificada com a chave pública da origem." },
+        { "letter": "B", "text": "codificada com a chave privada do destinatário." },
+        { "letter": "C", "text": "codificada com a chave pública do destinatário." },
+        { "letter": "D", "text": "decodificada com a chave privada da origem." },
+        { "letter": "E", "text": "codificada e decodificada com uma única chave." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A técnica que é utilizada na engenharia reversa da criptografia é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "esteganografia." },
+        { "letter": "B", "text": "biometria." },
+        { "letter": "C", "text": "criptoanálise." },
+        { "letter": "D", "text": "RAID." },
+        { "letter": "E", "text": "infraestrutura de chaves públicas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São mecanismos de ataque ou vulnerabilidades presentes na internet:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "spoofing, phishing e negação de serviço." },
+        { "letter": "B", "text": "captchas, engenharia social e phishing." },
+        { "letter": "C", "text": "rootkits, captchas e adwares." },
+        { "letter": "D", "text": "adwares, spywares e captchas." },
+        { "letter": "E", "text": "spywares, firewall e pharming." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de validação de software, quando os componentes individuais são avaliados para garantir que eles possam operar corretamente, sendo testados independentemente, isto é, sem a presença de outros componentes do sistema, isto é conhecido como teste de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "módulo." },
+        { "letter": "B", "text": "aceitação." },
+        { "letter": "C", "text": "subsistema." },
+        { "letter": "D", "text": "unidade." },
+        { "letter": "E", "text": "sistema." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A portabilidade e a confiabilidade são tipos de requisitos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "externos." },
+        { "letter": "B", "text": "de eficiência." },
+        { "letter": "C", "text": "legais." },
+        { "letter": "D", "text": "do produto." },
+        { "letter": "E", "text": "organizacionais." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O tempo médio para falhar e o tempo de resposta ao usuário, são exemplos de métricas utilizadas para mensurar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "robustez e confiabilidade." },
+        { "letter": "B", "text": "facilidade de uso e portabilidade." },
+        { "letter": "C", "text": "confiabilidade e robustez." },
+        { "letter": "D", "text": "robustez e portabilidade." },
+        { "letter": "E", "text": "confiabilidade e velocidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A especificação formal de software permite descrever os requisitos operacionalmente com o uso de uma linguagem conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DML." },
+        { "letter": "B", "text": "PDL." },
+        { "letter": "C", "text": "DDL." },
+        { "letter": "D", "text": "DCL." },
+        { "letter": "E", "text": "SQL." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O processo de engenharia de requisitos pode ser realizado por duas abordagens. São elas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cenários de eventos e casos de uso." },
+        { "letter": "B", "text": "etnografia e depuração." },
+        { "letter": "C", "text": "revisões de requisitos e casos de uso." },
+        { "letter": "D", "text": "técnicas algébricas de especificação formal e etnografia." },
+        { "letter": "E", "text": "prototipação e testes de caixa preta." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São ferramentas de gerenciamento de requisitos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "HOOD e DOORS." },
+        { "letter": "B", "text": "DOORS e Requisite PRO." },
+        { "letter": "C", "text": "UML e Requisite PRO." },
+        { "letter": "D", "text": "SPICE e Eclipse." },
+        { "letter": "E", "text": "SCCS e HOOD." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na engenharia de software, os diagramas de classe são exemplos de modelo de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "processamento de dados." },
+        { "letter": "B", "text": "composição." },
+        { "letter": "C", "text": "arquitetura." },
+        { "letter": "D", "text": "classificação." },
+        { "letter": "E", "text": "estímulo-resposta." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na modelagem de sistema, a modelagem de dados é realizada pela técnica:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "UML." },
+        { "letter": "B", "text": "ERA." },
+        { "letter": "C", "text": "CASE." },
+        { "letter": "D", "text": "JAD." },
+        { "letter": "E", "text": "CORBA." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São técnicas utilizadas na prototipação evolucionária:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAD e JAD." },
+        { "letter": "B", "text": "DCOM e CORBA." },
+        { "letter": "C", "text": "OLE e CGI." },
+        { "letter": "D", "text": "SQL e DML." },
+        { "letter": "E", "text": "PDCA e RAID." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de desenvolvimento de uma especificação, a definição de nomes das operações e a descrição das condições para a veracidade das distintas combinações entre as operações é realizada na:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "especificação informal de operação." },
+        { "letter": "B", "text": "definição de sintaxe." },
+        { "letter": "C", "text": "estruturação de especificação." },
+        { "letter": "D", "text": "definição de axioma." },
+        { "letter": "E", "text": "seleção de operação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São desvantagens da arquitetura de sistemas distribuídos as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "complexidade." },
+        { "letter": "B", "text": "proteção." },
+        { "letter": "C", "text": "concorrência." },
+        { "letter": "D", "text": "imprevisibilidade." },
+        { "letter": "E", "text": "facilidade de gerenciamento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem SQL*Plus, o comando específico para consulta em que é possível visualizar dados provenientes apenas de duas tabelas, as quais possuem um campo em comum com o mesmo nome, tipo e tamanho, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Create." },
+        { "letter": "B", "text": "Natural Join." },
+        { "letter": "C", "text": "Self Join." },
+        { "letter": "D", "text": "Merge." },
+        { "letter": "E", "text": "Insert." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na UML 2.0, a inclusão e a extensão são utilizadas na:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "realização." },
+        { "letter": "B", "text": "agregação." },
+        { "letter": "C", "text": "composição." },
+        { "letter": "D", "text": "associação." },
+        { "letter": "E", "text": "especialização." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à orientação objetos, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\nI Um método pode receber ou não parâmetros e pode retornar valores.\nII Uma classe sempre deve possuir atributos e métodos.\nIII O polimorfismo trabalha com a redeclaração de métodos previamente herdados por uma classe.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e V." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na UML 2.0 existem os diagramas estruturais e os diagramas comportamentais. É um exemplo de diagrama estrutural o diagrama de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "caso de uso." },
+        { "letter": "B", "text": "atividade." },
+        { "letter": "C", "text": "objetos." },
+        { "letter": "D", "text": "tempo." },
+        { "letter": "E", "text": "comunicação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na normalização de dados, as formas normais que tentam minimizar o número de campos envolvidos em uma chave composta são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2FN e 4FN." },
+        { "letter": "B", "text": "3FN e 4FN." },
+        { "letter": "C", "text": "4FN e 5FN." },
+        { "letter": "D", "text": "Boyce-Codd e 3FN." },
+        { "letter": "E", "text": "2FN e Boyce-Codd." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos algoritmos de ordenação, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\nI O algoritmo quicksort é muito eficiente quando temos uma quantidade pequena de elementos a ordenar.\nII O algoritmo shell utiliza intensamente a inserção direta.\nIII No algoritmo bubble sort o número de variáveis envolvidas é pequeno.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e V." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o seguinte trecho de código em PHP:\n\n```php\n<?php\n  $vetor = array (1, 3, 5, 8, 11, 12, 15, 20);\n  for ($i = 0; $i < sizeof ($vetor); $i++ )\n  {\n    If ($vetor[$i] % 2 != 0)\n    { continue; }\n    $num = $vetor[$i];\n    echo \"$num <br>\";\n  }\n?>\n```\n\nApós executar o trecho de código, os números apresentados na tela, desconsiderando a formatação de saída, são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "8" },
+        { "letter": "B", "text": "1" },
+        { "letter": "C", "text": "20" },
+        { "letter": "D", "text": "8, 12 e 20" },
+        { "letter": "E", "text": "1, 3, 5, 11 e 15" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos arrays e arraylists na linguagem Java, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\nI Tentar utilizar uma constante antes de ela ser inicializada é um erro de compilação.\nII Atribuir um valor a uma variável constante depois de ela ter sido inicializada é um erro de compilação.\nIII A linguagem Java não permite aos programadores escolher entre passar por valor e passar por referência, pois todos os argumentos são passados por referência.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e V." },
+        { "letter": "C", "text": "V, V e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem PHP:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é necessário fazer declaração de variáveis." },
+        { "letter": "B", "text": "não é possível definir suas próprias constantes." },
+        { "letter": "C", "text": "existem dois comandos de repetição: if e switch." },
+        { "letter": "D", "text": "não há distinção entre letras maiúsculas e minúsculas." },
+        { "letter": "E", "text": "existe a possibilidade de criar métodos abstratos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

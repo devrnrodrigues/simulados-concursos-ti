@@ -1,0 +1,191 @@
+{
+  "id": "cesgranrio-cefet-rj-11-2014-tecnico-ti",
+  "title": "CEFET/RJ - Edital nº 0011/2014 - Técnico de Tecnologia da Informação",
+  "institution": "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)",
+  "institutionAcronym": "CEFET/RJ",
+  "board": "Fundação Cesgranrio",
+  "boardAcronym": "CESGRANRIO",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "Prova 12",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 1.912,99",
+  "totalVacancies": 9,
+  "vacanciesSource": "Edital nº 0011/2014, itens 2.1 e 2.2 (páginas 2 e 3).",
+  "vacanciesByLocation": [
+    {
+      "location": "Nova Iguaçu",
+      "vacancies": 2,
+      "details": "2 ampla concorrência",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Nova Friburgo",
+      "vacancies": 2,
+      "details": "2 ampla concorrência",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Itaguaí",
+      "vacancies": 2,
+      "details": "2 ampla concorrência",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Angra dos Reis",
+      "vacancies": 2,
+      "details": "2 ampla concorrência",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    },
+    {
+      "location": "Valença",
+      "vacancies": 1,
+      "details": "1 ampla concorrência",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital nº 0011/2014, Anexo II - Descrição Sumária do Cargo (página 30).",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações, além de selecionar recursos de trabalho e metodologias de desenvolvimento.",
+    "Administrar ambientes informatizados, prestar suporte técnico e treinamento ao usuário e elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos, oferecer soluções para ambientes informatizados, pesquisar tecnologias em informática e assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "0011/2014",
+  "noticeYear": 2014,
+  "examYear": 2014,
+  "noticePublishedAt": "2014-03-27",
+  "examAppliedAt": "2014-06-01",
+  "durationMinutes": 240,
+  "objectiveCount": 40,
+  "discursiveCount": 0,
+  "discursiveMaxScore": 0,
+  "annulledQuestions": [20],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (10 pts)"
+    },
+    {
+      "id": "matematica-raciocinio-logico",
+      "name": "Matemática e Raciocínio Lógico",
+      "startQuestion": 11,
+      "endQuestion": 15,
+      "questionCount": 5,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (10 pts)"
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 16,
+      "endQuestion": 18,
+      "questionCount": 3,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (10 pts)"
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 19,
+      "endQuestion": 20,
+      "questionCount": 2,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumNote": "50% no bloco Básicos (10 pts)"
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 40,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10,
+      "minimumPercentage": 50
+    }
+  ],
+  "sources": {
+    "examFile": "31258-cesgranrio-2014-cefet-rj-tecnico-de-tecnologia-da-informacao-prova.pdf",
+    "basicExamFile": "cesgranrio-2014-cefet-rj-conhecimentos-basicos-cargos-3-a-12-prova.pdf",
+    "answerKeyFile": "cefet-rj-2014-gabarito-definitivo.pdf",
+    "noticeFile": "cefet-rj-2014-tecnico-administrativo-edital.pdf",
+    "answerKeyRoleIdentifier": "CLASSE D - PROVA 12 - TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 4
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 40,
+    "discursiveMaxScore": 0,
+    "passingScore": 20,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos até o último dia de inscrição (Estatuto do Idoso, Lei nº 10.741/2003).",
+      "Maior número de pontos na prova de Conhecimentos Específicos.",
+      "Maior número de pontos na prova de Conhecimentos Básicos.",
+      "Maior número de pontos na prova de Língua Portuguesa.",
+      "Maior número de pontos na prova de Matemática e Raciocínio Lógico.",
+      "Maior idade."
+    ],
+    "notes": "Prova objetiva com 40 questões de 1,0 ponto cada (20 de Conhecimentos Básicos e 20 de Conhecimentos Específicos). É eliminado o candidato que obtiver aproveitamento inferior a 50% em Conhecimentos Básicos (10,0 pontos) ou inferior a 50% em Conhecimentos Específicos (10,0 pontos). Questões anuladas têm seus pontos atribuídos a todos os candidatos.",
+    "sourcePages": "Edital nº 0011/2014, itens 7.1 a 7.6 e 9.1.3 (páginas 8 a 10)."
+  },
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto para as questões 1 e 2 - BORBOLETAS",
+      "text": "Havia em Belo Horizonte um médico chamado Dr. Cathoud, que resolvera dedicar-se à entomologia, e em especial aos lepdópteros - horrível designação com que são conhecidas cientificamente as borboletas. Certo dia uma amiga, que o Dr. Cathoud fora visitar, disse-lhe ter uma surpresa para ele. E deu-lhe de presente três lindas borboletas que havia apanhado: uma branca, uma amarela e uma azul. Ela também gostava de borboletas e usava, mesmo, uma daquelas varas com rede, para caçá-las no pomar de sua casa. Só não dispunha de local adequado para conservá-las vivas e as havia aprisionado numa compoteira.\nDr. Cathoud exultou com o precioso presente, transferindo logo as três borboletas da compoteira para o seu chapéu e colocando-o na cabeça. Assim elas estariam a salvo até que chegasse em casa. E foi então que o Dr. Cathoud se viu personagem de uma cena surrealista digna de uma página de Lewis Carroll ou um filme de Jacques Tati. A caminho de casa, ao cruzar com uma senhora sua conhecida na Avenida Afonso Pena, cumprimentou-a, tirando-lhe respeitosamente o chapéu, como se usava então. E não apenas ela, mas os demais transeuntes, espantados, viram sair da cabeça do Dr. Cathoud, adejando no ar, três lindas borboletas: uma branca, uma amarela e uma azul.\n\nSABINO, F. Livro Aberto. Rio de Janeiro: Record, 2001, p. 531.",
+      "questionNumbers": [1, 2]
+    },
+    {
+      "id": "ctx-notas-tecnico",
+      "title": "Considere as informações a seguir para responder às questões de nºs 29 a 33.",
+      "text": "Uma faculdade decidiu alterar seu sistema acadêmico, atualmente escrito em Delphi, para aceitar uma interface Web. Para isso, decidiu adotar as tecnologias Ajax e PHP.\nA primeira parte do trabalho será alterar o subsistema de avaliação, chamado de NOTAS. O modelo de dados atual desse subsistema é bastante simples, e é descrito pelo modelo diagrama a seguir, que usa a notação IDEF1X.",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/ctx-notas-idef1x.png",
+          "alt": "Diagrama de Entidade e Relacionamento do subsistema NOTAS na notação IDEF1X com as entidades Aluno, Turma, Prova e Nota.",
+          "placement": "block"
+        }
+      ],
+      "questionNumbers": [29, 30, 31, 32, 33]
+    }
+  ]
+}

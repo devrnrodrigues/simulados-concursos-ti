@@ -1,0 +1,58 @@
+{
+  "examId": "cosea-unirio-002-2014-tecnico-ti",
+  "roleCode": "Técnico em Tecnologia da Informação",
+  "notice": "002/2014",
+  "syllabus": [
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 10) e item 9.1 (p. 13); Instruções Complementares indisponíveis no portal da UNIRIO",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "Conhecimentos específicos para Técnico em Tecnologia da Informação (40 questões, mínimo 24 pontos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 10)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Língua Portuguesa (20 questões, mínimo 12 pontos)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lei-8112",
+      "discipline": "Lei nº 8.112/90",
+      "sourceReference": "Edital nº 002/2014, item 6 (p. 10)",
+      "groups": [
+        {
+          "id": "lei-geral",
+          "title": "Conteúdo da disciplina",
+          "items": [
+            {
+              "id": "lei-1",
+              "title": "Lei nº 8.112/1990 (10 questões, mínimo 6 pontos)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

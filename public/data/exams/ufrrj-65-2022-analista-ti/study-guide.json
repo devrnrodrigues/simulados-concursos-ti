@@ -1,0 +1,240 @@
+{
+  "examId": "ufrrj-65-2022-analista-ti",
+  "roleCode": "02",
+  "notice": "65/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático Oficial Retificado (Edital 65/2022, Anexo 2), p. 1",
+      "groups": [
+        {
+          "id": "pt-comum",
+          "title": "Conteúdo oficial da disciplina (comum a todos os cargos)",
+          "items": [
+            {
+              "id": "pt-1",
+              "title": "1. A estrutura da frase",
+              "subtopics": [
+                "A articulação das frases no texto: coesão e coerência.",
+                "As relações entre as palavras na frase: aspectos semânticos, morfológicos e sintáticos.",
+                "Frase nominal e verbal.",
+                "Oração e período (simples e composto): estudo morfossintático."
+              ]
+            },
+            {
+              "id": "pt-2",
+              "title": "2. A linguagem e suas diferentes funções",
+              "subtopics": [
+                "Funções da linguagem: referencial, conativa, emotiva, metalinguística, poética e fática.",
+                "Linguagem verbal e não-verbal."
+              ]
+            },
+            {
+              "id": "pt-3",
+              "title": "3. Leitura: interpretação e análise de texto",
+              "subtopics": [
+                "Compreensão e interpretação do conteúdo.",
+                "Reconhecimento do gênero e da estrutura textual: narração, dissertação e descrição."
+              ]
+            },
+            {
+              "id": "pt-4",
+              "title": "4. Pontuação"
+            },
+            {
+              "id": "pt-5",
+              "title": "5. Concordância verbal e nominal"
+            },
+            {
+              "id": "pt-6",
+              "title": "6. Regras de acentuação"
+            },
+            {
+              "id": "pt-7",
+              "title": "7. Crase"
+            },
+            {
+              "id": "pt-8",
+              "title": "8. Regência verbal e nominal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ingles",
+      "discipline": "Inglês",
+      "sourceReference": "Conteúdo Programático Oficial Retificado (Edital 65/2022, Anexo 2), p. 2",
+      "groups": [
+        {
+          "id": "en-ti",
+          "title": "Inglês (somente para o cargo de Analista de Tecnologia da Informação)",
+          "items": [
+            {
+              "id": "en-1",
+              "title": "1. Compreensão e interpretação de textos em língua inglesa"
+            },
+            {
+              "id": "en-2",
+              "title": "2. Advérbios"
+            },
+            {
+              "id": "en-3",
+              "title": "3. Forma comparativa e superlativa"
+            },
+            {
+              "id": "en-4",
+              "title": "4. Prefixos e sufixos formadores de palavras em inglês"
+            },
+            {
+              "id": "en-5",
+              "title": "5. Tempos verbais"
+            },
+            {
+              "id": "en-6",
+              "title": "6. Uso de verbos modais"
+            },
+            {
+              "id": "en-7",
+              "title": "7. Verbos regulares e irregulares"
+            },
+            {
+              "id": "en-8",
+              "title": "8. Vocabulário: falsos cognatos e termos técnicos das TIC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Conteúdo Programático Oficial Retificado (Edital 65/2022, Anexo 2), p. 1",
+      "groups": [
+        {
+          "id": "leg-comum",
+          "title": "Conteúdo oficial da disciplina (comum a todos os cargos)",
+          "items": [
+            {
+              "id": "leg-1",
+              "title": "1. Normas constitucionais sobre a Administração Pública (artigos 37 a 41 da CF/88)"
+            },
+            {
+              "id": "leg-2",
+              "title": "2. Regime Jurídico dos Servidores Públicos Federais (artigos 1º ao 22 e 116 ao 126-A da Lei nº 8.112/1990)"
+            },
+            {
+              "id": "leg-3",
+              "title": "3. Regras éticas para o servidor público federal: Decreto nº 1.171/1994"
+            },
+            {
+              "id": "leg-4",
+              "title": "4. Improbidade Administrativa: Lei nº 8.429/1992 e Lei nº 14.230/2021"
+            },
+            {
+              "id": "leg-5",
+              "title": "5. Lei Governo Digital: Lei nº 14.129/2021"
+            },
+            {
+              "id": "leg-6",
+              "title": "6. Decreto de governança pública: Decreto nº 9.203/2017"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Conteúdo Programático Oficial Retificado (Edital 65/2022, Anexo 2), p. 2",
+      "groups": [
+        {
+          "id": "ce-analista-ti",
+          "title": "Analista de Tecnologia da Informação",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "1. Lógica",
+              "subtopics": [
+                "Lógica e especificação, tabela verdade, negação, conjunção, disjunção inclusiva e exclusiva, condicional e bicondicional.",
+                "Lógica sentencial e de primeira ordem, tautologia, contradição e contingência.",
+                "Implicação lógica, equivalência lógica, demonstração de validade de argumentos e quantificadores."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "2. Algoritmos e Estruturas de Dados",
+              "subtopics": [
+                "Alocação dinâmica e estática de memória.",
+                "Lista, lista encadeada, lista de prioridades, heap, fila, pilha, árvore, árvore binária, árvore binária de busca, árvore balanceada e grafo.",
+                "Percurso em árvores binárias e em grafos, matriz de adjacência e incidência, algoritmos recursivos, métodos de ordenação, função de dispersão (hash) e complexidade algorítmica.",
+                "Programação estruturada e programação orientada a objetos."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "3. Linguagens de Programação e Tecnologias Web",
+              "subtopics": [
+                "C, Python, Java, Javascript, PHP, CSS, HTML e scripts de shell (Windows e Linux)."
+              ]
+            },
+            {
+              "id": "ce-4",
+              "title": "4. Análise e Projeto de Sistemas",
+              "subtopics": [
+                "Análise e projeto orientado a objetos com notação UML: Modelo de Classes, Modelo de Estados, Modelo de Atividades, Modelos de Interação (Diagrama de Sequência e Diagrama de Colaboração)."
+              ]
+            },
+            {
+              "id": "ce-5",
+              "title": "5. Banco de Dados",
+              "subtopics": [
+                "Modelo Relacional e Orientado a Objetos, formas normais, transação, independência de dados, modelagem entidade-relacionamento, definição ACID, linguagem ANSI SQL/92, MySQL e PostgreSQL."
+              ]
+            },
+            {
+              "id": "ce-6",
+              "title": "6. Engenharia de Software",
+              "subtopics": [
+                "Ciclo de vida, modelos de processo, engenharia de requisitos, análise e projeto de sistemas, arquitetura de software, testes, manutenção e evolução.",
+                "Agilidade, medição de software, gerência de projetos (PMBOK) e análise por pontos de função."
+              ]
+            },
+            {
+              "id": "ce-7",
+              "title": "7. Sistemas Operacionais",
+              "subtopics": [
+                "Gerência de memória, memória virtual, processos e threads, comunicação entre processos, escalonamento, deadlock e starvation.",
+                "Gerência de E/S, sistemas de arquivos e sistemas de armazenamento (RAID, NAS, SAN e DAS)."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "8. Arquitetura de Computadores",
+              "subtopics": [
+                "Representação de dados, processador, conjunto de instruções, modos de endereçamento, Little-endian e Big-endian.",
+                "Hierarquia de memória, memória cache, barramentos de E/S, exceções e interrupções, pipeline, superescalares, VLIW, Multithreading, SMT e arquiteturas Multicore."
+              ]
+            },
+            {
+              "id": "ce-9",
+              "title": "9. Redes de Computadores",
+              "subtopics": [
+                "Arquiteturas e protocolos TCP/IP, comutação por circuito e por pacote, store-and-forward, multiplexação estatística.",
+                "Camada de aplicação (HTTP, DNS, SMTP, P2P x cliente-servidor), transporte (TCP, UDP, controle de congestionamento e fluxo), rede (IP, BGP, RIP, subredes, roteamento, SDNs) e enlace (Ethernet, IEEE 802.11)."
+              ]
+            },
+            {
+              "id": "ce-10",
+              "title": "10. Segurança da Informação",
+              "subtopics": [
+                "Autenticação, certificação digital, chaves pública e privada, protocolos seguros, tipos de ataques, vírus, trojans, firewall, IDS, filtro de pacotes, proxy e malwares."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

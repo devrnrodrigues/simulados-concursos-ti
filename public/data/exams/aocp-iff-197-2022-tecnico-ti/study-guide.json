@@ -1,0 +1,215 @@
+{
+  "examId": "aocp-iff-197-2022-tecnico-ti",
+  "roleCode": "206",
+  "notice": "197/2022",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo II, pp. 26-27",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "1. Interpretação de Textos. Tipologia e gêneros textuais. Alguns elementos constitutivos do texto: discurso direto, indireto, indireto livre, pressuposto, subentendido e ambiguidade. Intertextualidade. Coesão e coerência textuais."
+            },
+            {
+              "id": "lp-2",
+              "title": "2. Figuras de linguagem. Funções da linguagem. Variação linguística e níveis de linguagem."
+            },
+            {
+              "id": "lp-3",
+              "title": "3. Análise morfossintática. Semântica. Estrutura e formação das palavras. Significação das palavras: conotação, denotação e ambiguidade."
+            },
+            {
+              "id": "lp-4",
+              "title": "4. Pontuação. Sintaxe de concordância, de regência e de colocação. Emprego do sinal indicativo de crase. Reescrita de frases."
+            },
+            {
+              "id": "lp-5",
+              "title": "5. Paralelismo sintático e semântico."
+            },
+            {
+              "id": "lp-6",
+              "title": "6. Acentuação gráfica. Reforma ortográfica."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Anexo II, pp. 27-28",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "leg-1",
+              "title": "1. Constituição da República Federativa do Brasil de 5 de outubro de 1988 e suas alterações: Da Administração Pública (Art. 37 a 43). Da educação, da cultura e do desporto (Art. 205 a 217). Da ciência, tecnologia e inovação (Art. 218 a 219-B)."
+            },
+            {
+              "id": "leg-2",
+              "title": "2. Lei 8.112, de 11 de dezembro de 1990 e suas alterações: Regime jurídico dos servidores públicos civis da União, das Autarquias e das Fundações Públicas Federais: Do provimento, da vacância, da remoção e da redistribuição e da substituição (Art. 5º a 39). Dos direitos e vantagens (Art. 40 a 99). Do regime disciplinar (Art. 116 a 142). Do processo administrativo disciplinar (Art. 143 a 182)."
+            },
+            {
+              "id": "leg-3",
+              "title": "3. Lei 8.027, de 12 de abril de 1990: Dispõe sobre normas de conduta dos servidores públicos civis da União, das Autarquias e das Fundações Públicas."
+            },
+            {
+              "id": "leg-4",
+              "title": "4. Lei 8.069, de 13 de julho de 1990 e suas alterações: Estatuto da Criança e da Adolescência. Decreto 1.171, de 22 de junho de 1994 e suas alterações: Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal."
+            },
+            {
+              "id": "leg-5",
+              "title": "5. Lei nº 10.048, de 8 de novembro de 2000 e suas alterações: Prioridade de atendimento às pessoas que especifica."
+            },
+            {
+              "id": "leg-6",
+              "title": "6. Lei 10.098, de 19 de dezembro de 2000 e suas alterações: Normas Gerais e Critérios Básicos para a Promoção da Acessibilidade das Pessoas Portadoras de Deficiência ou com Mobilidade Reduzida."
+            },
+            {
+              "id": "leg-7",
+              "title": "7. Lei 10.436, de 24 de abril de 2002: Língua Brasileira de Sinais (Libras)."
+            },
+            {
+              "id": "leg-8",
+              "title": "8. Lei 10.861, de 14 de abril de 2004 e suas alterações: Sistema Nacional de Avaliação da Educação Superior (SINAES)."
+            },
+            {
+              "id": "leg-9",
+              "title": "9. Decreto 5.296 de 02 de dezembro de 2004 e suas alterações: Regulamenta as Leis nº 10.048/2000 e nº 10.098/2000."
+            },
+            {
+              "id": "leg-10",
+              "title": "10. Decreto 6.029, de 1º de fevereiro de 2007: Sistema de Gestão da Ética do Poder Executivo Federal. Portaria Normativa/MEC 40, de 12 de dezembro de 2007: e-MEC."
+            },
+            {
+              "id": "leg-11",
+              "title": "11. Lei 11.091, de 12 de janeiro de 2005 e suas alterações: Plano de Carreira dos Cargos Técnico-administrativos em Educação."
+            },
+            {
+              "id": "leg-12",
+              "title": "12. Lei 11.892, de 28 de dezembro de 2008 e suas alterações: Rede Federal de Educação Profissional, Científica e Tecnológica e Institutos Federais."
+            },
+            {
+              "id": "leg-13",
+              "title": "13. Decreto 9.235, de 15 de dezembro de 2017: Exercício das Funções de Regulação, Supervisão e Avaliação das Instituições de Educação Superior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Anexo II, p. 28",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "1. Conceitos de Internet e intranet."
+            },
+            {
+              "id": "inf-2",
+              "title": "2. Conceitos básicos e modos de utilização de tecnologias, ferramentas, aplicativos e procedimentos de informática."
+            },
+            {
+              "id": "inf-3",
+              "title": "3. Conceitos e modos de utilização de aplicativos para a edição de textos, planilhas e apresentações com a suíte de escritório LibreOffice / Microsoft Office."
+            },
+            {
+              "id": "inf-4",
+              "title": "4. Conceitos e modos de utilização de sistemas operacionais: Windows 8.1, 10 e 11; Linux."
+            },
+            {
+              "id": "inf-5",
+              "title": "5. Noções básicas de ferramentas e aplicativos de navegação e correio eletrônico."
+            },
+            {
+              "id": "inf-6",
+              "title": "6. Noções básicas de segurança da Informação: segurança na internet; softwares de proteção; firewall; backup, criptografia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo II, pp. 30-31",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "1. Governança de TI",
+              "subtopics": [
+                "Gerenciamento de Serviços de TI com ITIL V4 (conceitos, transição de serviço e operação de serviço).",
+                "Gestão da Segurança da Informação: ABNT NBR ISO/IEC 27001:2013 e ABNT NBR ISO/IEC 27002:2013."
+              ]
+            },
+            {
+              "id": "esp-2",
+              "title": "2. Arquitetura e Organização de Computadores",
+              "subtopics": [
+                "Conceitos de arquiteturas de computadores; Hardware e Software; Representação binária da informação.",
+                "Hierarquia de memórias, Ciclo de Processamento, Classificação de Memórias, Arquiteturas Multiníveis, Componentes de um computador e periféricos; Discos rígidos SCSI, RAID; Avaliação de desempenho."
+              ]
+            },
+            {
+              "id": "esp-3",
+              "title": "3. Sistemas Operacionais",
+              "subtopics": [
+                "Características dos sistemas operacionais da família Windows e Linux; Fundamentos, instalação, administração e comandos básicos.",
+                "Linguagens de Script: Shell Script e PowerShell; Gerenciamento de usuários, grupos e permissões; Configurações de segurança; Integração entre ambientes Windows e Linux; Sistemas de arquivos; Virtualização; Computação em Nuvem."
+              ]
+            },
+            {
+              "id": "esp-4",
+              "title": "4. Redes de Computadores",
+              "subtopics": [
+                "Fundamentos de redes de computadores; Modelo de referência OSI e TCP/IP; Topologias e tipos de redes; Arquitetura e protocolos da família TCP/IP; Equipamentos de rede (hubs, bridges, switches, roteadores, gateways).",
+                "Endereçamento físico e lógico (IPv4 e IPv6); Segmentação (subrede, VLAN); Armazenamento de rede (DAS, NAS e SAN); Soluções de alta disponibilidade.",
+                "Servidores Web; Serviço de diretório: LDAP, Active Directory; VoIP; Redes sem fio (wireless): conceitos e protocolos (802.1x, EAP, WEP, WPA, WPA2); Gerenciamento de redes de computadores: conceitos, protocolo SNMP, MIB, agentes e gerentes; Qualidade de Serviço (QoS)."
+              ]
+            },
+            {
+              "id": "esp-5",
+              "title": "5. Programação",
+              "subtopics": [
+                "Estrutura de dados e algoritmos; Python; Ruby; JavaScript, HTML e CSS, Programação Orientação a Objetos, Desenvolvimento de sistemas web: conceitos básicos e aplicações."
+              ]
+            },
+            {
+              "id": "esp-6",
+              "title": "6. Banco de Dados",
+              "subtopics": [
+                "Conceitos básicos e definições; Modelo Entidade Relacionamento; Modelagem Lógica (Relacional), Linguagem SQL; Store Procedures e Triggers, Restrições de integridade; Segurança e desempenho de banco de dados.",
+                "Sistemas de Gerenciamento de Bancos Dados (SGBD): Conceitos de alta disponibilidade, Segurança, Gerência de transações, Gerência de bloqueios e Gerência de desempenho; Gestão e operação de bancos de dados MySQL, Microsoft SQL Server e PostgreSQL."
+              ]
+            },
+            {
+              "id": "esp-7",
+              "title": "7. Segurança da Informação e Proteção de Dados",
+              "subtopics": [
+                "Criptografia simétrica e assimétrica, assinatura e certificação digital, vírus de computador e outros tipos de malwares, detecção e prevenção de ataques, sistemas de cópia de segurança.",
+                "Dispositivos de segurança: Firewalls, IDS, IPS, proxies, NAT e VPN; Sistemas de backup: tipos de backups, políticas e meios de armazenamento."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

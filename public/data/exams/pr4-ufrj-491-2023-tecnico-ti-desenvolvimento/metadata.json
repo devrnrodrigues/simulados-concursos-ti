@@ -1,0 +1,106 @@
+{
+  "id": "pr4-ufrj-491-2023-tecnico-ti-desenvolvimento",
+  "title": "UFRJ - Técnico de Tecnologia da Informação (Desenvolvimento)",
+  "institution": "Universidade Federal do Rio de Janeiro",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "D-004",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.667,19",
+  "totalVacancies": 2,
+  "vacanciesSource": "Edital nº 491/2023 - Anexo I",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "total": 2,
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital nº 491/2023 - Anexo II",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "491/2023",
+  "noticeYear": 2023,
+  "examYear": 2023,
+  "noticePublishedAt": "2023-05-16",
+  "examAppliedAt": "2023-09-03",
+  "durationMinutes": 210,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 50,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 20
+    }
+  ],
+  "sharedContexts": [],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/images/491/130523-upload-edital-ufrj-nivel-medio-491-2023.pdf",
+    "examUrl": "https://concursos.pr4.ufrj.br/",
+    "answerKeyUrl": "https://concursos.pr4.ufrj.br/images/491/20230929_Gabarito_Definitivo_-_D-004_Tcnico_de_Tecnologia_da_Informao_-_Desenvolvimento.pdf",
+    "noticeFile": "pr4-ufrj-edital-491-2023-abertura.pdf",
+    "examFile": "pr4-ufrj-491-2023-tecnico-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-491-2023-tecnico-ti-desenvolvimento-gabarito.pdf"
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "discursiveMaxScore": 0,
+    "passingScore": 35,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos",
+      "Maior pontuação em Conhecimentos Específicos",
+      "Maior pontuação em Língua Portuguesa",
+      "Maior idade"
+    ],
+    "notes": "Prova Objetiva com 50 questões (70 pontos, mínimo de 35 pontos e mínimos por disciplina: 10 em LP, 5 em Legislação e 20 em Específicos). Nota Final: NFI = NPO. Gabarito Definitivo divulgado em 29/09/2023 sem questões anuladas para D-004.",
+    "sourcePages": "Edital nº 491/2023 (Anexo IV e itens 12.5/12.6)"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "cosea-unirio-002-2014-analista-ti-desenvolvimento",
+  "title": "UNIRIO - Analista de Tecnologia da Informação - Desenvolvimento de Sistemas",
+  "institution": "Universidade Federal do Estado do Rio de Janeiro (UNIRIO)",
+  "institutionAcronym": "UNIRIO",
+  "board": "COSEA/UNIRIO - Coordenação de Seleção e Acesso",
+  "boardAcronym": "COSEA/UNIRIO",
+  "role": "Analista Tecnologia da Informação / Desenvolvimento de Sistemas",
+  "roleCode": null,
+  "careerClass": "Classe E (E I 01)",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 3.230,88",
+  "totalVacancies": 2,
+  "vacanciesSource": "Edital UNIRIO nº 002/2014, item 1.3.1 (p. 1)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 2,
+      "details": "Edital nº 002/2014, item 1.3.1",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UNIRIO nº 002/2014, item 1.3.6 (p. 4)",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados.",
+    "Prestar treinamento e suporte técnico ao usuário.",
+    "Elaborar documentação técnica.",
+    "Estabelecer padrões.",
+    "Coordenar projetos e oferecer soluções para ambientes informatizados.",
+    "Pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "002/2014",
+  "noticeYear": 2014,
+  "examYear": 2014,
+  "noticePublishedAt": "2014-01-17",
+  "examAppliedAt": "2014-05-25",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "preliminary",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 1,
+      "endQuestion": 40,
+      "questionCount": 40,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 24,
+      "minimumPercentage": 60
+    },
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 41,
+      "endQuestion": 60,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 12,
+      "minimumPercentage": 60
+    },
+    {
+      "id": "lei-8112",
+      "name": "Lei nº 8.112/90",
+      "startQuestion": 61,
+      "endQuestion": 70,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 6,
+      "minimumPercentage": 60
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-publicidade-danosa-crianca",
+      "title": "Publicidade danosa à criança (Dalmo de Abreu Dallari)",
+      "text": "O controle da publicidade dirigida à criança vincula-se à questão da liberdade de comércio e não à liberdade de expressão, que é um direito fundamental da pessoa humana. Essa distinção é essencial, pois retira a base jurídica dos que, interessados prioritariamente no comércio, tentam sustentar a alegação de inconstitucionalidade das normas legais e regulamentares que fixam diretrizes para a publicidade dirigida à criança. Essa diferenciação entre o direito à liberdade da publicidade com o objetivo de promoção de vendas e, portanto, como capítulo da liberdade de comércio, e as limitações da publicidade que vise a captação de vontades, de maneira geral, afetando negativamente direitos fundamentais da pessoa humana, foi ressaltada com grande ênfase e com sólido embasamento jurídico pela Corte Constitucional da Colômbia, em decisão proferida no final de 2013.\n\nA questão que suscitou o pronunciamento da Corte Constitucional colombiana era a publicidade do tabaco e, tomando por base justamente a diferença entre o direito à publicidade comercial e o direito de livre expressão, que é atributo da pessoa humana universalmente consagrado, a Corte rejeitou a alegação de inconstitucionalidade das limitações jurídicas à publicidade comercial, para a proteção dos direitos fundamentais da pessoa humana.\n\nEssas considerações são necessárias e oportunas no Brasil, para que se dê efetividade aos direitos fundamentais das crianças, enquanto seres humanos, assim como aos direitos e garantias que lhes são especificamente assegurados em documentos jurídicos internacionais e, expressamente e com grande ênfase, na Constituição brasileira de 1988. Como ponto de partida para as considerações jurídicas sobre a constitucionalidade das limitações legais e regulamentares à publicidade dirigida à criança, vem muito a propósito lembrar o que dispõe o artigo 227 da Constituição: \"É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida..., à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-las a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão\".\n\nUm dos instrumentos jurídicos tendo por objetivo garantir a efetividade desses dispositivos constitucionais é o Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda), órgão vinculado à Secretaria de Direitos Humanos da Presidência da República, criado pela Lei nº 8.242, de 1991. Entre suas atribuições está a competência para \"elaborar as normas gerais da política nacional de atendimento dos direitos da criança e do adolescente\", incluindo-se aí, evidentemente, a competência para o estabelecimento de diretrizes visando dar efetivo cumprimento às obrigações internacionais assumidas pelo Brasil em relação aos direitos da criança e do adolescente, de modo especial na Convenção sobre os Direitos da Criança, incorporada ao sistema normativo brasileiro em 1990. A isso tudo se acrescentam inúmeros dispositivos do Estatuto da Criança e do Adolescente, lei número 8.069, também de 1990, cujo artigo 72 dispõe que as obrigações nele previstas não excluem da prevenção especial outras decorrentes dos princípios por ela adotados.\n\nFoi justamente no sentido de dar efetividade a essas disposições jurídicas, que configuram obrigações do Estado brasileiro, que o Conanda editou a Resolução 163/2014, de 4 de Abril de 2014, fixando diretrizes sobre a publicidade comercial que é dirigida maliciosamente à criança, explorando suas fragilidades e, assim, ofendendo seus direitos fundamentais, induzindo-a a sentir a necessidade de consumir determinados bens e serviços, tendo o objetivo prioritário de proporcionar lucro aos anunciantes. A Resolução considera abusivo o direcionamento da publicidade e de comunicação mercadológica à criança, \"com a intenção de persuadi-la para o consumo de qualquer produto ou serviço\". São abusivos os anúncios que contêm linguagem infantil, trilhas sonoras de músicas infantis, desenho animado, promoção de distribuição de prêmios ou brindes colecionáveis, com apelo ao público infantil entre outros aspectos.\n\nVoltando à observação inicial, essa Resolução do Conanda tem perfeito enquadramento nas disposições constitucionais e contribui para que o Brasil dê efetividade às obrigações jurídicas assumidas internacionalmente com relação à proteção dos direitos e da dignidade da criança e do adolescente. Não tem cabimento a alegação de inconstitucionalidade da Resolução 163/2014, que é expressão do cumprimento das competências, que são direitos e obrigações jurídicas do Conanda e que, efetivamente, é um passo importante para o afastamento de abusos que são frequentemente cometidos na publicidade comercial dirigida ao público infantil. A proteção e a busca de efetivação dos direitos da criança e do adolescente devem ter, por determinação constitucional, absoluta prioridade sobre objetivos comerciais, não se podendo admitir que a liberdade de comércio se confunda com a liberdade como direito fundamental da pessoa humana. A aplicação da Resolução do Conanda será extremamente valiosa, contribuindo para que na vida social brasileira a criança e o adolescente sejam tratados como prioridades.\n\n* Dalmo de Abreu Dallari é jurista. Jornal do Brasil digital HTTP://www.jb.com.br/dalmo-dallari/noticias/2014",
+      "questionNumbers": [41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+    }
+  ],
+  "sources": {
+    "examFile": "cosea-2014-unirio-analista-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "cosea-2014-unirio-analista-ti-desenvolvimento-gabarito-preliminar.pdf",
+    "noticeFile": "cosea-unirio-edital-002-2014-completo.pdf",
+    "answerKeyRoleIdentifier": "Analista Tecnologia da Informação-Desenvolvimento de Sistemas",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "simple",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "passingScore": 42,
+    "passingPercentage": 60,
+    "tieBreakers": [
+      "Para candidatos amparados pela Lei nº 10.741/2003 (Estatuto do Idoso): o mais idoso",
+      "Maior número de acertos na prova de Conhecimentos Específicos",
+      "Maior número de acertos na prova de Língua Portuguesa",
+      "Maior idade (para os demais candidatos)"
+    ],
+    "notes": "Pontuação e mínimos por disciplina obtidos do item 6 do Edital nº 002/2014 (60% em cada conteúdo). Gabarito cadastrado em caráter preliminar mediante autorização, pois o PDF pós-recurso específico desta especialidade não foi localizado.",
+    "sourcePages": "Edital pp. 1, 4, 9-10, 13-14"
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "examId": "cesgranrio-cefet-rj-11-2014-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O texto oferece informações e observações do narrador acerca da história das borboletas que o Dr. Cathoud ganhou de presente.\nA esse respeito, considere as afirmações abaixo.\nI - O narrador não aprovava o nome científico dado às borboletas.\nII - A amiga do médico surpreendeu-o dizendo-se também caçadora de borboletas.\nIII - O cavalheirismo do médico foi um fator fundamental para a cena chegar ao desfecho dado.\nIV - A compoteira da amiga e o chapéu do médico eram locais improvisados para conservar vivas as borboletas.\n\nEstá correto o que se afirma em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II, apenas." },
+        { "letter": "B", "text": "II e III, apenas." },
+        { "letter": "C", "text": "III e IV, apenas." },
+        { "letter": "D", "text": "I, III e IV, apenas." },
+        { "letter": "E", "text": "I, II, III e IV." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Pelo conteúdo do texto, mesmo não sabendo quem são Lewis Carroll e Jacques Tati (l. 21), o leitor tem condições de concluir que ambos",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "colecionavam borboletas coloridas." },
+        { "letter": "B", "text": "eram escritores surrealistas e visionários." },
+        { "letter": "C", "text": "usavam chapéus enfeitados com borboletas." },
+        { "letter": "D", "text": "produziram obras artísticas que lidavam com a fantasia." },
+        { "letter": "E", "text": "são autores de obras importantes da literatura universal." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Cinco comerciantes encomendaram a confecção de uma placa para afixar na porta de suas lojas, mas apenas um deles recebeu a placa sem nenhum problema quanto ao emprego do acento indicativo de crase.\nA placa que está escrita de acordo com a norma-padrão é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "LAVA À JATO" },
+        { "letter": "B", "text": "COMIDA À QUILO" },
+        { "letter": "C", "text": "ANGU À BAIANA" },
+        { "letter": "D", "text": "VENDAS À VAREJO" },
+        { "letter": "E", "text": "ENTREGAS À DOMICÍLIO" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No início de uma crônica de Fernando Sabino, Arte e Passatempo, emprega-se o verbo pedir de acordo com a norma-padrão, conforme se vê no trecho abaixo.\n\nPedem-me que escreva sobre minhas razões de amar o cinema. Aos dezoito anos eu diria que amava o cinema por causa da pipoca, do escurinho e da mão da namorada.\nSABINO, F. Livro Aberto. Rio de Janeiro: Record, 2001, p. 456.\n\nReescrever essa frase com \"Pedem-me para escrever sobre minhas razões de amar o cinema\" será",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "correto, se for considerada a norma-padrão." },
+        { "letter": "B", "text": "desaconselhável, se o intuito for escrever rigorosamente na norma-padrão." },
+        { "letter": "C", "text": "inaceitável, pois haverá mudança do significado do verbo." },
+        { "letter": "D", "text": "inadequado, já que a oração estará em sua forma reduzida." },
+        { "letter": "E", "text": "apropriado, porque está implícita a ideia de \"pedir permissão\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Num processo seletivo de emprego, o avaliador recebeu o seguinte texto de um dos candidatos: \"Precizamos primeiramente melhorar muito os assuntos aprezentados pelos canais de televisão, sobretudo nos programas para adolecentes.\"\nNa correção, o avaliador deveria ter assinalado quantos erros de ortografia?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "2" },
+        { "letter": "C", "text": "3" },
+        { "letter": "D", "text": "4" },
+        { "letter": "E", "text": "5" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No editorial de um jornal, lê-se a seguinte opinião:\n\nAs margens na meta de inflação, de dois pontos percentuais para cima e para baixo, serve para a economia absorver choques, sem a necessidade de ações mais firmes da autoridade monetária.\n\nPara que o trecho acima ficasse de acordo com a norma-padrão, deveria ter sido feita a correção da(o)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "locução para a economia, substituindo-a por à economia." },
+        { "letter": "B", "text": "grafia do substantivo economia, escrevendo com inicial maiúscula." },
+        { "letter": "C", "text": "preposição de em da necessidade, substituindo-a por em de na necessidade." },
+        { "letter": "D", "text": "verbo absorver, empregando-o no plural para concordar com o seu sujeito." },
+        { "letter": "E", "text": "verbo servir, empregando-o no plural para concordar com o seu sujeito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O blogue \"Buenos Aires para Chicas\" dá recomendações de turismo e convivência na capital da Argentina. Num dos trechos do site, lê-se:\n\nAqui em Buenos a coisa é diferente. Portenho tem mania de fazer tudo muito tarde. Portenho não dorme cedo. Prova disso são os programas de TV de maior audiência que terminam tarde, tipo meia-noite. Desde que eu vim morar aqui nunca mais consegui dormir cedo, não sei por quê. Buenos Aires é tão noturna que é normal ir dormir meia-noite, uma da manhã.\nDisponível em: <http://www.buenosairesparachicas.com/2013/09/horarios-portenos.html>. Acesso em: 11 abr. 2014. Adaptado.\n\nAo escrever \"tipo meia-noite\", a redatora pretendeu dizer",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "antes de meia-noite" },
+        { "letter": "B", "text": "depois de meia-noite" },
+        { "letter": "C", "text": "perto de meia-noite" },
+        { "letter": "D", "text": "no modelo da meia-noite" },
+        { "letter": "E", "text": "com um jeito de meia-noite" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Na canção \"Sampa\", Caetano Veloso escreveu: \"Alguma coisa acontece no meu coração, que só quando cruza a Ipiranga e a avenida São João\".\nA ordem das palavras nessa frase tem importância rítmica, mas, do ponto de vista sintático, seria possível inverter algumas delas sem prejuízo do sentido pretendido.\nHaverá PREJUÍZO de sentido, caso a inversão seja a seguinte:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "alguma coisa -> coisa alguma" },
+        { "letter": "B", "text": "alguma coisa acontece -> acontece alguma coisa" },
+        { "letter": "C", "text": "acontece no meu coração -> no meu coração acontece" },
+        { "letter": "D", "text": "cruza a Ipiranga e a avenida São João -> a Ipiranga e a avenida São João cruza" },
+        { "letter": "E", "text": "a Ipiranga e a avenida São João -> a avenida São João e a Ipiranga" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O trecho inicial de uma crônica de Fernando Sabino diz:\n\nQuando dois candidatos disputavam uma vaga de Senador pelo Maranhão, foi sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida.\nSABINO, F. Livro Aberto. Rio de Janeiro: Record, 2001, p. 204.\n\nO texto se refere a um fato já ocorrido, mas se for necessário reescrevê-lo considerando que o fato ainda vai ocorrer, qual será a nova redação?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Quando dois candidatos disputarem uma vaga de Senador pelo Maranhão, será sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida." },
+        { "letter": "B", "text": "Quando dois candidatos disputam uma vaga de Senador pelo Maranhão, é sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida." },
+        { "letter": "C", "text": "Quando dois candidatos disputaram uma vaga de Senador pelo Maranhão, era sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida." },
+        { "letter": "D", "text": "Quando dois candidatos disputassem uma vaga de Senador pelo Maranhão, seria sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida." },
+        { "letter": "E", "text": "Quando dois candidatos disputem uma vaga de Senador pelo Maranhão, seja sugerido o nome de um terceiro, como solução conciliatória: o professor Jubileu de Almeida." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Um professor de português, para propor uma atividade a seus alunos, retirou todas as vírgulas da seguinte frase publicada num jornal:\n\nSe a matemática é a rainha das ciências a física é a princesa. Apesar do surpreendente avanço do conhecimento nas mais diversas áreas poucas disciplinas podem se gabar de que são capazes de provar hipóteses da forma mais elegante possível que é postular a existência de uma coisa e depois encontrá-la experimentalmente.\nFOLHA DE S.PAULO. São Paulo, 22 mar. 2014, A2.\n\nNa chave de respostas do exercício, o número de vírgulas obrigatórias a serem colocadas no texto, de acordo com a norma-padrão, é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "3" },
+        { "letter": "C", "text": "5" },
+        { "letter": "D", "text": "7" },
+        { "letter": "E", "text": "9" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Atualmente, produtos industrializados devem apresentar, em seus rótulos, informações nutricionais detalhadas. Observe, na imagem, parte das informações apresentadas no rótulo de um pacote de pão de forma.\n\n{{table:0}}\n\nObserve que a porção de 50 g, à qual as informações do rótulo se referem, corresponde a 2,5 fatias. Ao preparar um sanduíche de queijo, Maria utilizou duas fatias de pão e três fatias de queijo prato.\nSe cada fatia de queijo prato tem 60 kcal, qual a quantidade total de quilocalorias do sanduíche que Maria preparou?",
+      "images": [],
+      "tables": [
+        {
+          "caption": "INFORMAÇÃO NUTRICIONAL - Porção de 50 g (2,5 fatias)",
+          "headers": ["Quantidade por porção", "Valor"],
+          "rows": [
+            ["Valor energético", "122 kcal = 510 kj"],
+            ["Carboidratos", "22 g, das quais:"],
+            ["Açúcares", "2,0 g"],
+            ["Proteínas", "5,6 g"]
+          ],
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "302,0" },
+        { "letter": "B", "text": "277,6" },
+        { "letter": "C", "text": "242,0" },
+        { "letter": "D", "text": "217,6" },
+        { "letter": "E", "text": "157,6" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Observe os triângulos retângulos ACB e ECD. Os ângulos Â e Ê, assinalados na Figura abaixo, têm medidas iguais e maiores do que 45°.\n\n{{img:0}}\n\nSe AB = DE = 30 cm e BE = 42 cm, qual é a medida, em cm, do segmento DA?",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q12-triangulos.png",
+          "alt": "Dois triângulos retângulos ACB e ECD apoiados sobre o segmento BE, com C pertencente a BE e A pertencente a CD.",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "2" },
+        { "letter": "B", "text": "6" },
+        { "letter": "C", "text": "12" },
+        { "letter": "D", "text": "14" },
+        { "letter": "E", "text": "18" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Seis equipes participam de um campeonato de handebol. Nessa competição, cada equipe recebe 3 pontos por vitória, 1 ponto por empate e nenhum ponto em caso de derrota. A Tabela 1 apresenta a colocação e a pontuação das 6 equipes ao final da 3ª rodada do campeonato.\n\n{{table:0}}\n\nNa 4ª rodada ocorreram apenas três jogos: M x P, N x S e Q x R. A Tabela 2 apresenta o número de gols marcados por cada equipe nessa rodada.\n\n{{table:1}}\n\nApós a 4ª rodada, a classificação das equipes nesse campeonato, da 1ª a 6ª colocada, passou a ser",
+      "images": [],
+      "tables": [
+        {
+          "caption": "Tabela 1",
+          "headers": ["Equipe", "Colocação", "Pontos ganhos"],
+          "rows": [
+            ["M", "1º", "9"],
+            ["N", "4º", "5"],
+            ["P", "2º", "8"],
+            ["Q", "3º", "7"],
+            ["R", "5º", "4"],
+            ["S", "6º", "2"]
+          ],
+          "placement": "block",
+          "inlineIndex": 0
+        },
+        {
+          "caption": "Tabela 2",
+          "headers": ["Equipe", "Gols marcados"],
+          "rows": [
+            ["M", "7"],
+            ["N", "6"],
+            ["P", "11"],
+            ["Q", "12"],
+            ["R", "10"],
+            ["S", "6"]
+          ],
+          "placement": "block",
+          "inlineIndex": 1
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "P, Q, M, N, R, S" },
+        { "letter": "B", "text": "P, M, Q, R, N, S" },
+        { "letter": "C", "text": "Q, M, N, P, S, R" },
+        { "letter": "D", "text": "N, P, Q, R, M, S" },
+        { "letter": "E", "text": "M, P, Q, N, S, R" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "De acordo com as recomendações das principais agências de saúde do mundo, uma pessoa adulta deve consumir, por dia, cerca de 0,8 g de proteína animal para cada quilograma de sua massa. Isso significa que uma pessoa de 80 kg, por exemplo, deve consumir diariamente 64 g de proteína animal.\nSeguindo essa recomendação, uma pessoa de 65 kg deve consumir 1 kg de proteína animal em, aproximadamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 dias" },
+        { "letter": "B", "text": "1 semana" },
+        { "letter": "C", "text": "2 semanas" },
+        { "letter": "D", "text": "20 dias" },
+        { "letter": "E", "text": "1 mês" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "matematica-raciocinio-logico",
+      "subjectName": "Matemática e Raciocínio Lógico",
+      "statement": "Considere quatro caixas, identificadas pelas letras P, Q, R e S. Todas as caixas contêm canetas e sabe-se que:\n- na caixa P há 4 canetas a menos do que na caixa Q;\n- na caixa R há 8 canetas a mais do que na caixa S;\n- se 6 canetas fossem retiradas da caixa Q e colocadas na caixa R, essas duas caixas passariam a conter a mesma quantidade de canetas.\nQuantas canetas deveriam ser colocadas na caixa S para que esta passasse a ter a mesma quantidade de canetas que há na caixa P?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "10" },
+        { "letter": "B", "text": "14" },
+        { "letter": "C", "text": "16" },
+        { "letter": "D", "text": "20" },
+        { "letter": "E", "text": "24" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O termo RS-232 é usado para definir uma interface de transmissão de dados",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "serial, para altas taxas de transmissão" },
+        { "letter": "B", "text": "serial, para curtas distâncias" },
+        { "letter": "C", "text": "paralela, para longas distâncias" },
+        { "letter": "D", "text": "paralela, desbalanceada, de baixa velocidade" },
+        { "letter": "E", "text": "paralela, para múltiplos transmissores" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Considere que a fórmula =SOMAQUAD(A1:A4) foi inserida na célula A5 do trecho de planilha CALC transcrito abaixo.\n\n{{img:0}}\n\nO resultado obtido na célula A5 será",
+      "images": [
+        {
+          "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q17-calc.png",
+          "alt": "Trecho de planilha CALC com os valores 2, 3, 4 e 5 nas células A1 a A4 e célula A5 selecionada.",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "14" },
+        { "letter": "B", "text": "29" },
+        { "letter": "C", "text": "49" },
+        { "letter": "D", "text": "54" },
+        { "letter": "E", "text": "196" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "A memória volátil que permite gravação, leitura e acesso aleatório aos dados chama-se",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAM" },
+        { "letter": "B", "text": "EPROM" },
+        { "letter": "C", "text": "Pen Drive" },
+        { "letter": "D", "text": "Disco ótico" },
+        { "letter": "E", "text": "Disco rígido" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Um dos grandes temas tratados na Constituição Federal é o do acesso facilitado aos cargos públicos.\nDentre as inovações constantes da Constituição Federal em vigor, encontra-se a possibilidade de a lei estabelecer percentual dos cargos e empregos públicos para as pessoas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "menores de dezoito anos" },
+        { "letter": "B", "text": "estrangeiras em situação de risco" },
+        { "letter": "C", "text": "consideradas de menor rendimento econômico" },
+        { "letter": "D", "text": "portadoras de deficiência" },
+        { "letter": "E", "text": "moradoras em locais considerados perigosos" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Nos termos da Lei nº 8.122/1990, o servidor público faz jus à remuneração e a determinadas indenizações.\nDentre essas indenizações, consta a referente ao pagamento de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "auxílio-moradia" },
+        { "letter": "B", "text": "horas extras" },
+        { "letter": "C", "text": "pagamento por chefia" },
+        { "letter": "D", "text": "adicional noturno" },
+        { "letter": "E", "text": "gratificação natalina" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito oficial definitivo (alterado em 09/06/2014)."
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Duas especificações importantes do protocolo para redes sem fio 802.11n são a faixa de operação e a velocidade máxima de transmissão, que são, respectivamente,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 GHz, 10 Mbit/s" },
+        { "letter": "B", "text": "2 GHz, 100 Mbit/s" },
+        { "letter": "C", "text": "2,4 GHz ou 5 GHz, 100 Mbit/s" },
+        { "letter": "D", "text": "2,4 GHz ou 5 GHz, 600 Mbit/s" },
+        { "letter": "E", "text": "5 GHz, 1 Gbit/s" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Beto, estudante de programação, ao resolver um problema, testou diversos algoritmos e, com um deles, achou a seguinte impressão com o resultado correto:\n\nsoma = 39.\n\nEsse resultado foi entregue ao professor. Indagado sobre com qual algoritmo tinha encontrado o resultado correto, Beto percebeu que não mais lembrava. E teve que repetir as experiências.\nQual foi o algoritmo utilizado pelo estudante?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "codeBlock": {
+            "language": "text",
+            "content": "inicio\n  variável inteiro chave, soma\n  soma <- 0\n  chave <- 10\n  enquanto chave < 18 faz\n    soma <- soma + chave\n    chave <- chave + 3\n  fim enquanto\n  escrever \"soma = \", soma\nfim"
+          }
+        },
+        {
+          "letter": "B",
+          "codeBlock": {
+            "language": "text",
+            "content": "inicio\n  variável inteiro chave, soma\n  soma <- 0\n  chave <- 10\n  enquanto chave < 18 faz\n    escrever \"soma = \", soma\n    soma <- soma + chave\n    chave <- chave + 3\n  fim enquanto\nfim"
+          }
+        },
+        {
+          "letter": "C",
+          "codeBlock": {
+            "language": "text",
+            "content": "inicio\n  variável inteiro chave, soma\n  soma <- 0\n  chave <- 10\n  escrever \"soma = \", soma\n  enquanto chave < 18 faz\n    soma <- soma + chave\n    chave <- chave + 3\n  fim enquanto\nfim"
+          }
+        },
+        {
+          "letter": "D",
+          "codeBlock": {
+            "language": "text",
+            "content": "inicio\n  variável inteiro chave, soma\n  soma <- 0\n  chave <- 10\n  se chave < 18 então\n    soma <- soma + chave\n    chave <- chave + 3\n  fim se\n  escrever \"soma = \", soma\nfim"
+          }
+        },
+        {
+          "letter": "E",
+          "codeBlock": {
+            "language": "text",
+            "content": "inicio\n  variável inteiro chave, soma\n  soma <- 0\n  chave <- 10\n  se chave < 18 então\n    chave <- chave + 3\n    soma <- soma + chave\n  fim se\n  escrever \"soma = \", soma\nfim"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um técnico de manutenção de computadores foi chamado para atender um cliente cujo computador não estava funcionando. Identificou que a fonte e a placa mãe tinham queimado e associou o fato à ocorrência de um pico da tensão da rede. Percebeu também que o cliente não tinha instalado qualquer equipamento de proteção para esse tipo de ocorrência.\nNesse contexto, um equipamento capaz de evitar o prejuízo causado pelo pico de tensão é um",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "filtro de linha" },
+        { "letter": "B", "text": "disco rígido mais resistente" },
+        { "letter": "C", "text": "fusível de maior amperagem" },
+        { "letter": "D", "text": "cabo de força de maior diâmetro" },
+        { "letter": "E", "text": "disjuntor para maior amperagem" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O sistema de cabeamento estruturado possui diversos subsistemas e, dentre eles, o subsistema de cabeamento horizontal.\nEsse subsistema",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inclui jumpers do distribuidor de campus." },
+        { "letter": "B", "text": "inclui patch cords do distribuidor de edifício." },
+        { "letter": "C", "text": "inclui jumpers do distribuidor de piso." },
+        { "letter": "D", "text": "estende-se desde os distribuidores do edifício até os distribuidores de piso." },
+        { "letter": "E", "text": "estende-se desde os distribuidores do campus até os distribuidores de piso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dois usuários de correio eletrônico (João e Maria) são ora remetentes ora destinatários das mensagens que trocam entre si. Quando Maria remete uma mensagem para João, uma das fases da transmissão da mensagem ocorre com o servidor de correio remetente (Maria) depositando a mensagem no servidor de correio destinatário (João).\nQual o protocolo que se presta a essa tarefa?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "IMAP" },
+        { "letter": "B", "text": "SMTP" },
+        { "letter": "C", "text": "POP3" },
+        { "letter": "D", "text": "RTCP" },
+        { "letter": "E", "text": "UDP" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando-se o fluxo de tráfego entrante numa rede de computadores, NÃO é objetivo ou capacidade do Firewall",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "bloquear todo o tráfego de entrada para determinado endereço e porta de destino." },
+        { "letter": "B", "text": "impedir a transferência de arquivos infectados com vírus." },
+        { "letter": "C", "text": "realizar filtragem baseada na regra de \"aquilo que não é expressamente permitido é proibido.\"" },
+        { "letter": "D", "text": "ter suas regras implementadas em um roteador." },
+        { "letter": "E", "text": "servir de plataforma para o IPSec." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Há três pilhas P, Q e R, inicialmente vazias, nas quais é possível empilhar e desempilhar. Os números inteiros 1, 2 e 3 são empilhados, nessa ordem, na pilha P (3 fica no topo).\nQual é a sequência de empilhamento e desempilhamento que finaliza com a sequência 2, 3, 1 (1 fica no topo) na pilha R, com um mínimo de movimentos?\n\nDado - Exemplo de notação:\nDP: significa desempilhar da pilha P\nE2Q: significa empilhar 2 na pilha Q",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DP - E3Q - DP - E2R - DQ - E3R - DP - E1R" },
+        { "letter": "B", "text": "DP - E3R - DP - E2R - DP - E1R" },
+        { "letter": "C", "text": "DP - E3Q - DP - E2Q - DQ - DP - E1R" },
+        { "letter": "D", "text": "DP - E3Q - DP - E2R - DP - E1R - DQ - E3R" },
+        { "letter": "E", "text": "DP - E3R - DP - E2Q - DQ - E2R - DP - E1R" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Diante de uma situação de desastre com a perda de um sistema de arquivos, o administrador do sistema verifica que possui um backup completo (integral) e seis backups incrementais que foram executados consecutivamente, em intervalos de 24 horas.\nPara restaurar o sistema de arquivos, o administrador deve restaurar",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o backup completo e todos os seis backups incrementais" },
+        { "letter": "B", "text": "o backup completo e apenas o primeiro backup incremental" },
+        { "letter": "C", "text": "o backup completo e apenas o último backup incremental" },
+        { "letter": "D", "text": "apenas o primeiro e o último backups incrementais" },
+        { "letter": "E", "text": "apenas os seis backups incrementais" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-tecnico",
+      "statement": "Os desenvolvedores do sistema NOTAS decidiram instalar o sistema em um servidor já existente, cujo nome canônico é central.faculdade.edu.br.\nPara adicionar um outro nome a esse servidor, o alias notas.faculdade.edu.br, sem alterar o antigo, é possível alterar a configuração do RR que descreve esse servidor no serviço DNS, adicionando ao registro a entrada",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "central.faculdade.edu.br A notas.faculdade.edu.br" },
+        { "letter": "B", "text": "central.faculdade.edu.br ALIAS notas.faculdade.edu.br" },
+        { "letter": "C", "text": "central.faculdade.edu.br CNAME notas.faculdade.edu.br" },
+        { "letter": "D", "text": "notas.faculdade.edu.br ALIAS central.faculdade.edu.br" },
+        { "letter": "E", "text": "notas.faculdade.edu.br CNAME central.faculdade.edu.br" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-tecnico",
+      "statement": "Uma das funções do sistema NOTAS é permitir que o professor cadastre uma nota em um formulário. O extrato de HTML a seguir apresenta as linhas finais de um formulário mínimo.\n\n{{code:0}}\n\nQual a linha inicial que fará esse formulário funcionar?",
+      "images": [],
+      "codeBlock": {
+        "language": "html",
+        "content": "  Nome do Aluno: <input type=\"text\" name=\"Nome\"> <br>\n  Nota: <input type=\"text\" name=\"Nota\"> <br>\n  <input type=\"submit\" value=\"Inserir\">\n</form>",
+        "placement": "block",
+        "inlineIndex": 0
+      },
+      "options": [
+        { "letter": "A", "text": "<form method=\"input\" command=\"entranota.php\">" },
+        { "letter": "B", "text": "<form name=\"input\" action=\"entranota.php\" method=\"get\">" },
+        { "letter": "C", "text": "<form name=\"input\" action=\"get\" method=\"entranota.php\">" },
+        { "letter": "D", "text": "<form name=\"input\" command=\"entranota.php\" method=\"post\">" },
+        { "letter": "E", "text": "<form name=\"input\" method=\"entranota.php\" action =\"get\">" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-tecnico",
+      "statement": "Qual modelo de classes UML apresenta associações entre as classes que representam relacionamentos equivalentes àqueles existentes entre as entidades do mesmo nome no DER do sistema Notas?",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q31-op-a.png",
+            "alt": "Diagrama de classes UML com Nota ligada por composição (losango preenchido) a Aluno, Turma e Prova.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q31-op-b.png",
+            "alt": "Diagrama de classes UML com losangos preenchidos junto à classe Nota.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q31-op-c.png",
+            "alt": "Diagrama de classes UML com setas de generalização apontando para Aluno, Turma e Prova.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q31-op-d.png",
+            "alt": "Diagrama de classes UML com setas de generalização apontando para Nota.",
+            "placement": "block"
+          }
+        },
+        {
+          "letter": "E",
+          "image": {
+            "src": "/data/exams/cesgranrio-cefet-rj-11-2014-tecnico-ti/assets/q31-op-e.png",
+            "alt": "Diagrama de classes UML com conectores circulares com cruz junto à classe Nota.",
+            "placement": "block"
+          }
+        }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-tecnico",
+      "statement": "No sistema NOTAS será usada a linguagem PHP. Que expressão PHP retorna um valor verdadeiro se a nota dada a um aluno, presente em um campo chamado \"Nota\" em um formulário HTML, está entre 0 e 10, inclusive?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "$_GET[\"Nota\"]>=0 and $_GET[\"Nota\"]<=10" },
+        { "letter": "B", "text": "$_GET[\"Nota\"]>=0 or $_GET[\"Nota\"]<=10" },
+        { "letter": "C", "text": "0<=$_POST[\"Nota\"]<=10" },
+        { "letter": "D", "text": "$_FIELD[\"Nota\"]>=0 and $_FIELD[\"Nota\"]<=10" },
+        { "letter": "E", "text": "$_FIELD[\"Nota\"]>=0 or $_FIELD[\"Nota\"]<=10" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "sharedContextId": "ctx-notas-tecnico",
+      "statement": "Que instrução SQL cria a tabela Turma do sistema NOTAS em um banco de dados MySQL?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "CREATE TABLE Turma (idTurma : INTEGER PRIMARY KEY, nomeTurma : VARCHAR(250))" },
+        { "letter": "B", "text": "CREATE TABLE Turma (idTurma INTEGER PRIMARY KEY, nomeTurma VARCHAR(250))" },
+        { "letter": "C", "text": "CREATE Turma AS TABLE (idTurma : INTEGER PRIVATE KEY, nomeTurma : VARCHAR(250))" },
+        { "letter": "D", "text": "CREATE Turma AS TABLE (idTurma INTEGER PRIVATE KEY, nomeTurma VARCHAR(250))" },
+        { "letter": "E", "text": "CREATE Turma TABLE (idTurma INTEGER PRIVATE KEY, nomeTurma VARCHAR(250))" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As máquinas de desenvolvimento do sistema NOTAS estão configuradas com Linux Ubuntu. Para permitir que os desenvolvedores façam seu trabalho, é necessário criar um usuário para cada desenvolvedor.\nQual comando um administrador de um sistema Linux Ubuntu deve usar para criar um usuário de nome jose?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "accounts /add jose" },
+        { "letter": "B", "text": "passwd jose" },
+        { "letter": "C", "text": "sudo accounts /add jose" },
+        { "letter": "D", "text": "sudo adduser jose" },
+        { "letter": "E", "text": "sudo passwd jose" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o nome do protocolo não confiável de entrega de pacotes, da pilha de protocolos TCP/IP, que é considerado da mesma camada do protocolo TCP?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ARP" },
+        { "letter": "B", "text": "FTP" },
+        { "letter": "C", "text": "PPP" },
+        { "letter": "D", "text": "RDIS" },
+        { "letter": "E", "text": "UDP" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A camada IP, da pilha de protocolos TCP/IP, NÃO é responsável pela(o)",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "encapsulamento de pacotes" },
+        { "letter": "B", "text": "endereçamento" },
+        { "letter": "C", "text": "entrega confiável de pacotes" },
+        { "letter": "D", "text": "fragmentação e reconstrução de pacotes" },
+        { "letter": "E", "text": "roteamento de pacotes" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Modelo OSI/ISO apresenta 7 camadas. Que camada se encontra entre as camadas de rede e sessão?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Aplicação" },
+        { "letter": "B", "text": "Apresentação" },
+        { "letter": "C", "text": "Física" },
+        { "letter": "D", "text": "Ligação" },
+        { "letter": "E", "text": "Transporte" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma mensagem SOAP é estruturada em um SOAP envelope, que contém",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exatamente um elemento SOAP header e no máximo um elemento SOAP body" },
+        { "letter": "B", "text": "exatamente um elemento SOAP header e zero ou mais elementos SOAP body" },
+        { "letter": "C", "text": "no máximo um elemento SOAP header e exatamente um elemento SOAP body" },
+        { "letter": "D", "text": "no máximo um elemento SOAP header e zero ou um elemento SOAP body" },
+        { "letter": "E", "text": "um ou mais elementos SOAP header e um ou mais elementos SOAP body" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o menor comando SQL que retorna todas as notas, e apenas as notas, do aluno com idAluno=213 na turma com idTurma=456 no MySQL?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "select Nota.* FROM Nota,Aluno,Turma INNER JOIN Aluno.idAluno=Nota.idAluno AND Turma.idTurma=Nota.idTurma" },
+        { "letter": "B", "text": "select Nota.Nota FROM Nota INNER JOIN Aluno ON Aluno.idAluno=Nota.idAluno INNER JOIN Turma ON Turma.idTurma=Nota.idTurma;" },
+        { "letter": "C", "text": "select Nota.Nota FROM Nota INNER JOIN Aluno ON Aluno.idAluno=Nota.idAluno INNER JOIN Turma ON Turma.idTurma=Nota.idTurma WHERE Turma.idTurma=456 AND Aluno.idAluno=213" },
+        { "letter": "D", "text": "select Nota.nota FROM Nota WHERE idTurma=456 AND idAluno=213" },
+        { "letter": "E", "text": "select Nota.nota FROM Nota,Aluno,Turma WHERE idTurma=456 AND idAluno=213" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Que comando SQL insere uma linha na Tabela Aluno, com idAluno=1 e nomeAluno=\"Aline\"?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "INSERT INTO Aluno SET nomeAluno=\"Aline\" WHERE idAluno=1" },
+        { "letter": "B", "text": "INSERT INTO Aluno (idAluno, nomeAluno) VALUES (1,\"Aline\")" },
+        { "letter": "C", "text": "INSERT INTO Aluno SET nomeAluno=\"Aline\" AND idAluno=1" },
+        { "letter": "D", "text": "UPDATE Aluno SET nomeAluno=\"Aline\" WHERE idAluno=1" },
+        { "letter": "E", "text": "UPDATE Aluno(idAluno, nomeAluno) SET VALUES (1,\"Aline\")" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

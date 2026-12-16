@@ -1,0 +1,191 @@
+{
+  "examId": "coseac-uff-216-2018-tecnico-ti",
+  "roleCode": "D-209",
+  "notice": "216/2018",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Conteúdo Programático Edital 216/2018, Níveis D e E, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "1. Compreensão e estruturação de textos. Coesão e coerência textual"
+            },
+            {
+              "id": "lp-2",
+              "title": "2. Semântica: sinonímia, antonímia, polissemia. Denotação e conotação. Metonímia, metáfora, sentido figurado. Homonímia e paronímia"
+            },
+            {
+              "id": "lp-3",
+              "title": "3. Morfologia: Formação de palavras. Flexão nominal de gênero e de número. Flexão verbal. Verbos regulares e irregulares. Vozes verbais. Modos e tempos verbais. Pronomes. Formas de tratamento. Conjunções e preposições"
+            },
+            {
+              "id": "lp-4",
+              "title": "4. Sintaxe: colocação, concordância e regência. Nexos semânticos e sintáticos entre as orações, na construção do período"
+            },
+            {
+              "id": "lp-5",
+              "title": "5. Ortografia oficial e Pontuação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administracao-publica",
+      "discipline": "Noções Básicas de Administração Pública",
+      "sourceReference": "Conteúdo Programático Edital 216/2018, Níveis D e E, p. 1",
+      "groups": [
+        {
+          "id": "adm-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "adm-1",
+              "title": "1. Direito Constitucional",
+              "subtopics": [
+                "Princípios fundamentais da Constituição da República.",
+                "Dos Direitos e Garantias Fundamentais.",
+                "Da Organização do Estado (Art. 18 a 31).",
+                "Da Administração Pública (Art. 37 e 38).",
+                "Da Fiscalização Contábil, Financeira e Orçamentária (Art. 70 a 75).",
+                "Do Ministério Público (Art. 127 a 130-A).",
+                "Das Finanças Públicas (Art. 163 a 169)."
+              ]
+            },
+            {
+              "id": "adm-2",
+              "title": "2. Administração Pública Financeira e Orçamentária",
+              "subtopics": [
+                "Orçamento Público: conceitos, princípios, elaboração, diretrizes, exercício financeiro, restos a pagar e créditos adicionais.",
+                "Leis Orçamentárias: LDO, LOA e PPA.",
+                "Estrutura Programática: atividade, projeto e operações especiais.",
+                "Despesas Públicas: conceitos, classificação, etapas, execução da despesa, despesas de exercícios anteriores.",
+                "Receita Pública: conceito, classificação, origem, etapas e realização da receita.",
+                "Lei de Responsabilidade Fiscal (Lei Complementar nº 101, de 04 de maio de 2000).",
+                "Lei nº 4.320, de 17 de março de 1964.",
+                "Decreto-Lei nº 200/67."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Comunicado Oficial nº 2 (Edital 216/2018), de 16/01/2019, pp. 3-5",
+      "groups": [
+        {
+          "id": "ce-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "ce-1",
+              "title": "1. Hardware",
+              "subtopics": [
+                "Conceitos. Processadores, memórias, placa-mãe, barramentos, padrões, interfaces, vídeo, chipset, impressoras e periféricos."
+              ]
+            },
+            {
+              "id": "ce-2",
+              "title": "2. Software",
+              "subtopics": [
+                "Conceitos, utilização, configurações, software livre, software proprietário, software básico, software utilitário, software aplicativo e interfaces.",
+                "Tecnologias de computação móvel e aplicativos móveis."
+              ]
+            },
+            {
+              "id": "ce-3",
+              "title": "3. Sistemas Operacionais",
+              "subtopics": [
+                "Conceitos e características. Sistemas operacionais multimídia.",
+                "Principais sistemas operacionais em uso: Linux, Unix e Windows (conceitos, comandos e operações)."
+              ]
+            },
+            {
+              "id": "ce-4",
+              "title": "4. Engenharia de Software",
+              "subtopics": [
+                "Conceitos. Modelos de Desenvolvimento de Software, Requisitos de Software, Prototipação, Projeto de Arquitetura, Projeto Orientado a Objetos.",
+                "Projeto de Software de Tempo Real, Projeto com reuso, Projeto de Interface, Sistemas Críticos.",
+                "Verificação e Validação, Testes de Software, Validação de Sistemas Críticos, Mudança de Software, Reengenharia de Software, Gerenciamento de Configuração."
+              ]
+            },
+            {
+              "id": "ce-5",
+              "title": "5. Orientação a Objetos",
+              "subtopics": [
+                "Conceitos, objetos, classes, interfaces, métodos, assinatura, abstração, herança, encapsulamento, polimorfismo e sobrecarga.",
+                "Identificação e utilização da UML 2.0.",
+                "Padrões de Projeto."
+              ]
+            },
+            {
+              "id": "ce-6",
+              "title": "6. Estrutura de Dados e Algoritmos",
+              "subtopics": [
+                "Conceitos. Tipos e utilização das estruturas de dados e dos mecanismos de busca e pesquisa, interpretação e escrita de algoritmos.",
+                "Conhecimento dos algoritmos gráficos e narrativos."
+              ]
+            },
+            {
+              "id": "ce-7",
+              "title": "7. Linguagem de Programação",
+              "subtopics": [
+                "Conceitos, Linguagens Compiladas x Linguagens Interpretadas. Características das principais linguagens de programação. Linguagens de 1ª, 2ª, 3ª e 4ª gerações.",
+                "Java e PHP: conceitos, variáveis, operadores, métodos, expressões, estruturas de controle, manipulação de dados, funções e orientação a objetos, pacotes, modificadores, coleções, principais APIs.",
+                "Criação de sites, formulários com HTML e CSS, acesso a banco de dados, ODBC e JDBC.",
+                "Aplicativos web JSF, arquitetura Java J2EE, J2SE, J2SDK e J2ME, servlets, JSP, Richfaces, JBoss, Eclipse, SOAP, SaaS, Arquitetura SOA e Webservices, CVS, EJB, Apache, Tomcat, WTP, Facelets, JPA.",
+                "Linguagens da web de marcação, transformação e apresentação. Padrões da tecnologia web, intranets e extranets. Mecanismos de busca na internet."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "8. Linguagem SQL Padrão, Banco de Dados e Arquivos",
+              "subtopics": [
+                "Linguagem SQL padrão: conceitos, comandos, cláusulas, operadores, relacionamento utilizando operadores e funções.",
+                "Banco de Dados: padrão ANSI para arquitetura de SGBD, tipos e características dos SGBD, modelo relacional, de rede e hierárquico, álgebra e cálculo relacional, normalização e desnormalização, transações.",
+                "Modelagem E-R, entidades, atributos, relacionamentos, cardinalidade, generalização e especialização, mapeamentos no modelo relacional.",
+                "DDL, DML, Data Warehouse, Data Mining e Data Marts. Sites de Busca e Linguagem de Comandos do Google e metabuscadores.",
+                "Gerenciamento de Arquivos: organização de arquivos, métodos de acesso, gerência de alocação de espaço em disco, proteção de acesso, ACL, tipos de sistemas de arquivo.",
+                "Linguagem SQL/SQL*Plus: constraints, índices, tabelas, visões, controle de acesso, consultas hierárquicas e analíticas, operadores de conjuntos, funções de agregação, junções, subqueries, ETL, triggers, stored procedures, concorrência, segurança e otimização.",
+                "Conceitos e fundamentos de MySQL, PostgreSQL, SQLite, Oracle, SQL Server, Firebird e DBX."
+              ]
+            },
+            {
+              "id": "ce-9",
+              "title": "9. Tecnologia da Informação",
+              "subtopics": [
+                "Conceitos. Sistemas de Informações Gerenciais, Sistemas Especialistas, Sistemas de Processamento de Transações, Sistemas de Informações Executivas.",
+                "Infraestrutura de TI e Sistemas de Apoio à Decisão, Sistemas de Suporte, Sistemas de Planejamento e Controle Operacionais.",
+                "Web 2.0, Redes Sociais, Business Intelligence, Planejamento Estratégico de TI, Gestão de Processos de Negócio e Desenvolvimento de Sistemas. Ecologia Global, Ética e Responsabilidade Social."
+              ]
+            },
+            {
+              "id": "ce-10",
+              "title": "10. Segurança da Informação",
+              "subtopics": [
+                "Conceitos. Segurança em redes de computadores, vulnerabilidades, mecanismos de ataques e defesa, políticas de segurança, sistemas de criptografia e assinatura eletrônica."
+              ]
+            },
+            {
+              "id": "ce-11",
+              "title": "11. Redes de Computadores",
+              "subtopics": [
+                "Conceitos, estrutura e arquitetura, técnicas e meios de transmissão e comunicação de dados, tipos de redes, topologias, arquitetura, métodos de acesso, equipamentos de conectividade, modos de comutação, algoritmos de roteamento.",
+                "Endereçamento IP, firewall, tecnologias, redes Ethernet, redes Token Ring, redes sem fio, protocolos, modelos, ferramentas, aplicativos e serviços, montagem e manutenção de redes.",
+                "Modelo de referência OSI e modelo TCP/IP."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

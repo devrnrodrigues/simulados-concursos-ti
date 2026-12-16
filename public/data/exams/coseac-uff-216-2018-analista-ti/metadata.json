@@ -1,0 +1,146 @@
+{
+  "id": "coseac-uff-216-2018-analista-ti",
+  "title": "UFF - Analista de Tecnologia da Informação (E-102)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "E-102",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 4,
+  "vacanciesSource": "Edital UFF nº 216/2018, Subitem 2.2.4",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 4,
+      "details": "3 Ampla Concorrência · 0 PcD · 1 Negro",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 216/2018, Subitem 3.1, Analista de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas informatizados: estudar as regras de negócio inerentes aos objetivos e abrangência de sistema; dimensionar requisitos e funcionalidade de sistema; fazer levantamento de dados; prever taxa de crescimento do sistema; definir alternativas físicas de implantação; especificar a arquitetura do sistema; escolher ferramentas de desenvolvimento; modelar dados; especificar programas; codificar aplicativos; montar protótipo do sistema; testar sistema; definir infraestrutura de hardware, software e rede; aprovar infraestrutura de hardware, software e rede; implantar sistemas.",
+    "Administrar ambiente informatizado: monitorar performance do sistema; administrar recursos de rede ambiente operacional, e banco de dados; executar procedimentos para melhoria de performance de sistema; identificar falhas no sistema; corrigir falhas no sistema; controlar acesso aos dados e recursos; administrar perfil de acesso às informações; realizar auditoria de sistema.",
+    "Prestar suporte técnico ao usuário: orientar áreas de apoio; consultar documentação técnica; consultar fontes alternativas de informações; simular problema em ambiente controlado; acionar suporte de terceiros; instalar e configurar software e hardware.",
+    "Treinar usuário: consultar referências bibliográficas; preparar conteúdo programático, material didático e instrumentos para avaliação de treinamento; determinar recursos audiovisuais, hardware e software; configurar ambiente de treinamento; ministrar treinamento.",
+    "Elaborar documentação para ambiente informatizado: descrever processos; desenhar diagrama de fluxos de informações; elaborar dicionário de dados, manuais do sistema e relatórios técnicos; emitir pareceres técnicos; inventariar software e hardware; documentar estrutura da rede, níveis de serviços, capacidade e performance e soluções disponíveis; divulgar documentação.",
+    "Elaborar estudos de viabilidade técnica e econômica e especificação técnica: estabelecer padrões para ambiente informatizado; estabelecer padrão de hardware e software; criar normas de segurança; definir requisitos técnicos para contratação de produtos e serviços; padronizar nomenclatura; instituir padrão de interface com usuário; divulgar utilização de novos padrões; definir metodologias a serem adotadas; especificar procedimentos para recuperação de ambiente operacional.",
+    "Coordenar projetos em ambiente informatizado: administrar recursos internos e externos; acompanhar execução do projeto; realizar revisões técnicas; avaliar qualidade de produtos gerados; validar produtos junto a usuários em cada etapa.",
+    "Oferecer soluções para ambientes informatizados: propor mudanças de processos e funções; prestar consultoria técnica; identificar necessidade do usuário; avaliar proposta de fornecedores; negociar alternativas de solução com usuário; adequar soluções a necessidade do usuário; negociar com fornecedor; demonstrar alternativas de solução; propor adoção de novos métodos e técnicas; organizar fóruns de discussão.",
+    "Pesquisar tecnologias em informática: pesquisar padrões, técnicas e ferramentas disponíveis no mercado; identificar fornecedores; solicitar demonstrações de produto; avaliar novas tecnologias por meio de visitas técnicas; construir plataforma de testes; analisar funcionalidade do produto; comparar alternativas tecnológicas; participar de eventos para qualificação profissional.",
+    "Utilizar recursos de informática.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional."
+  ],
+  "notice": "216/2018",
+  "noticeYear": 2018,
+  "examYear": 2019,
+  "noticePublishedAt": "2018-11-13",
+  "examAppliedAt": "2019-03-31",
+  "durationMinutes": 270,
+  "objectiveCount": 65,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    35
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 15,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 16,
+      "endQuestion": 30,
+      "questionCount": 15,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 65,
+      "questionCount": 35,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto 1: A Disciplina do Amor (Lygia Fagundes Telles)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "text": "A DISCIPLINA DO AMOR\nLygia Fagundes Telles\n\nFoi na França, durante a Segunda Grande Guerra: um jovem tinha um cachorro que todos os dias, pontualmente, ia esperá-lo voltar do trabalho. Postava-se na esquina, um pouco antes das seis da tarde. Assim que via o dono, ia correndo ao seu encontro e na maior alegria acompanhava-o com seu passinho saltitante de volta à casa. A vila inteira já conhecia o cachorro e as pessoas que passavam faziam-lhe festinhas e ele correspondia, chegava até a correr todo animado atrás dos mais íntimos. Para logo voltar atento ao seu posto e ali ficar sentado até o momento em que seu dono apontava lá longe.\nMas eu avisei que o tempo era de guerra, o jovem foi convocado. Pensa que o cachorro deixou de esperá-lo? Continuou a ir diariamente até a esquina, fixo o olhar naquele único ponto, a orelha em pé, atenta ao menor ruído que pudesse indicar a presença do dono bem-amado. Assim que anoitecia, ele voltava para casa e levava sua vida normal de cachorro, até chegar o dia seguinte. Então, disciplinadamente, como se tivesse um relógio preso à pata, voltava ao posto de espera. O jovem morreu num bombardeio, mas no pequeno coração do cachorro, não morreu a esperança. Quiseram prendê-lo, distraí-lo. Tudo em vão. Quando ia chegando aquela hora, ele disparava para o compromisso assumido, todos os dias.\nTodos os dias, com o passar dos anos (a memória dos homens!), as pessoas foram se esquecendo do jovem soldado que não voltou. Casou-se a noiva com um primo. Os familiares voltaram-se para outros familiares. Os amigos para outros amigos. Só o cachorro já velhíssimo (era jovem quando o jovem partiu) continuou a esperá-lo na sua esquina.\nAs pessoas estranhavam, mas quem esse cachorro está esperando? Uma tarde (era inverno), ele lá ficou, o focinho voltado para aquela direção.\n\nTELLES, Lygia Fagundes. A disciplina do amor. Disponível em: <http://claricemenezes.com.br/2018/02/05/a-disciplina-do-amor/>. Acesso em jan. 2019."
+    },
+    {
+      "id": "texto-2-pt",
+      "title": "Texto 2: A relação entre seres humanos e animais de estimação (Jornal Cruzeiro do Sul)",
+      "questionNumbers": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "text": "TEXTO 2 (Editado)\n\nA pesquisa científica sobre os efeitos terapêuticos da relação entre seres humanos e animais de estimação começou nos Estados Unidos em meados de 1960. Depois de muitos estudos e observação, ficaram claros os benefícios que são gerados nessa interação. Pensando nisso, a Associação Brasileira da Indústria de Produtos para Animais de Estimação (Abinpet) possui um Grupo de Estudos sobre a Interação Humano e Animal (GE-INTERHA) para fomentar pesquisas que demonstrem a importância dos animais de estimação para a qualidade de vida das pessoas.\nEssa convivência, segundo pesquisadores, é capaz de melhorar a autoestima, diminuir problemas do coração e auxiliar a família na diminuição do estresse, na queda da pressão em hipertensos e, principalmente, de melhorar a interação social.\nEm um estudo realizado recentemente, ficou comprovado que, em geral, as famílias que têm animais de estimação gastam menos com remédios. Além disso, foi criada a Terapia Assistida por Animais, que pode ser aplicada em diferentes casos médicos, com grandes melhorias para os pacientes. Alguns casos mais conhecidos são os tratamentos de idosos e de crianças com paralisia cerebral, autismo ou hiperatividade.\nOs cães e gatos são muito usados, pois são os animais mais próximos do ser humano. As suas visitas causam melhoras sociais, emocionais, físicas e cognitivas de pacientes em tratamento. Acariciar um animal, por si só, já ajuda o paciente a relaxar. Cães e gatos também servem como companhia para idosos solitários, evitando casos de depressão.\n\nA relação entre seres humanos e animais de estimação. Jornal Cruzeiro do Sul, 24/05/13. Disponível em <https://www2.jornalcruzeiro.com.br/materia/474869/a-relacao-entre-seres-humanos-e-animais-de-estimacao>. Acesso em jan. 2019. (Adaptado)"
+    }
+  ],
+  "sources": {
+    "examFile": "uff-2019-edital-216-2018-analista-ti-prova.pdf",
+    "answerKeyFile": "uff-2019-edital-216-2018-analista-ti-gabarito.pdf",
+    "noticeFile": "uff-edital-216-2018-completo.pdf",
+    "answerKeyRoleIdentifier": "Cargo: ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos (Estatuto do Idoso, art. 27, parágrafo único)",
+      "Maior número de pontos na Parte III da Prova Escrita (Conhecimentos Específicos)",
+      "Maior número de pontos na Parte IV da Prova Escrita (Redação)",
+      "Maior número de pontos na Parte I da Prova Escrita (Língua Portuguesa)",
+      "Maior número de pontos na Parte II da Prova Escrita (Noções Básicas de Administração Pública)",
+      "Candidato de mais idade",
+      "Candidato ter exercido a função de jurado (art. 440 do Código de Processo Penal)"
+    ],
+    "notes": "Pontuação das Partes I, II e III totaliza 100 pontos: Língua Portuguesa (15 questões x 1 pt, mínimo 8), Noções Básicas de Administração Pública (15 questões x 1 pt, mínimo 8) e Conhecimentos Específicos (35 questões x 2 pts, mínimo 40). A Parte IV (Redação, 100 pontos, mínimo > 0) compõe a Nota Final da Prova Escrita pela fórmula NFPE = (3*(P1+P2+P3) + 2*PR) / 5. Questão 35 anulada conforme gabarito definitivo.",
+    "sourcePages": "Edital pp. 3, 11, 16-17, 56, 64, 70-73; Retificação Edital nº 10/2019 p. 1"
+  }
+}

@@ -1,0 +1,1027 @@
+{
+  "examId": "selecon-ufrj-1188-2025-tecnico-ti-sistemas",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Nos termos previstos na Lei Federal n.º 8.112/1990, o servidor público federal aposentado poderá retornar à atividade por meio do(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "readaptação, por interesse da administração ou por invalidez, quando a junta médica oficial declarar insubsistentes os motivos da aposentadoria" },
+        { "letter": "B", "text": "reversão, por invalidez, quando a junta médica oficial declarar insubsistentes os motivos da aposentadoria ou por interesse da administração" },
+        { "letter": "C", "text": "reversão, decorrente de limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica" },
+        { "letter": "D", "text": "aproveitamento, quando o cargo anterior tenha sido extinto e seja desejo do servidor retornar à atividade" },
+        { "letter": "E", "text": "autorização judicial, por reintegração, inexistindo outras formas" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Um indivíduo tomou posse no cargo técnico do serviço público federal após aprovação em concurso público, no final de dezembro de 2025. Contudo, diante das festas e dos recessos, após 20 (vinte) dias, buscou o local de trabalho. Nesse caso:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "entrará em efetivo exercício somente quando se apresentar e somente após isso será considerado servidor público efetivo, inclusive para fins de cálculo de remuneração" },
+        { "letter": "B", "text": "sofrerá desconto em seus vencimentos e responderá PAD (Processo Administrativo Disciplinar) por não se apresentar imediatamente" },
+        { "letter": "C", "text": "sofrerá exoneração do cargo de ofício por não ter entrado em exercício no prazo máximo permitido" },
+        { "letter": "D", "text": "por estar dentro do prazo previsto em lei, entrará em efetivo exercício com percepção de vencimentos retroativos à posse" },
+        { "letter": "E", "text": "o período de festas suspende os prazos para efetivo serviço, inexistindo qualquer irregularidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Um servidor público federal ausentou-se do serviço durante o expediente, sem autorização de sua chefia imediata. Nos termos previstos na Lei Federal n.º 8.112/1990, estará sujeito à penalidade de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "advertência, devendo ser apurado por processo disciplinar e com prazo prescricional de 2 (dois) anos" },
+        { "letter": "B", "text": "suspensão, devendo ser apurado por processo disciplinar e com prazo prescricional de 2 (dois) anos" },
+        { "letter": "C", "text": "advertência, podendo ser apurado por sindicância e com prazo prescricional de 180 (cento e oitenta) dias" },
+        { "letter": "D", "text": "suspensão, podendo ser apurado por sindicância e com prazo prescricional de 180 (cento e oitenta) dias" },
+        { "letter": "E", "text": "mera questão administrativa a ser apurada em procedimento interno junto à chefia e com possibilidade de assinatura de termo de não reincidência" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Com relação aos princípios da administração pública, quando uma medida adotada deve ser a melhor para alcançar um objetivo pretendido, estamos diante do princípio da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "razoabilidade, no subprincípio adequação" },
+        { "letter": "B", "text": "razoabilidade, no subprincípio necessidade" },
+        { "letter": "C", "text": "proporcionalidade, no subprincípio adequação" },
+        { "letter": "D", "text": "proporcionalidade, no subprincípio necessidade" },
+        { "letter": "E", "text": "proporcionalidade, no subprincípio proporcionalidade em sentido estrito" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "O Decreto n.º 1.171/1994 prevê a criação de comissões de ética para apurar desvios dos servidores públicos federais e poderá impor a pena de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "advertência com mero registro na ficha funcional" },
+        { "letter": "B", "text": "censura e sua fundamentação deverá constar do respectivo parecer" },
+        { "letter": "C", "text": "admoestação verbal sem necessidade de qualquer registro funcional" },
+        { "letter": "D", "text": "advertência e sua fundamentação deverá constar do respectivo parecer" },
+        { "letter": "E", "text": "censura com mero registro na ficha funcional e sem necessidade de fundamentação" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A Lei Federal n.º 11.091/2005 estabelece que caberá à Instituição Federal de Ensino avaliar anualmente a adequação do quadro de pessoal às suas necessidades, propondo ao Ministério da Educação, se for o caso, o seu redimensionamento, consideradas, entre outras, as seguintes variáveis:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inovações tecnológicas e modernização dos processos de trabalho" },
+        { "letter": "B", "text": "avaliação de desempenho funcional e qualidade do processo de trabalho" },
+        { "letter": "C", "text": "demandas institucionais e garantia de programas de capacitação" },
+        { "letter": "D", "text": "dinâmica dos processos de pesquisa e desenvolvimento do servidor vinculado" },
+        { "letter": "E", "text": "proporção entre os quantitativos da força de trabalho do Plano de Carreira e usuários e dinâmica dos processos de pesquisa" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Conforme disposto na Lei Federal de n.º 9.784/1999, que regula o processo administrativo no âmbito da administração pública federal, poderá ter sua suspeição arguida a autoridade ou o servidor que tenha:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "interesse direto ou indireto na matéria" },
+        { "letter": "B", "text": "litigado judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro" },
+        { "letter": "C", "text": "grau de parentesco ou seja superior hierárquico da autoridade que venha a proferir uma decisão" },
+        { "letter": "D", "text": "amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau" },
+        { "letter": "E", "text": "participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrerem envolvendo o cônjuge, companheiro ou parente e afins até o terceiro grau" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 114,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Nos termos do que dispõe o Capítulo X da Lei Federal n.º 9.784/1999, que trata sobre a instrução nos processos administrativos federais, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizam-se de ofício ou mediante impulsão do órgão responsável pelo processo, sem prejuízo do direito dos interessados de propor atuações probatórias" },
+        { "letter": "B", "text": "o comparecimento à consulta pública confere, por si, a condição de interessado do processo e confere o direito de obter da Administração resposta fundamentada, que poderá ser comum a todas as alegações substancialmente iguais" },
+        { "letter": "C", "text": "os interessados serão intimados de prova ou diligência ordenada, com antecedência mínima de cinco dias úteis, mencionando-se data, hora e local de realização" },
+        { "letter": "D", "text": "quando deva ser obrigatoriamente ouvido um órgão consultivo, o parecer deverá ser emitido no prazo máximo de trinta dias" },
+        { "letter": "E", "text": "os elementos probatórios poderão ser considerados na motivação do relatório e da decisão" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "No que diz respeito ao entes da administração pública indireta, pode-se afirmar que a(s):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Autarquias são criadas por lei e dotadas de personalidade jurídica de direito público para atividades de execução por órgãos ou entidades de direito público" },
+        { "letter": "B", "text": "Organizações Sociais são autorizadas por lei e dotadas de personalidade jurídica de direito privado, criadas para atender a sociedade, sem fins lucrativos" },
+        { "letter": "C", "text": "Sociedade de Economia Mista é dotada de personalidade jurídica de direito público, criada por lei para a exploração de atividade econômica ou prestação de serviço público" },
+        { "letter": "D", "text": "Empresa Pública é criada em virtude de autorização legislativa e dotada de personalidade jurídica de direito privado, com patrimônio próprio e capital majoritário da União" },
+        { "letter": "E", "text": "Fundação Pública é dotada de personalidade jurídica de direito privado, não possuindo fins lucrativos e criada em virtude de autorização legislativa para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Determinado agente público dolosamente permite que automóveis de uma universidade federal sejam utilizados para deslocamento de familiares em atividades particulares, sem qualquer autorização prévia. Nos termos do que dispõe a Lei Federal n.º 8.429/1922, a pena prevista, nesse caso, seria de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 4 (quatro) anos" },
+        { "letter": "B", "text": "perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 4 (quatro) anos" },
+        { "letter": "C", "text": "perda da função pública, suspensão dos direitos políticos até 12 (doze) anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 12 (doze) anos" },
+        { "letter": "D", "text": "perda da função pública, suspensão dos direitos políticos até 8 (oito) anos, pagamento de multa civil equivalente ao valor do dano e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 14 (catorze) anos" },
+        { "letter": "E", "text": "perda dos bens ou valores acrescidos ilicitamente ao patrimônio, perda da função pública, suspensão dos direitos políticos até 14 (catorze) anos, pagamento de multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual seja sócio majoritário, pelo prazo não superior a 14 (catorze) anos" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "Segundo a Lei Federal Complementar n.º 101/2000, atualizada pela Lei Federal Complementar n.º 200/2023, conhecida como Lei de Diretrizes Orçamentárias, no seu anexo, para fins de metas fiscais da União, conterá:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos" },
+        { "letter": "B", "text": "demonstrativo da compatibilidade da programação dos orçamentos com os objetivos e metas" },
+        { "letter": "C", "text": "reserva de contingência cuja forma de utilização e montante são definidos com base na receita corrente líquida" },
+        { "letter": "D", "text": "estimativa global de incentivos e benefícios de natureza tributária, financeira e creditícia e para pessoas físicas e jurídicas" },
+        { "letter": "E", "text": "as metas anuais para o exercício a que se referir e para os 3 (três) seguintes, com o objetivo de garantir sustentabilidade à trajetória da dívida pública" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Conhecimentos de Administração Pública",
+      "statement": "A Lei Federal Complementar n.º 101/2000 estabelece que para a contratação de operações de crédito de cada ente da federação, inclusive das empresas por eles contratadas direta ou indiretamente, deverá formalizar seu pleito fundamentado em parecer de seus órgãos técnicos e jurídicos nas seguintes condições:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "observância dos limites e das condições fixados pelo Congresso Nacional" },
+        { "letter": "B", "text": "autorização específica do Senado Federal, quando se tratar de operação de crédito interno" },
+        { "letter": "C", "text": "existência de prévia e expressa autorização para a contratação, no texto da lei orçamentária, em créditos adicionais ou lei específica" },
+        { "letter": "D", "text": "existência de saldos atualizados e limites relativos às operações de crédito e mobiliária e concessão de garantias, com autorização da Câmara dos Deputados" },
+        { "letter": "E", "text": "assunção direta de compromisso, confissão de dívida ou operação assemelhada, com fornecedor de bens, mercadorias ou serviços, mediante emissão, aceite ou aval de título de crédito" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Lei de Acesso à Informação estabelece a publicidade como preceito geral e o sigilo como exceção. Entre os conceitos utilizados nessa lei, está o que caracteriza a qualidade da informação que é coletada na fonte, com o máximo de detalhamento possível, sem modificações. Trata-se do seguinte atributo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "integridade" },
+        { "letter": "B", "text": "originalidade" },
+        { "letter": "C", "text": "primariedade" },
+        { "letter": "D", "text": "autenticidade" },
+        { "letter": "E", "text": "disponibilidade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 115,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O direito à solicitação de dados e documentos a órgãos públicos é regulado pela Lei de Acesso à Informação e o prazo para a resposta é de até 20 dias, contados do dia útil seguinte ao pedido, com possibilidade de prorrogação por mais 10 dias. Além disso, o pedido de acesso à informação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não exige nenhuma forma específica" },
+        { "letter": "B", "text": "poderá ser feito apenas por pessoa natural" },
+        { "letter": "C", "text": "conterá os motivos pelo qual o pedido de acesso à informação é feito" },
+        { "letter": "D", "text": "deverá conter endereço físico ou eletrônico do requerente, para recebimento da informação requerida" },
+        { "letter": "E", "text": "poderá implicar trabalhos adicionais de análise e tratamento de dados que não sejam de competência do órgão público" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "De acordo com a Lei Geral de Proteção de Dados, o tratamento dos dados consiste em uma série de ações que devem observar a boa-fé, além do rol de princípios previsto pelo legislador, no qual está incluído a qualidade dos dados. Essa é uma garantia, aos titulares, de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adoção de medidas para prevenir a ocorrência de danos em virtude do tratamento de dados pessoais" },
+        { "letter": "B", "text": "informações claras, precisas e facilmente acessíveis sobre a realização do tratamento e os respectivos agentes de tratamento" },
+        { "letter": "C", "text": "consulta facilitada e gratuita sobre a forma e a duração do tratamento, bem como sobre a integralidade de seus dados pessoais" },
+        { "letter": "D", "text": "exatidão, clareza, relevância e atualização dos dados, de acordo com a necessidade e para o cumprimento da finalidade de seu tratamento" },
+        { "letter": "E", "text": "utilização de medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "O contrato entre a administração pública e uma empresa privada, vencedora da licitação ou contratada de forma direta, pode ser extinto, via rescisão, em situações que decorrem da culpa do contratado, da culpa da administração ou, ainda, em razão de circunstâncias que independem de culpa de qualquer uma das partes. Ocorre a extinção do contrato em virtude da culpa do contratado quando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são verificadas razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante" },
+        { "letter": "B", "text": "há atraso na obtenção da licença ambiental ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto" },
+        { "letter": "C", "text": "há retardo na liberação das áreas sujeitas à desapropriação, à desocupação ou à servidão administrativa, ou, ainda, à impossibilidade de liberação dessas áreas" },
+        { "letter": "D", "text": "é feita alteração social ou modificação da finalidade ou da estrutura da empresa, mesmo que não seja restringida sua capacidade de concluir o contrato" },
+        { "letter": "E", "text": "é descumprida obrigação relativa à reserva de cargos prevista em lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "A Constituição Federal de 1988, no rol de direitos e garantias fundamentais, prevê a existência de crimes inafiançáveis e imprescritíveis. Nesse sentido, o crime que é considerado inafiançável e imprescritível, ao mesmo tempo, segundo a Constituição Federal, é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "estupro" },
+        { "letter": "B", "text": "racismo" },
+        { "letter": "C", "text": "tráfico de drogas" },
+        { "letter": "D", "text": "homicídio qualificado" },
+        { "letter": "E", "text": "extorsão mediante sequestro" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "Sob a ótica político-administrativa, o Brasil adota o modelo de federação composta pelos entes autônomos União, Estados, Distrito Federal e Municípios. Compete somente à União:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fomentar a produção agropecuária e organizar o abastecimento alimentar" },
+        { "letter": "B", "text": "estabelecer e implantar política de educação para a segurança do trânsito" },
+        { "letter": "C", "text": "exercer a classificação, para efeito indicativo, de diversões públicas e de programas de rádio e televisão" },
+        { "letter": "D", "text": "promover programas de construção de moradias e a melhoria das condições habitacionais e de saneamento básico" },
+        { "letter": "E", "text": "impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico ou cultural" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": true,
+      "notes": "Questão anulada no gabarito oficial definitivo (X). No gabarito preliminar constava a alternativa C."
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "Às universidades, são garantidas autonomia didático-científica, administrativa e de gestão financeira e patrimonial. Além disso, cabe às universidades obedecer ao princípio:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de indissociabilidade entre ensino, pesquisa e extensão" },
+        { "letter": "B", "text": "da transparência e compartilhamento das informações" },
+        { "letter": "C", "text": "da valorização e a difusão das manifestações culturais" },
+        { "letter": "D", "text": "da diversidade da base de financiamento" },
+        { "letter": "E", "text": "do acesso universal e igualitário" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "Na definição da desigualdade de gênero e de raça, existe um elemento presente na sociedade que acentua a distância social entre mulheres negras e os demais segmentos sociais. Trata-se, de acordo com o Estatuto da Igualdade Racial, da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "impermanência" },
+        { "letter": "B", "text": "onerosidade" },
+        { "letter": "C", "text": "assimetria" },
+        { "letter": "D", "text": "alteridade" },
+        { "letter": "E", "text": "solidão" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "De acordo com o Estatuto da Pessoa com Deficiência, incumbe ao Poder Público assegurar a formação e disponibilização de professores para o atendimento educacional especializado, de tradutores e intérpretes da Libras, de guias intérpretes e de profissionais de apoio. Os tradutores e intérpretes da Libras, atuantes na educação básica, devem apresentar, no mínimo, além de certificado de proficiência na Libras:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "graduação em Letras" },
+        { "letter": "B", "text": "ensino médio completo" },
+        { "letter": "C", "text": "ensino superior completo" },
+        { "letter": "D", "text": "ensino fundamental completo" },
+        { "letter": "E", "text": "pós-graduação em interpretação de Libras" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "Por meio de lei específica, foi instituído programa para prevenir e enfrentar a prática do assédio sexual e de crimes contra a dignidade sexual e de todas as formas de violência sexual nos órgãos e entidades públicas da administração direta e indireta. Nos termos dessa lei, para a caracterização da violência nela prevista, deverão ser observadas as definições estabelecidas no Código Penal, na Lei n.º 13431/17 e no(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Lei Maria da Penha" },
+        { "letter": "B", "text": "Lei de Crimes Hediondos" },
+        { "letter": "C", "text": "Constituição da República" },
+        { "letter": "D", "text": "Lei de Abuso de Autoridade" },
+        { "letter": "E", "text": "Estatuto da Pessoa com Deficiência" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 116,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "De acordo com o Manual de Redação da Presidência da República, na hipótese de alteração normativa, o artigo de alteração da norma deve fazer menção expressa ao ato normativo que está sendo alterado. Assim sendo, o texto de cada artigo, quando for acrescido ou alterado, deverá ser transcrito com a indicação de nova redação, representada pela expressão “(NR)”, e formatado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em itálico" },
+        { "letter": "B", "text": "em negrito" },
+        { "letter": "C", "text": "entre aspas" },
+        { "letter": "D", "text": "em caixa alta" },
+        { "letter": "E", "text": "mediante utilização de linha pontilhada" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-gerais",
+      "subjectName": "Conhecimentos Gerais",
+      "statement": "De acordo com o Manual de Redação da Presidência da República, entende-se por redação oficial a maneira pela qual o Poder Público redige comunicações oficiais e atos normativos. Para cumprir sua finalidade, essa modalidade de texto deve preencher alguns atributos, entre os quais está a clareza e o seu complemento, ambos relacionados à precisão do texto. No que diz respeito a essa precisão, pode-se dizer que ela é caracterizada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pela pontuação adequada do texto" },
+        { "letter": "B", "text": "por não utilizar regionalismos e neologismos" },
+        { "letter": "C", "text": "pela busca da uniformidade do tempo verbal em todo o texto" },
+        { "letter": "D", "text": "pela escolha de expressão ou palavra que não confira duplo sentido ao texto" },
+        { "letter": "E", "text": "por utilizar palavras e expressões em outro idioma apenas quando indispensáveis" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Um administrador de um computador com sistema operacional Linux precisa utilizar o comando ls para apresentar a lista detalhada dos atributos dos arquivos, incluindo as permissões, o tamanho e a data de modificação. Esse comando, além de ordenar os arquivos listados por data de modificação, também deve exibir o conteúdo não oculto tanto do diretório no qual o usuário se encontra quanto dos subdiretórios. Para esse caso, as opções que devem ser utilizadas no comando ls são as:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "l, R e t" },
+        { "letter": "B", "text": "l, eu e t" },
+        { "letter": "C", "text": "d, R e t" },
+        { "letter": "D", "text": "eu, l e t" },
+        { "letter": "E", "text": "eu, d e R" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Um usuário de computador com MS Windows está utilizando o editor de fórmulas Math do LibreOffice, na versão mais atual. Na janela \"Elementos\" do Math, ele escolheu a operação:\n{{img:0}}\nApós essa seleção, na janela de \"Editor de Fórmula\", aparecerá a marcação:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-tecnico-ti-sistemas/assets/q26-operacao-math.svg",
+          "alt": "Ícone da operação de multiplicação entre dois marcadores no LibreOffice Math",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "<?> odot <?>" },
+        { "letter": "B", "text": "<?> over <?>" },
+        { "letter": "C", "text": "<?> oplus </>" },
+        { "letter": "D", "text": "<?> times <?>" },
+        { "letter": "E", "text": "<?> otimes <?>" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Um usuário do Google Chrome, utilizando-o em um computador com sistema operacional MS Windows, precisa abrir uma janela de navegação no modo anônimo usando teclas de atalho. Para tanto, ele deve utilizar as teclas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ctrl + t" },
+        { "letter": "B", "text": "Alt + F11" },
+        { "letter": "C", "text": "Ctrl + F4" },
+        { "letter": "D", "text": "Alt + Home" },
+        { "letter": "E", "text": "Ctrl + Shift + n" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Um usuário da versão mais atual do sistema operacional MS Windows deseja bloquear o computador, fazendo com que a sessão seja interrompida e o sistema redirecionado para a tela inicial de login, por meio de teclas de atalho. As teclas de atalho para essa ação são",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ctrl + F5" },
+        { "letter": "B", "text": "Windows + L" },
+        { "letter": "C", "text": "Windows + C" },
+        { "letter": "D", "text": "Ctrl + Alt + Tab" },
+        { "letter": "E", "text": "Ctrl + Shift + Esc" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Uma equipe de segurança cibernética foi contratada por uma empresa financeira para propor ações preventivas eficazes de segurança, a fim de tratar de ataques do tipo Ransomware. Uma das medidas de prevenção que pode mitigar os efeitos desse tipo de ataque é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "manter apenas uma saída simples para a internet da LAN da empresa" },
+        { "letter": "B", "text": "implantar um controle para as portas de protocolo 81/TCP, 156/TCP e 389/UDP" },
+        { "letter": "C", "text": "manter o controle de quais usuários utilizam as máquinas, evitando-se que haja uma invasão interna" },
+        { "letter": "D", "text": "possuir sempre um backup completo, feito de forma rotineira e sistemática, com pelo menos uma cópia guardada em off-line" },
+        { "letter": "E", "text": "associar a cada computador da empresa um endereço de IP fixo, evitando o uso de DHCP ou de qualquer outra forma de tradução de endereços" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 117,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Conhecimentos de Informática",
+      "statement": "Uma equipe de projetos de TI recomendou a uma empresa que ela alugasse o acesso de recursos de infraestrutura. Assim, a empresa passaria a acessar os servidores e as máquinas virtuais, além de outros recursos de rede e armazenamento, via nuvem, baseando-se no modelo IaaS de computação em nuvem. Assim sendo, a vantagem principal que esse modelo pode trazer à empresa é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "acessar uma gama de aplicativos de escritório e emails, pagando apenas o aluguel de uso por máquina local ativa, reduzindo o custo para adquirir novos softwares e suas atualizações" },
+        { "letter": "B", "text": "permitir o acesso a uma pilha completa de aplicativos como serviço, usando o complemento certo de infraestrutura interna e atualizando automaticamente os aplicativos escolhidos via LAN" },
+        { "letter": "C", "text": "reduzir a necessidade da empresa adquirir, configurar ou gerenciar a sua infraestrutura interna, assim, diminuindo custos em geral, tais como compra de equipamentos e despesas de energia elétrica no local" },
+        { "letter": "D", "text": "construir uma base de armazenamento virtual de arquivos, mas com redução do uso de servidores virtuais, permitindo que a gerência de backup seja toda interna, por meio de aplicativos do locador de recursos da nuvem" },
+        { "letter": "E", "text": "concentrar os esforços da empresa, de modo bem focado, no desenvolvimento de novos aplicativos, gerenciando o necessário de infraestrutura interna, utilizando apenas as ferramentas de desenvolvimento em nuvem" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um fundamento básico do funcionamento dos computadores atuais é a utilização do sistema binário para representar informações, sendo comum a conversão e a apresentação dessas informações no sistema hexadecimal. A representação em hexadecimal de um byte contendo o valor binário 01011010 é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "28" },
+        { "letter": "B", "text": "1A" },
+        { "letter": "C", "text": "B2" },
+        { "letter": "D", "text": "5A" },
+        { "letter": "E", "text": "4C" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O utilitário que é instalado junto com o Windows 11 e que fornece proteção antivírus é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Microsoft Mesh" },
+        { "letter": "B", "text": "Microsoft Safe" },
+        { "letter": "C", "text": "Microsoft Secure" },
+        { "letter": "D", "text": "Microsoft Defender" },
+        { "letter": "E", "text": "Windows ZeroConfig" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao uso de ferramentas de inteligência artificial, um dos tipos de modelos de deep learning é treinado em imensas quantidades de dados, tornando-o capaz de entender e gerar linguagem natural e outros tipos de conteúdo para executar uma grande variedade de tarefas. Esse tipo e sua respectiva sigla, em inglês, são chamados de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "k-vizinhos mais próximos; (KNN)" },
+        { "letter": "B", "text": "computação de alto desempenho; (HPC)" },
+        { "letter": "C", "text": "automação de processos robóticos; (RPA)" },
+        { "letter": "D", "text": "arquitetura de computação unificada; (CUA)" },
+        { "letter": "E", "text": "modelos de linguagem de grande escala; (LLM)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o processo de leitura e recuperação de informações gravadas em um disco rígido, o tempo de latência pode ser definido como o tempo que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o disco utiliza para girar até que o setor desejado passe pela cabeça de leitura" },
+        { "letter": "B", "text": "o cache do disco é esvaziado e seu conteúdo transferido para memória RAM" },
+        { "letter": "C", "text": "o braço mecânico utiliza para mover a cabeça de leitura até a trilha correta" },
+        { "letter": "D", "text": "as informações são efetivamente transferidas do disco para a memória" },
+        { "letter": "E", "text": "o disco demora para ser desligado, após receber o comando" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": true,
+      "notes": "Gabarito alterado de E para A no gabarito oficial definitivo."
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um procedimento comum para tentar aumentar o desempenho de um computador é a substituição de HDs por SSDs. A característica do SSD, que é a principalmente responsável por esse aumento de desempenho, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ter uma conexão sem drivers direta com a memória, diferentemente de um HD" },
+        { "letter": "B", "text": "possuir um armazenamento sem partes móveis, com base em memória flash" },
+        { "letter": "C", "text": "estar sempre localizado fora do gabinete do computador, gerando menos calor" },
+        { "letter": "D", "text": "ter cabeças de leitura que se movem mais rapidamente do que em um HD" },
+        { "letter": "E", "text": "ter obrigatoriamente um tamanho de armazenamento maior que um HD" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 118,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em um computador de uma escola, instalado com o sistema operacional Windows 11, temos um arquivo no qual são colocadas as notas dos alunos denominado \"NotasdosAlunos.xlsx\". Dois grupos de usuários denominados, respectivamente, \"Professores\" e \"Alunos\" têm permissões definidas para esse arquivo, conforme as figuras abaixo:\n\nPermissões do grupo Professores\n{{img:0}}\n\nPermissões do grupo Alunos\n{{img:1}}\n\nUm determinado usuário chamado Geovani faz parte de ambos os grupos, ou seja, do grupo \"Alunos\" e do grupo \"Professores\". Considerando apenas as informações apresentadas aqui, o usuário Geovani terá, como permissões finais para o recurso:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-tecnico-ti-sistemas/assets/q36-permissoes-professores.png",
+          "alt": "Janela de propriedades de segurança do arquivo NotasdosAlunos.xlsx para o grupo Professores com Leitura e Gravar marcados em Permitir",
+          "placement": "block",
+          "inlineIndex": 0
+        },
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-tecnico-ti-sistemas/assets/q36-permissoes-alunos.png",
+          "alt": "Janela de propriedades de segurança do arquivo NotasdosAlunos.xlsx para o grupo Alunos com Gravar marcado em Negar",
+          "placement": "block",
+          "inlineIndex": 1
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "apenas leitura" },
+        { "letter": "B", "text": "apenas gravação" },
+        { "letter": "C", "text": "leitura e gravação" },
+        { "letter": "D", "text": "nenhuma permissão" },
+        { "letter": "E", "text": "todas as permissões" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de um computador instalado com uma versão do sistema operacional Linux precisa, em algum momento, saber quais processos estão utilizando uma determinada porta. Para isso, ele pode utilizar o comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ls" },
+        { "letter": "B", "text": "ifconfig" },
+        { "letter": "C", "text": "netstat" },
+        { "letter": "D", "text": "chmod" },
+        { "letter": "E", "text": "nslookup" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Códigos maliciosos são programas que executam ações danosas e atividades maldosas, chamados genericamente de vírus de computador. O código malicioso que tem por característica tornar inacessíveis os dados armazenados no dispositivo, usando criptografia, e exige pagamento de resgate para que o usuário possa voltar a ter acesso ou para que os dados sensíveis não sejam divulgados publicamente, é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Adware" },
+        { "letter": "B", "text": "Backdoor" },
+        { "letter": "C", "text": "Keylogger" },
+        { "letter": "D", "text": "Stalkerware" },
+        { "letter": "E", "text": "Ransomware" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de suporte de TI está trabalhando para colocar em funcionamento um sistema baseado na arquitetura orientada a serviços (SOA). Um dos princípios que deve nortear a implantação desse sistema diz respeito ao fato de que ele:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "precisa utilizar comunicação através do modelo REST ou gRPC" },
+        { "letter": "B", "text": "precisa usar somente páginas web que funcionem com HTTPS" },
+        { "letter": "C", "text": "deve ter acoplamento fraco, tendo a menor dependência possível de recursos externos" },
+        { "letter": "D", "text": "deve usar um protocolo de arquitetura leve, flexível e baseado em recursos, utilizando o JSON" },
+        { "letter": "E", "text": "necessita que seus clientes ou usuários conheçam, em detalhes, a lógica do código e a forma de implementação" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao criar um novo banco de dados (BD), um administrador de banco de dados (DBA) precisou implementar o comportamento desse BD, centralizando a lógica de negócios no servidor de BD. Uma forma de realizar esse processo se dá através do uso de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "drop tables" },
+        { "letter": "B", "text": "foreign keys" },
+        { "letter": "C", "text": "primary keys" },
+        { "letter": "D", "text": "network schema" },
+        { "letter": "E", "text": "stored procedures" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma execução de programa em um computador gerou a situação de ter a seguinte operação:\n54₁₆ - 97₁₆\nConsiderando que a variável do resultado dessa operação é um número inteiro SIGNED, que as operações nesse computador trabalham com números negativos segundo a notação de complemento a dois e que a memória trabalha com números de 8 bits, o resultado dessa operação, na memória, em binário, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "00100001₂" },
+        { "letter": "B", "text": "01000010₂" },
+        { "letter": "C", "text": "11011110₂" },
+        { "letter": "D", "text": "10111101₂" },
+        { "letter": "E", "text": "10111100₂" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um usuário de uma linguagem de programação orientada a objeto (OO) precisa definir um componente que representa a instância de uma classe, com suas propriedades e comportamento. Esse componente é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "objeto" },
+        { "letter": "B", "text": "código" },
+        { "letter": "C", "text": "padrão" },
+        { "letter": "D", "text": "atributo" },
+        { "letter": "E", "text": "método" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante a instalação e configuração de um banco de dados PostgreSQL em um servidor Linux, um administrador de banco de dados precisou configurar o arquivo que trata da autenticação dos clientes. Esse arquivo é um arquivo de configuração, armazenado no diretório de dados do cluster do banco de dados e que contém as determinações de quem pode se conectar, de onde, a qual banco de dados e a partir de qual método de autenticação. O arquivo tem o nome padrão de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "loader.conf" },
+        { "letter": "B", "text": "pg_hba.conf" },
+        { "letter": "C", "text": "pg_ident.conf" },
+        { "letter": "D", "text": "pg_reload.conf" },
+        { "letter": "E", "text": "postgresql.conf" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um cientista de computação criou uma nova linguagem de programação. Essa linguagem necessita usar um tipo de compilador com três estágios, não podendo usar interpretadores. Para construir o compilador dessa linguagem, esse cientista precisa desenvolver as principais fases do estágio front-end desse compilador, que contém, entre elas, as etapas de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "análise léxica, análise sintática, análise semântica e gerador de código intermediário" },
+        { "letter": "B", "text": "análise léxica, análise sintática, otimização de código e gerador de código objeto" },
+        { "letter": "C", "text": "análise semântica, otimização de código, uso de tabela de símbolos e gerador de código objeto" },
+        { "letter": "D", "text": "análise semântica, uso de tabela de símbolos, otimização de código e gerador de código executável" },
+        { "letter": "E", "text": "análise sintática, gerador de código intermediário, gerador de código objeto e gerador de executável" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 119,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um programador de sistemas de informação escreveu o seguinte programa em Java 11:\n```java\npublic class Figura {\n  private double f;\n  public Figura (double f) {\n    this.f = f;\n  }\n  public Figura () { }\n  public double calcf () {\n    f = f * 3.1 * 2.5;\n    return f;\n  }\n  public static void main(String[] args) {\n    Figura shape = new Figura (10.3);\n    double g;\n    g = shape.calcf ();\n    System.out.println (g);\n  }\n}\n```\nA execução desse programa apresenta um resultado igual a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "70.125" },
+        { "letter": "B", "text": "73.225" },
+        { "letter": "C", "text": "75.525" },
+        { "letter": "D", "text": "77.625" },
+        { "letter": "E", "text": "79.825" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 120,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de desenvolvimento de software está utilizando a metodologia Kaban, focada em produção, para definir um novo aplicativo. A aplicação dessa metodologia depende da forma de trabalho baseada nos conceitos básicos da metodologia. Um desses conceitos consiste em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "iniciar todas as mudanças na configuração atual de trabalho de modo imediato, contínuo e rápido" },
+        { "letter": "B", "text": "alterar os modelos organizacionais atuais de forma relevante, buscando reorganizar as funções no projeto" },
+        { "letter": "C", "text": "incentivar a participação, no desenvolvimento do aplicativo, através da gerência, reduzindo a participação de outros colaboradores" },
+        { "letter": "D", "text": "fazer uso de cartões que indiquem, em três partes, o que ainda é para fazer, o que está se fazendo agora e o que já foi feito, mostrando o prazo e o responsável" },
+        { "letter": "E", "text": "incentivar mudanças radicais na forma de trabalho, buscando que os colaboradores do projeto se adaptem rápido a essas mudanças e aumentem o rendimento produtivo" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 120,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma equipe de rede implantou um sistema de rede baseado na arquitetura cliente/servidor. Contudo, atualmente, eles estão encontrando problemas nessa rede. Uma das desvantagens desse tipo de arquitetura, que pode causar problema, diz respeito ao fato de que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ela permite que toda a rede lide com cargas de trabalho crescentes" },
+        { "letter": "B", "text": "se o servidor falhar, todos os clientes conectados ficam inoperantes" },
+        { "letter": "C", "text": "somente usuários autorizados podem acessar os dados por meio de login, senha" },
+        { "letter": "D", "text": "a rede pode acomodar maior tráfego, ao adicionar mais servidores ou atualizar os existentes" },
+        { "letter": "E", "text": "existe a possibilidade de gerenciamento centralizado e a centralização de todas as informações" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 120,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um analista de sistemas precisa fazer o mapeamento de um diagrama entidade-relacionamento (DER) para o modelo relacional de dados. Nesse caso, a identificação de uma entidade nesse DER é mapeada, para o Modelo Relacional, como um(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "campo" },
+        { "letter": "B", "text": "coluna" },
+        { "letter": "C", "text": "relação" },
+        { "letter": "D", "text": "método" },
+        { "letter": "E", "text": "propriedade" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 120,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Decreto n.º 12.069/2024 dispõe sobre a Estratégia Nacional de Governo Digital e a Rede Nacional de Governo Digital – Rede Gov.br e institui a Estratégia Nacional de Governo Digital para o período de 2024 a 2027. Segundo esse decreto, o objetivo principal do conceito de governo digital é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "transferir todas as funções digitais para uso exclusivo em dispositivos móveis, de forma a disseminar o uso das informações públicas" },
+        { "letter": "B", "text": "transformar as organizações públicas, com apoio no uso de tecnologias digitais, com vistas à entrega de valor público para a sociedade" },
+        { "letter": "C", "text": "utilizar prioritariamente formulários impressos nos processos, objetivando garantia de transparência e segurança da informação" },
+        { "letter": "D", "text": "restringir o compartilhamento de dados entre órgãos públicos, de forma a aumentar a segurança da informação" },
+        { "letter": "E", "text": "evitar a publicação de dados governamentais públicos para proteger as informações" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 120,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Decreto n.º 12.572/2025 institui a Política Nacional de Segurança da Informação e dispõe sobre a governança da segurança da informação no âmbito da administração pública federal. Segundo esse decreto, um dos objetivos da Política Nacional de Segurança da Informação consiste em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "limitar a cooperação internacional para salvaguardar dados públicos" },
+        { "letter": "B", "text": "aumentar o uso de sistemas manuais em detrimento de sistemas digitais" },
+        { "letter": "C", "text": "garantir inicialmente a segurança física, deixando a segurança digital para o futuro" },
+        { "letter": "D", "text": "armazenar os dados públicos e governamentais em repositórios no exterior do país" },
+        { "letter": "E", "text": "construir uma rede abrangente, colaborativa, sistêmica e interoperacional relacionada à segurança da informação" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

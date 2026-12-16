@@ -1,0 +1,132 @@
+{
+  "id": "coseac-uff-101-2015-tecnico-ti",
+  "title": "UFF - Técnico de Tecnologia da Informação (D-234)",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF - Coordenação de Seleção Acadêmica",
+  "boardAcronym": "COSEAC/UFF",
+  "role": "Técnico de Tecnologia da Informação",
+  "roleCode": "D-234",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.175,17",
+  "totalVacancies": 2,
+  "vacanciesSource": "Edital UFF nº 101/2015, Subitem 2.2.2",
+  "vacanciesByLocation": [
+    {
+      "location": "Niterói",
+      "vacancies": 2,
+      "details": "2 Ampla Concorrência · 0 PcD · 0 Negros",
+      "modalities": {
+        "broadCompetition": 2,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFF nº 101/2015, Subitem 3.2, Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações: desenvolver interface gráfica; aplicar critérios ergonômicos de navegação em sistemas e aplicações; montar estrutura de banco de dados; codificar programas; prover sistemas de rotinas de segurança; compilar programas; testar programas e aplicativos para instalação e gerenciamento de sistemas; documentar sistemas e aplicações.",
+    "Realizar manutenção de sistemas e aplicações: alterar sistemas e aplicações; alterar estrutura de armazenamento de dados; atualizar informações gráficas e textuais; converter sistemas e aplicações para outras linguagens ou plataformas; atualizar documentações de sistemas e aplicações; fornecer suporte técnico; monitorar desempenho e performance de sistemas e aplicações; implantar sistemas e aplicações; instalar programas; adaptar conteúdo para mídias interativas; homologar sistemas e aplicações junto a usuários; treinar usuários; verificar resultados obtidos; avaliar objetivos de projetos de sistemas e aplicações.",
+    "Projetar sistemas e aplicações: identificar demanda de mercado; coletar dados; desenvolver layout de sistemas e relatórios; elaborar anteprojeto, projetos conceitual, lógico, estrutural, físico e gráfico; definir critérios ergonômicos e de navegação em sistemas e aplicações; definir interface de comunicação e interatividade; elaborar croquis e desenhos para geração de programas; projetar dispositivos, ferramentas e posicionamento de máquinas; dimensionar a vida útil de sistema e aplicações; modelar estrutura de banco de dados.",
+    "Selecionar recursos de trabalho: selecionar metodologias de desenvolvimento de sistemas; selecionar linguagem de programação; selecionar ferramentas de desenvolvimento; especificar configurações de máquinas e equipamentos (hardware); especificar máquinas, ferramentas, acessórios e suprimentos; compor equipe técnica; especificar recursos e estratégias de comunicação e comercialização; solicitar consultoria técnica.",
+    "Planejar etapas e ações de trabalho: definir cronograma de trabalho; reunir-se com equipe de trabalho ou cliente; definir padronizações de sistemas e aplicações; especificar atividades e tarefas; distribuir tarefas.",
+    "Executar outras tarefas de mesma natureza e nível de complexidade, associadas ao ambiente organizacional."
+  ],
+  "notice": "101/2015",
+  "noticeYear": 2015,
+  "examYear": 2015,
+  "noticePublishedAt": "2015-04-14",
+  "examAppliedAt": "2015-06-14",
+  "durationMinutes": 270,
+  "objectiveCount": 60,
+  "discursiveCount": 1,
+  "discursiveMaxScore": 100,
+  "annulledQuestions": [
+    12,
+    35
+  ],
+  "answerKeyStatus": "rectified",
+  "files": {
+    "objective": "objective-questions.json",
+    "discursive": "discursive-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 10,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Noções Básicas de Administração Pública",
+      "startQuestion": 11,
+      "endQuestion": 20,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 60,
+      "questionCount": 40,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 40
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1-pt",
+      "title": "Texto de Língua Portuguesa: Mundo Engraçado (Cecília Meireles)",
+      "questionNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "text": "Mundo Engraçado\n\n1 O mundo está cheio de coisas engraçadas; quem quiser se distrair não precisa ir à Pasárgada do Bandeira, nem à minha Ilha do Nanja; não precisa sair de sua cidade, talvez nem da sua rua, nem da sua pessoa! (Somos engraçadíssimos, também, com tantas dúvidas, audácias, temores, ignorância, convicções...)\n\n2 Abre-se um jornal, e tudo é engraçado, mesmo o que parece triste. Cada fato, cada raciocínio, cada opinião nos faria sorrir por muitas horas, se ainda tivéssemos horas disponíveis.\n\n3 Há os mentirosos, por exemplo. E pode haver coisa mais engraçada que o mentiroso? Ele diz isto e aquilo, com a maior seriedade; fala-nos de seus planos; de seus amigos (poderosos, influentes, ricos); queixa-se de algumas perseguições (que, aliás, profundamente despreza); às vezes conta-nos que foi roubado em algum quadro célebre ou numa pedra preciosa, oferecida à sua bisavó pelo Primeiro Ministro da Cochinchina. O mentiroso conhece as maiores personalidades do Mundo, trata-as até por tu! Seus amores são a coisa mais poética do século. Suas futuras viagens prometem ser as mais sensacionais, depois dessas banalidades de Ulisses e Simbad... Certamente escreverá o seu diário, mas não o publicará jamais, porque é preciso um papel que não existe, um editor que ainda não nasceu e um leitor que terá de sofrer várias encarnações para ser digno de o entender.\n\n4 Em geral os mentirosos são muito agradáveis, desde que não se tome como verdade nada do que dizem. E esse é o inconveniente: às vezes, leva-se algum tempo para se fazer a identificação. Uma vez feita, porém, que maravilha! É só deixá-los falar. É como um sonho, uma história de aventuras, um filme colorido.\n\n5 Há também os posudos. Os posudos ainda são mais engraçados que os mentirosos e geralmente acumulam as funções. O que os torna mais engraçados é serem tão solenes. Os posudos funcionários são deslumbrantes! Como se sentam à sua mesa! Como consertam os óculos! Que coisas dizem! As coisas que dizem são poemas épicos com a fita posta ao contrário. Não se entende nada, mas que diapasão! Que delicadas barafundas! Que sons! Que ritmos! Seus discursos e as palmas que os acompanham conseguem realizar o prodígio de serem a coisa mais cômica da terra pronunciada no tom mais sério, mais grave, mais trágico, de modo que o ouvinte, que rebenta de rir por dentro, sofre uma atrapalhação emocional e consegue manter-se estático, paralisado, equivocado.\n\n6 Os posudos, porém, são menos agradáveis que os simples mentirosos. Os mentirosos têm um jeito frívolo, como se andassem acompanhados de um criado que anunciasse: \"Não creiam em nada do que o meu amo diz!\" Mas os posudos levam um séquito de criados, todos posudos também, que recolhem nas sacolas, grandes e pequenas gorjetas, porque uma das qualidades do posudo é andar sempre com muito dinheiro, que não é seu!\n\n(MEIRELES, Cecília. In www.pensador.uol.com.br)"
+    }
+  ],
+  "sources": {
+    "examFile": "UFF-Edital-101-2015-TecnicoTecnologiaInformacao.pdf",
+    "answerKeyFile": "UFF-Edital-101-2015-GabaritoAlterado-TecnicoTecnologiaInformacao.pdf",
+    "noticeFile": "UFF-Edital-101-2015-Tecnico-Administrativos.pdf",
+    "answerKeyRoleIdentifier": "Cargo: TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted_sum",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 100,
+    "discursiveCorrectionRule": "A prova de Redação (100 pontos, mínimo maior que zero) é corrigida para os candidatos habilitados nas Partes I, II e III classificados na proporção de 10 candidatos por vaga de cada cargo/área por município (considerando empates na última colocação). Nota Final: NF = (2 * (P1 + P2 + P3) + PR) / 3.",
+    "tieBreakers": [
+      "Idade igual ou superior a 60 anos completos até o último dia de inscrição (Lei nº 10.741/2003, art. 27, parágrafo único)",
+      "Maior número de pontos em Conhecimentos Específicos",
+      "Maior número de pontos em Redação",
+      "Maior número de pontos em Língua Portuguesa",
+      "Maior número de pontos em Noções Básicas de Administração Pública",
+      "Candidato de mais idade"
+    ],
+    "notes": "Pontuação das Partes I, II e III totaliza 100 pontos: Língua Portuguesa (10 questões x 1 pt, mínimo 5), Noções Básicas de Administração Pública (10 questões x 1 pt, mínimo 5) e Conhecimentos Específicos (40 questões x 2 pts, mínimo 40). Questões 12 e 35 anuladas conforme gabarito oficial definitivo.",
+    "sourcePages": "Edital pp. 3, 16-17, 24, 27-28, 30-32, 39; Gabarito Definitivo p. 1"
+  }
+}

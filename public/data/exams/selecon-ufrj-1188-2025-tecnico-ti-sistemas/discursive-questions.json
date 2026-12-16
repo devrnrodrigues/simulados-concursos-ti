@@ -1,0 +1,45 @@
+{
+  "examId": "selecon-ufrj-1188-2025-tecnico-ti-sistemas",
+  "questions": [
+    {
+      "id": "d01",
+      "number": 1,
+      "sourcePage": 122,
+      "validationStatus": "validated",
+      "statement": "Em uma universidade, foi percebida a necessidade de se desenvolver uma lista encadeada de estudantes para uma disciplina. No caso, essa lista vai aparecer na web e, por isso, deve-se programá-la em PHP 7, sem que se possa utilizar classes nativas da linguagem, ou seja, todas as classes necessárias, com seus atributos e métodos, devem ser originalmente programadas. Como o desenvolvimento está em estágio inicial, pede-se que se apresente um programa, em PHP 7, relativo a operações dessa lista, que contenha apenas os códigos de criação, inserção e apresentação atualizada da lista. Deve-se também apresentar um exemplo das chamadas de criação, de inserção na lista (de um estudante) e da chamada para mostrar a lista.",
+      "images": [],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    },
+    {
+      "id": "d02",
+      "number": 2,
+      "sourcePage": 122,
+      "validationStatus": "validated",
+      "statement": "A Lei 14.129/21 – e suas atualizações – trata sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública. De acordo com essa Lei, as Plataformas de Governo Digital, que constituem instrumentos necessários para a oferta e a prestação digital dos serviços públicos de cada ente federativo, têm como uma de suas atribuições ser uma ferramenta digital de solicitação de atendimento e de acompanhamento da entrega dos serviços públicos. Essa ferramenta digital deve apresentar algumas funcionalidades relevantes. A partir disso, cite 5 (cinco) dessas funcionalidades, conforme descritas na referida Lei.",
+      "images": [],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    },
+    {
+      "id": "d03",
+      "number": 3,
+      "sourcePage": 122,
+      "validationStatus": "validated",
+      "statement": "Uma equipe de banco de dados, a partir de uma análise de requisitos, confeccionou o seguinte Diagrama Entidade-Relacionamento (DER):\n{{img:0}}\nContudo, agora é preciso definir as possíveis tabelas oriundas desse DER. Levando isso em conta, escreva os comandos do SQL padrão para gerar cada tabela possível de ser extraída desse DER, com seus campos, chaves etc.\n\nOBS:\n\"sinal\" é para informar se é vermelho, verde ou amarelo.\n\"tipo_local\" é para informar se é rua, avenida, beco etc.\n\"quant_sinais\" é para indicar quantos sinais existem naquele local.\n\"Data\" é para dizer a data na qual o semáforo estava naquela localização.",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ufrj-1188-2025-tecnico-ti-sistemas/assets/d3-der.png",
+          "alt": "Diagrama Entidade-Relacionamento com as entidades Semáforo, Localização e Composição",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "minLines": 3,
+      "maxLines": 20,
+      "expectedAnswer": null
+    }
+  ]
+}

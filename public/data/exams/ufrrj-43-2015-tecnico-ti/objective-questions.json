@@ -1,0 +1,1247 @@
+{
+  "examId": "ufrrj-43-2015-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Uma secretária recém-concursada precisa escrever um memorando a fim de solicitar passagens aéreas para dois professores que participarão de um Congresso fora do Brasil. Considerando a norma culta do português, indique o texto que deve fazer parte de tal documento.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Se solicitam passagens de ida e volta em vôos diurnos." },
+        { "letter": "B", "text": "Segue, anexadas, a programação e o resumo do evento." },
+        { "letter": "C", "text": "Em anexo, encontra-se discriminado os horários dos vôos." },
+        { "letter": "D", "text": "Os horários dos vôos diurnos foram escolhidos pelos professores." },
+        { "letter": "E", "text": "As pesquisas a serem apresentadas visam a mudança na educação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Diz a lenda que tal alquimia foi idealizada pelo marquês Louis de Béchameil (1630-1703), um financista francês, especialista em agricultura e assessor do rei Louis XIV.\"\nNesse fragmento, a expressão entre vírgulas é empregada pelo mesmo motivo que justifica seu uso em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ele aceitou, depois de muito relutar, a oferta." },
+        { "letter": "B", "text": "Marina, que foi aprovada no concurso, mudou-se." },
+        { "letter": "C", "text": "Pirarucu, peixe dos rios amazônicos, é muito apreciado." },
+        { "letter": "D", "text": "Ele melhorou, sobretudo, seu desempenho atlético." },
+        { "letter": "E", "text": "Ele comprou, além de peras, bananas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Dentre as alternativas abaixo, aquela em que todas as palavras obedecem, na seqüência, à mesma regra de acentuação gráfica de \"hipótese\", \"porém\" e \"Itália\" é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "bíceps - sofá - lápis." },
+        { "letter": "B", "text": "jóquei - pé - retilínea." },
+        { "letter": "C", "text": "trágico - baú - mágoa." },
+        { "letter": "D", "text": "apático - ninguém - régua." },
+        { "letter": "E", "text": "genérico - açaí - moído." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A palavra que apresenta processo de formação diferente de \"clarificada\" é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "meigamente." },
+        { "letter": "B", "text": "picadinha." },
+        { "letter": "C", "text": "peneirada." },
+        { "letter": "D", "text": "reaquecido." },
+        { "letter": "E", "text": "financista." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No contexto, a expressão destacada em \"por uma lançada pelo supermercado\" (linha 9) refere-se a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "marca." },
+        { "letter": "B", "text": "tradicional." },
+        { "letter": "C", "text": "farinha." },
+        { "letter": "D", "text": "conta." },
+        { "letter": "E", "text": "compras." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Em \"ganha força nos demais continentes\" (último parágrafo) o vocábulo \"demais\" classifica-se como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "advérbio de intensidade." },
+        { "letter": "B", "text": "pronome relativo." },
+        { "letter": "C", "text": "advérbio de modo." },
+        { "letter": "D", "text": "adjetivo." },
+        { "letter": "E", "text": "pronome indefinido." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Embora esse fragmento de texto seja parte de um editorial, gênero discursivo da modalidade escrita mais formal, ocorrem expressões coloquiais próprias da oralidade. Assinale a alternativa que apresenta uma expressão desse tipo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"vez por outra\"" },
+        { "letter": "B", "text": "\"dá para imaginar\"" },
+        { "letter": "C", "text": "\"obrigada a fazer\"" },
+        { "letter": "D", "text": "\"todo o cotidiano\"" },
+        { "letter": "E", "text": "\"quase sempre\"" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "As orações carregam traços de significação transmitidos pelas conjunções. No caso de \"para abrir uma rua\", o sentido veiculado por \"para\" é o de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa." },
+        { "letter": "B", "text": "conclusão." },
+        { "letter": "C", "text": "finalidade." },
+        { "letter": "D", "text": "adversidade." },
+        { "letter": "E", "text": "consequência." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A alternativa que ilustra a definição do termo \"genocídio\" é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Originários do noroeste de Mianmar, os rohingyas são considerados imigrantes ilegais em seu próprio país.\"" },
+        { "letter": "B", "text": "\"Lei aprovada pelo Parlamento em 1982 reconheceu 135 etnias nativas da Birmânia.\"" },
+        { "letter": "C", "text": "\"Historiadores apontam como origem dos rohingyas uma região que superava fronteiras modernas e incluía áreas de ambos os países.\"" },
+        { "letter": "D", "text": "\"Por serem apátridas, os rohingyas são proibidos de votar e frequentar escolas públicas.\"" },
+        { "letter": "E", "text": "\"Mesquitas foram destruídas ou convertidas em templos budistas, e os poucos rohingyas que sobraram foram confinados aos guetos.\"" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O fragmento \"Em 2012, na onda de violência em Rakhine, centenas de rohingyas foram mortos a machadadas ou queimados e enterrados em valas comuns\" caracteriza-se como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "subjetivo." },
+        { "letter": "B", "text": "injuntivo." },
+        { "letter": "C", "text": "informativo." },
+        { "letter": "D", "text": "argumentativo." },
+        { "letter": "E", "text": "explicativo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "O chefe de um departamento da UFRRJ solicitou que seu secretário redigisse dois memorandos, um para ser enviado ao Departamento de Pessoal (DP) e outro para ser enviado à Reitoria. Sabendo que o secretário não efetuou a ordem dada por seu chefe, pode-se garantir que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ele não enviou memorando ao DP e nem à Reitoria." },
+        { "letter": "B", "text": "Ele não enviou memorando ao DP ou não enviou memorando à Reitoria." },
+        { "letter": "C", "text": "Se ele não enviou memorando ao DP então também não enviou à Reitoria." },
+        { "letter": "D", "text": "Se ele enviou memorando ao DP então ele não enviou à Reitoria." },
+        { "letter": "E", "text": "Se ele não enviou memorando ao DP então ele enviou à Reitoria." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Em um prédio da UFRRJ são ministradas aulas práticas. A administradora do prédio estava aguardando a visita de um técnico para a manutenção de computadores de um laboratório. O técnico avisou que estava com muito serviço e, que se ele não ligasse antes das 15h, então compareceria no dia seguinte. Sabendo que o técnico não cumpriu com o que disse, pode-se garantir que ele",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ligou antes das 15h ou compareceu no dia seguinte." },
+        { "letter": "B", "text": "ligou antes das 15h e compareceu no dia seguinte." },
+        { "letter": "C", "text": "ligou antes das 15h, mas não compareceu no dia seguinte." },
+        { "letter": "D", "text": "não ligou antes das 15h, mas compareceu no dia seguinte." },
+        { "letter": "E", "text": "não ligou antes das 15h e nem compareceu no dia seguinte." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Considere a proposição: \"Se tocar a música X e não ligarem a luz, eu danço\". Denotando as afirmações por p: tocar a música X; q: ligarem a luz; r: eu danço. A tabela verdade da proposição acima é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "p | q | r | (p ∧ ¬q) → r\nV | V | V | V\nV | V | F | V\nV | F | V | V\nV | F | F | F\nF | V | V | V\nF | V | F | V\nF | F | V | V\nF | F | F | V" },
+        { "letter": "B", "text": "p | q | r | (p ∧ ¬q) → r\nV | V | V | V\nV | V | F | F\nV | F | V | V\nV | F | F | V\nF | V | V | V\nF | V | F | V\nF | F | V | V\nF | F | F | V" },
+        { "letter": "C", "text": "p | q | r | (p ∧ ¬q) → r\nV | V | V | V\nV | V | F | F\nV | F | V | F\nV | F | F | F\nF | V | V | F\nF | V | F | F\nF | F | V | F\nF | F | F | V" },
+        { "letter": "D", "text": "p | q | r | (p ∧ ¬q) → r\nV | V | V | V\nV | V | F | F\nV | F | V | V\nV | F | F | F\nF | V | V | V\nF | V | F | V\nF | F | V | V\nF | F | F | F" },
+        { "letter": "E", "text": "p | q | r | (p ∧ ¬q) → r\nV | V | V | V\nV | V | F | V\nV | F | V | F\nV | F | F | F\nF | V | V | F\nF | V | F | F\nF | F | V | F\nF | F | F | F" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Considere as proposições:\n\np: Existem muitos computadores para consertar.\nq: Existem poucas ordens de serviço para atender.\n\nA negação de \"Existem muitos computadores para consertar e existem poucas ordens de serviço para atender\" é uma tautologia com",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Se existem muitos computadores para consertar, então existem poucas ordens de serviço para atender." },
+        { "letter": "B", "text": "Se existem poucas ordens de serviço para atender, então não existem muitos computadores para consertar." },
+        { "letter": "C", "text": "Se não existem muitos computadores para consertar, então existem poucas ordens de serviço para atender." },
+        { "letter": "D", "text": "Se existem muitos computadores para consertar, então não existem poucas ordens de serviço para atender." },
+        { "letter": "E", "text": "Se não existem poucas ordens de serviço para atender, então não existem muitos computadores para consertar." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "raciocinio-logico",
+      "subjectName": "Raciocínio Lógico",
+      "statement": "Considere as proposições:\n\np: O defeito do computador é de hardware.\nq: O defeito do computador é de software.\n\nA negação da proposição \"O defeito do computador é hardware ou não é software\" na forma simbólica usando p e q é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "¬ p ∧ ¬ q" },
+        { "letter": "B", "text": "¬ p ∨ ¬ q" },
+        { "letter": "C", "text": "¬ (p ∨ q)" },
+        { "letter": "D", "text": "¬ (p ∧ q)" },
+        { "letter": "E", "text": "¬ (p ∨ ¬ q)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "Segundo o artigo 3º da Lei nº 8.112/1990, o conjunto de \"atribuições e responsabilidades previstas na estrutura organizacional que devem ser acometidas a um servidor\" denomina-se",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "provimento." },
+        { "letter": "B", "text": "cargo público." },
+        { "letter": "C", "text": "munus público." },
+        { "letter": "D", "text": "exercício." },
+        { "letter": "E", "text": "nomeação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "À luz da Constituição Federal, um servidor público federal eleito para o exercício de mandato eletivo de Vereador,",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "terá que se afastar do cargo público, não podendo optar pela remuneração do mesmo." },
+        { "letter": "B", "text": "terá que acumular o cargo público e o cargo eletivo, sob pena de demissão do cargo público." },
+        { "letter": "C", "text": "poderá acumular os dois cargos se houver compatibilidade de horários, desde que opte pela remuneração do cargo eletivo." },
+        { "letter": "D", "text": "poderá acumular os dois cargos se houver compatibilidade de horários, percebendo as vantagens do cargo público, sem prejuízo da remuneração do cargo eletivo." },
+        { "letter": "E", "text": "terá que se afastar do cargo público e por tal razão seu tempo de serviço não será contado para os efeitos legais." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "Um servidor público federal em exercício em outro Município em razão de ter sido redistribuído, terá o seguinte prazo para a retomada do efetivo desempenho das atribuições do cargo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "mínimo de 5 dias e máximo de 15 dias." },
+        { "letter": "B", "text": "mínimo de 10 dias e máximo de 20 dias." },
+        { "letter": "C", "text": "mínimo de 5 dias e máximo de 20 dias." },
+        { "letter": "D", "text": "mínimo de 10 dias e máximo de 30 dias." },
+        { "letter": "E", "text": "mínimo de 15 dias e máximo de 30 dias." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "De acordo com a redação da Lei nº 8.112/1990, o estágio probatório ficará suspenso durante a licença",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "para gestante." },
+        { "letter": "B", "text": "por capacitação." },
+        { "letter": "C", "text": "para tratamento da própria saúde." },
+        { "letter": "D", "text": "para desempenho de mandato classista." },
+        { "letter": "E", "text": "por motivo de afastamento do cônjuge." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "direitos-e-deveres",
+      "subjectName": "Direitos e Deveres",
+      "statement": "O instituto previsto na Lei nº 8.112/1990 que configura simultaneamente vacância e forma de provimento derivado de cargo público é a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "nomeação." },
+        { "letter": "B", "text": "aposentadoria." },
+        { "letter": "C", "text": "promoção." },
+        { "letter": "D", "text": "progressão." },
+        { "letter": "E", "text": "disponibilidade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dada a árvore binária de busca a seguir, assinale a alternativa que apresenta a sequência de inserção que a gera.\n{{img:0}}",
+      "images": [
+        {
+          "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q21-arvore-binaria.png",
+          "alt": "Árvore binária com raiz 10, filho esquerdo 5 (com filhos 25 e 16) e filho direito 12 (com filhos 22 e 90)",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "10, 5, 22, 25, 16, 12, 90." },
+        { "letter": "B", "text": "10, 5, 22, 25, 16, 20, 12 ." },
+        { "letter": "C", "text": "10, 5, 12, 25, 16, 22, 90." },
+        { "letter": "D", "text": "10, 12, 16, 90, 5, 22, 25." },
+        { "letter": "E", "text": "10, 12, 22, 5, 25, 16, 90." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta um tipo de estrutura de dados.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Artefatos." },
+        { "letter": "B", "text": "Modelos." },
+        { "letter": "C", "text": "Requisitos." },
+        { "letter": "D", "text": "Parâmetros." },
+        { "letter": "E", "text": "Pilhas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No PHP 5 é possível o tratamento de objetos como referências em vez de valores. Assinale a alternativa que possibilita a cópia de um objeto mesmo que todos estejam sendo tratados como referências.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "objetoDestino -> clone objetoInicial." },
+        { "letter": "B", "text": "objetoDestino := clone objetoInicial." },
+        { "letter": "C", "text": "objetoDestino = $this->ObjetoInicial." },
+        { "letter": "D", "text": "objetoDestino >= clone objetoInicial." },
+        { "letter": "E", "text": "objetoDestino = clone objetoInicial." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma folha de estilo pode ser criada e definida como interna quando as regras CSS estão declaradas",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em mais de uma folha de estilo e quando as mesmas são distintas." },
+        { "letter": "B", "text": "no próprio documento HTML e somente válidas nesse documento." },
+        { "letter": "C", "text": "dentro da tag do elemento HTML representados por <a>." },
+        { "letter": "D", "text": "à parte do documento HTML em outro documento." },
+        { "letter": "E", "text": "entre tags que definem o parágrafo de definição do header." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No PMBOK, a definição e o refinamento dos objetivos do projeto estão inseridos no contexto do Grupo de Processos de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Encerramento." },
+        { "letter": "B", "text": "Iniciação." },
+        { "letter": "C", "text": "Monitoramento e Controle." },
+        { "letter": "D", "text": "Planejamento." },
+        { "letter": "E", "text": "Execução." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual das alternativas a seguir é uma saída do processo de Estimativa de Custo segundo a abordagem baseada no PMBOK?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Análise de reserva." },
+        { "letter": "B", "text": "Índice de preços." },
+        { "letter": "C", "text": "Estrutura analítica do projeto." },
+        { "letter": "D", "text": "Mudanças solicitadas." },
+        { "letter": "E", "text": "Plano de gerenciamento do projeto." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta uma técnica sistemática para construir a arquitetura do software enquanto conduz testes para descobrir erros associados às interfaces.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Arquitetura top-down." },
+        { "letter": "B", "text": "Teste de mesa." },
+        { "letter": "C", "text": "Teste de integração." },
+        { "letter": "D", "text": "Análise bottom-up." },
+        { "letter": "E", "text": "Teste funcional." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A capacidade do sistema voltar ao nível de desempenho anterior ao momento das falhas e recuperar os dados afetados, caso existam, é denominada resiliência. Essa capacidade é inerente à",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "confiabilidade." },
+        { "letter": "B", "text": "manutenabilidade." },
+        { "letter": "C", "text": "usabilidade." },
+        { "letter": "D", "text": "segurança." },
+        { "letter": "E", "text": "eficiência." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os testes de unidade têm papel central na metodologia de implementação dirigida por testes, popularizada pelo processo XP e adotada em outros métodos. Esses testes são criados primeiro, exercitando o contrato de cada operação implementada pelos métodos. Em seguida, o código dos métodos é escrito para cumprir os contratos e, portanto, passar nos testes de unidade. Esse cenário corresponde à abordagem",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TDD." },
+        { "letter": "B", "text": "MDD." },
+        { "letter": "C", "text": "DDC." },
+        { "letter": "D", "text": "MDE." },
+        { "letter": "E", "text": "FDD." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre uma arquitetura baseada em MVC, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O MVC é um design pattern de arquitetura de software que separa a camada de requisitos e implementação." },
+        { "letter": "B", "text": "O Model é responsável por encapsular o estado da aplicação." },
+        { "letter": "C", "text": "O Controller define as interações entre os elementos da arquitetura." },
+        { "letter": "D", "text": "O Model tem por responsabilidade estabelecer a tecnologia da aplicação." },
+        { "letter": "E", "text": "O pattern é uma arquitetura exclusiva de aplicações WEB." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As funções das camadas lógicas em uma arquitetura MVC são muito bem definidas. Cada uma dessas camadas possuem de forma especializada funções que promovem um funcionamento do software de forma mais organizada auxiliando inclusive na \"manutenabilidade\". Considere as seguintes funções em MVC:\n\n1. Trata o encapsulamento dos objetos do conteúdo.\n2. Trata o comportamento do modelo\n3. Trata a requisição das atualizações do modelo.\n\nEssas funções correspondem, respectivamente, à",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Model, View e Control." },
+        { "letter": "B", "text": "Control, Model e View." },
+        { "letter": "C", "text": "Control, View e Model." },
+        { "letter": "D", "text": "Model, Control e View." },
+        { "letter": "E", "text": "View, Model e Control." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a técnica de estimativa análoga, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Consiste em usar o custo real dos projetos anteriores para estimar os custos do projeto atual." },
+        { "letter": "B", "text": "Utiliza uma relação entre linhas de código e variáveis para calcular uma estimativa de custos de uma atividade." },
+        { "letter": "C", "text": "Consiste em determinar o custo de cada recurso para estimar custos das atividades do cronograma." },
+        { "letter": "D", "text": "Estima os custos de pacotes de trabalho individuais com o nível mais baixo de detalhes." },
+        { "letter": "E", "text": "Estabelece valores idênticos a projetos anteriores para orçamentos de projetos futuros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual camada do modelo OSI da ISO é responsável pelo controle de fluxo, controle de erros e transferência de frames de um hop para outro?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Enlace." },
+        { "letter": "B", "text": "Internet." },
+        { "letter": "C", "text": "Rede." },
+        { "letter": "D", "text": "Transporte." },
+        { "letter": "E", "text": "Apresentação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um pacote IPV6 é composto por um payload e um cabeçalho-base obrigatório. O tamanho em bytes do cabeçalho-base é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "20." },
+        { "letter": "B", "text": "24." },
+        { "letter": "C", "text": "32." },
+        { "letter": "D", "text": "40." },
+        { "letter": "E", "text": "120." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O número de endereços IPV4 válidos para uma classe B com blocos de tamanho padrão fixos é de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "256." },
+        { "letter": "B", "text": "16.384." },
+        { "letter": "C", "text": "65.536." },
+        { "letter": "D", "text": "2.097.152." },
+        { "letter": "E", "text": "16.777.216." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o número máximo de chaves e filhos, respectivamente, em uma árvore B de ordem \"x\"?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2x-1 e 2x+1." },
+        { "letter": "B", "text": "x e 2x." },
+        { "letter": "C", "text": "x+1 e x²." },
+        { "letter": "D", "text": "2x e 2x +1." },
+        { "letter": "E", "text": "O(2x) e x.log(x-1)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O Python possui diversos objetos de persistência, dentre eles o",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "xdrlibs." },
+        { "letter": "B", "text": "rper." },
+        { "letter": "C", "text": "stat." },
+        { "letter": "D", "text": "linechach." },
+        { "letter": "E", "text": "shelve ." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em seu pior caso, o tempo de ordenação do algoritmo Quicksort sobre um arranjo de n números é igual a",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O(n²)." },
+        { "letter": "B", "text": "O(n)." },
+        { "letter": "C", "text": "O(n+1)." },
+        { "letter": "D", "text": "O(n.logn)." },
+        { "letter": "E", "text": "O(n/2)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta modelos de implementação em computação em nuvem.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Público, Privado e Híbrido." },
+        { "letter": "B", "text": "SOAP, RESTFULL e REST." },
+        { "letter": "C", "text": "PASS, SAAS e IASS." },
+        { "letter": "D", "text": "S3, WF e EC2." },
+        { "letter": "E", "text": "VMWare, Compliance e Segregado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em bancos de dados relacionais, o atributo derivado é aquele",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cujo valor é calculado a partir de outros atributos e não precisa ficar fisicamente armazenado no banco de dados." },
+        { "letter": "B", "text": "cujo valor é calculado a partir de outras tabelas e precisa ficar fisicamente armazenado no banco de dados." },
+        { "letter": "C", "text": "capaz de possuir vários valores e precisa ficar fisicamente armazenado no banco de dados." },
+        { "letter": "D", "text": "incapaz de armazenar apenas um valor e precisa ficar fisicamente armazenado no banco de dados." },
+        { "letter": "E", "text": "capaz de possuir vários valores e precisa ser calculado e fisicamente armazenado no banco de dados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma tabela está em forma normal boyce-codd",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "quando todos os seus determinantes são chaves estrangeiras." },
+        { "letter": "B", "text": "se estiver em 3FN e não contiver conjuntos múltiplos de dependência com valores válidos." },
+        { "letter": "C", "text": "se estiver em 2FN e não contiver dependências transitivas." },
+        { "letter": "D", "text": "se estiver em 3FN e possuir dependências transitivas." },
+        { "letter": "E", "text": "quando todos os seus determinantes são chaves candidatas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o nome do conflito que decorre do acesso ao dado reservado unicamente para uma transação (t) que bloqueia um objeto (o)?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Deadlock." },
+        { "letter": "B", "text": "Bloqueio exclusivo." },
+        { "letter": "C", "text": "Bloqueio compartilhado." },
+        { "letter": "D", "text": "Bloqueio serial." },
+        { "letter": "E", "text": "Starvation." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A otimização de consultas é uma atividade importante para o processamento de consultas SQL. Os modos em que o otimizador de consultas pode operar são baseados em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "regras e relações." },
+        { "letter": "B", "text": "regras e custos." },
+        { "letter": "C", "text": "bloqueios e transações." },
+        { "letter": "D", "text": "transações e consultas." },
+        { "letter": "E", "text": "atributos e fases." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O símbolo da notação pé de galinha para cardinalidade (0, N) é",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "text": "",
+          "image": {
+            "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q44-a.png",
+            "alt": "Símbolo com três traços verticais paralelos"
+          }
+        },
+        {
+          "letter": "B",
+          "text": "",
+          "image": {
+            "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q44-b.png",
+            "alt": "Símbolo com traço vertical e círculo na linha horizontal"
+          }
+        },
+        {
+          "letter": "C",
+          "text": "",
+          "image": {
+            "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q44-c.png",
+            "alt": "Símbolo de círculo seguido de pé de galinha com três pontas"
+          }
+        },
+        {
+          "letter": "D",
+          "text": "",
+          "image": {
+            "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q44-d.png",
+            "alt": "Símbolo com traço vertical seguido de pé de galinha com três pontas"
+          }
+        },
+        {
+          "letter": "E",
+          "text": "",
+          "image": {
+            "src": "/data/exams/ufrrj-43-2015-tecnico-ti/assets/q44-e.png",
+            "alt": "Símbolo de círculo seguido de pé de galinha aberto para a direita"
+          }
+        }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os principais elementos de construção de modelos conceituais de dados são",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consulta, transação e bloqueio." },
+        { "letter": "B", "text": "entidade, consulta e transação." },
+        { "letter": "C", "text": "entidade, atributo e relacionamento." },
+        { "letter": "D", "text": "transação, cardinalidade e tabela." },
+        { "letter": "E", "text": "tabela, linha e coluna." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o protocolo de redes que permite que todas as estações de uma rede recebam suas configurações de rede automaticamente a partir de um servidor central, sem que seja necessário ficar configurando os endereços IP manualmente em cada um?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DHCP." },
+        { "letter": "B", "text": "DNS." },
+        { "letter": "C", "text": "TCP." },
+        { "letter": "D", "text": "UDP." },
+        { "letter": "E", "text": "FTP." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de redes está implantando uma nova rede para 54 máquinas em seu local de trabalho para atender ao departamento de criação. Ele utiliza a rede privada 10.15.0.0/16 para atender e dividir os departamentos internamente. Sabendo-se dessas restrições, qual a máscara de rede que desperdiça menos endereços IP para essa nova divisão?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "/23." },
+        { "letter": "B", "text": "/24." },
+        { "letter": "C", "text": "/25." },
+        { "letter": "D", "text": "/26." },
+        { "letter": "E", "text": "/27." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual é, geralmente, a distância máxima de comunicação de um cabo cat5e?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "80m." },
+        { "letter": "B", "text": "90m." },
+        { "letter": "C", "text": "100m." },
+        { "letter": "D", "text": "110m." },
+        { "letter": "E", "text": "120m." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O administrador de um provedor de internet via rádio está sofrendo um ataque de DDOS em seu link com a operadora de serviço, deixando o link completamente ocupado, causando perdas de pacote na ordem de 90%. Qual a solução ideal para esse problema?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Criar regras no firewall local para \"dropar\" os pacotes de DDOS." },
+        { "letter": "B", "text": "Solicitar à operadora que crie um filtro para \"dropar\" dos pacotes de DDOS." },
+        { "letter": "C", "text": "Substituir seu endereço IP nos servidores de DNS para evitar o DDOS." },
+        { "letter": "D", "text": "Solicitar aumento temporário de velocidade de link junto à operadora." },
+        { "letter": "E", "text": "Criar um sistema de proteção de DDOS localmente para rebater o ataque." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual a quantidade máxima de memória aceita por um sistema operacional de 32 bits?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2,0 GBytes." },
+        { "letter": "B", "text": "2,5 GBytes." },
+        { "letter": "C", "text": "3,0 GBytes." },
+        { "letter": "D", "text": "3,5 GBytes." },
+        { "letter": "E", "text": "4,0 GBytes." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o comando para agregar uma mídia formatada em NTFS no sistema de arquivos de um sistema operacional UNIX-like?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "umount -t ntfs /dev/diskid/DISK-JP1440HA196TKS /mnt." },
+        { "letter": "B", "text": "mount /mnt /dev/diskid/DISK-JP1440HA196TKS -t ntfs." },
+        { "letter": "C", "text": "umout /mnt /dev/diskid/DISK-JP1440HA196TKS -t ntfs." },
+        { "letter": "D", "text": "mount -t ntfs /dev/diskid/DISK-JP1440HA196TKS /mnt." },
+        { "letter": "E", "text": "umount /dev/diskid/DISK-JP1440HA196TKS -t ntfs /mnt." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Qual o comando para se obter o fragmento da listagem?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ls -lisa" },
+        { "letter": "B", "text": "ls -l" },
+        { "letter": "C", "text": "ls -A" },
+        { "letter": "D", "text": "ls -is" },
+        { "letter": "E", "text": "ls -r" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A segunda linha do fragmento da listagem é um",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "diretório temporário." },
+        { "letter": "B", "text": "link simbólico." },
+        { "letter": "C", "text": "hard link." },
+        { "letter": "D", "text": "ponto de montagem." },
+        { "letter": "E", "text": "arquivo de dispositivo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O que significa o caracter \"t\" na descrição de permissões do diretório tmp?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "stick bit." },
+        { "letter": "B", "text": "set-user-id." },
+        { "letter": "C", "text": "set-group-id." },
+        { "letter": "D", "text": "writeble." },
+        { "letter": "E", "text": "readable." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quais as frequências homologadas pela ANATEL para roteadores sem fios caseiros?",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2,5 GHz e 4,8 GHz." },
+        { "letter": "B", "text": "2,4 GHz e 5,8 GHz." },
+        { "letter": "C", "text": "2,5 GHz e 6,8 GHz." },
+        { "letter": "D", "text": "2,4 GHz e 5,9 GHz." },
+        { "letter": "E", "text": "2,5 GHz e 5,8 GHz." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dados os seguintes serviços SMTP, HTTP, NTP e SSH, marque a alternativa que apresenta suas respectivas portas padrão.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "25, 80, 123, 22." },
+        { "letter": "B", "text": "22, 80, 123, 25." },
+        { "letter": "C", "text": "123, 80, 23, 22." },
+        { "letter": "D", "text": "123, 80, 22, 25." },
+        { "letter": "E", "text": "22, 25, 80, 123." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque a opção onde todos são sistemas operacionais livres.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ubuntu, FreeBSD, Debian, Windows, CentOS." },
+        { "letter": "B", "text": "CentOs, NetBSD, Irix, Debian, Ubuntu." },
+        { "letter": "C", "text": "OpenBSD, Windows, HPUX, Novell, OS/2." },
+        { "letter": "D", "text": "Ubuntu, NetBSD, Debian, Fedora, FreeBSD." },
+        { "letter": "E", "text": "OS/2, Novell, Windows, Irix, HPUX." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O ambiente gráfico de um sistema operacional UNIX-like é proporcionado pelo",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "XFCE." },
+        { "letter": "B", "text": "KDE." },
+        { "letter": "C", "text": "GNOME." },
+        { "letter": "D", "text": "X Window." },
+        { "letter": "E", "text": "Windows." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No ambiente gráfico dos sistemas operacionais UNIX-like, o botão do meio do mouse serve, por padrão, para",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "copiar." },
+        { "letter": "B", "text": "mover." },
+        { "letter": "C", "text": "fechar." },
+        { "letter": "D", "text": "colar." },
+        { "letter": "E", "text": "apagar." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de redes realizou vários testes de segurança no site que administra e verificou nas logs a sigla XSS. Essa sigla representa",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vulnerabilidade de cross-scripting." },
+        { "letter": "B", "text": "vulnerabilidade de aplicativos web escritos em Java." },
+        { "letter": "C", "text": "mensagem de erro do servidor web." },
+        { "letter": "D", "text": "mensagem de erro de um aplicativo web." },
+        { "letter": "E", "text": "mensagem de erro de um cluster H.A." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

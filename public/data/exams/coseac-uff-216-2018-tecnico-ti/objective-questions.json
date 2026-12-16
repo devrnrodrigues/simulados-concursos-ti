@@ -1,0 +1,1320 @@
+{
+  "examId": "coseac-uff-216-2018-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No Texto 1, predomina o tipo textual",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "narrativo, porque apresenta um ponto de vista dinâmico." },
+        { "letter": "B", "text": "expositivo, já que expõe um drama a que todo brasileiro está sujeito." },
+        { "letter": "C", "text": "descritivo, tendo em vista que descreve as ações do protagonista para chamar a polícia." },
+        { "letter": "D", "text": "argumentativo, pois o protagonista tenta convencer a polícia de que a situação na casa era grave." },
+        { "letter": "E", "text": "injuntivo, uma vez que, ao proceder a queixa, o protagonista dá instruções para que a polícia prenda o ladrão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No texto de Veríssimo, o humor é consequência, sobretudo, da",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "resposta dada, ao final, pelo protagonista ao tenente da polícia." },
+        { "letter": "B", "text": "expressão de assombro do assaltante ao ver um helicóptero sobrevoando a casa." },
+        { "letter": "C", "text": "estratégia utilizada pelo protagonista para atrair a polícia para a sua residência." },
+        { "letter": "D", "text": "\"suposta\" morte do assaltante e consequente o interesse da \"turma dos direitos humanos\"." },
+        { "letter": "E", "text": "demonstração de medo do protagonista que, mesmo estando em uma casa segura, faz questão de chamar a polícia." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No Texto 1, percebe-se o uso de uma linguagem mais informal, próxima da língua falada e de acordo com a situação de comunicação retratada. Analise as quatro assertivas a seguir sobre o uso da variante linguística utilizada no texto em análise.\n\nI Em \"Eu tenho o sono muito leve, e numa noite dessas (...)\" (linhas 1-2), a imprecisão referente à data é própria da linguagem informal.\nII Em \"Perguntaram-me se o ladrão estava armado (...)\" (linha 13), a ênclise é própria da modalidade oral informal.\nIII Em \"O tiro fez um estrago danado no cara!\" (linha 24), \"danado\" é uma gíria muito comum e, nesse contexto, significa \"enorme\".\nIV Em \"(...) e a turma dos direitos humanos, que não perderiam isso por nada neste mundo\" (linhas 27-29), há uma problema de concordância, recorrente na variante informal da língua portuguesa.\n\nÉ verdadeiro o que está contido somente em",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e III." },
+        { "letter": "B", "text": "II e III." },
+        { "letter": "C", "text": "II e IV." },
+        { "letter": "D", "text": "III." },
+        { "letter": "E", "text": "IV." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No título, \"Aprenda **a** chamar **a** polícia\", os termos em destaque são classificados gramaticalmente, respectivamente, como",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "artigo definido e pronome oblíquo." },
+        { "letter": "B", "text": "pronome oblíquo e preposição." },
+        { "letter": "C", "text": "artigo definido e artigo definido." },
+        { "letter": "D", "text": "preposição e pronome oblíquo." },
+        { "letter": "E", "text": "preposição e artigo definido." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A forma verbal sublinhada em \"... os leves ruídos que **vinham** lá de fora...\" (linhas 4-5), encontra-se no mesmo tempo da forma verbal presente no seguinte trecho:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) que não perderiam isso por nada neste mundo.\"" },
+        { "letter": "B", "text": "\"(...) que não havia ninguém disponível.\"" },
+        { "letter": "C", "text": "\"No meio do tumulto, um tenente se aproximou de mim (...)\"" },
+        { "letter": "D", "text": "\"Eu já matei o ladrão com um tiro da escopeta calibre 12 (...)\"" },
+        { "letter": "E", "text": "\"Eu tenho o sono muito leve (...)\"" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na passagem \"Eu já matei o ladrão com um tiro da escopeta calibre 12, **que** tenho guardada em casa (...).\" (linhas 21-23), o termo em destaque exerce a função sintática de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sujeito." },
+        { "letter": "B", "text": "objeto indireto." },
+        { "letter": "C", "text": "adjunto adverbial." },
+        { "letter": "D", "text": "adjunto adnominal." },
+        { "letter": "E", "text": "complemento verbal." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na passagem \"Eu tenho o sono muito leve, **e** numa noite dessas notei que havia alguém andando sorrateiramente no quintal de casa.\" (linhas 1-3), a relação estabelecida pelo conector \"e\" é de",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adição." },
+        { "letter": "B", "text": "consequência." },
+        { "letter": "C", "text": "oposição." },
+        { "letter": "D", "text": "concessão." },
+        { "letter": "E", "text": "tempo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Sob o ponto de vista morfológico, todas as palavras destacadas a seguir podem ser flexionadas em número, EXCETO",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Eu tenho o **sono** muito leve, e numa noite dessas (...)\"" },
+        { "letter": "B", "text": "\"Eu tenho **o** sono muito leve, e numa noite dessas (...)\"" },
+        { "letter": "C", "text": "\"Eu tenho o sono **muito** leve, e numa noite dessas (...)\"" },
+        { "letter": "D", "text": "\"Eu tenho o sono muito **leve**, e numa noite dessas (...)\"" },
+        { "letter": "E", "text": "\"Eu tenho o sono muito leve, e numa **noite** dessas (...)\"" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No trecho em destaque \"Passados menos de três minutos, estavam na minha rua cinco carros da polícia, um helicóptero, uma unidade do resgate, uma equipe de TV e a turma dos direitos humanos (...)\" (linhas 25-28), um dos mecanismos de coesão presente é",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a anáfora." },
+        { "letter": "B", "text": "a elipse." },
+        { "letter": "C", "text": "a catáfora." },
+        { "letter": "D", "text": "a hiperonímia." },
+        { "letter": "E", "text": "o paralelismo estrutural." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Em relação ao sentido dos termos retirados do Texto 1, a palavra",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"disponível\" do último parágrafo poderia ser substituída por \"à espreita\"." },
+        { "letter": "B", "text": "\"cara\", no oitavo parágrafo, poderia ser substituída por \"rosto\"." },
+        { "letter": "C", "text": "\"ladrão\", no primeiro parágrafo, poderia ser substituída por \"menor infrator\"." },
+        { "letter": "D", "text": "\"sorrateiramente\", no primeiro parágrafo, poderia ser substituída por \"calmamente\"." },
+        { "letter": "E", "text": "\"silhueta\", no primeiro parágrafo, poderia ser substituída por \"corpo esguio\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O trecho \"Como minha casa era muito segura, com grades nas janelas e trancas internas nas portas, não fiquei muito preocupado (...)\" pode ser reescrito da seguinte forma, sem perda de sentido:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Não fiquei preocupado, já que minha casa era muito segura, com grades nas janelas e trancas internas nas portas." },
+        { "letter": "B", "text": "Não fiquei preocupado, embora minha casa seja muito segura, com grades nas janelas e trancas internas nas portas." },
+        { "letter": "C", "text": "Não fiquei preocupado, portanto minha casa era muito segura, com grades nas janelas e trancas internas nas portas." },
+        { "letter": "D", "text": "Não fiquei preocupado, mesmo minha casa sendo muito segura, com grades nas janelas e trancas internas nas portas." },
+        { "letter": "E", "text": "Não fiquei preocupado, conquanto minha casa fosse segura, com grades nas janelas e trancas internas nas portas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "O título do Texto 1 e os \"mandamentos\" do Texto 2 têm em comum",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a brevidade." },
+        { "letter": "B", "text": "a comicidade." },
+        { "letter": "C", "text": "o tom injuntivo." },
+        { "letter": "D", "text": "o tom contraditório." },
+        { "letter": "E", "text": "o pleonasmo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "A partir da leitura do Texto 2, é possível inferir que",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não existem aviões seguros." },
+        { "letter": "B", "text": "os ônibus são mais seguros que os carros." },
+        { "letter": "C", "text": "só é possível viver bem quando se tem humor." },
+        { "letter": "D", "text": "não há como a pessoa se livrar da violência, faça o que fizer." },
+        { "letter": "E", "text": "só é possível sobreviver na selva se a pessoa estiver acompanhada." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "No trecho \"O caso dele teria sido passional, já que **se apaixonara** por uma mulher casada\", a forma verbal destacada, numa linguagem mais atual, conservando o mesmo sentido, seria substituída por",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "foi apaixonado." },
+        { "letter": "B", "text": "era apaixonado." },
+        { "letter": "C", "text": "seria apaixonado." },
+        { "letter": "D", "text": "tinha-se apaixonado." },
+        { "letter": "E", "text": "será apaixonado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2-pt",
+      "statement": "Assinale a opção em que todas as três palavras retiradas do Texto 2 pertencem à mesma classe gramatical.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "casa (linha 6) - sozinho (linha 8) - único (linha 24)" },
+        { "letter": "B", "text": "passional (linha 28) - já (linha 28) - própria (33)" },
+        { "letter": "C", "text": "esquinas (linha 13) - calçadas (linha 14) - carona (linha 18)" },
+        { "letter": "D", "text": "transcreve (linha 3) - escrito (linha 4) - mandamentos (linha 5)" },
+        { "letter": "E", "text": "alguns (linha 4) - táxi (linha18) - país (linha 24)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "De acordo com a classificação das receitas orçamentárias, quanto à categoria econômica, as Receitas Correntes são arrecadadas dentro do exercício, aumentam as disponibilidades financeiras do Estado e, em geral, com efeito positivo sobre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a alienação de bens." },
+        { "letter": "B", "text": "o patrimônio líquido." },
+        { "letter": "C", "text": "a transferência de capital." },
+        { "letter": "D", "text": "as operações de crédito." },
+        { "letter": "E", "text": "a depreciação de bens." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O instrumento de planejamento de qualquer entidade, seja pública ou privada, que representa o fluxo previsto dos ingressos e das aplicações de recursos em determinado período é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fluxo financeiro." },
+        { "letter": "B", "text": "cronograma de desembolso." },
+        { "letter": "C", "text": "balancete." },
+        { "letter": "D", "text": "orçamento." },
+        { "letter": "E", "text": "livro caixa." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O órgão responsável na Universidade Federal Fluminense - UFF, ao elaborar o Orçamento da Universidade num determinado ano, não fez programação de despesa, isto é, não alocou dotação especifica, para o Programa de Assistência Estudantil, somente percebendo o lapso após a publicação do Orçamento da União. Ao tomar as medidas necessárias para corrigir o fato, solicitou uma autorização de alteração orçamentária denominada de crédito adicional:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "complementar." },
+        { "letter": "B", "text": "reparador." },
+        { "letter": "C", "text": "especial." },
+        { "letter": "D", "text": "extraordinário." },
+        { "letter": "E", "text": "suplementar." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O Plano Plurianual, que estabelece de forma regionalizada as diretrizes, os objetivos e as metas da Administração Pública Federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada, é um instrumento de planejamento do Governo Federal:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de médio prazo." },
+        { "letter": "B", "text": "de curtíssimo prazo." },
+        { "letter": "C", "text": "com prazo de execução por 5 anos." },
+        { "letter": "D", "text": "de duração continuada." },
+        { "letter": "E", "text": "com prazo de execução por 2 anos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A UFF gerou uma Nota de Empenho (NE) no montante de R$ 500,00 (quinhentos reais), no Sistema Integrado de Administração Financeira (SIAFI), para a empresa \"Vamos em Frente\". Até o dia 31 de dezembro, último dia do exercício financeiro, essa empresa não havia emitido a Nota Fiscal e, consequentemente, a despesa não foi paga. Esse exemplo caracteriza uma situação classificada como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "despesa sem cobertura orçamentária." },
+        { "letter": "B", "text": "restos a pagar." },
+        { "letter": "C", "text": "despesa anulada." },
+        { "letter": "D", "text": "subvenção econômica." },
+        { "letter": "E", "text": "despesa liquidada." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Para que a despesa orçamentária pública seja considerada realizada, considerando a existência de dotação, o número de etapas da despesa a serem cumpridas até a geração da ordem bancária é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cinco" },
+        { "letter": "B", "text": "seis" },
+        { "letter": "C", "text": "quatro" },
+        { "letter": "D", "text": "uma" },
+        { "letter": "E", "text": "três" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A classificação orçamentária da receita pública por natureza visa identificar a origem do recurso segundo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o fato gerador." },
+        { "letter": "B", "text": "a classificação institucional." },
+        { "letter": "C", "text": "a classificação funcional." },
+        { "letter": "D", "text": "a função." },
+        { "letter": "E", "text": "a aplicação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "O ato da transferência de valores arrecadados à conta específica do Tesouro Nacional corresponde à etapa da Receita Pública do(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apropriação." },
+        { "letter": "B", "text": "escrituração." },
+        { "letter": "C", "text": "arrecadação." },
+        { "letter": "D", "text": "recolhimento." },
+        { "letter": "E", "text": "lançamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A UFF, mediante leilão, fez uma alienação de bens que integravam o seu patrimônio, gerando receita. Essa receita gerada poderá ser aplicada corretamente para:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aquisição de material de consumo." },
+        { "letter": "B", "text": "pagamento da conta de energia elétrica." },
+        { "letter": "C", "text": "pagamento pela compra de um terreno." },
+        { "letter": "D", "text": "pagamento da Nota Fiscal da empresa que fornece mão de obra terceirizada para limpeza." },
+        { "letter": "E", "text": "compra de reagentes químicos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei Orçamentária Anual - LOA deverá ser elaborada de forma compatibilizada com a Lei de Diretrizes Orçamentárias - LDO, bem como com o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Manual Técnico de Orçamento - MTO." },
+        { "letter": "B", "text": "Plano Plurianual - PPA e com a Lei Complementar 101/00." },
+        { "letter": "C", "text": "Plano de Desenvolvimento Individual - PDI e com o MTO." },
+        { "letter": "D", "text": "Quadro de Detalhamento da Despesa - QDD." },
+        { "letter": "E", "text": "QDD e com o PDI." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A compreensão do orçamento exige o conhecimento de sua elaboração, estruturação e sua organização. O Orçamento Público tem na sua estrutura atual a programação orçamentária organizada em programas de trabalho, que contêm informações qualitativas e quantitativas. A programação orçamentária quantitativa possui as dimensões:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "órgão e esfera." },
+        { "letter": "B", "text": "função e subfunção." },
+        { "letter": "C", "text": "programa e ação." },
+        { "letter": "D", "text": "unidade orçamentária e função." },
+        { "letter": "E", "text": "física e financeira." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Na LOA, a esfera orçamentária tem a finalidade de identificar a qual orçamento pertence a despesa. As três esferas orçamentárias são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fiscal, seguridade social e investimento." },
+        { "letter": "B", "text": "corrente, custeio e capital." },
+        { "letter": "C", "text": "pessoal, outras despesas correntes e capital." },
+        { "letter": "D", "text": "corrente, subvenções econômicas e capital." },
+        { "letter": "E", "text": "pessoal, custeio e investimento." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Dentro do Orçamento da União, as Receitas classificadas como Patrimoniais são provenientes:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "da prestação de serviços por parte do ente público." },
+        { "letter": "B", "text": "do recebimento de recursos orçamentários de outras pessoas de direito público." },
+        { "letter": "C", "text": "da alienação de bens imóveis pertencente ao ente público." },
+        { "letter": "D", "text": "de ingresso financeiro proveniente da amortização de financiamento." },
+        { "letter": "E", "text": "da fruição de patrimônio pertencente ao ente público." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "A Lei Orçamentária Anual (LOA) poderá ser alterada quando a despesa deixar de ser computada ou for insuficiente, mediante autorização legal, por meio de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reforço financeiro." },
+        { "letter": "B", "text": "remanejamento financeiro." },
+        { "letter": "C", "text": "crédito adicional." },
+        { "letter": "D", "text": "empréstimo externo." },
+        { "letter": "E", "text": "operação de crédito." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "administracao-publica",
+      "subjectName": "Noções Básicas de Administração Pública",
+      "statement": "Ao formular múltiplos orçamentos dentro da mesma pessoa política, um ente governamental estará contrariando o princípio orçamentário da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "universalidade." },
+        { "letter": "B", "text": "periodicidade." },
+        { "letter": "C", "text": "exclusividade." },
+        { "letter": "D", "text": "totalidade." },
+        { "letter": "E", "text": "racionalidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na linguagem SQL as tabelas normalmente possuem dezenas de atributos e, frequentemente, é necessário mostrar apenas algumas colunas da tabela, em vez de todas. Este filtro é conseguido por meio das:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "seleções." },
+        { "letter": "B", "text": "projeções." },
+        { "letter": "C", "text": "atualizações." },
+        { "letter": "D", "text": "ordenações." },
+        { "letter": "E", "text": "normalizações." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A integridade dos bancos de dados é mantida por meio das:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consultas." },
+        { "letter": "B", "text": "junções." },
+        { "letter": "C", "text": "expressões calculadas." },
+        { "letter": "D", "text": "restrições." },
+        { "letter": "E", "text": "funções." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na orientação objeto existe basicamente três modos de visibilidade. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança, polimorfismo e agregação." },
+        { "letter": "B", "text": "especialização, agregação e associação." },
+        { "letter": "C", "text": "composição, realização e agregação." },
+        { "letter": "D", "text": "realização, composição e associação." },
+        { "letter": "E", "text": "público, protegido e privado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à modelagem Entidade-Relacionamento-Atributo, aquele que NÃO é um tipo de atributo utilizado nesta modelagem:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "simples." },
+        { "letter": "B", "text": "composto." },
+        { "letter": "C", "text": "multivalorado." },
+        { "letter": "D", "text": "determinante." },
+        { "letter": "E", "text": "agregado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação a estrutura de dados árvore, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir.\n\nI O número de nível mais alto de uma árvore é conhecido como grau de uma árvore.\nII Quando um nó possui grau zero, diz-se que ele é um nó terminal ou folha.\nIII Árvores são estruturas de dados estáticas em que os dados possuem uma ordem pré-definida, os elementos são dispostos de acordo com uma hierarquia e existe um nó principal conhecido como raiz.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e F." },
+        { "letter": "E", "text": "V, V e F." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostos barramentos e padrões de hardware. Estabeleça a correta correspondência com seus significados, conforme apresentado na Coluna II:\n\nColuna I\n1 Firewire\n2 USB\n3 SCSI\n4 PCI\n5 AGP\n\nColuna II\n( ) barramento plug and play.\n( ) padrão IEEE para barramento.\n( ) padrão utilizado em processamento de vídeo.\n( ) apresenta limitação para extensão do comprimento do cabo de conexão.\n( ) padrão de interface paralela utilizado normalmente para conectar dispositivos externos.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2, 1, 5, 4 e 3." },
+        { "letter": "B", "text": "4, 3, 5, 2 e 1." },
+        { "letter": "C", "text": "1, 4, 2, 5 e 3." },
+        { "letter": "D", "text": "4, 1, 5, 2 e 3." },
+        { "letter": "E", "text": "2, 1, 5, 3 e 4." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da impressora laser as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ausência de impacto." },
+        { "letter": "B", "text": "velocidade em preto acima de 55 ppm." },
+        { "letter": "C", "text": "excelente qualidade de impressão." },
+        { "letter": "D", "text": "resolução acima de 9.600 x 600 dpi." },
+        { "letter": "E", "text": "presença de sublimação de tinta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os sistemas operacionais normalmente possuem uma casca, que é a parte visível com a qual o usuário entra em contato, e outra parte interna. Essas duas partes são conhecidas, respectivamente, por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "API e shell." },
+        { "letter": "B", "text": "GUI e cluster." },
+        { "letter": "C", "text": "shell e kernel." },
+        { "letter": "D", "text": "kernel e CPU." },
+        { "letter": "E", "text": "buffers e spooling." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de linguagem de segunda e quarta geração, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Java e Fortran." },
+        { "letter": "B", "text": "COBOL e SQL." },
+        { "letter": "C", "text": "ADA e Fortran." },
+        { "letter": "D", "text": "SQL e Java." },
+        { "letter": "E", "text": "PHP e C++." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No data warehouse, a administração, a análise e a geração de relatórios sobre dados multidimensionais é realizada por meio do modo de processamento:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "datamining." },
+        { "letter": "B", "text": "batch." },
+        { "letter": "C", "text": "CORBA." },
+        { "letter": "D", "text": "OLAP." },
+        { "letter": "E", "text": "data marts." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um sistema de controle de estoques é um exemplo típico de um Sistema:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de Informações Gerenciais." },
+        { "letter": "B", "text": "de Processamento de Transações." },
+        { "letter": "C", "text": "de Apoio à Decisão." },
+        { "letter": "D", "text": "Especialista." },
+        { "letter": "E", "text": "de Informações Executivas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dos modelos de desenvolvimento de software, aquele que prioriza a análise dos riscos envolvidos no desenvolvimento de cada parte do software é o modelo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em cascata." },
+        { "letter": "B", "text": "de prototipação." },
+        { "letter": "C", "text": "incremental." },
+        { "letter": "D", "text": "espiral." },
+        { "letter": "E", "text": "baseado em componentes." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Das características seguintes, aquela que NÃO é condizente com a transmissão de dados por fibras óticas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "altas taxas de transmissão." },
+        { "letter": "B", "text": "baixas perdas de transmissão." },
+        { "letter": "C", "text": "imune a interferências eletromagnéticas." },
+        { "letter": "D", "text": "ausência de tráfego de corrente elétrica." },
+        { "letter": "E", "text": "presença de retardo na comunicação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No modelo OSI, a tarefa relacionada à garantia de que os pacotes cheguem ao destino sem erros e a tarefa da comutação \"store and forward\" são realizadas, respectivamente, pelas camadas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "rede e aplicação." },
+        { "letter": "B", "text": "sessão e transporte." },
+        { "letter": "C", "text": "aplicação e sessão." },
+        { "letter": "D", "text": "transporte e rede." },
+        { "letter": "E", "text": "enlace e rede." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No modelo TCP/IP, a camada de transporte trabalha com dois protocolos. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TCP e IP." },
+        { "letter": "B", "text": "FTP e HTTP." },
+        { "letter": "C", "text": "UDP e TCP." },
+        { "letter": "D", "text": "SMTP e SNMP." },
+        { "letter": "E", "text": "ARP e RIP." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A topologia física em anel, quando implementada por cabos de fibra ótica, é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Token Ring." },
+        { "letter": "B", "text": "FDDI." },
+        { "letter": "C", "text": "Frame Relay." },
+        { "letter": "D", "text": "Ethernet." },
+        { "letter": "E", "text": "10 Base T." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando uma ponte é conectada a uma rede, ela detecta automaticamente os endereços dos dispositivos e os coloca em uma tabela para saber em que segmento eles estão conectados. Esses endereços são conhecidos como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TCP." },
+        { "letter": "B", "text": "RIP." },
+        { "letter": "C", "text": "MAC." },
+        { "letter": "D", "text": "Máscaras." },
+        { "letter": "E", "text": "DNS." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O J2EE é um exemplo de aplicação potencialmente utilizada em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "VPN." },
+        { "letter": "B", "text": "web services." },
+        { "letter": "C", "text": "PKI." },
+        { "letter": "D", "text": "RSS." },
+        { "letter": "E", "text": "SQL." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos web services, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\nI Um web service tem uma estrutura interna fracamente acoplada.\nII Um web service possui uma capacidade de criar soluções distribuídas e centralizadas.\nIII Um web service representa a materialização da ideia de uma serviço acessível em qualquer lugar do planeta.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características das redes ponto a ponto as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "controle maior do usuário." },
+        { "letter": "B", "text": "pouca possibilidade de crescimento." },
+        { "letter": "C", "text": "fácil implementação." },
+        { "letter": "D", "text": "ausência de servidor dedicado." },
+        { "letter": "E", "text": "queda da performance com crescimento da rede." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São exemplos de topologias de rede:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "barramento, coaxial e estrela." },
+        { "letter": "B", "text": "anel, malha e banda larga." },
+        { "letter": "C", "text": "estrela, anel e OSI." },
+        { "letter": "D", "text": "token ring, anel e VPN." },
+        { "letter": "E", "text": "malha, estrela e anel." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O tipo de transmissão, quando se assiste à TV a cabo e se navega na internet ao mesmo tempo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "simplex." },
+        { "letter": "B", "text": "banda base." },
+        { "letter": "C", "text": "half-duplex." },
+        { "letter": "D", "text": "serial." },
+        { "letter": "E", "text": "full duplex." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na coluna I estão dispostas técnicas de transmissão de dados. Estabeleça a correta correspondência com seus significados, conforme apresentado na Coluna II:\n\nColuna I\n1 Infravermelho\n2 Laser\n3 Banda estreita\n4 Espalhamento Espectral\n\nColuna II\n( ) sinal gerado precisa ser muito forte.\n( ) deve haver linha de visada direta entre os dispositivos.\n( ) o sinal é enviado por uma faixa de frequências.\n( ) o transmissor e o receptor são ajustados para trabalharem na mesma frequência.\n\nA sequência correta, de cima para baixo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1, 4, 3 e 2." },
+        { "letter": "B", "text": "3, 1, 4 e 2." },
+        { "letter": "C", "text": "1, 2, 4 e 3." },
+        { "letter": "D", "text": "3, 2, 4 e 1." },
+        { "letter": "E", "text": "1, 2, 3 e 4." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O método de acesso e a topologia tradicional nas redes Ethernet são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "CSMA/CD e barramento linear." },
+        { "letter": "B", "text": "passagem de token e barramento anel." },
+        { "letter": "C", "text": "CSMA/CA e barramento estrela." },
+        { "letter": "D", "text": "prioridade de demanda e barramento linear." },
+        { "letter": "E", "text": "CSMA/CD e barramento anel." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nas redes token ring, a transmissão de dados e o método de acesso são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "banda larga e passagem de token." },
+        { "letter": "B", "text": "simplex e prioridade de demanda." },
+        { "letter": "C", "text": "half-duplex e CSMA/CD." },
+        { "letter": "D", "text": "banda base e passagem de token." },
+        { "letter": "E", "text": "full-duplex e CSMA/CA." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A unidade básica de transmissão na camada de rede do modelo OSI, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dado." },
+        { "letter": "B", "text": "segmento." },
+        { "letter": "C", "text": "pacote." },
+        { "letter": "D", "text": "frame." },
+        { "letter": "E", "text": "bit." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os protocolos de rede que são utilizados para controle e erro no endereçamento e para a obtenção de endereço do hardware são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ICMP e ARP." },
+        { "letter": "B", "text": "IP e TCP." },
+        { "letter": "C", "text": "Telnet e FTP." },
+        { "letter": "D", "text": "HTTP e POP3." },
+        { "letter": "E", "text": "SMNP e Telnet." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação aos switches, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir.\n\nI O protocolo spanning tree tem a finalidade de evitar loops em uma rede composta de switches.\nII O método store and forward é mais rápido do que o método cut-through utilizados no encaminhamento de quadros.\nIII O switch elimina a colisão entre as portas.\n\nAs afirmativas I, II e III são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O tipo de organização de arquivos na seleção dos registros utilizado pela fita magnética e pelos discos magnéticos são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sequencial e direta." },
+        { "letter": "B", "text": "sequencial e sequencial." },
+        { "letter": "C", "text": "direta e sequencial." },
+        { "letter": "D", "text": "direta e direta." },
+        { "letter": "E", "text": "direta e sequencial indexado." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando dados se apresentam duplicados em diferentes arquivos e quando o valor atual de um dado não está sincronizado em todas as cópias desses arquivos, trata-se de dois problemas conhecidos, respectivamente, por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "isolamento de dados e redundância de dados." },
+        { "letter": "B", "text": "inconsistência de dados e isolamento de dados." },
+        { "letter": "C", "text": "redundância de dados e inconsistência de dados." },
+        { "letter": "D", "text": "segurança de dados e inconsistência de dados." },
+        { "letter": "E", "text": "redundância de dados e isolamento de dados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q61",
+      "number": 61,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma vantagem significativa dos bancos de dados particionados:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "armazenamento centralizado em um único local." },
+        { "letter": "B", "text": "arquivos são protegidos mais facilmente." },
+        { "letter": "C", "text": "armazenamento de cópias completas de todo banco de dados em mais de um local." },
+        { "letter": "D", "text": "baixo tempo de resposta pela proximidade dos bancos de dados e em relação aos usuários." },
+        { "letter": "E", "text": "inserção de dados de modo mais rápido e mantidos de forma mais precisa." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q62",
+      "number": 62,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Nos Sistemas Gerenciadores de Banco de Dados (SGBD) o conceito que permite que os diferentes usuários compartilhem dados e recursos de processamento, é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permanência." },
+        { "letter": "B", "text": "consulta." },
+        { "letter": "C", "text": "rastreabilidade." },
+        { "letter": "D", "text": "visão." },
+        { "letter": "E", "text": "otimização." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q63",
+      "number": 63,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A característica do data warehouse que permite que os dados sejam mantidos sem atualização é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ausência de volatilidade." },
+        { "letter": "B", "text": "consistência." },
+        { "letter": "C", "text": "estrutura relacional." },
+        { "letter": "D", "text": "integração." },
+        { "letter": "E", "text": "variante no tempo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q64",
+      "number": 64,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na segurança de sistemas de informação, o ataque em que a rede ou o site é bombardeado com tantas solicitações de serviço que acaba travando o servidor ou o serviço prestado devido ao aumento do tráfego na rede é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "spyware." },
+        { "letter": "B", "text": "adware." },
+        { "letter": "C", "text": "negação de serviço." },
+        { "letter": "D", "text": "cavalo de troia." },
+        { "letter": "E", "text": "phishing." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q65",
+      "number": 65,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características da arquitetura SOA as abaixo relacionadas, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permitir reutilização de ativos existentes por meio da criação de novos serviços com base em uma infraestrutura de TI." },
+        { "letter": "B", "text": "promover pouco acoplamento entre os componentes de software para que possam ser reutilizados." },
+        { "letter": "C", "text": "permitir que os serviços possam ser descobertos dinamicamente." },
+        { "letter": "D", "text": "consistir de uma abordagem arquitetônica de TI centrada em negócios." },
+        { "letter": "E", "text": "promover a integração do negócio como um conjunto de tarefas que podem ser repetidas e interligadas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

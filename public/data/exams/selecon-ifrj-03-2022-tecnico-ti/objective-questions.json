@@ -1,0 +1,1004 @@
+{
+  "examId": "selecon-ifrj-03-2022-tecnico-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "De acordo com o texto, uma caracterização atribuída aos consumidores atuais passa pela exigência de conhecimento acerca da associação entre as marcas e o seguinte aspecto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "bens materiais regularmente adquiridos" },
+        { "letter": "B", "text": "financiamento de iniciativas culturais" },
+        { "letter": "C", "text": "vínculos com agências publicitárias" },
+        { "letter": "D", "text": "posicionamentos sociais assumidos" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "Na conclusão, o autor sintetiza um posicionamento acerca das guerras, sustentado na seguinte perspectiva:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pessimismo em torno da destruição econômica" },
+        { "letter": "B", "text": "positivismo sobre o papel da concorrência social" },
+        { "letter": "C", "text": "otimismo a respeito da prevalência do bem" },
+        { "letter": "D", "text": "ceticismo em relação à ganância humana" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A expressão \"colocando as marcas na obrigação de se desvincularem de tudo o que as ligue ao lado do mal\" (4º parágrafo) assume, no contexto da frase, o valor de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "proporção" },
+        { "letter": "B", "text": "finalidade" },
+        { "letter": "C", "text": "concessão" },
+        { "letter": "D", "text": "consequência" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "O emprego da vírgula delimita uma sequência de enumeração de elementos em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Há muito tempo que as guerras não se fazem apenas com armas, mas também com marcas.\" (1º parágrafo)" },
+        { "letter": "B", "text": "\"vimos marcas ativamente envolvidas na campanha Vidas Negras Importam, na preservação dos oceanos, na igualdade de gênero etc.\" (3º parágrafo)" },
+        { "letter": "C", "text": "\"Os consumidores, pelo seu lado, alistam-se num exército planetário contra o consumo dessas marcas\" (5º parágrafo)" },
+        { "letter": "D", "text": "\"Em Portugal destaco, entre outras igualmente meritórias, aquela em que estou envolvido, que é a WeHelpUkrain.org.\" (7º parágrafo)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No quarto parágrafo, a palavra \"até\" é equivalente semanticamente a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "durante" },
+        { "letter": "B", "text": "mediante" },
+        { "letter": "C", "text": "inclusive" },
+        { "letter": "D", "text": "conforme" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "No 8º parágrafo, a organização das ideias centrais se estrutura por meio do seguinte procedimento:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "contraposição de perspectivas" },
+        { "letter": "B", "text": "comparação entre exemplos" },
+        { "letter": "C", "text": "exposição de causalidades" },
+        { "letter": "D", "text": "caracterização de eventos" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "\"As marcas responsáveis não querem relações negativas com outras marcas\" (6º parágrafo). A expressão \"relações negativas com outras marcas\" está corretamente substituída por um pronome pessoal em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as marcas responsáveis não lhes querem" },
+        { "letter": "B", "text": "as marcas responsáveis não querem-lhe" },
+        { "letter": "C", "text": "as marcas responsáveis não querem-na" },
+        { "letter": "D", "text": "as marcas responsáveis não as querem" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1-pt",
+      "statement": "A palavra \"a\" é uma preposição exigida pela regência verbal em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Esta a que agora assistimos é o exemplo deste novo tipo de combates\" (1º parágrafo)" },
+        { "letter": "B", "text": "\"Não há valores que paguem a contaminação negativa\" (6º parágrafo)" },
+        { "letter": "C", "text": "\"A reputação internacional da marca Rússia demorará décadas a recuperar\" (8º parágrafo)" },
+        { "letter": "D", "text": "\"uma forma de mostrar o poder efetivo das marcas e a força que têm para criar ou para vencer guerras\" (9º parágrafo)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Dy consegue concluir curso universitário tendo colado grau como Bacharel. Ocorre que, para exercer a profissão relacionada ao seu curso superior, deve ainda realizar prova de habilitação. Há previsão legal para a referida avaliação. Dy, inconformado com a restrição, propõe medida judicial alegando ofensa à norma constitucional. Nos termos da Constituição Federal:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é livre o exercício de qualquer profissão" },
+        { "letter": "B", "text": "é possível a lei estabelecer requisitos além da conclusão de curso superior" },
+        { "letter": "C", "text": "é considerada inconstitucional qualquer prova de avaliação" },
+        { "letter": "D", "text": "é irregular o exercício de profissão sem conclusão de requisito adicional" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Lua é jornalista e publica série de reportagens sobre os bastidores da política. Seus relatos são verídicos e baseados em informações pesquisadas em depoimentos públicos, mas também em informes privados. Determinado indivíduo, entendendo que certo relato não condiz com o que efetivamente ocorreu, requer a relação de pessoas que ajudaram a jornalista a construir o seu trabalho. Ocorre a recusa.\n\nNos termos da Constituição Federal, no caso acima ocorre a proteção ao denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "segredo decorrente" },
+        { "letter": "B", "text": "conhecimento primário" },
+        { "letter": "C", "text": "protetor de pesquisa" },
+        { "letter": "D", "text": "sigilo de fonte" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "LK é pai de JH, que se revela uma criança rebelde que costuma confrontar as orientações paternas e também maternas. Diante das atitudes do filho, busca aplicar sanções aos descumprimentos das orientações familiares. Num desses eventos, impõe que o filho vá à escola, onde está matriculado, usando um chapéu de palhaço na cabeça, o que rende ao filho horas de humilhação. Nos termos do Estatuto da Criança e do Adolescente, a criança e o adolescente têm o direito de ser educados e cuidados sem o uso de castigo físico ou de tratamento cruel ou degradante, como formas de correção, disciplina, educação, ou qualquer outro pretexto, pelos pais. No caso em pauta, se está diante de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "castigo físico" },
+        { "letter": "B", "text": "exercício regular" },
+        { "letter": "C", "text": "tratamento degradante" },
+        { "letter": "D", "text": "mero excesso" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Med é estudante de Medicina e, nos anos iniciais do curso, integra o diretório acadêmico, participando de todos os eventos culturais organizados. Terminado o curso, após a formatura, estabelece vínculos com organização social cujos propósitos consistem em fiscalizar as atividades do Poder Público. Por força de evento ocorrido em Brasília, a organização convoca seus membros para encontro na praça P, a mais conhecida do município TY.\n\nNos termos da Constituição Federal, todos podem reunir-se pacificamente, sem armas, em locais abertos ao público desde que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "obtenham autorização oficial" },
+        { "letter": "B", "text": "agendem com o representante do local" },
+        { "letter": "C", "text": "avisem previamente a autoridade competente" },
+        { "letter": "D", "text": "exista outra reunião convocada anteriormente" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Ju é mãe de Lu, que está matriculada em escola da rede municipal. Desejosa de manter contato mais próximo com os gestores do estabelecimento escolar, apresenta proposta de criar associação de pais e mães, cujo objetivo seria organizar atividades extracurriculares e, eventualmente, carrear recursos autônomos para a entidade. Após ampla divulgação, obtém a adesão de cerca de cinquenta por cento do público alvo.\n\nNos termos da Constituição Federal, os pais e mães têm de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aceitar a inclusão nos quadros da associação" },
+        { "letter": "B", "text": "optar ou não pela inclusão nos quadros da associação" },
+        { "letter": "C", "text": "pedir prorrogação para inclusão nos quadros da associação" },
+        { "letter": "D", "text": "pedir autorização aos gestores da escola para inclusão nos quadros da associação" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Lafi é professora e preocupada não somente com a escola onde leciona, mas também com os processos educacionais mais amplos. Por empreender estudos gerais, é convidada para assessorar a Secretaria Municipal de Educação. Diante das informações prestadas pelas escolas locais, apresenta várias propostas para melhorar o sistema educacional. Ansiosa por fornecer meios para que todos os alunos possam alcançar bom nível de aprendizado, Lafi estabelece que cabe:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "à Secretaria Municipal prover meios para a recuperação dos alunos de menor rendimento" },
+        { "letter": "B", "text": "ao estabelecimento de ensino prover meios para a recuperação dos alunos de menor rendimento" },
+        { "letter": "C", "text": "à Agência Federal de Educação Fundamental prover meios para a recuperação dos alunos de menor rendimento" },
+        { "letter": "D", "text": "à Associação Estadual de Educação prover meios para a recuperação dos alunos de menor rendimento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-e-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Civ é servidor público do município OR. Desejando visitar os municípios vizinhos, é surpreendido com a notícia de que existiria lei determinando que os servidores municipais deveriam obter autorização da chefia imediata para realizar qualquer saída de OR.\n\nDe acordo com a Constituição Federal, essa restrição deve ser considerada como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "justificada no princípio da legalidade" },
+        { "letter": "B", "text": "restritiva do direito de escolher" },
+        { "letter": "C", "text": "violadora do direito de locomoção" },
+        { "letter": "D", "text": "justificada na hierarquia estatal" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Computação em nuvem é o fornecimento de serviços de computação, incluindo servidores de armazenamento, bancos de dados, rede, software, análise e inteligência pela internet para oferecer inovações mais rápidas, recursos flexíveis e economias de escala. Entre os tipos de serviços em nuvem, um representa a categoria mais básica, na qual o interessado aluga a infraestrutura de TI, incluindo servidores e máquinas virtuais, armazenamento (VMs), redes e sistemas operacionais, de um provedor de nuvem, com pagamento conforme o uso.\n\nEsse tipo de serviço é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "IaaS - Infraestrutura como serviço" },
+        { "letter": "B", "text": "PaaS - Plataforma como serviço" },
+        { "letter": "C", "text": "HaaS - Hardware como serviço" },
+        { "letter": "D", "text": "SaaS - Software como serviço" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "No contexto dos aplicativos do pacote MSOffice 2019 BR,\n\nI. para salvar um texto digitado no Word, deve-se executar um atalho de teclado ou acionar o ícone Salvar, existente na Barra de Ferramentas de Acesso Rápido.\n\nII. Para realizar a apresentação de slides no Powerpoint, a partir do começo, deve-se pressionar uma tecla de função ou, como alternativa, acionar o ícone Do Começo, existente na Faixa de Opções.\n\nO atalho de teclado em I e a tecla de função em II são, respectivamente:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q17-salvar.png",
+          "alt": "Ícone Salvar (disquete) da Barra de Ferramentas de Acesso Rápido do Word",
+          "placement": "inline"
+        },
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q17-do-comeco.png",
+          "alt": "Ícone Do Começo da Faixa de Opções do PowerPoint",
+          "placement": "inline"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Ctrl + B e F6" },
+        { "letter": "B", "text": "Ctrl + S e F6" },
+        { "letter": "C", "text": "Ctrl + B e F5" },
+        { "letter": "D", "text": "Ctrl + S e F5" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "A planilha abaixo foi criada no Calc LibreOffice versão 7.1.4.2 (x64) em português BR.\n\n- Em D13 foi inserida a expressão =PROCV(A9;A7:D11;3;0).\n- Em D14 foi inserida a expressão =PROCH(B7;A7:D11;2;1).\n\nNessas condições, os valores mostrados em D13 e D14 são, respectivamente:",
+      "images": [
+        {
+          "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q18-planilha.png",
+          "alt": "Planilha criada no Calc LibreOffice versão 7.1.4.2 com dados de funções, quantidades e referências nas linhas 6 a 14 e colunas A a D",
+          "placement": "block"
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "7 e MÉDICO" },
+        { "letter": "B", "text": "2 e TÉCNICO" },
+        { "letter": "C", "text": "4 e ANALISTA" },
+        { "letter": "D", "text": "6 e ADMINISTRADOR" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Entre os periféricos empregados na configuração e operação de notebooks, existem dispositivos que podem ser empregados tanto na entrada como na saída de dados, dependendo do momento em que são utilizados. Um exemplo de dispositivo pertencente a essa categoria é indicado na seguinte opção:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "plotter" },
+        { "letter": "B", "text": "mouse" },
+        { "letter": "C", "text": "scanner" },
+        { "letter": "D", "text": "pen drive" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "No uso dos recursos do Windows 10 BR, existe a Área de Notificação, situada no canto inferior direito da tela do monitor de vídeo. Nessa área, ficam localizados diversos ícones, cada um com uma função bem definida, sendo dois descritos a seguir.\n\nI. O primeiro tem por significado \"Remover Hardware e Ejetar Mídia com Segurança\".\nII. O segundo tem por objetivo \"permitir a conexão da máquina com o roteador para navegação na internet na modalidade wifi\".\n\nOs ícones descritos em I e II são, respectivamente:",
+      "images": [],
+      "options": [
+        {
+          "letter": "A",
+          "image": {
+            "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q20-opt-a.png",
+            "alt": "Ícones de pendrive USB e alto-falante de áudio"
+          }
+        },
+        {
+          "letter": "B",
+          "image": {
+            "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q20-opt-b.png",
+            "alt": "Ícones de pendrive USB e sinal de rede sem fio Wi-Fi"
+          }
+        },
+        {
+          "letter": "C",
+          "image": {
+            "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q20-opt-c.png",
+            "alt": "Ícones de bateria com cabo de energia e sinal de rede sem fio Wi-Fi"
+          }
+        },
+        {
+          "letter": "D",
+          "image": {
+            "src": "/data/exams/selecon-ifrj-03-2022-tecnico-ti/assets/q20-opt-d.png",
+            "alt": "Ícones de bateria com cabo de energia e alto-falante de áudio"
+          }
+        }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Das funções ou características seguintes, aquela que diferencia os sistemas operacionais das aplicações convencionais vem a ser:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a execução das rotinas de forma linear com início, meio e fim" },
+        { "letter": "B", "text": "a interação em nível de hardware com os programas utilitários" },
+        { "letter": "C", "text": "o controle do compartilhamento de diversos recursos" },
+        { "letter": "D", "text": "a execução das rotinas de modo não concorrente" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São características adequadas aos sistemas operacionais com múltiplos processadores:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "escalabilidade, disponibilidade e balanceamento de carga" },
+        { "letter": "B", "text": "processamento monotarefa, escalabilidade e disponibilidade" },
+        { "letter": "C", "text": "disponibilidade, processamento monotarefa e balanceamento de carga" },
+        { "letter": "D", "text": "balanceamento de carga, processamento monotarefa e escalabilidade" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura de rede, segundo Camila Ceccatto da Silva Perez (2017), no livro Trabalhando com Redes de Computadores, quando uma camada transmite dados, acrescenta informações características dessa camada e envia os dados para a camada inferior. Esse processo é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "modelo OSI" },
+        { "letter": "B", "text": "encapsulamento" },
+        { "letter": "C", "text": "máscara de rede" },
+        { "letter": "D", "text": "fragmentação de pacotes" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A semelhança entre o modelo OSI e o modelo TCP/IP é por ambos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuírem o mesmo número de camadas" },
+        { "letter": "B", "text": "serem orientados à conexão" },
+        { "letter": "C", "text": "serem igualmente flexíveis e genéricos" },
+        { "letter": "D", "text": "serem baseados no conceito de pilha" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No endereçamento de rede, a máscara de rede serve para separar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o endereço de rede e o endereço dos equipamentos da rede" },
+        { "letter": "B", "text": "o protocolo da rede e os serviços da rede" },
+        { "letter": "C", "text": "os pacotes de rede e os dados da rede" },
+        { "letter": "D", "text": "as camadas da rede e os serviços da rede" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quando dois computadores fazem uma transferência de dados, utilizando o modelo TCP/IP em 4 camadas, a origem dessa transferência ocorre na camada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "transporte" },
+        { "letter": "B", "text": "internet" },
+        { "letter": "C", "text": "aplicação" },
+        { "letter": "D", "text": "interface de rede" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para ligar um switch a um microcomputador por meio de cabeamento de par trançado, é preciso utilizar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um cabo com pinagem direta" },
+        { "letter": "B", "text": "conectores SC em ambas as pontas" },
+        { "letter": "C", "text": "a tecnologia de rede IEEE 802.11" },
+        { "letter": "D", "text": "conectores LC em ambas as pontas" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "É uma DESVANTAGEM da utilização das fibras óticas em relação ao cabeamento convencional:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possuir alto índice de interferências eletromagnéticas" },
+        { "letter": "B", "text": "sofrer maior problemas de atenuação no sinal" },
+        { "letter": "C", "text": "impossibilitar transmissão a distâncias de 1 Km sem emendas" },
+        { "letter": "D", "text": "necessitar de mão de obra especializada para montagem da rede" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O alcance e a taxa de transferência na transmissão omnidirecional em redes sem fio por rádio independem:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "da qualidade da antena utilizada" },
+        { "letter": "B", "text": "do alinhamento entre os equipamentos e a antena" },
+        { "letter": "C", "text": "do ambiente em que foi instalado o equipamento" },
+        { "letter": "D", "text": "da potência de transmissão do equipamento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na transmissão por infravermelho em uma rede sem fio WPAN com equipamentos no padrão IrDA, são dois fatores limitadores:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tamanho da antena e ponto de acesso" },
+        { "letter": "B", "text": "taxa de transmissão e licença para uso" },
+        { "letter": "C", "text": "licença para uso e ponto de acesso" },
+        { "letter": "D", "text": "obstáculos e curto alcance" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No tocante à segurança de redes, as VPNs são opções que apresentam como principal motivação para sua implementação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possibilidade de utilização com a internet" },
+        { "letter": "B", "text": "conectividade em redes domésticas" },
+        { "letter": "C", "text": "transmissão de dados não confidenciais" },
+        { "letter": "D", "text": "ausência de criptografia ponta a ponta" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os limites das faixas de frequências com viabilidade técnica para uso em tecnologias wireless, incluindo as redes locais sem fio, variam entre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ondas de rádio até micro-ondas" },
+        { "letter": "B", "text": "micro-ondas até infravermelho" },
+        { "letter": "C", "text": "micro-ondas até o ultravioleta" },
+        { "letter": "D", "text": "ondas de rádio até o infravermelho" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O protocolo de serviço integrante da família TCP/IP que permite uma configuração dinâmica para alocação dos endereços IP dos clientes e a distribuição dos parâmetros de configuração da rede local é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DNS" },
+        { "letter": "B", "text": "UDP" },
+        { "letter": "C", "text": "DHCP" },
+        { "letter": "D", "text": "SMTP" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Após estabelecidos os procedimentos de acesso à rede wireless, é conveniente a instalação de um protocolo para aumentar a segurança dos dados trafegados e criptografados na rede. Esse recurso é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "LLC" },
+        { "letter": "B", "text": "WPA2" },
+        { "letter": "C", "text": "NFS" },
+        { "letter": "D", "text": "FTP" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Jonas está conectado na rede da sua corporação e deseja saber a máscara, o DNS e o gateway padrão utilizados pelo adaptador conectado à rede. Nesse caso, no prompt de comando da estação Windows 10, Jonas deve digitar o comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tasklist" },
+        { "letter": "B", "text": "ipconfig" },
+        { "letter": "C", "text": "netstat" },
+        { "letter": "D", "text": "nslookup" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Cláudia deseja aumentar o desempenho do servidor da sua rede por meio de um sistema de alta disponibilidade, visando evitar que, em caso de falha de um disco, o desempenho da rede não fique comprometido. Nesse caso, escolheu trabalhar com um conjunto de discos redundantes independentes.\n\nA abordagem utilizada por Cláudia é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Gigabit Ethernet" },
+        { "letter": "B", "text": "Backbone" },
+        { "letter": "C", "text": "RAID" },
+        { "letter": "D", "text": "Fast Ethernet" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na segurança em redes, a Virtual Private Network (VPN) surge como opção, pois trabalha em cima de uma infraestrutura de rede pública.\n\nSupondo-se que Joaquim esteja utilizando o endereçamento IPv6, nesse caso, o protocolo de criptografia adequado é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "IPSec" },
+        { "letter": "B", "text": "SNMP" },
+        { "letter": "C", "text": "RIP" },
+        { "letter": "D", "text": "OSPF" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Existe uma técnica na virtualização de redes que está relacionada com a segurança. Segundo Morin e Shaw (2019), no livro Virtualização de Redes para Leigos, isso permite que políticas de segurança refinadas sejam atribuídas a aplicativos até o nível da carga de trabalho.\n\nEssa técnica é conhecida como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "abstração de hardware" },
+        { "letter": "B", "text": "appliances virtuais" },
+        { "letter": "C", "text": "rede definida por software" },
+        { "letter": "D", "text": "microssegmentação" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Há um diferencial em relação ao desempenho da segurança na virtualização de data center definidos por software em comparação com a segurança dos sistemas físicos tradicionais de data center definidos por hardware. Este melhor desempenho está atribuído:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ao roteamento manualmente configurado" },
+        { "letter": "B", "text": "às listas de controle de acesso" },
+        { "letter": "C", "text": "às cargas de trabalho distribuídas" },
+        { "letter": "D", "text": "às políticas de firewall no firewall distribuído" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo Morin e Shaw (2019), no livro Virtualização de Redes para Leigos, na virtualização de data centers existe um recurso que permite que as políticas corretas de firewall sejam aprovisionadas quando uma carga de trabalho é criada de modo programático, e essas políticas seguem a carga de trabalho à medida que ela é movida para qualquer lugar no data center ou entre os data centers. Esse recurso é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "visibilidade" },
+        { "letter": "B", "text": "segmentação" },
+        { "letter": "C", "text": "automação" },
+        { "letter": "D", "text": "isolamento" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das melhorias da última versão do framework COBIT 2019 em relação às versões anteriores é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o melhor alinhamento com o CMMI no que tange aos conceitos de maturidade" },
+        { "letter": "B", "text": "o fato de poder ser utilizado de forma prescritiva, mas não de forma descritiva" },
+        { "letter": "C", "text": "suportar conceitos, mas não estar totalmente alinhado à maioria dos padrões de TI" },
+        { "letter": "D", "text": "o fato de ser, nessa última versão, uma arquitetura quase aberta" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os componentes do sistema de governança no framework COBIT 2019 podem ser de diferentes tipos.\n\nDos tipos seguintes, aqueles que são entidades-chave para a tomada de decisão empresarial:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "informações" },
+        { "letter": "B", "text": "estruturas organizacionais" },
+        { "letter": "C", "text": "princípios, políticas e frameworks" },
+        { "letter": "D", "text": "processos" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O COBIT pode ser entendido como um framework para:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "descrição completa do ambiente de TI de uma empresa" },
+        { "letter": "B", "text": "organização dos processos de negócios empresariais" },
+        { "letter": "C", "text": "governança e gerenciamento de informação empresarial e de tecnologia" },
+        { "letter": "D", "text": "gerenciamento de todo tipo de tecnologia" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "São dimensões do ITIL v.4:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Organizações e Pessoas; Informação e Tecnologia; Parceiros e Fornecedores; Fluxo de Valor e Processos" },
+        { "letter": "B", "text": "Estratégia e Crescimento; Informação e Serviços; Fluxo de Valor e Processos; Governança e Riscos" },
+        { "letter": "C", "text": "Conformidade e Regulação; Auditoria e Gestão; Informação e Serviços; Fluxo de Valor e Processos" },
+        { "letter": "D", "text": "Clientes e Ambiente; Governança e Informação; Serviços e Fluxo de Valor; Estratégia e Riscos" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No ITIL v.4, \"valor\" significa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "produzir produtos e serviços ao menor custo e sem riscos" },
+        { "letter": "B", "text": "ampliar a produção de serviços com custos mínimos" },
+        { "letter": "C", "text": "disponibilizar serviços para consumidores e outros stakeholders" },
+        { "letter": "D", "text": "alcançar resultados considerando os custos e riscos" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No ITIL v.4, durante o serviço de validação e teste, é verificado se os requisitos legais e regulamentares podem ser atendidos.\n\nEsse procedimento é especificamente feito por meio do teste de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sistema" },
+        { "letter": "B", "text": "conformidade" },
+        { "letter": "C", "text": "aceitação do usuário" },
+        { "letter": "D", "text": "capacidade e performance" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No tocante aos conceitos básicos do PMBOK, a metodologia do custo da qualidade (CDQ) estabelece custos de conformidade e custos de não conformidade.\n\nSão considerados custos de conformidade:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "custos de avaliação e custos de prevenção" },
+        { "letter": "B", "text": "custos de prevenção e custos de falha interna" },
+        { "letter": "C", "text": "custos de falha externa e custos de avaliação" },
+        { "letter": "D", "text": "custos de falha interna e custos de falha externa" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Segundo o PMBOK, a composição do orçamento do projeto é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a reserva de contingência acrescida da reserva de gerenciamento" },
+        { "letter": "B", "text": "a linha de base dos custos acrescida da reserva de gerenciamento" },
+        { "letter": "C", "text": "as estimativas de custo do trabalho acrescidas da reserva de contingência" },
+        { "letter": "D", "text": "o custo dos recursos humanos acrescido do custo dos serviços prestados" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No processo de autenticação de documentos com o uso de algoritmos criptográficos de chave pública, o autor do documento utiliza:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sua chave pública para cifrar o documento" },
+        { "letter": "B", "text": "sua chave privada para cifrar o documento" },
+        { "letter": "C", "text": "a função hash para decifrar o documento" },
+        { "letter": "D", "text": "sua chave privada para decifrar o documento" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na criptografia simétrica, o destinatário do documento necessita:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "do número de série do certificado digital" },
+        { "letter": "B", "text": "do período de validade do certificado digital" },
+        { "letter": "C", "text": "da chave compartilhada pelo autor e pelo destinatário" },
+        { "letter": "D", "text": "do resumo criptográfico enviado pelo autor do documento" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

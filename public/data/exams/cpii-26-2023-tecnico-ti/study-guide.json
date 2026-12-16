@@ -1,0 +1,139 @@
+{
+  "examId": "cpii-26-2023-tecnico-ti",
+  "roleCode": null,
+  "notice": "26/2023",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo 3 (Edital nº 26/2023, p. 31)",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Leitura, compreensão e interpretação de diferentes gêneros discursivos." },
+            { "id": "lp-2", "title": "2. Condições de produção, estrutura composicional e função social de diferentes gêneros discursivos." },
+            { "id": "lp-3", "title": "3. Sequências textuais do narrar, do argumentar, do descrever e do instruir." },
+            { "id": "lp-4", "title": "4. Linguagem verbal e não verbal. Variações linguísticas de caráter regional, social, estilístico e histórico." },
+            { "id": "lp-5", "title": "5. Adequação dos níveis de linguagem às situações de uso na oralidade e na escrita." },
+            { "id": "lp-6", "title": "6. Funções da linguagem." },
+            { "id": "lp-7", "title": "7. Aspectos linguísticos na construção do texto." },
+            { "id": "lp-8", "title": "8. Morfologia: formação, classificação e flexão de palavras." },
+            { "id": "lp-9", "title": "9. Colocação pronominal." },
+            { "id": "lp-10", "title": "10. Sintaxe: frase, oração, períodos simples e compostos por coordenação e subordinação, concordância verbal e nominal, regência verbal e nominal." },
+            { "id": "lp-11", "title": "11. Semântica e efeitos de sentido: denotação, conotação, polissemia, sinonímia, antonímia e figuras de linguagem." },
+            { "id": "lp-12", "title": "12. Textualidade: coesão, coerência, argumentação e intertextualidade." },
+            { "id": "lp-13", "title": "13. Ortografia oficial. Registros da escrita: pontuação e acentuação tônica e gráfica." },
+            { "id": "lp-14", "title": "14. A redação oficial: tipos e normas de composição." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Anexo 3 (atualizado pela Retificação nº 27/2023, pp. 5-6)",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "inf-1", "title": "1. Conceitos e Aplicações: 1.1. Informática e Computador; 1.2. Hardware e Software." },
+            { "id": "inf-2", "title": "2. Principais componentes." },
+            { "id": "inf-3", "title": "3. Dispositivos de entrada e saída." },
+            { "id": "inf-4", "title": "4. Dispositivos de armazenamento e periféricos de computadores." },
+            { "id": "inf-5", "title": "5. Redes de computadores." },
+            { "id": "inf-6", "title": "6. Sistema Operacional: recursos disponíveis no Microsoft Windows 10 e 11." },
+            { "id": "inf-7", "title": "7. Vírus, worms, Cavalo de Tróia e outras pragas virtuais. Cuidados e aplicativos para segurança (antivírus, firewall)." },
+            { "id": "inf-8", "title": "8. Editor de texto: recursos disponíveis no Microsoft Word 2013." },
+            { "id": "inf-9", "title": "9. Planilha eletrônica: recursos disponíveis no Microsoft Excel 2013." },
+            { "id": "inf-10", "title": "10. Gerador de Apresentações: recursos disponíveis no Microsoft PowerPoint 2013." },
+            { "id": "inf-11", "title": "11. Recursos disponíveis na suíte Office 365 Online (Word, Excel e Power Point)." },
+            { "id": "inf-12", "title": "12. Internet." },
+            { "id": "inf-13", "title": "13. Programas de navegação (navegadores): Edge e Internet Explorer, da Microsoft; Firefox, da Mozilla; Chrome, da Google." },
+            { "id": "inf-14", "title": "14. Correio Eletrônico (e-mail)." },
+            { "id": "inf-15", "title": "15. Recursos de Conferência Remota Online." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico",
+      "discipline": "Raciocínio Lógico",
+      "sourceReference": "Anexo 3 (Edital nº 26/2023, p. 31)",
+      "groups": [
+        {
+          "id": "rl-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "rl-1", "title": "1. Raciocínio Lógico: Lógica de argumentação; Lógica das proposições, uso dos conectivos, tabelas verdade; Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; Diagramas lógicos; Resolução de situações problemas envolvendo raciocínio lógico." },
+            { "id": "rl-2", "title": "2. Conjuntos: operações, diagramas de Venn." },
+            { "id": "rl-3", "title": "3. Razão, Proporção e Porcentagem." },
+            { "id": "rl-4", "title": "4. Compreensão de textos matemáticos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Anexo 3 (Edital nº 26/2023, pp. 31-32)",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Constituição Federal de 1988 e alterações: Título I (Dos Princípios Fundamentais); Título II (Dos Direitos e Garantias Fundamentais), Capítulos I a V; Título III, Capítulo VII (Da Administração Pública), Seções I e II; Título VIII (Da Ordem Social), Capítulos III e IV." },
+            { "id": "leg-2", "title": "2. Lei nº 8.112/1990 e alterações (Regime jurídico dos servidores públicos civis da União, das autarquias e das fundações públicas federais)." },
+            { "id": "leg-3", "title": "3. Decreto nº 1.171/1994 e alterações (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal)." },
+            { "id": "leg-4", "title": "4. Lei nº 11.091/2005 e alterações (Plano de Carreira dos Cargos Técnico-Administrativos em Educação)." },
+            { "id": "leg-5", "title": "5. Lei nº 11.892/2008 e alterações (Institui a Rede Federal de Educação Profissional, Científica e Tecnológica)." },
+            { "id": "leg-6", "title": "6. Lei nº 8.429/1992 e alterações (Lei de Improbidade Administrativa)." },
+            { "id": "leg-7", "title": "7. Lei nº 9.784/1999 e alterações (Processo administrativo no âmbito da Administração Pública Federal)." },
+            { "id": "leg-8", "title": "8. Lei nº 13.146/2015 e alterações (Estatuto da Pessoa com Deficiência)." },
+            { "id": "leg-9", "title": "9. Lei nº 12.527/2011 (Lei de Acesso à Informação)." },
+            { "id": "leg-10", "title": "10. Decreto nº 7.724/2012 (Regulamenta a Lei nº 12.527/2011)." },
+            { "id": "leg-11", "title": "11. Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais, LGPD)." },
+            { "id": "leg-12", "title": "12. Lei nº 13.185/2015 (Programa de Combate à Intimidação Sistemática, Bullying)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo 3 (atualizado pela Retificação nº 27/2023, pp. 6-7)",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "esp-1", "title": "1. Conceitos, Sistemas de Informação, Infraestrutura de TI e Sistemas de Suporte." },
+            { "id": "esp-2", "title": "2. Web 2.0, criptografia e assinatura eletrônica. Firewall, Backup e antivírus." },
+            { "id": "esp-3", "title": "3. Componentes do computador (processador, memória e periféricos); tipos de periféricos." },
+            { "id": "esp-4", "title": "4. Sistema Operacional: Linux e Windows 10 e 11; manipulação de gerenciadores de arquivos e diretórios. Editores de Texto. Planilha Eletrônica." },
+            { "id": "esp-5", "title": "5. Internet: Utilização de Navegador; Uso de ferramenta de Mensagem Eletrônica (e-mail); Noções de segurança (prevenção de vírus e outros códigos maliciosos)." },
+            { "id": "esp-6", "title": "6. Construção de algoritmos e estruturas de dados: lógica de programação, programação estruturada." },
+            { "id": "esp-7", "title": "7. Estruturas de dados homogêneas e heterogêneas." },
+            { "id": "esp-8", "title": "8. Métodos de busca e ordenação." },
+            { "id": "esp-9", "title": "9. Testes de programas." },
+            { "id": "esp-10", "title": "10. Álgebra booleana." },
+            { "id": "esp-11", "title": "11. Programação orientada a objetos." },
+            { "id": "esp-12", "title": "12. Programação orientada a eventos." },
+            { "id": "esp-13", "title": "13. Banco de dados relacional: conceitos, esquemas de bancos de dados, linguagem SQL, SGBD MySQL e PostgreSQL; operações em tabelas, relacionamentos, restrições de integridade. Ambientes de desenvolvimento para web: linguagem HTML." },
+            { "id": "esp-14", "title": "14. Redes de Computadores: Conceitos, estrutura e arquitetura, formas e meio de transmissão e comunicação. Tipos de redes, topologias, equipamentos de conectividade, endereçamento IP, tecnologias, redes sem fio, protocolos, ferramentas, aplicativos e serviços. Modelo de referência OSI e modelo TCP/IP." },
+            { "id": "esp-15", "title": "15. Arquitetura de programação Web (servidores e clientes Web, HTML, páginas estáticas e dinâmicas)." },
+            { "id": "esp-16", "title": "16. Segurança da Informação e proteção de dados: criptografia simétrica e assimétrica, assinatura e certificação digital, vírus de computador e outros tipos de malwares, detecção e prevenção de ataques, sistemas de cópia de segurança; Dispositivos de segurança: Firewalls, IDS, IPS, proxies, NAT e VPN; Sistemas de backup: tipos de backups, políticas e meios de armazenamento." },
+            { "id": "esp-17", "title": "17. Noções de LGPD." },
+            { "id": "esp-18", "title": "18. Linguagem de Programação: Delphi; Linguagem de Marcação HTML / XHTML / XML / XSLT; Estilo CSS; JavaScript / Ájax; PHP; Framework Symfony; Doctrine; Sonata; Python; Framework Django; Versionamento de Código com Git." },
+            { "id": "esp-19", "title": "19. Virtualização e Clusterização de servidores: conceitos." },
+            { "id": "esp-20", "title": "20. Gerenciamento de serviços de TI: ITIL v3, conceitos de helpdesk." },
+            { "id": "esp-21", "title": "21. Software: conceitos, utilização, configurações, software livre, software básico, software utilitário, software aplicativo e interfaces." },
+            { "id": "esp-22", "title": "22. Gerenciamento de Projetos: Sistema de Informação, Infraestrutura de TI e Sistemas de Suporte, Sistemas de Planejamento e Controle Operacionais." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "examId": "pr4-ufrj-491-2023-tecnico-ti-desenvolvimento",
+  "roleCode": "D-004",
+  "notice": "491/2023",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo V, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e interpretação de textos verbais e não verbais." },
+            { "id": "lp-2", "title": "Análise de discursos no plano das relações entre Linguagem, Comunicação e Sociedade." },
+            { "id": "lp-3", "title": "Produção e recepção textuais nas práticas sociais. Usos da linguagem. Reconhecimento crítico das linguagens como elementos integradores dos sistemas e processos de comunicação." },
+            { "id": "lp-4", "title": "Elementos da Comunicação. Variedades linguísticas. Gêneros e Tipologia textuais e seus elementos constituintes." },
+            { "id": "lp-5", "title": "Coesão e coerência textuais. Equivalência e transformação de estruturas. Relações de sinonímia e antonímia." },
+            { "id": "lp-6", "title": "Classe e emprego de palavras. Frase, oração e período. Período composto (coordenação e subordinação)." },
+            { "id": "lp-7", "title": "Regência nominal e verbal. Concordância nominal e verbal. Colocação pronominal." },
+            { "id": "lp-8", "title": "Ortografia, acentuação gráfica e pontuação." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Anexo V, p. 1",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Normativos oficiais da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "Lei Federal nº 8.112/1990" },
+            { "id": "leg-2", "title": "Lei Federal nº 12.527/2011 e Decreto Federal nº 7.724/2012" },
+            { "id": "leg-3", "title": "Lei Federal nº 13.709/2018 (LGPD)" },
+            { "id": "leg-4", "title": "Decreto nº 1.171/1994 e Decreto nº 9.758/2019" },
+            { "id": "leg-5", "title": "Lei Federal nº 8.666/1993" },
+            { "id": "leg-6", "title": "Lei Federal nº 9.784/1999" },
+            {
+              "id": "leg-7",
+              "title": "Constituição Federal de 1988",
+              "subtopics": [
+                "Título I e Título II.",
+                "Título III, capítulo I e capítulo VII (Seções I e II).",
+                "Título VIII, capítulo III (Seção I).",
+                "Princípios Constitucionais Explícitos e Implícitos.",
+                "Administração Pública Direta e Indireta."
+              ]
+            },
+            { "id": "leg-8", "title": "Estatuto e Regimento Interno da UFRJ" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos (Desenvolvimento)",
+      "sourceReference": "Anexo V, p. 2",
+      "groups": [
+        {
+          "id": "esp-bd",
+          "title": "Banco de Dados e Modelagem",
+          "items": [
+            { "id": "esp-bd-1", "title": "Características dos bancos relacionais e a linguagem SQL" },
+            { "id": "esp-bd-2", "title": "Abordagem relacional" },
+            { "id": "esp-bd-3", "title": "Modelagem de dados (Diagramas Entidade-Relacionamento e Mapeamento para Modelo Relacional)" }
+          ]
+        },
+        {
+          "id": "esp-prog-web",
+          "title": "Linguagens de Programação, Web e Arquitetura",
+          "items": [
+            { "id": "esp-pw-1", "title": "Linguagens de programação, compiladores e interpretadores; representação de dados (binário, hexadecimal e decimal)" },
+            { "id": "esp-pw-2", "title": "Conceitos e fundamentos de Orientação a Objetos, linguagem PHP e ShellScript" },
+            { "id": "esp-pw-3", "title": "Linguagens de programação WEB: PHP 7, JAVA 7 e 8" },
+            { "id": "esp-pw-4", "title": "Tecnologias WEB: Webservices, AJAX, XML, HTML5, CSS e Javascript" },
+            { "id": "esp-pw-5", "title": "Gerenciadores de Conteúdo (Liferay, Drupal, WordPress) e Ferramentas de Desenvolvimento Mobile" },
+            { "id": "esp-pw-6", "title": "Arquitetura de sistemas: grande porte, cliente-servidor multicamadas, orientada a serviço e distribuída" },
+            { "id": "esp-pw-7", "title": "Interface homem-máquina: interface gráfica, usabilidade e acessibilidade" }
+          ]
+        },
+        {
+          "id": "esp-seg",
+          "title": "Segurança da Informação e Desenvolvimento Seguro",
+          "items": [
+            { "id": "esp-seg-1", "title": "Desenvolvimento seguro de software, autenticação, certificação digital, chaves pública e privada, ICP-Brasil" },
+            { "id": "esp-seg-2", "title": "Confidencialidade, disponibilidade, integridade, autenticidade e legalidade" },
+            { "id": "esp-seg-3", "title": "Política de segurança da informação, classificação da informação, análise de vulnerabilidade, risco e ameaça, tratamento de incidentes" },
+            { "id": "esp-seg-4", "title": "Normas ISO 27001 e ISO 27002" },
+            { "id": "esp-seg-5", "title": "Códigos maliciosos (vírus, worms, cavalos de Tróia, spyware, bots, adware, keyloggers, backdoors e rootkits)" },
+            {
+              "id": "esp-seg-6",
+              "title": "Segurança em redes",
+              "subtopics": [
+                "Firewalls, ACL, proxy e proxy reverso",
+                "IDS e antivírus",
+                "SSL/TLS",
+                "Filtragem de spam (SPF, filtro Bayesiano, listas negras e cinzas)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
