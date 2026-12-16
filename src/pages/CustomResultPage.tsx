@@ -10,7 +10,15 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import {
+  Link,
+  useLocation,
+  useNavigate,
+  useParams,
+  useSearchParams,
+} from 'react-router-dom';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
+import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import { RedoCustomSimulatorModal } from '../components/simulator/RedoCustomSimulatorModal';
 import {
@@ -36,6 +44,7 @@ import {
   gradeCustomObjectiveQuestions,
   type QuestionCorrectionStatus,
 } from '../utils/examGrading';
+import { formatQuestionOriginLabel } from '../utils/questionOrigin';
 
 type ResultFilter = 'all' | QuestionCorrectionStatus;
 
@@ -67,17 +76,36 @@ const STATUS_BADGE_MAP: Record<
 
 export function CustomResultPage() {
   const { customId } = useParams<{ customId: string }>();
+  const { pathname, search } = useLocation();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [isConfirmModalOpen, setIsConfirmModalOpen] = useState(false);
   const attemptIdParam = searchParams.get('attemptId');
-  const [filter, setFilter] = useState<ResultFilter>('all');
+  const routeKey = `${pathname}${search}`;
+  const persistedFilter = useSectionPersistenceStore(
+    (state) => state.resultFilters[routeKey]
+  );
+  const setResultFilter = useSectionPersistenceStore(
+    (state) => state.setResultFilter
+  );
+  const filter: ResultFilter =
+    persistedFilter === 'correct' ||
+    persistedFilter === 'incorrect' ||
+    persistedFilter === 'blank' ||
+    persistedFilter === 'annulled'
+      ? persistedFilter
+      : 'all';
+  const setFilter = (nextFilter: ResultFilter) => {
+    setResultFilter(routeKey, nextFilter);
+  };
   const [isRedoModalOpen, setIsRedoModalOpen] = useState(false);
   const [resolvedQuestions, setResolvedQuestions] = useState<
     BankObjectiveQuestion[]
   >([]);
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
+
+  usePersistedScroll(!isLoading);
 
   const { exams, hasLoaded: hasLoadedCatalog, loadExamCatalog } =
     useExamCatalogStore();
@@ -320,14 +348,14 @@ export function CustomResultPage() {
         <div className="flex flex-wrap items-center gap-2">
           <Link
             to="/desempenho"
-            className="inline-flex shrink-0 items-center rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+            className="inline-flex shrink-0 items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-700"
           >
             Ver histórico em Desempenho
           </Link>
           <button
             type="button"
             onClick={() => setIsRedoModalOpen(true)}
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"
           >
             <RotateCcw className="h-4 w-4" />
             Refazer simulado
@@ -458,7 +486,7 @@ export function CustomResultPage() {
                       Questão {index + 1}
                     </span>
                     <span className="rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-medium text-indigo-700">
-                      Origem: {item.board} · {item.examTitle} (Q{question.number})
+                      {formatQuestionOriginLabel(item)}
                     </span>
                     {question.subjectName && (
                       <span className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">

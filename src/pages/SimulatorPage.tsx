@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Calendar,
   CheckCircle2,
+  ChevronDown,
   ClipboardCheck,
   Clock,
   FileText,
@@ -11,29 +12,39 @@ import {
   PauseCircle,
   Play,
   RotateCcw,
+  Search,
   Shuffle,
   Trash2,
+  X,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import { RedoCustomSimulatorModal } from '../components/simulator/RedoCustomSimulatorModal';
+import { PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES } from '../data/pcctaeLevelESystemsPlan';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import {
   clampSubjectCounts,
   countQuestionsBySubject,
+  countQuestionsByTopic,
   drawRandomQuestionRefs,
   drawRandomQuestionRefsBySubject,
   filterQuestionBank,
   loadQuestionBankForExams,
   sumSubjectCounts,
 } from '../services/questionBankService';
+import { normalizeSearchQuery } from '../services/studyContentsService';
 import {
   readPersistedCustomAttempt,
   useCustomAttemptStore,
 } from '../stores/useCustomAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
+import {
+  type ReviewFilterOption,
+  useSimulatorDraftStore,
+} from '../stores/useSimulatorDraftStore';
 import type {
   BankObjectiveQuestion,
   CustomSimulatorConfig,
@@ -48,8 +59,6 @@ import {
 } from '../utils/customSimulatorStorage';
 import { readCompletedExamResults } from '../utils/examResultsStorage';
 
-type ReviewFilterOption = 'unanswered' | 'incorrect' | 'correct';
-
 interface QuestionAttemptHistory {
   hasAttempted: boolean;
   hasIncorrect: boolean;
@@ -62,6 +71,7 @@ const REVIEW_FILTER_OPTIONS: Array<{
   { value: 'unanswered', label: 'Não respondidas' },
   { value: 'incorrect', label: 'Erradas' },
   { value: 'correct', label: 'Já acertadas' },
+  { value: 'annulled', label: 'Anuladas' },
 ];
 
 function getQuestionReviewStatus(
@@ -84,6 +94,9 @@ function matchesReviewFilter(
   if (selectedOptions.length === 0) {
     return false;
   }
+  if (item.question.isAnnulled) {
+    return selectedOptions.includes('annulled');
+  }
   return selectedOptions.includes(getQuestionReviewStatus(item, historyMap));
 }
 
@@ -105,6 +118,11 @@ function buildDefaultSimulatorTitle(
   ) {
     parts.push('Revisão (Erradas)');
   } else if (
+    selectedOptions.length === 1 &&
+    selectedOptions[0] === 'annulled'
+  ) {
+    parts.push('Anuladas');
+  } else if (
     selectedOptions.length === 2 &&
     selectedOptions.includes('unanswered') &&
     selectedOptions.includes('incorrect')
@@ -119,6 +137,9 @@ function buildDefaultSimulatorTitle(
   }
   if (filters.subjects.length === 1) {
     parts.push(filters.subjects[0]);
+  }
+  if (filters.topics.length === 1) {
+    parts.push(TOPIC_TITLE_BY_KEY.get(filters.topics[0]) ?? filters.topics[0]);
   }
   parts.push(`${questionCount}q`);
 
@@ -136,6 +157,12 @@ function buildDefaultSimulatorTitle(
   }
   return `${baseTitle} #${suffix}`;
 }
+
+const TOPIC_TITLE_BY_KEY = new Map<string, string>(
+  PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.flatMap((discipline) =>
+    discipline.topics.map((topic) => [topic.key, topic.title])
+  )
+);
 
 function toggleSelection(list: string[], value: string): string[] {
   return list.includes(value)
@@ -193,6 +220,7 @@ export function SimulatorPage() {
   const navigate = useNavigate();
   const {
     exams,
+    hasLoaded: hasLoadedCatalog,
     isLoading: isLoadingCatalog,
     error: catalogError,
     loadExamCatalog,
@@ -207,26 +235,40 @@ export function SimulatorPage() {
 
   const [questionPool, setQuestionPool] = useState<BankObjectiveQuestion[]>([]);
   const [isLoadingBank, setIsLoadingBank] = useState(false);
-  const [selectedExamIds, setSelectedExamIds] = useState<string[]>([]);
-  const [filters, setFilters] = useState<CustomSimulatorFilters>({
-    boards: [],
-    subjects: [],
-    topics: [],
-    subtopics: [],
-    difficulties: [],
-  });
-  const [reviewFilter, setReviewFilter] = useState<ReviewFilterOption[]>([
-    'unanswered',
-    'incorrect',
-  ]);
-  const [title, setTitle] = useState('');
-  const [requestedCount, setRequestedCount] =
-    useState<number>(defaultQuestionCount);
-  const [subjectCounts, setSubjectCounts] = useState<Record<string, number>>({});
-  const [durationInput, setDurationInput] = useState<string>(
-    defaultDurationMinutes !== null ? String(defaultDurationMinutes) : ''
-  );
+  const [hasLoadedBank, setHasLoadedBank] = useState(false);
+  const {
+    selectedExamIds: persistedSelectedExamIds,
+    filters,
+    reviewFilter,
+    title,
+    requestedCount: persistedRequestedCount,
+    subjectCounts,
+    durationInput: persistedDurationInput,
+    setSelectedExamIds: setPersistedSelectedExamIds,
+    setFilters,
+    setReviewFilter,
+    setTitle,
+    setRequestedCount,
+    setSubjectCounts,
+    setDurationInput,
+  } = useSimulatorDraftStore();
+
+  const selectedExamIds = persistedSelectedExamIds ?? [];
+  const setSelectedExamIds = (
+    updater: string[] | ((prev: string[]) => string[])
+  ) => {
+    setPersistedSelectedExamIds((prev) =>
+      typeof updater === 'function' ? updater(prev ?? []) : updater
+    );
+  };
+  const requestedCount = persistedRequestedCount ?? defaultQuestionCount;
+  const durationInput =
+    persistedDurationInput ??
+    (defaultDurationMinutes !== null ? String(defaultDurationMinutes) : '');
+
+  usePersistedScroll(!isLoadingCatalog && !isLoadingBank && questionPool.length > 0);
   const [isInsufficientModalOpen, setIsInsufficientModalOpen] = useState(false);
+  const [topicSearchQuery, setTopicSearchQuery] = useState('');
   const [savedSimulators, setSavedSimulators] = useState<CustomSimulatorConfig[]>(
     () => readCustomSimulators()
   );
@@ -259,8 +301,15 @@ export function SimulatorPage() {
       const pool = await loadQuestionBankForExams(exams);
       if (!isCancelled) {
         setQuestionPool(pool);
-        setSelectedExamIds(exams.map((exam) => exam.id));
+        setPersistedSelectedExamIds((prev) => {
+          if (prev === null) {
+            return exams.map((exam) => exam.id);
+          }
+          const validIds = new Set(exams.map((exam) => exam.id));
+          return prev.filter((id) => validIds.has(id));
+        });
         setIsLoadingBank(false);
+        setHasLoadedBank(true);
       }
     };
 
@@ -309,19 +358,27 @@ export function SimulatorPage() {
     return history;
   }, [questionPool, completedCustomResults]);
 
+  const includeAnnulled = reviewFilter.includes('annulled');
+
   const examFilteredCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const exam of exams) {
-      counts[exam.id] = filterQuestionBank(
-        questionPool,
-        [exam.id],
-        filters
-      ).filter((item) =>
+      counts[exam.id] = filterQuestionBank(questionPool, [exam.id], {
+        ...filters,
+        includeAnnulled,
+      }).filter((item) =>
         matchesReviewFilter(item, reviewFilter, questionHistoryMap)
       ).length;
     }
     return counts;
-  }, [exams, questionPool, filters, reviewFilter, questionHistoryMap]);
+  }, [
+    exams,
+    questionPool,
+    filters,
+    includeAnnulled,
+    reviewFilter,
+    questionHistoryMap,
+  ]);
 
   const matchingExams = useMemo(() => {
     if (filters.boards.length === 0) {
@@ -346,11 +403,16 @@ export function SimulatorPage() {
     }
     return questionPool.filter(
       (item) =>
-        !item.question.isAnnulled &&
+        (includeAnnulled || !item.question.isAnnulled) &&
         effectiveSelectedExamIds.includes(item.examId) &&
         (filters.boards.length === 0 || filters.boards.includes(item.board))
     );
-  }, [questionPool, effectiveSelectedExamIds, filters.boards]);
+  }, [
+    questionPool,
+    effectiveSelectedExamIds,
+    filters.boards,
+    includeAnnulled,
+  ]);
 
   const availableBoards = useMemo(() => {
     if (selectedExamIds.length === 0) {
@@ -361,14 +423,14 @@ export function SimulatorPage() {
         questionPool
           .filter(
             (item) =>
-              !item.question.isAnnulled &&
+              (includeAnnulled || !item.question.isAnnulled) &&
               selectedExamIds.includes(item.examId)
           )
           .map((item) => item.board)
           .filter(Boolean)
       )
     ).sort();
-  }, [questionPool, selectedExamIds]);
+  }, [questionPool, selectedExamIds, includeAnnulled]);
 
   const availableSubjects = useMemo(
     () =>
@@ -386,13 +448,66 @@ export function SimulatorPage() {
     () =>
       Array.from(
         new Set(
-          basePoolForSelectedExams
-            .map((item) => item.question.topic)
-            .filter((val): val is string => Boolean(val))
+          basePoolForSelectedExams.flatMap((item) =>
+            item.topicKeys && item.topicKeys.length > 0
+              ? item.topicKeys
+              : item.question.topic
+                ? [item.question.topic]
+                : []
+          )
         )
       ).sort(),
     [basePoolForSelectedExams]
   );
+
+  const topicCountsByKey = useMemo(() => {
+    if (effectiveSelectedExamIds.length === 0) {
+      return {};
+    }
+    const poolWithoutTopicFilter = filterQuestionBank(
+      questionPool,
+      effectiveSelectedExamIds,
+      {
+        ...filters,
+        topics: [],
+        includeAnnulled,
+      }
+    ).filter((item) =>
+      matchesReviewFilter(item, reviewFilter, questionHistoryMap)
+    );
+    return countQuestionsByTopic(poolWithoutTopicFilter);
+  }, [
+    questionPool,
+    effectiveSelectedExamIds,
+    filters,
+    includeAnnulled,
+    reviewFilter,
+    questionHistoryMap,
+  ]);
+
+  const normalizedTopicSearch = normalizeSearchQuery(topicSearchQuery);
+
+  const groupedSelectableTopics = useMemo(() => {
+    return PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.map((discipline) => {
+      const topics = discipline.topics
+        .filter((topic) => (topicCountsByKey[topic.key] ?? 0) > 0)
+        .filter((topic) => {
+          if (!normalizedTopicSearch) {
+            return true;
+          }
+          return (
+            normalizeSearchQuery(topic.title).includes(normalizedTopicSearch) ||
+            normalizeSearchQuery(discipline.title).includes(
+              normalizedTopicSearch
+            )
+          );
+        });
+      return {
+        ...discipline,
+        topics,
+      };
+    }).filter((discipline) => discipline.topics.length > 0);
+  }, [topicCountsByKey, normalizedTopicSearch]);
 
   const availableSubtopics = useMemo(
     () =>
@@ -471,17 +586,17 @@ export function SimulatorPage() {
     if (effectiveSelectedExamIds.length === 0) {
       return [];
     }
-    return filterQuestionBank(
-      questionPool,
-      effectiveSelectedExamIds,
-      filters
-    ).filter((item) =>
+    return filterQuestionBank(questionPool, effectiveSelectedExamIds, {
+      ...filters,
+      includeAnnulled,
+    }).filter((item) =>
       matchesReviewFilter(item, reviewFilter, questionHistoryMap)
     );
   }, [
     questionPool,
     effectiveSelectedExamIds,
     filters,
+    includeAnnulled,
     reviewFilter,
     questionHistoryMap,
   ]);
@@ -540,7 +655,10 @@ export function SimulatorPage() {
       title: resolvedTitle,
       createdAt: Date.now(),
       sourceExamIds: effectiveSelectedExamIds,
-      filters,
+      filters: {
+        ...filters,
+        includeAnnulled,
+      },
       requestedCount: finalRequestedCount,
       subjectCounts: isSubjectCountMode ? effectiveSubjectCounts : undefined,
       durationMinutes: validDuration,
@@ -584,7 +702,12 @@ export function SimulatorPage() {
     startCustomSimulator(requestedCount);
   };
 
-  if (isLoadingCatalog || isLoadingBank) {
+  if (
+    !hasLoadedCatalog ||
+    isLoadingCatalog ||
+    isLoadingBank ||
+    (exams.length > 0 && !hasLoadedBank)
+  ) {
     return (
       <section
         className="flex flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-12 text-center shadow-xs"
@@ -704,41 +827,45 @@ export function SimulatorPage() {
               Nenhuma prova corresponde aos filtros selecionados.
             </p>
           ) : (
-            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {matchingExams.map((exam) => {
-                const isChecked = effectiveSelectedExamIds.includes(exam.id);
-                const examAvailableCount = examFilteredCounts[exam.id] ?? 0;
-                return (
-                  <label
-                    key={exam.id}
-                    className={`flex cursor-pointer items-start gap-3 rounded-lg border p-3 text-sm transition-colors ${
-                      isChecked
-                        ? 'border-indigo-300 bg-indigo-50/50'
-                        : 'border-slate-200 bg-white hover:bg-slate-50'
-                    }`}
-                  >
-                    <input
-                      type="checkbox"
-                      checked={isChecked}
-                      onChange={() =>
-                        setSelectedExamIds((prev) =>
-                          toggleSelection(prev, exam.id)
-                        )
-                      }
-                      className="mt-1 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600"
-                    />
-                    <div className="min-w-0">
-                      <p className="font-medium text-slate-900">{exam.title}</p>
-                      <p className="text-xs text-slate-500">
-                        {exam.board} · {examAvailableCount}{' '}
-                        {examAvailableCount === 1
-                          ? 'questão disponível'
-                          : 'questões disponíveis'}
-                      </p>
-                    </div>
-                  </label>
-                );
-              })}
+            <div className="max-h-[33rem] overflow-y-auto pr-1">
+              <div className="grid auto-rows-fr grid-cols-1 gap-2 sm:grid-cols-2">
+                {matchingExams.map((exam) => {
+                  const isChecked = effectiveSelectedExamIds.includes(exam.id);
+                  const examAvailableCount = examFilteredCounts[exam.id] ?? 0;
+                  return (
+                    <label
+                      key={exam.id}
+                      className={`flex h-full cursor-pointer items-start gap-3 rounded-lg border p-3 text-sm transition-colors ${
+                        isChecked
+                          ? 'border-indigo-300 bg-indigo-50/50'
+                          : 'border-slate-200 bg-white hover:bg-slate-50'
+                      }`}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={isChecked}
+                        onChange={() =>
+                          setSelectedExamIds((prev) =>
+                            toggleSelection(prev, exam.id)
+                          )
+                        }
+                        className="mt-1 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600"
+                      />
+                      <div className="min-w-0">
+                        <p className="font-medium text-slate-900">
+                          {exam.title}
+                        </p>
+                        <p className="text-xs text-slate-500">
+                          {exam.board} · {examAvailableCount}{' '}
+                          {examAvailableCount === 1
+                            ? 'questão disponível'
+                            : 'questões disponíveis'}
+                        </p>
+                      </div>
+                    </label>
+                  );
+                })}
+              </div>
             </div>
           )}
         </div>
@@ -858,33 +985,133 @@ export function SimulatorPage() {
 
         {availableTopics.length > 0 && (
           <div className="space-y-2">
-            <p className="text-sm font-medium text-slate-800">
-              Assuntos (opcional)
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {availableTopics.map((topic) => {
-                const active = filters.topics.includes(topic);
-                return (
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-sm font-medium text-slate-800">
+                Tópicos do Pré-Edital (opcional)
+              </p>
+              {filters.topics.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setFilters((prev) => ({
+                      ...prev,
+                      topics: [],
+                    }))
+                  }
+                  className="text-xs font-medium text-slate-500 transition-colors hover:text-slate-800"
+                >
+                  Limpar ({filters.topics.length})
+                </button>
+              )}
+            </div>
+
+            <details className="group rounded-xl border border-slate-200 bg-white shadow-2xs">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-2 rounded-xl px-3.5 py-2.5 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-50 group-open:rounded-b-none group-open:bg-slate-50/70">
+                <span className="truncate">
+                  {filters.topics.length === 0
+                    ? 'Selecionar tópicos específicos'
+                    : `${filters.topics.length} ${
+                        filters.topics.length === 1
+                          ? 'tópico selecionado'
+                          : 'tópicos selecionados'
+                      }`}
+                </span>
+                <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+              </summary>
+
+              <div className="space-y-3 border-t border-slate-100 p-3.5">
+                <div className="relative">
+                  <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+                  <input
+                    type="search"
+                    value={topicSearchQuery}
+                    onChange={(event) => setTopicSearchQuery(event.target.value)}
+                    placeholder="Filtrar tópico..."
+                    className="w-full rounded-lg border border-slate-200 bg-slate-50/60 py-1.5 pl-8 pr-3 text-xs text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:ring-1 focus:ring-indigo-600 focus:outline-none"
+                  />
+                </div>
+
+                <div className="max-h-60 space-y-3.5 overflow-y-auto pr-1">
+                  {groupedSelectableTopics.length === 0 ? (
+                    <p className="py-4 text-center text-xs text-slate-500">
+                      Nenhum tópico encontrado para os filtros atuais.
+                    </p>
+                  ) : (
+                    groupedSelectableTopics.map((discipline) => (
+                      <div key={discipline.id} className="space-y-1.5">
+                        <p className="sticky top-0 bg-white/95 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-slate-400 backdrop-blur-xs">
+                          {discipline.title}
+                        </p>
+                        <div className="grid grid-cols-1 gap-1 sm:grid-cols-2">
+                          {discipline.topics.map((topic) => {
+                            const active = filters.topics.includes(topic.key);
+                            const count = topicCountsByKey[topic.key] ?? 0;
+                            return (
+                              <label
+                                key={topic.key}
+                                className={`flex cursor-pointer items-center justify-between gap-2 rounded-lg border px-2.5 py-1.5 text-xs transition-colors ${
+                                  active
+                                    ? 'border-indigo-200 bg-indigo-50/80 font-medium text-indigo-800'
+                                    : 'border-slate-100 bg-white text-slate-700 hover:border-slate-200 hover:bg-slate-50'
+                                }`}
+                              >
+                                <span className="flex min-w-0 items-center gap-2">
+                                  <input
+                                    type="checkbox"
+                                    checked={active}
+                                    onChange={() =>
+                                      setFilters((prev) => ({
+                                        ...prev,
+                                        topics: toggleSelection(
+                                          prev.topics,
+                                          topic.key
+                                        ),
+                                      }))
+                                    }
+                                    className="h-3.5 w-3.5 shrink-0 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600"
+                                  />
+                                  <span className="truncate">{topic.title}</span>
+                                </span>
+                                <span
+                                  className={`shrink-0 rounded-full px-1.5 py-0.5 text-[10px] font-medium ${
+                                    active
+                                      ? 'bg-indigo-100 text-indigo-700'
+                                      : 'bg-slate-100 text-slate-500'
+                                  }`}
+                                >
+                                  {count}
+                                </span>
+                              </label>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    ))
+                  )}
+                </div>
+              </div>
+            </details>
+
+            {filters.topics.length > 0 && (
+              <div className="flex flex-wrap gap-1.5 pt-0.5">
+                {filters.topics.map((topicKey) => (
                   <button
-                    key={topic}
+                    key={topicKey}
                     type="button"
                     onClick={() =>
                       setFilters((prev) => ({
                         ...prev,
-                        topics: toggleSelection(prev.topics, topic),
+                        topics: prev.topics.filter((item) => item !== topicKey),
                       }))
                     }
-                    className={`rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors ${
-                      active
-                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
-                        : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
-                    }`}
+                    className="inline-flex items-center gap-1 rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-medium text-indigo-700 transition-colors hover:bg-indigo-100"
                   >
-                    {topic}
+                    <span>{TOPIC_TITLE_BY_KEY.get(topicKey) ?? topicKey}</span>
+                    <X className="h-3 w-3" />
                   </button>
-                );
-              })}
-            </div>
+                ))}
+              </div>
+            )}
           </div>
         )}
 
@@ -964,7 +1191,7 @@ export function SimulatorPage() {
               title="Como funciona"
               items={[
                 'Marque exatamente quais grupos de questões deseja incluir no sorteio com base no seu histórico.',
-                'Por padrão, questões já acertadas ficam de fora para priorizar inéditas e erradas.',
+                'Por padrão, questões já acertadas e anuladas ficam de fora para priorizar inéditas e erradas.',
               ]}
               ariaLabel="Explicação sobre quais questões incluir"
             />

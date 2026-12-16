@@ -3,13 +3,56 @@ import type {
   CustomQuestionRef,
   CustomSimulatorFilters,
 } from '../types/customSimulator';
-import type { ExamIndexItem } from '../types/exam';
-import { fetchExamDetails } from './examDetailsService';
+import type { ExamIndexItem, ObjectiveQuestion } from '../types/exam';
+import { fetchExamDetails, type ExamDetailsPayload } from './examDetailsService';
 import { fetchExamQuestions } from './examQuestionsService';
+
+function resolveQuestionPdfUrl(
+  details: ExamDetailsPayload,
+  question: ObjectiveQuestion
+): string | null {
+  const examPdfUrl = details.pdfFiles.exam.isAvailable
+    ? details.pdfFiles.exam.url
+    : null;
+  const basicExamPdfUrl = details.pdfFiles.basicExam?.isAvailable
+    ? details.pdfFiles.basicExam.url
+    : null;
+  const basicFileName = details.metadata.sources?.basicExamFile;
+  const useBasicPdf =
+    Boolean(basicExamPdfUrl) &&
+    (Boolean(basicFileName && question.sourceFile === basicFileName) ||
+      (!question.sourceFile && question.subjectId !== 'especificos'));
+  return useBasicPdf ? basicExamPdfUrl : examPdfUrl;
+}
+
+const QUESTION_TOPICS_URL = '/data/question-topics.json';
+let cachedQuestionTopicsMap: Record<string, string[]> | null = null;
+
+async function fetchQuestionTopicsMap(): Promise<Record<string, string[]>> {
+  if (cachedQuestionTopicsMap) {
+    return cachedQuestionTopicsMap;
+  }
+
+  try {
+    const response = await fetch(QUESTION_TOPICS_URL);
+    if (!response.ok) {
+      return {};
+    }
+    const data: unknown = await response.json();
+    if (typeof data !== 'object' || data === null || Array.isArray(data)) {
+      return {};
+    }
+    cachedQuestionTopicsMap = data as Record<string, string[]>;
+    return cachedQuestionTopicsMap;
+  } catch {
+    return {};
+  }
+}
 
 export async function loadQuestionBankForExams(
   exams: ExamIndexItem[]
 ): Promise<BankObjectiveQuestion[]> {
+  const questionTopicsMap = await fetchQuestionTopicsMap();
   const results = await Promise.all(
     exams.map(async (exam): Promise<BankObjectiveQuestion[]> => {
       try {
@@ -23,21 +66,16 @@ export async function loadQuestionBankForExams(
           return [];
         }
 
-        const examPdfUrl = details.pdfFiles.exam.isAvailable
-          ? details.pdfFiles.exam.url
-          : null;
-
-        return questionsPayload.objective.questions
-          .filter((question) => !question.isAnnulled)
-          .map((question) => ({
-            examId: exam.id,
-            examTitle: details.metadata.title,
-            board: details.metadata.boardAcronym ?? exam.board,
-            metadata: details.metadata,
-            examPdfUrl,
-            question,
-            sharedContexts: questionsPayload.sharedContexts,
-          }));
+        return questionsPayload.objective.questions.map((question) => ({
+          examId: exam.id,
+          examTitle: details.metadata.title,
+          board: details.metadata.boardAcronym ?? exam.board,
+          metadata: details.metadata,
+          examPdfUrl: resolveQuestionPdfUrl(details, question),
+          question,
+          topicKeys: questionTopicsMap[`${exam.id}::${question.id}`] ?? [],
+          sharedContexts: questionsPayload.sharedContexts,
+        }));
       } catch {
         return [];
       }
@@ -68,17 +106,13 @@ export async function resolveCustomSimulatorQuestions(
         return;
       }
 
-      const examPdfUrl = details.pdfFiles.exam.isAvailable
-        ? details.pdfFiles.exam.url
-        : null;
-
       for (const question of questionsPayload.objective.questions) {
         examMap.set(`${examId}::${question.id}`, {
           examId,
           examTitle: details.metadata.title,
           board: details.metadata.boardAcronym ?? catalogItem?.board ?? '',
           metadata: details.metadata,
-          examPdfUrl,
+          examPdfUrl: resolveQuestionPdfUrl(details, question),
           question,
           sharedContexts: questionsPayload.sharedContexts,
         });
@@ -103,7 +137,7 @@ export function filterQuestionBank(
   filters: CustomSimulatorFilters
 ): BankObjectiveQuestion[] {
   return pool.filter((item) => {
-    if (item.question.isAnnulled) {
+    if (!filters.includeAnnulled && item.question.isAnnulled) {
       return false;
     }
 
@@ -129,11 +163,16 @@ export function filterQuestionBank(
       return false;
     }
 
-    if (
-      filters.topics.length > 0 &&
-      (!item.question.topic || !filters.topics.includes(item.question.topic))
-    ) {
-      return false;
+    if (filters.topics.length > 0) {
+      const questionTopics =
+        item.topicKeys && item.topicKeys.length > 0
+          ? item.topicKeys
+          : item.question.topic
+            ? [item.question.topic]
+            : [];
+      if (!questionTopics.some((topic) => filters.topics.includes(topic))) {
+        return false;
+      }
     }
 
     if (
@@ -190,6 +229,23 @@ export function countQuestionsBySubject(
     const subject = item.question.subjectName;
     if (subject) {
       counts[subject] = (counts[subject] ?? 0) + 1;
+    }
+    return counts;
+  }, {});
+}
+
+export function countQuestionsByTopic(
+  pool: BankObjectiveQuestion[]
+): Record<string, number> {
+  return pool.reduce<Record<string, number>>((counts, item) => {
+    const keys =
+      item.topicKeys && item.topicKeys.length > 0
+        ? item.topicKeys
+        : item.question.topic
+          ? [item.question.topic]
+          : [];
+    for (const key of keys) {
+      counts[key] = (counts[key] ?? 0) + 1;
     }
     return counts;
   }, {});

@@ -12,6 +12,7 @@ import type { SimulatorNavItem } from '../components/simulator/QuestionNavigatio
 import { SimulatorHeader } from '../components/simulator/SimulatorHeader';
 import { SimulatorQuestionCard } from '../components/simulator/SimulatorQuestionCard';
 import { SimulatorWorkspaceLayout } from '../components/simulator/SimulatorWorkspaceLayout';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useSimulatorSession } from '../hooks/useSimulatorSession';
 import { resolveCustomSimulatorQuestions } from '../services/questionBankService';
 import { useCustomAttemptStore } from '../stores/useCustomAttemptStore';
@@ -22,19 +23,10 @@ import {
   saveCompletedCustomResult,
 } from '../utils/customSimulatorStorage';
 import { gradeCustomObjectiveQuestions } from '../utils/examGrading';
+import { formatQuestionOriginLabel } from '../utils/questionOrigin';
 
 function getQuestionKey(item: BankObjectiveQuestion): string {
   return `${item.examId}::${item.question.id}`;
-}
-
-function formatOriginLabel(item: BankObjectiveQuestion): string {
-  const board = item.metadata.boardAcronym ?? item.board;
-  const institution =
-    item.metadata.institutionAcronym ?? item.metadata.institution;
-  const year = item.metadata.examYear ?? item.metadata.noticeYear;
-  const parts = [board, institution, year].filter(Boolean);
-  const questionCode = `(Q-${String(item.question.number).padStart(2, '0')})`;
-  return parts.length > 0 ? `${parts.join(' · ')} ${questionCode}` : questionCode;
 }
 
 function getQuestionPdfUrl(item: BankObjectiveQuestion): string | null {
@@ -59,6 +51,8 @@ export function CustomSimulatorPage() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [isConfirmModalOpen, setIsConfirmModalOpen] = useState(false);
   const [isPauseModalOpen, setIsPauseModalOpen] = useState(false);
+
+  usePersistedScroll(!isLoading);
 
   const {
     attemptId,
@@ -324,7 +318,7 @@ export function CustomSimulatorPage() {
         totalCount={resolvedQuestions.length}
         questionBadgeLabel={`Questão ${index + 1}`}
         subjectName={item.question.subjectName}
-        originLabel={formatOriginLabel(item)}
+        originLabel={formatQuestionOriginLabel(item)}
         pdfUrl={getQuestionPdfUrl(item)}
         isMarkedForReview={isMarked}
         isLocked={isLocked}
