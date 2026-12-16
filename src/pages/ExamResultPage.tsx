@@ -14,7 +14,15 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import {
+  Link,
+  useLocation,
+  useNavigate,
+  useParams,
+  useSearchParams,
+} from 'react-router-dom';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
+import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import {
@@ -72,10 +80,27 @@ const STATUS_BADGE_MAP: Record<
 
 export function ExamResultPage() {
   const { examId } = useParams<{ examId: string }>();
+  const { pathname, search } = useLocation();
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const attemptIdParam = searchParams.get('attemptId');
-  const [filter, setFilter] = useState<ResultFilter>('all');
+  const routeKey = `${pathname}${search}`;
+  const persistedFilter = useSectionPersistenceStore(
+    (state) => state.resultFilters[routeKey]
+  );
+  const setResultFilter = useSectionPersistenceStore(
+    (state) => state.setResultFilter
+  );
+  const filter: ResultFilter =
+    persistedFilter === 'correct' ||
+    persistedFilter === 'incorrect' ||
+    persistedFilter === 'blank' ||
+    persistedFilter === 'annulled'
+      ? persistedFilter
+      : 'all';
+  const setFilter = (nextFilter: ResultFilter) => {
+    setResultFilter(routeKey, nextFilter);
+  };
 
   const { exams } = useExamCatalogStore();
   const {
@@ -92,6 +117,8 @@ export function ExamResultPage() {
     isLoading: isLoadingQuestions,
     loadExamQuestions,
   } = useExamQuestionsStore();
+
+  usePersistedScroll(!isLoadingDetails && !isLoadingQuestions);
   const {
     attemptId: storeAttemptId,
     objectiveAnswers: storeObjectiveAnswers,
@@ -377,14 +404,14 @@ export function ExamResultPage() {
         <div className="flex flex-wrap items-center gap-2">
           <Link
             to="/desempenho"
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-700"
           >
             Ver histórico em Desempenho
           </Link>
           <button
             type="button"
             onClick={() => setConfirmAction('restart')}
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-700"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50"
           >
             <RotateCcw className="h-4 w-4" />
             Refazer prova
@@ -633,10 +660,16 @@ export function ExamResultPage() {
                 <tbody className="divide-y divide-slate-100">
                   {noticeEvaluation.subjectResults.map((subject) => {
                     const minimumParts: string[] = [];
-                    if (subject.minimumScore !== undefined) {
+                    if (
+                      subject.minimumScore !== undefined &&
+                      subject.minimumScore !== null
+                    ) {
                       minimumParts.push(`${subject.minimumScore} pts`);
                     }
-                    if (subject.minimumPercentage !== undefined) {
+                    if (
+                      subject.minimumPercentage !== undefined &&
+                      subject.minimumPercentage !== null
+                    ) {
                       minimumParts.push(`${subject.minimumPercentage}%`);
                     }
                     if (subject.mustNotZero) {

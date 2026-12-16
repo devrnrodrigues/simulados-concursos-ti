@@ -14,6 +14,17 @@ export function ExamStudyGuideSection({
     Record<string, boolean>
   >({});
 
+  const disciplineCount = studyGuide.syllabus.length;
+  const topicCount = studyGuide.syllabus.reduce(
+    (acc, section) =>
+      acc +
+      section.groups.reduce(
+        (groupAcc, group) => groupAcc + group.items.length,
+        0
+      ),
+    0
+  );
+
   const areAllExpanded =
     studyGuide.syllabus.length > 0 &&
     studyGuide.syllabus.every((section) =>
@@ -50,6 +61,7 @@ export function ExamStudyGuideSection({
               title="Referência no edital"
               items={[
                 `Tópicos e subtópicos oficiais da prova (${studyGuide.roleCode} · Edital ${studyGuide.notice})`,
+                `${disciplineCount} ${disciplineCount === 1 ? 'disciplina' : 'disciplinas'} · ${topicCount} ${topicCount === 1 ? 'tópico' : 'tópicos'}`,
               ]}
               ariaLabel="Ver referência do conteúdo programático"
             />

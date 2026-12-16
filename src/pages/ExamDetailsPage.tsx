@@ -30,6 +30,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
 import { ExamStudyGuideSection } from '../components/exams/ExamStudyGuideSection';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import type { ResourceAvailability } from '../services/examDetailsService';
 import type { QuestionFileLoadResult } from '../services/examQuestionsService';
 import { fetchExamStudyGuide } from '../services/studyGuideService';
@@ -271,6 +272,8 @@ export function ExamDetailsPage() {
 
   const { exams } = useExamCatalogStore();
   const { details, isLoading, error, loadExamDetails } = useExamDetailsStore();
+
+  usePersistedScroll(!isLoading && Boolean(details));
   const { startNewAttempt, deleteActiveAttempt } = useExamAttemptStore();
   const {
     objectiveQuestions,
@@ -599,7 +602,11 @@ export function ExamDetailsPage() {
               <dt className="text-xs font-medium text-slate-400">
                 {metadata.noticePublishedAt && metadata.examAppliedAt
                   ? 'Edital e prova'
-                  : 'Ano do edital'}
+                  : metadata.examAppliedAt
+                    ? 'Data da prova'
+                    : metadata.noticePublishedAt
+                      ? 'Data do edital'
+                      : 'Ano do edital'}
               </dt>
               <dd className="text-slate-800">
                 {metadata.noticePublishedAt && metadata.examAppliedAt
@@ -611,7 +618,11 @@ export function ExamDetailsPage() {
                       const base = `${formatBrDate(metadata.noticePublishedAt)} → ${formatBrDate(metadata.examAppliedAt)}`;
                       return days !== null ? `${base} (${days} dias)` : base;
                     })()
-                  : (metadata.noticeYear ?? 'Não informado')}
+                  : metadata.examAppliedAt
+                    ? formatBrDate(metadata.examAppliedAt)
+                    : metadata.noticePublishedAt
+                      ? formatBrDate(metadata.noticePublishedAt)
+                      : (metadata.noticeYear ?? 'Não informado')}
               </dd>
             </div>
           </div>
@@ -712,14 +723,23 @@ export function ExamDetailsPage() {
               <tbody className="divide-y divide-slate-100">
                 {metadata.subjects.map((subject) => {
                   const minimumParts: string[] = [];
-                  if (subject.minimumScore !== undefined) {
+                  if (
+                    subject.minimumScore !== undefined &&
+                    subject.minimumScore !== null
+                  ) {
                     minimumParts.push(`${subject.minimumScore} pts`);
                   }
-                  if (subject.minimumPercentage !== undefined) {
+                  if (
+                    subject.minimumPercentage !== undefined &&
+                    subject.minimumPercentage !== null
+                  ) {
                     minimumParts.push(`${subject.minimumPercentage}%`);
                   }
                   if (subject.mustNotZero) {
                     minimumParts.push('Não zerar');
+                  }
+                  if (minimumParts.length === 0 && subject.minimumNote) {
+                    minimumParts.push(subject.minimumNote);
                   }
 
                   return (
@@ -873,9 +893,19 @@ export function ExamDetailsPage() {
           </h3>
           <div className="mt-4 space-y-3">
             <PdfResourceRow
-              label="Caderno de Prova"
+              label={
+                pdfFiles.basicExam?.isConfigured
+                  ? 'Caderno de Prova (Conhecimentos Específicos)'
+                  : 'Caderno de Prova'
+              }
               resource={pdfFiles.exam}
             />
+            {pdfFiles.basicExam?.isConfigured && (
+              <PdfResourceRow
+                label="Caderno de Prova (Conhecimentos Básicos)"
+                resource={pdfFiles.basicExam}
+              />
+            )}
             <PdfResourceRow
               label="Gabarito Oficial"
               resource={pdfFiles.answerKey}

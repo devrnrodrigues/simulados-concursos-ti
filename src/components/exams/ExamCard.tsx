@@ -18,12 +18,12 @@ interface ExamCardProps {
 }
 
 function formatYearLabel(exam: ExamIndexItem): string {
-  if (exam.examYear !== null && exam.examYear !== undefined) {
-    return `${exam.examYear}`;
+  if (exam.noticeYear !== null && exam.noticeYear !== undefined) {
+    return `${exam.noticeYear}`;
   }
 
-  if (exam.noticeYear !== null && exam.noticeYear !== undefined) {
-    return `Edital ${exam.noticeYear}`;
+  if (exam.examYear !== null && exam.examYear !== undefined) {
+    return `${exam.examYear}`;
   }
 
   return 'Não informado';
@@ -48,9 +48,17 @@ function formatDuration(minutes?: number | null): string | null {
   return `${remainingMinutes}min`;
 }
 
+function formatCardTitle(title: string): string {
+  return title
+    .replace(/\s*-\s*Edital\b[^-]*\s*-\s*/gi, ' - ')
+    .replace(/\s*-\s*Edital\b[^-]*$/gi, '')
+    .trim();
+}
+
 export function ExamCard({ exam }: ExamCardProps) {
   const yearLabel = formatYearLabel(exam);
   const durationLabel = formatDuration(exam.durationMinutes);
+  const cardTitle = formatCardTitle(exam.title);
 
   return (
     <Link
@@ -71,7 +79,7 @@ export function ExamCard({ exam }: ExamCardProps) {
         </div>
 
         <h2 className="mt-4 text-base font-semibold text-slate-900 transition-colors group-hover:text-indigo-700">
-          {exam.title}
+          {cardTitle}
         </h2>
 
         <dl className="mt-4 space-y-2.5 text-sm">
