@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 
 export type SimulatorViewMode = 'single' | 'list';
 
@@ -19,7 +20,12 @@ export function useSimulatorSession({
   isTimeUp,
   onSelectIndex,
 }: UseSimulatorSessionOptions) {
-  const [viewMode, setViewMode] = useState<SimulatorViewMode>('single');
+  const viewMode = useSectionPersistenceStore(
+    (state) => state.simulatorViewMode
+  );
+  const setSimulatorViewMode = useSectionPersistenceStore(
+    (state) => state.setSimulatorViewMode
+  );
   const [scrollTargetIndex, setScrollTargetIndex] = useState<number | null>(
     null
   );
@@ -82,7 +88,7 @@ export function useSimulatorSession({
   };
 
   const handleToggleViewMode = () => {
-    setViewMode((mode) => (mode === 'single' ? 'list' : 'single'));
+    setSimulatorViewMode(viewMode === 'single' ? 'list' : 'single');
     setScrollTargetIndex(safeIndex);
   };
 

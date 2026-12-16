@@ -14,6 +14,7 @@ import type { SimulatorNavItem } from '../components/simulator/QuestionNavigatio
 import { SimulatorHeader } from '../components/simulator/SimulatorHeader';
 import { SimulatorQuestionCard } from '../components/simulator/SimulatorQuestionCard';
 import { SimulatorWorkspaceLayout } from '../components/simulator/SimulatorWorkspaceLayout';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useSimulatorSession } from '../hooks/useSimulatorSession';
 import { useExamAttemptStore } from '../stores/useExamAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
@@ -51,6 +52,8 @@ export function ExamSimulatorPage() {
     error: questionsError,
     loadExamQuestions,
   } = useExamQuestionsStore();
+
+  usePersistedScroll(!isLoadingDetails && !isLoadingQuestions);
 
   const {
     attemptId,
@@ -317,15 +320,27 @@ export function ExamSimulatorPage() {
       ? details.pdfFiles.exam.url
       : null;
 
+  const basicExamPdfUrl =
+    details?.pdfFiles.basicExam?.isAvailable && details.pdfFiles.basicExam.url
+      ? details.pdfFiles.basicExam.url
+      : null;
+
   const getQuestionPdfUrl = (
     question: SimulatorItem['question']
   ): string | null => {
-    if (!baseExamPdfUrl) {
+    const basicFileName = details?.metadata.sources?.basicExamFile;
+    const useBasicPdf =
+      Boolean(basicExamPdfUrl) &&
+      (Boolean(basicFileName && question.sourceFile === basicFileName) ||
+        (!question.sourceFile && question.subjectId !== 'especificos'));
+
+    const targetPdfUrl = useBasicPdf ? basicExamPdfUrl : baseExamPdfUrl;
+    if (!targetPdfUrl) {
       return null;
     }
 
     const page = question.sourcePage ?? question.sourcePages?.[0];
-    return page ? `${baseExamPdfUrl}#page=${page}` : baseExamPdfUrl;
+    return page ? `${targetPdfUrl}#page=${page}` : targetPdfUrl;
   };
 
   const renderQuestionCard = (

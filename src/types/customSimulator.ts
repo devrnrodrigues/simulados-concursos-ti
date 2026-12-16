@@ -11,6 +11,7 @@ export interface CustomSimulatorFilters {
   topics: string[];
   subtopics: string[];
   difficulties: string[];
+  includeAnnulled?: boolean;
 }
 
 export interface CustomQuestionRef {
@@ -39,6 +40,7 @@ export interface BankObjectiveQuestion {
   metadata: ExamMetadata;
   examPdfUrl: string | null;
   question: ObjectiveQuestion;
+  topicKeys?: string[];
   sharedContexts: SharedContext[];
 }
 
