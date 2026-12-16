@@ -7,9 +7,12 @@ import {
   Layers,
   Loader2,
   Search,
+  Target,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
+import { PcctaeLevelESystemsTab } from '../components/contents/PcctaeLevelESystemsTab';
+import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import {
   buildConsolidatedTopics,
   extractExamTopicKeys,
@@ -18,6 +21,7 @@ import {
   type LoadedExamStudyGuide,
 } from '../services/studyContentsService';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
+import { useStudyContentsUiStore } from '../stores/useStudyContentsUiStore';
 import {
   readStudyChecklist,
   readSubtopicChecklist,
@@ -25,8 +29,6 @@ import {
   saveSubtopicChecklist,
   type StudyChecklistStatus,
 } from '../utils/studyChecklistStorage';
-
-type ContentsTab = 'pre_edital' | 'all_exams' | 'compare';
 
 const CHECKLIST_STATUS_STYLE: Record<
   StudyChecklistStatus,
@@ -85,18 +87,30 @@ export function StudyContentsPage() {
 
   const [entries, setEntries] = useState<LoadedExamStudyGuide[]>([]);
   const [isLoadingGuides, setIsLoadingGuides] = useState(false);
-  const [activeTab, setActiveTab] = useState<ContentsTab>('pre_edital');
-  const [searchQuery, setSearchQuery] = useState('');
-  const [selectedBoard, setSelectedBoard] = useState('all');
-  const [selectedLevel, setSelectedLevel] = useState('all');
+  const {
+    activeTab,
+    searchQuery,
+    selectedBoard,
+    selectedLevel,
+    compareLeftId,
+    compareRightId,
+    expandedSections,
+    setActiveTab,
+    setSearchQuery,
+    setSelectedBoard,
+    setSelectedLevel,
+    setCompareLeftId,
+    setCompareRightId,
+    setExpandedSection,
+  } = useStudyContentsUiStore();
   const [checklist, setChecklist] = useState<Record<string, StudyChecklistStatus>>(
     () => readStudyChecklist()
   );
   const [subtopicChecklist, setSubtopicChecklist] = useState<
     Record<string, boolean>
   >(() => readSubtopicChecklist());
-  const [compareLeftId, setCompareLeftId] = useState('');
-  const [compareRightId, setCompareRightId] = useState('pre_edital');
+
+  usePersistedScroll(!isLoadingCatalog && !isLoadingGuides && entries.length > 0);
 
   useEffect(() => {
     if (!hasLoaded) {
@@ -254,8 +268,11 @@ export function StudyContentsPage() {
     [visibleTopics]
   );
 
-  const handleToggleChecklist = (topic: (typeof consolidatedTopics)[number]) => {
-    const { totalSubtopics, completedSubtopics } = getTopicProgress(topic);
+  const handleToggleChecklistByKey = (
+    topicKey: string,
+    totalSubtopics: number,
+    completedSubtopics: number
+  ) => {
     if (totalSubtopics > 0 && completedSubtopics === totalSubtopics) {
       return;
     }
@@ -263,12 +280,17 @@ export function StudyContentsPage() {
     setChecklist((previous) => {
       const next: Record<string, StudyChecklistStatus> = {
         ...previous,
-        [topic.key]:
-          previous[topic.key] === 'studying' ? 'not_started' : 'studying',
+        [topicKey]:
+          previous[topicKey] === 'studying' ? 'not_started' : 'studying',
       };
       saveStudyChecklist(next);
       return next;
     });
+  };
+
+  const handleToggleChecklist = (topic: (typeof consolidatedTopics)[number]) => {
+    const { totalSubtopics, completedSubtopics } = getTopicProgress(topic);
+    handleToggleChecklistByKey(topic.key, totalSubtopics, completedSubtopics);
   };
 
   const handleToggleSubtopic = (topicKey: string, subtopic: string) => {
@@ -491,7 +513,7 @@ export function StudyContentsPage() {
         </div>
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3">
-          <div className="inline-flex rounded-lg bg-slate-100 p-1">
+          <div className="inline-flex flex-wrap rounded-lg bg-slate-100 p-1">
             <button
               type="button"
               onClick={() => setActiveTab('pre_edital')}
@@ -503,6 +525,18 @@ export function StudyContentsPage() {
             >
               <Layers className="h-3.5 w-3.5" />
               Base Pré-Edital
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('pcctae_e_sistemas')}
+              className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+                activeTab === 'pcctae_e_sistemas'
+                  ? 'bg-white text-slate-900 shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <Target className="h-3.5 w-3.5" />
+              PCCTAE Nível E · Sistemas
             </button>
             <button
               type="button"
@@ -535,6 +569,18 @@ export function StudyContentsPage() {
           </span>
         </div>
       </section>
+
+      {activeTab === 'pcctae_e_sistemas' && (
+        <PcctaeLevelESystemsTab
+          searchQuery={searchQuery}
+          checklist={checklist}
+          subtopicChecklist={subtopicChecklist}
+          expandedSections={expandedSections}
+          onToggleTopic={handleToggleChecklistByKey}
+          onToggleSubtopic={handleToggleSubtopic}
+          onToggleSection={setExpandedSection}
+        />
+      )}
 
       {activeTab === 'pre_edital' && (
         <section className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
@@ -602,16 +648,36 @@ export function StudyContentsPage() {
                           percentage,
                         } = getTopicProgress(topic);
                         const statusConfig = CHECKLIST_STATUS_STYLE[status];
-                        const examTitles = Array.from(
+                        const examLabels = Array.from(
                           new Set(
-                            topic.occurrences.map((occ) => occ.examTitle)
+                            topic.occurrences.map((occ) => {
+                              const details = [
+                                occ.notice ? `Edital ${occ.notice}` : null,
+                                occ.roleCode ? `Cargo ${occ.roleCode}` : null,
+                              ]
+                                .filter(Boolean)
+                                .join(' · ');
+                              return details
+                                ? `${occ.examTitle} (${details})`
+                                : occ.examTitle;
+                            })
                           )
                         );
 
                         return (
-                          <details key={topic.key} className="group py-2">
-                            <summary className="flex list-none flex-wrap items-center justify-between gap-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-slate-50">
-                              <div className="flex min-w-0 items-center gap-2.5">
+                          <details
+                            key={topic.key}
+                            open={Boolean(expandedSections[`pre:${topic.key}`])}
+                            onToggle={(event) =>
+                              setExpandedSection(
+                                `pre:${topic.key}`,
+                                event.currentTarget.open
+                              )
+                            }
+                            className="group py-2"
+                          >
+                            <summary className="flex cursor-pointer list-none items-start justify-between gap-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-slate-50 sm:items-center">
+                              <div className="flex min-w-0 flex-1 items-start gap-2.5 sm:items-center">
                                 <div className="group/status relative inline-flex shrink-0 items-center">
                                   <button
                                     type="button"
@@ -630,12 +696,12 @@ export function StudyContentsPage() {
                                   </span>
                                 </div>
 
-                                <span className="truncate text-sm font-medium text-slate-900">
+                                <span className="break-words text-sm font-medium leading-snug text-slate-900">
                                   {topic.title}
                                 </span>
                               </div>
 
-                              <div className="flex items-center gap-2">
+                              <div className="flex shrink-0 items-center gap-2 pt-0.5 sm:pt-0">
                                 {totalSubtopics > 0 && (
                                   <span
                                     title={`${completedSubtopics} de ${totalSubtopics} subtópicos concluídos`}
@@ -649,14 +715,14 @@ export function StudyContentsPage() {
                                 )}
                                 <InfoPopoverButton
                                   align="right"
-                                  title="Editais que cobram"
+                                  title="Editais que cobraram"
                                   badge={`${topic.recurrenceCount}/${filteredEntries.length} ${
                                     filteredEntries.length === 1
                                       ? 'edital'
                                       : 'editais'
                                   } · ${topic.recurrencePercentage}%`}
-                                  items={examTitles}
-                                  ariaLabel={`Ver editais que cobram ${topic.title}`}
+                                  items={examLabels}
+                                  ariaLabel={`Ver editais que cobraram ${topic.title}`}
                                 />
                                 <ChevronDown className="h-4 w-4 text-slate-400 transition-transform group-open:rotate-180" />
                               </div>
@@ -747,12 +813,21 @@ export function StudyContentsPage() {
               return (
                 <details
                   key={entry.exam.id}
-                  open={Boolean(normalizedQuery)}
+                  open={
+                    Boolean(normalizedQuery) ||
+                    Boolean(expandedSections[`exam:${entry.exam.id}`])
+                  }
+                  onToggle={(event) =>
+                    setExpandedSection(
+                      `exam:${entry.exam.id}`,
+                      event.currentTarget.open
+                    )
+                  }
                   className="group rounded-xl border border-slate-200 bg-white shadow-xs"
                 >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 transition-colors hover:bg-slate-50">
-                    <div className="flex min-w-0 items-center gap-2">
-                      <span className="truncate text-sm font-semibold text-slate-900">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-3 px-5 py-4 transition-colors hover:bg-slate-50 sm:items-center">
+                    <div className="flex min-w-0 flex-1 items-start gap-2 sm:items-center">
+                      <span className="break-words text-sm font-semibold leading-snug text-slate-900">
                         {entry.exam.title}
                       </span>
                       <InfoPopoverButton
@@ -780,7 +855,20 @@ export function StudyContentsPage() {
                     {entry.studyGuide.syllabus.map((section) => (
                       <details
                         key={section.id}
-                        open={Boolean(normalizedQuery)}
+                        open={
+                          Boolean(normalizedQuery) ||
+                          Boolean(
+                            expandedSections[
+                              `section:${entry.exam.id}:${section.id}`
+                            ]
+                          )
+                        }
+                        onToggle={(event) =>
+                          setExpandedSection(
+                            `section:${entry.exam.id}:${section.id}`,
+                            event.currentTarget.open
+                          )
+                        }
                         className="group/sec rounded-lg border border-slate-200"
                       >
                         <summary className="flex cursor-pointer list-none items-center justify-between gap-2 bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-800 hover:bg-slate-100">
@@ -903,7 +991,10 @@ export function StudyContentsPage() {
               </div>
 
               <details
-                open
+                open={expandedSections['compare:common'] ?? true}
+                onToggle={(event) =>
+                  setExpandedSection('compare:common', event.currentTarget.open)
+                }
                 className="group rounded-lg border border-slate-200"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800">
@@ -937,7 +1028,16 @@ export function StudyContentsPage() {
                 </div>
               </details>
 
-              <details className="group rounded-lg border border-slate-200">
+              <details
+                open={Boolean(expandedSections['compare:onlyLeft'])}
+                onToggle={(event) =>
+                  setExpandedSection(
+                    'compare:onlyLeft',
+                    event.currentTarget.open
+                  )
+                }
+                className="group rounded-lg border border-slate-200"
+              >
                 <summary className="flex cursor-pointer list-none items-center justify-between bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800">
                   <span>
                     Exclusivos de {comparisonResult.leftLabel} (
@@ -969,7 +1069,16 @@ export function StudyContentsPage() {
                 </div>
               </details>
 
-              <details className="group rounded-lg border border-slate-200">
+              <details
+                open={Boolean(expandedSections['compare:onlyRight'])}
+                onToggle={(event) =>
+                  setExpandedSection(
+                    'compare:onlyRight',
+                    event.currentTarget.open
+                  )
+                }
+                className="group rounded-lg border border-slate-200"
+              >
                 <summary className="flex cursor-pointer list-none items-center justify-between bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800">
                   <span>
                     Exclusivos de {comparisonResult.rightLabel} (
