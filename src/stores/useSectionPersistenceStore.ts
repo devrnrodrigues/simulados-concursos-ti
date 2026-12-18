@@ -65,11 +65,7 @@ function readPersistedSectionRoutes(): Record<PersistentSectionId, string> {
         candidate.contents.startsWith('/conteudos')
           ? candidate.contents
           : DEFAULT_SECTION_ROUTES.contents,
-      simulator:
-        typeof candidate.simulator === 'string' &&
-        candidate.simulator.startsWith('/simulado')
-          ? candidate.simulator
-          : DEFAULT_SECTION_ROUTES.simulator,
+      simulator: DEFAULT_SECTION_ROUTES.simulator,
       performance:
         typeof candidate.performance === 'string' &&
         (candidate.performance.startsWith('/desempenho') ||
@@ -176,11 +172,13 @@ export const useSectionPersistenceStore = create<SectionPersistenceState>(
     resultFilters: readSessionMap<string>(RESULT_FILTERS_STORAGE_KEY),
     simulatorViewMode: readPersistedViewMode(),
     setLastRoute: (section, route) => {
+      const normalizedRoute =
+        section === 'simulator' ? DEFAULT_SECTION_ROUTES.simulator : route;
       const current = get().lastRoutes;
-      if (current[section] === route) {
+      if (current[section] === normalizedRoute) {
         return;
       }
-      const next = { ...current, [section]: route };
+      const next = { ...current, [section]: normalizedRoute };
       savePersistedSectionRoutes(next);
       set({ lastRoutes: next });
     },

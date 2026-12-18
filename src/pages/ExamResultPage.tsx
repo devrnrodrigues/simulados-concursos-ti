@@ -92,10 +92,6 @@ export function ExamResultPage() {
   const setResultFilter = useSectionPersistenceStore(
     (state) => state.setResultFilter
   );
-  const lastSimulatorRoute = useSectionPersistenceStore(
-    (state) => state.lastRoutes.simulator
-  );
-  const setLastRoute = useSectionPersistenceStore((state) => state.setLastRoute);
   const filter: ResultFilter =
     persistedFilter === 'correct' ||
     persistedFilter === 'incorrect' ||
@@ -179,12 +175,6 @@ export function ExamResultPage() {
     storedRecord?.discursiveAnswers ?? storeDiscursiveAnswers;
   const effectiveCompletedAt = storedRecord?.completedAt ?? storeCompletedAt;
   const effectiveIsTimeUp = storedRecord?.isTimeUp ?? storeIsTimeUp;
-
-  useEffect(() => {
-    if (examId && isCompleted && lastSimulatorRoute === `/simulado/${examId}`) {
-      setLastRoute('simulator', '/simulado');
-    }
-  }, [examId, isCompleted, lastSimulatorRoute, setLastRoute]);
 
   const summary = useMemo(() => {
     if (!details) {
