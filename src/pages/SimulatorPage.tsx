@@ -25,14 +25,15 @@ import { RedoCustomSimulatorModal } from '../components/simulator/RedoCustomSimu
 import { PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES } from '../data/pcctaeLevelESystemsPlan';
 import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import {
-  clampSubjectCounts,
+  clampCounts,
   countQuestionsBySubject,
   countQuestionsByTopic,
   drawRandomQuestionRefs,
   drawRandomQuestionRefsBySubject,
+  drawRandomQuestionRefsByTopic,
   filterQuestionBank,
   loadQuestionBankForExams,
-  sumSubjectCounts,
+  sumCounts,
 } from '../services/questionBankService';
 import { normalizeSearchQuery } from '../services/studyContentsService';
 import {
@@ -216,6 +217,73 @@ function distributeQuestionsEqually(
   return result;
 }
 
+interface CountDistributionItem {
+  key: string;
+  label: string;
+  available: number;
+  value: number;
+}
+
+interface CountDistributionPanelProps {
+  title: string;
+  idPrefix: string;
+  items: CountDistributionItem[];
+  onChangeCount: (key: string, nextValue: number) => void;
+}
+
+function CountDistributionPanel({
+  title,
+  idPrefix,
+  items,
+  onChangeCount,
+}: CountDistributionPanelProps) {
+  return (
+    <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-4">
+      <p className="text-sm font-medium text-slate-800">{title}</p>
+
+      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+        {items.map((item) => {
+          const inputId = `${idPrefix}-${item.key}`;
+          return (
+            <div
+              key={item.key}
+              className="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white px-3 py-2"
+            >
+              <label htmlFor={inputId} className="min-w-0">
+                <span className="block truncate text-sm text-slate-800">
+                  {item.label}
+                </span>
+                <span className="text-xs text-slate-500">
+                  {item.available}{' '}
+                  {item.available === 1 ? 'disponível' : 'disponíveis'}
+                </span>
+              </label>
+              <input
+                id={inputId}
+                type="number"
+                min={0}
+                max={item.available}
+                value={item.value}
+                disabled={item.available === 0}
+                onChange={(event) =>
+                  onChangeCount(
+                    item.key,
+                    Math.min(
+                      item.available,
+                      Math.max(0, Math.floor(Number(event.target.value) || 0))
+                    )
+                  )
+                }
+                className="w-20 shrink-0 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm text-slate-900 focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 focus:outline-none disabled:bg-slate-100"
+              />
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 export function SimulatorPage() {
   const navigate = useNavigate();
   const {
@@ -243,6 +311,7 @@ export function SimulatorPage() {
     title,
     requestedCount: persistedRequestedCount,
     subjectCounts,
+    topicCounts,
     durationInput: persistedDurationInput,
     setSelectedExamIds: setPersistedSelectedExamIds,
     setFilters,
@@ -250,6 +319,7 @@ export function SimulatorPage() {
     setTitle,
     setRequestedCount,
     setSubjectCounts,
+    setTopicCounts,
     setDurationInput,
   } = useSimulatorDraftStore();
 
@@ -606,10 +676,15 @@ export function SimulatorPage() {
     () => countQuestionsBySubject(filteredPool),
     [filteredPool]
   );
-  const isSubjectCountMode = filters.subjects.length > 0;
+  const availableByTopic = useMemo(
+    () => countQuestionsByTopic(filteredPool),
+    [filteredPool]
+  );
+  const isTopicCountMode = filters.topics.length > 0;
+  const isSubjectCountMode = filters.subjects.length > 0 && !isTopicCountMode;
   const effectiveSubjectCounts = useMemo(
     () =>
-      clampSubjectCounts(
+      clampCounts(
         Object.fromEntries(
           filters.subjects.map((subject) => [
             subject,
@@ -620,10 +695,26 @@ export function SimulatorPage() {
       ),
     [filters.subjects, subjectCounts, availableBySubject]
   );
-  const subjectTotalCount = sumSubjectCounts(effectiveSubjectCounts);
-  const totalRequestedCount = isSubjectCountMode
-    ? subjectTotalCount
-    : requestedCount;
+  const effectiveTopicCounts = useMemo(
+    () =>
+      clampCounts(
+        Object.fromEntries(
+          filters.topics.map((topicKey) => [
+            topicKey,
+            Math.max(0, topicCounts[topicKey] ?? DEFAULT_SUBJECT_QUESTION_COUNT),
+          ])
+        ),
+        availableByTopic
+      ),
+    [filters.topics, topicCounts, availableByTopic]
+  );
+  const subjectTotalCount = sumCounts(effectiveSubjectCounts);
+  const topicTotalCount = sumCounts(effectiveTopicCounts);
+  const totalRequestedCount = isTopicCountMode
+    ? topicTotalCount
+    : isSubjectCountMode
+      ? subjectTotalCount
+      : requestedCount;
   const parsedDuration =
     durationInput.trim() === '' ? null : Number(durationInput);
   const validDuration =
@@ -632,15 +723,19 @@ export function SimulatorPage() {
       : null;
 
   const startCustomSimulator = (finalCount: number) => {
-    const refs = isSubjectCountMode
-      ? drawRandomQuestionRefsBySubject(filteredPool, effectiveSubjectCounts)
-      : drawRandomQuestionRefs(filteredPool, finalCount);
+    const refs = isTopicCountMode
+      ? drawRandomQuestionRefsByTopic(filteredPool, effectiveTopicCounts)
+      : isSubjectCountMode
+        ? drawRandomQuestionRefsBySubject(filteredPool, effectiveSubjectCounts)
+        : drawRandomQuestionRefs(filteredPool, finalCount);
     const id = `custom-${Date.now()}`;
     const trimmedTitle = title.trim();
 
-    const finalRequestedCount = isSubjectCountMode
-      ? subjectTotalCount
-      : finalCount;
+    const finalRequestedCount = isTopicCountMode
+      ? topicTotalCount
+      : isSubjectCountMode
+        ? subjectTotalCount
+        : finalCount;
     const resolvedTitle =
       trimmedTitle ||
       buildDefaultSimulatorTitle(
@@ -661,6 +756,7 @@ export function SimulatorPage() {
       },
       requestedCount: finalRequestedCount,
       subjectCounts: isSubjectCountMode ? effectiveSubjectCounts : undefined,
+      topicCounts: isTopicCountMode ? effectiveTopicCounts : undefined,
       durationMinutes: validDuration,
       questionRefs: refs,
     };
@@ -686,6 +782,11 @@ export function SimulatorPage() {
     event.preventDefault();
 
     if (availableCount === 0 || totalRequestedCount < 1) {
+      return;
+    }
+
+    if (isTopicCountMode) {
+      startCustomSimulator(topicTotalCount);
       return;
     }
 
@@ -933,52 +1034,22 @@ export function SimulatorPage() {
             </div>
 
             {isSubjectCountMode && (
-              <div className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-4">
-                <p className="text-sm font-medium text-slate-800">
-                  Quantidade por disciplina
-                </p>
-
-                <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {filters.subjects.map((subject) => {
-                    const subjectAvailable = availableBySubject[subject] ?? 0;
-                    const inputId = `subject-count-${subject}`;
-                    return (
-                      <div
-                        key={subject}
-                        className="flex items-center justify-between gap-3 rounded-lg border border-slate-200 bg-white px-3 py-2"
-                      >
-                        <label htmlFor={inputId} className="min-w-0">
-                          <span className="block truncate text-sm text-slate-800">
-                            {subject}
-                          </span>
-                          <span className="text-xs text-slate-500">
-                            {subjectAvailable}{' '}
-                            {subjectAvailable === 1 ? 'disponível' : 'disponíveis'}
-                          </span>
-                        </label>
-                        <input
-                          id={inputId}
-                          type="number"
-                          min={0}
-                          max={subjectAvailable}
-                          value={effectiveSubjectCounts[subject] ?? 0}
-                          disabled={subjectAvailable === 0}
-                          onChange={(event) =>
-                            setSubjectCounts((prev) => ({
-                              ...prev,
-                              [subject]: Math.min(
-                                subjectAvailable,
-                                Math.max(0, Math.floor(Number(event.target.value) || 0))
-                              ),
-                            }))
-                          }
-                          className="w-20 shrink-0 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm text-slate-900 focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 focus:outline-none disabled:bg-slate-100"
-                        />
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
+              <CountDistributionPanel
+                title="Quantidade por disciplina"
+                idPrefix="subject-count"
+                items={filters.subjects.map((subject) => ({
+                  key: subject,
+                  label: subject,
+                  available: availableBySubject[subject] ?? 0,
+                  value: effectiveSubjectCounts[subject] ?? 0,
+                }))}
+                onChangeCount={(subject, nextValue) =>
+                  setSubjectCounts((prev) => ({
+                    ...prev,
+                    [subject]: nextValue,
+                  }))
+                }
+              />
             )}
           </div>
         )}
@@ -1111,6 +1182,25 @@ export function SimulatorPage() {
                   </button>
                 ))}
               </div>
+            )}
+
+            {isTopicCountMode && (
+              <CountDistributionPanel
+                title="Quantidade por tópico"
+                idPrefix="topic-count"
+                items={filters.topics.map((topicKey) => ({
+                  key: topicKey,
+                  label: TOPIC_TITLE_BY_KEY.get(topicKey) ?? topicKey,
+                  available: availableByTopic[topicKey] ?? 0,
+                  value: effectiveTopicCounts[topicKey] ?? 0,
+                }))}
+                onChangeCount={(topicKey, nextValue) =>
+                  setTopicCounts((prev) => ({
+                    ...prev,
+                    [topicKey]: nextValue,
+                  }))
+                }
+              />
             )}
           </div>
         )}
@@ -1252,14 +1342,28 @@ export function SimulatorPage() {
               id="custom-count"
               type="number"
               min={1}
-              value={isSubjectCountMode ? subjectTotalCount : requestedCount}
+              value={
+                isTopicCountMode
+                  ? topicTotalCount
+                  : isSubjectCountMode
+                    ? subjectTotalCount
+                    : requestedCount
+              }
               onChange={(event) => {
                 const nextTotal = Math.max(
                   1,
                   Math.floor(Number(event.target.value) || 1)
                 );
                 setRequestedCount(nextTotal);
-                if (isSubjectCountMode) {
+                if (isTopicCountMode) {
+                  setTopicCounts(
+                    distributeQuestionsEqually(
+                      nextTotal,
+                      filters.topics,
+                      availableByTopic
+                    )
+                  );
+                } else if (isSubjectCountMode) {
                   setSubjectCounts(
                     distributeQuestionsEqually(
                       nextTotal,
@@ -1298,7 +1402,10 @@ export function SimulatorPage() {
           </div>
         )}
 
-        {!isSubjectCountMode && availableCount > 0 && requestedCount > availableCount && (
+        {!isSubjectCountMode &&
+          !isTopicCountMode &&
+          availableCount > 0 &&
+          requestedCount > availableCount && (
           <div className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-800">
             Você solicitou {requestedCount} questões, mas apenas {availableCount}{' '}
             estão disponíveis com os filtros selecionados.
