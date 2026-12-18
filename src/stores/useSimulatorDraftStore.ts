@@ -14,6 +14,7 @@ export interface SimulatorDraftSnapshot {
   title: string;
   requestedCount: number | null;
   subjectCounts: Record<string, number>;
+  topicCounts: Record<string, number>;
   durationInput: string | null;
 }
 
@@ -36,6 +37,7 @@ const DEFAULT_DRAFT: SimulatorDraftSnapshot = {
   title: '',
   requestedCount: null,
   subjectCounts: {},
+  topicCounts: {},
   durationInput: null,
 };
 
@@ -73,7 +75,7 @@ function sanitizeFilters(value: unknown): CustomSimulatorFilters {
   };
 }
 
-function sanitizeSubjectCounts(value: unknown): Record<string, number> {
+function sanitizeCounts(value: unknown): Record<string, number> {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) {
     return {};
   }
@@ -116,7 +118,8 @@ function readPersistedDraft(): SimulatorDraftSnapshot {
         candidate.requestedCount >= 1
           ? candidate.requestedCount
           : null,
-      subjectCounts: sanitizeSubjectCounts(candidate.subjectCounts),
+      subjectCounts: sanitizeCounts(candidate.subjectCounts),
+      topicCounts: sanitizeCounts(candidate.topicCounts),
       durationInput:
         typeof candidate.durationInput === 'string'
           ? candidate.durationInput
@@ -151,6 +154,7 @@ interface SimulatorDraftState extends SimulatorDraftSnapshot {
   setTitle: (title: string) => void;
   setRequestedCount: (count: number) => void;
   setSubjectCounts: (updater: Updater<Record<string, number>>) => void;
+  setTopicCounts: (updater: Updater<Record<string, number>>) => void;
   setDurationInput: (durationInput: string) => void;
 }
 
@@ -162,6 +166,7 @@ function extractDraft(state: SimulatorDraftState): SimulatorDraftSnapshot {
     title: state.title,
     requestedCount: state.requestedCount,
     subjectCounts: state.subjectCounts,
+    topicCounts: state.topicCounts,
     durationInput: state.durationInput,
   };
 }
@@ -198,6 +203,11 @@ export const useSimulatorDraftStore = create<SimulatorDraftState>((set, get) => 
       const prev = get().subjectCounts;
       const next = typeof updater === 'function' ? updater(prev) : updater;
       update({ subjectCounts: next });
+    },
+    setTopicCounts: (updater) => {
+      const prev = get().topicCounts;
+      const next = typeof updater === 'function' ? updater(prev) : updater;
+      update({ topicCounts: next });
     },
     setDurationInput: (durationInput) => update({ durationInput }),
   };

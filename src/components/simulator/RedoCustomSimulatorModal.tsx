@@ -2,13 +2,15 @@ import { Loader2, RotateCcw, Shuffle } from 'lucide-react';
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  clampSubjectCounts,
+  clampCounts,
   countQuestionsBySubject,
+  countQuestionsByTopic,
   drawRandomQuestionRefs,
   drawRandomQuestionRefsBySubject,
+  drawRandomQuestionRefsByTopic,
   filterQuestionBank,
   loadQuestionBankForExams,
-  sumSubjectCounts,
+  sumCounts,
 } from '../../services/questionBankService';
 import { useCustomAttemptStore } from '../../stores/useCustomAttemptStore';
 import { useExamCatalogStore } from '../../stores/useExamCatalogStore';
@@ -36,6 +38,9 @@ export function RedoCustomSimulatorModal({
   const [pendingSubjectCounts, setPendingSubjectCounts] = useState<
     Record<string, number> | null
   >(null);
+  const [pendingTopicCounts, setPendingTopicCounts] = useState<
+    Record<string, number> | null
+  >(null);
   const { exams, loadExamCatalog } = useExamCatalogStore();
   const { startNewCustomAttempt } = useCustomAttemptStore();
 
@@ -48,19 +53,27 @@ export function RedoCustomSimulatorModal({
   const finalizeRedraw = (
     pool: BankObjectiveQuestion[],
     count: number,
-    subjectCounts?: Record<string, number>
+    subjectCounts?: Record<string, number>,
+    topicCounts?: Record<string, number>
   ) => {
-    const newRefs = subjectCounts
-      ? drawRandomQuestionRefsBySubject(pool, subjectCounts)
-      : drawRandomQuestionRefs(pool, count);
+    const newRefs = topicCounts
+      ? drawRandomQuestionRefsByTopic(pool, topicCounts)
+      : subjectCounts
+        ? drawRandomQuestionRefsBySubject(pool, subjectCounts)
+        : drawRandomQuestionRefs(pool, count);
     const newId = `custom-${Date.now()}`;
 
     const newConfig: CustomSimulatorConfig = {
       ...config,
       id: newId,
       createdAt: Date.now(),
-      requestedCount: subjectCounts ? sumSubjectCounts(subjectCounts) : count,
+      requestedCount: topicCounts
+        ? sumCounts(topicCounts)
+        : subjectCounts
+          ? sumCounts(subjectCounts)
+          : count,
       subjectCounts,
+      topicCounts,
       questionRefs: newRefs,
     };
 
@@ -98,12 +111,38 @@ export function RedoCustomSimulatorModal({
         return;
       }
 
+      if (config.topicCounts) {
+        const clampedCounts = clampCounts(
+          config.topicCounts,
+          countQuestionsByTopic(filtered)
+        );
+        const clampedTotal = sumCounts(clampedCounts);
+
+        if (clampedTotal === 0) {
+          setErrorMessage(
+            'Não há questões válidas disponíveis nos tópicos originais deste simulado.'
+          );
+          setIsDrawing(false);
+          return;
+        }
+
+        if (clampedTotal < sumCounts(config.topicCounts)) {
+          setPendingPool(filtered);
+          setPendingTopicCounts(clampedCounts);
+          setIsDrawing(false);
+          return;
+        }
+
+        finalizeRedraw(filtered, clampedTotal, undefined, clampedCounts);
+        return;
+      }
+
       if (config.subjectCounts) {
-        const clampedCounts = clampSubjectCounts(
+        const clampedCounts = clampCounts(
           config.subjectCounts,
           countQuestionsBySubject(filtered)
         );
-        const clampedTotal = sumSubjectCounts(clampedCounts);
+        const clampedTotal = sumCounts(clampedCounts);
 
         if (clampedTotal === 0) {
           setErrorMessage(
@@ -113,7 +152,7 @@ export function RedoCustomSimulatorModal({
           return;
         }
 
-        if (clampedTotal < sumSubjectCounts(config.subjectCounts)) {
+        if (clampedTotal < sumCounts(config.subjectCounts)) {
           setPendingPool(filtered);
           setPendingSubjectCounts(clampedCounts);
           setIsDrawing(false);
@@ -137,9 +176,11 @@ export function RedoCustomSimulatorModal({
     }
   };
 
-  const pendingCount = pendingSubjectCounts
-    ? sumSubjectCounts(pendingSubjectCounts)
-    : (pendingPool?.length ?? 0);
+  const pendingCount = pendingTopicCounts
+    ? sumCounts(pendingTopicCounts)
+    : pendingSubjectCounts
+      ? sumCounts(pendingSubjectCounts)
+      : (pendingPool?.length ?? 0);
 
   return (
     <div
@@ -173,6 +214,7 @@ export function RedoCustomSimulatorModal({
                 onClick={() => {
                   setPendingPool(null);
                   setPendingSubjectCounts(null);
+                  setPendingTopicCounts(null);
                 }}
                 className="rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
               >
@@ -184,7 +226,8 @@ export function RedoCustomSimulatorModal({
                   finalizeRedraw(
                     pendingPool,
                     pendingCount,
-                    pendingSubjectCounts ?? undefined
+                    pendingSubjectCounts ?? undefined,
+                    pendingTopicCounts ?? undefined
                   )
                 }
                 className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"

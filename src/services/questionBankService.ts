@@ -131,6 +131,13 @@ export async function resolveCustomSimulatorQuestions(
   return resolved;
 }
 
+function getQuestionTopicKeys(item: BankObjectiveQuestion): string[] {
+  if (item.topicKeys && item.topicKeys.length > 0) {
+    return item.topicKeys;
+  }
+  return item.question.topic ? [item.question.topic] : [];
+}
+
 export function filterQuestionBank(
   pool: BankObjectiveQuestion[],
   selectedExamIds: string[],
@@ -164,12 +171,7 @@ export function filterQuestionBank(
     }
 
     if (filters.topics.length > 0) {
-      const questionTopics =
-        item.topicKeys && item.topicKeys.length > 0
-          ? item.topicKeys
-          : item.question.topic
-            ? [item.question.topic]
-            : [];
+      const questionTopics = getQuestionTopicKeys(item);
       if (!questionTopics.some((topic) => filters.topics.includes(topic))) {
         return false;
       }
@@ -238,33 +240,27 @@ export function countQuestionsByTopic(
   pool: BankObjectiveQuestion[]
 ): Record<string, number> {
   return pool.reduce<Record<string, number>>((counts, item) => {
-    const keys =
-      item.topicKeys && item.topicKeys.length > 0
-        ? item.topicKeys
-        : item.question.topic
-          ? [item.question.topic]
-          : [];
-    for (const key of keys) {
+    for (const key of getQuestionTopicKeys(item)) {
       counts[key] = (counts[key] ?? 0) + 1;
     }
     return counts;
   }, {});
 }
 
-export function clampSubjectCounts(
-  subjectCounts: Record<string, number>,
-  availableBySubject: Record<string, number>
+export function clampCounts(
+  counts: Record<string, number>,
+  availableByKey: Record<string, number>
 ): Record<string, number> {
   return Object.fromEntries(
-    Object.entries(subjectCounts).map(([subject, count]) => [
-      subject,
-      Math.min(count, availableBySubject[subject] ?? 0),
+    Object.entries(counts).map(([key, count]) => [
+      key,
+      Math.min(count, availableByKey[key] ?? 0),
     ])
   );
 }
 
-export function sumSubjectCounts(subjectCounts: Record<string, number>): number {
-  return Object.values(subjectCounts).reduce((total, count) => total + count, 0);
+export function sumCounts(counts: Record<string, number>): number {
+  return Object.values(counts).reduce((total, count) => total + count, 0);
 }
 
 export function drawRandomQuestionRefsBySubject(
@@ -276,6 +272,40 @@ export function drawRandomQuestionRefsBySubject(
       pool.filter((item) => item.question.subjectName === subject)
     ).slice(0, count)
   );
+
+  return shuffleItems(selected).map(toQuestionRef);
+}
+
+export function drawRandomQuestionRefsByTopic(
+  pool: BankObjectiveQuestion[],
+  topicCounts: Record<string, number>
+): CustomQuestionRef[] {
+  const usedKeys = new Set<string>();
+  const availableByTopic = countQuestionsByTopic(pool);
+  const sortedEntries = Object.entries(topicCounts)
+    .filter(([, count]) => count > 0)
+    .sort(
+      ([topicA], [topicB]) =>
+        (availableByTopic[topicA] ?? 0) - (availableByTopic[topicB] ?? 0)
+    );
+
+  const selected: BankObjectiveQuestion[] = [];
+
+  for (const [topicKey, count] of sortedEntries) {
+    const candidates = shuffleItems(
+      pool.filter((item) => {
+        const key = `${item.examId}::${item.question.id}`;
+        return (
+          !usedKeys.has(key) && getQuestionTopicKeys(item).includes(topicKey)
+        );
+      })
+    ).slice(0, count);
+
+    for (const item of candidates) {
+      usedKeys.add(`${item.examId}::${item.question.id}`);
+      selected.push(item);
+    }
+  }
 
   return shuffleItems(selected).map(toQuestionRef);
 }

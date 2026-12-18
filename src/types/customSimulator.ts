@@ -29,6 +29,7 @@ export interface CustomSimulatorConfig {
   filters: CustomSimulatorFilters;
   requestedCount: number;
   subjectCounts?: Record<string, number>;
+  topicCounts?: Record<string, number>;
   durationMinutes: number | null;
   questionRefs: CustomQuestionRef[];
 }
