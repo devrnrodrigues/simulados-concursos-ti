@@ -20,6 +20,7 @@ import { useExamAttemptStore } from '../stores/useExamAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import { useExamDetailsStore } from '../stores/useExamDetailsStore';
 import { useExamQuestionsStore } from '../stores/useExamQuestionsStore';
+import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import type { DiscursiveQuestion, ObjectiveQuestion } from '../types/exam';
 import { gradeObjectiveExam } from '../utils/examGrading';
 import {
@@ -205,6 +206,7 @@ export function ExamSimulatorPage() {
 
   const handleConfirmFinish = () => {
     completeAttempt();
+    useSectionPersistenceStore.getState().setLastRoute('simulator', '/simulado');
     setIsConfirmModalOpen(false);
     if (examId) {
       navigate(`/resultado/${examId}`);
