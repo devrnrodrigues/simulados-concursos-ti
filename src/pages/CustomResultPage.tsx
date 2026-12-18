@@ -21,6 +21,7 @@ import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
 import { RedoCustomSimulatorModal } from '../components/simulator/RedoCustomSimulatorModal';
+import { ResultAnswerToggleButton } from '../components/simulator/ResultAnswerToggleButton';
 import {
   CodeBlockView,
   QuestionTableView,
@@ -88,6 +89,10 @@ export function CustomResultPage() {
   const setResultFilter = useSectionPersistenceStore(
     (state) => state.setResultFilter
   );
+  const lastSimulatorRoute = useSectionPersistenceStore(
+    (state) => state.lastRoutes.simulator
+  );
+  const setLastRoute = useSectionPersistenceStore((state) => state.setLastRoute);
   const filter: ResultFilter =
     persistedFilter === 'correct' ||
     persistedFilter === 'incorrect' ||
@@ -99,6 +104,7 @@ export function CustomResultPage() {
     setResultFilter(routeKey, nextFilter);
   };
   const [isRedoModalOpen, setIsRedoModalOpen] = useState(false);
+  const [showCorrectAnswers, setShowCorrectAnswers] = useState(false);
   const [resolvedQuestions, setResolvedQuestions] = useState<
     BankObjectiveQuestion[]
   >([]);
@@ -127,6 +133,16 @@ export function CustomResultPage() {
     storedRecord?.objectiveAnswers ?? storeObjectiveAnswers;
   const effectiveCompletedAt = storedRecord?.completedAt ?? storeCompletedAt;
   const effectiveIsTimeUp = storedRecord?.isTimeUp ?? storeIsTimeUp;
+
+  useEffect(() => {
+    if (
+      customId &&
+      isCompleted &&
+      lastSimulatorRoute === `/simulado/personalizado/${customId}`
+    ) {
+      setLastRoute('simulator', '/simulado');
+    }
+  }, [customId, isCompleted, lastSimulatorRoute, setLastRoute]);
 
   useEffect(() => {
     if (!hasLoadedCatalog) {
@@ -426,9 +442,15 @@ export function CustomResultPage() {
 
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h3 className="text-base font-semibold text-slate-900">
-            Revisão das Questões ({graded.total})
-          </h3>
+          <div className="flex flex-wrap items-center gap-3">
+            <h3 className="text-base font-semibold text-slate-900">
+              Revisão das Questões ({graded.total})
+            </h3>
+            <ResultAnswerToggleButton
+              showCorrectAnswers={showCorrectAnswers}
+              onToggle={() => setShowCorrectAnswers((prev) => !prev)}
+            />
+          </div>
 
           <div className="flex flex-wrap gap-2 text-xs font-medium">
             {(
@@ -468,6 +490,8 @@ export function CustomResultPage() {
           {filteredItems.map(
             ({ index, item, selectedOption, status, pointsEarned, maxPoints }) => {
             const badge = STATUS_BADGE_MAP[status];
+            const shouldRevealAnswer =
+              showCorrectAnswers || status === 'correct';
             const { question } = item;
             const sharedContext = question.sharedContextId
               ? item.sharedContexts.find(
@@ -501,7 +525,8 @@ export function CustomResultPage() {
                         {pointsEarned} / {maxPoints} pts
                       </span>
                     )}
-                    {!question.isAnnulled &&
+                    {shouldRevealAnswer &&
+                      !question.isAnnulled &&
                       question.correctOption &&
                       status !== 'no_answer_key' && (
                         <span className="rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
@@ -544,6 +569,7 @@ export function CustomResultPage() {
                   {question.options.map((option) => {
                     const isSelected = selectedOption === option.letter;
                     const isOfficialCorrect =
+                      shouldRevealAnswer &&
                       status !== 'no_answer_key' &&
                       !question.isAnnulled &&
                       question.correctOption === option.letter;

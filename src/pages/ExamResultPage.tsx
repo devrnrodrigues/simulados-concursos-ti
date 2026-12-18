@@ -25,6 +25,7 @@ import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
 import { AttemptConfirmationModal } from '../components/simulator/AttemptConfirmationModal';
+import { ResultAnswerToggleButton } from '../components/simulator/ResultAnswerToggleButton';
 import {
   CodeBlockView,
   QuestionTableView,
@@ -91,6 +92,10 @@ export function ExamResultPage() {
   const setResultFilter = useSectionPersistenceStore(
     (state) => state.setResultFilter
   );
+  const lastSimulatorRoute = useSectionPersistenceStore(
+    (state) => state.lastRoutes.simulator
+  );
+  const setLastRoute = useSectionPersistenceStore((state) => state.setLastRoute);
   const filter: ResultFilter =
     persistedFilter === 'correct' ||
     persistedFilter === 'incorrect' ||
@@ -175,6 +180,12 @@ export function ExamResultPage() {
   const effectiveCompletedAt = storedRecord?.completedAt ?? storeCompletedAt;
   const effectiveIsTimeUp = storedRecord?.isTimeUp ?? storeIsTimeUp;
 
+  useEffect(() => {
+    if (examId && isCompleted && lastSimulatorRoute === `/simulado/${examId}`) {
+      setLastRoute('simulator', '/simulado');
+    }
+  }, [examId, isCompleted, lastSimulatorRoute, setLastRoute]);
+
   const summary = useMemo(() => {
     if (!details) {
       return null;
@@ -239,6 +250,7 @@ export function ExamResultPage() {
   const [confirmAction, setConfirmAction] = useState<
     'start' | 'restart' | 'resume' | null
   >(null);
+  const [showCorrectAnswers, setShowCorrectAnswers] = useState(false);
 
   const persistedAttempt = examId ? readPersistedAttempt(examId) : null;
 
@@ -732,9 +744,15 @@ export function ExamResultPage() {
       {summary.totalObjective > 0 && (
         <section className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h3 className="text-base font-semibold text-slate-900">
-              Revisão das Questões Objetivas ({summary.totalObjective})
-            </h3>
+            <div className="flex flex-wrap items-center gap-3">
+              <h3 className="text-base font-semibold text-slate-900">
+                Revisão das Questões Objetivas ({summary.totalObjective})
+              </h3>
+              <ResultAnswerToggleButton
+                showCorrectAnswers={showCorrectAnswers}
+                onToggle={() => setShowCorrectAnswers((prev) => !prev)}
+              />
+            </div>
 
             <div className="flex flex-wrap gap-2 text-xs font-medium">
               {(
@@ -765,6 +783,8 @@ export function ExamResultPage() {
           <div className="space-y-4">
             {filteredQuestions.map(({ question, selectedOption, status }) => {
               const badge = STATUS_BADGE_MAP[status];
+              const shouldRevealAnswer =
+                showCorrectAnswers || status === 'correct';
               const sharedContext = question.sharedContextId
                 ? sharedContexts.find((ctx) => ctx.id === question.sharedContextId)
                 : undefined;
@@ -787,11 +807,13 @@ export function ExamResultPage() {
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2">
-                      {!question.isAnnulled && question.correctOption && (
-                        <span className="rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
-                          Gabarito: {question.correctOption}
-                        </span>
-                      )}
+                      {shouldRevealAnswer &&
+                        !question.isAnnulled &&
+                        question.correctOption && (
+                          <span className="rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
+                            Gabarito: {question.correctOption}
+                          </span>
+                        )}
                       <span
                         className={`rounded-full border px-2.5 py-1 text-xs font-semibold ${badge.className}`}
                       >
@@ -828,6 +850,7 @@ export function ExamResultPage() {
                     {question.options.map((option) => {
                       const isSelected = selectedOption === option.letter;
                       const isOfficialCorrect =
+                        shouldRevealAnswer &&
                         !question.isAnnulled &&
                         question.correctOption === option.letter;
 
