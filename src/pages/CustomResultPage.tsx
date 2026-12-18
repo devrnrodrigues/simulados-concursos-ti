@@ -89,10 +89,6 @@ export function CustomResultPage() {
   const setResultFilter = useSectionPersistenceStore(
     (state) => state.setResultFilter
   );
-  const lastSimulatorRoute = useSectionPersistenceStore(
-    (state) => state.lastRoutes.simulator
-  );
-  const setLastRoute = useSectionPersistenceStore((state) => state.setLastRoute);
   const filter: ResultFilter =
     persistedFilter === 'correct' ||
     persistedFilter === 'incorrect' ||
@@ -133,16 +129,6 @@ export function CustomResultPage() {
     storedRecord?.objectiveAnswers ?? storeObjectiveAnswers;
   const effectiveCompletedAt = storedRecord?.completedAt ?? storeCompletedAt;
   const effectiveIsTimeUp = storedRecord?.isTimeUp ?? storeIsTimeUp;
-
-  useEffect(() => {
-    if (
-      customId &&
-      isCompleted &&
-      lastSimulatorRoute === `/simulado/personalizado/${customId}`
-    ) {
-      setLastRoute('simulator', '/simulado');
-    }
-  }, [customId, isCompleted, lastSimulatorRoute, setLastRoute]);
 
   useEffect(() => {
     if (!hasLoadedCatalog) {

@@ -12,7 +12,6 @@ function isPersistentSectionId(id: string): id is PersistentSectionId {
   return (
     id === 'exams' ||
     id === 'contents' ||
-    id === 'simulator' ||
     id === 'performance'
   );
 }
