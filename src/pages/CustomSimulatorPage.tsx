@@ -17,6 +17,7 @@ import { useSimulatorSession } from '../hooks/useSimulatorSession';
 import { resolveCustomSimulatorQuestions } from '../services/questionBankService';
 import { useCustomAttemptStore } from '../stores/useCustomAttemptStore';
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
+import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore';
 import type { BankObjectiveQuestion } from '../types/customSimulator';
 import {
   getCustomSimulatorById,
@@ -207,6 +208,7 @@ export function CustomSimulatorPage() {
 
   const handleConfirmFinish = () => {
     completeAttempt();
+    useSectionPersistenceStore.getState().setLastRoute('simulator', '/simulado');
     setIsConfirmModalOpen(false);
     if (customId) {
       navigate(`/resultado/personalizado/${customId}`);
