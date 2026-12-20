@@ -46,11 +46,11 @@ export function SimulatorHeader({
   resultUrl,
 }: SimulatorHeaderProps) {
   return (
-    <section className="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:flex-row sm:items-center sm:justify-between sm:px-6">
+    <header className="sticky top-0 z-20 -mx-4 -mt-4 flex flex-col gap-3 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur-xs sm:-mx-6 sm:-mt-6 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:-mx-8 lg:-mt-8 lg:px-8">
       <div className="min-w-0">
-        <h2 className="truncate text-base font-semibold text-slate-900 sm:text-lg">
+        <h1 className="truncate text-base font-semibold text-slate-900 sm:text-lg">
           {title}
-        </h2>
+        </h1>
       </div>
 
       <div className="flex flex-wrap items-center gap-2 text-xs font-medium">
@@ -121,6 +121,6 @@ export function SimulatorHeader({
           </Link>
         )}
       </div>
-    </section>
+    </header>
   );
 }
