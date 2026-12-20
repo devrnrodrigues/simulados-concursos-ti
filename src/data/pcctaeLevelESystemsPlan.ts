@@ -188,7 +188,7 @@ export const PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES: PcctaeDiscipline[] = [
           },
           {
             id: 'css3-layout-responsivo',
-            title: 'CSS3: Box Model, Especificidade, Flexbox, CSS Grid, Media Queries e Bootstrap',
+            title: 'CSS3: Box Model, Especificidade, Flexbox, CSS Grid e Media Queries',
           },
         ],
       },
@@ -222,48 +222,6 @@ export const PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES: PcctaeDiscipline[] = [
         ],
       },
       {
-        key: 'pcctae-e-php',
-        title: 'Desenvolvimento Server-side com PHP',
-        priority: 'P2',
-        recurrenceBadge: '28/39 provas · 11/18 E · 4/6 Sist.',
-        infoTitle: 'Recorrência — PHP',
-        infoItems: [
-          'Presente em 28/39 provas (71,8%) e 11/18 Classe E (61,1%), com 48 questões no acervo.',
-          'Muito forte em editais da UFRJ e IFF/CEFET: PDO, sessões/cookies, POO em PHP, superglobais e prevenção contra SQL Injection/XSS.',
-        ],
-        subtopics: [
-          {
-            id: 'php-sintaxe-poo',
-            title: 'Sintaxe PHP, Tipagem, Arrays, Funções, Namespaces e POO em PHP',
-          },
-          {
-            id: 'php-web-pdo-seguranca',
-            title: 'Sessões, Cookies, Superglobais ($_GET, $_POST, $_SESSION) e Acesso a Dados com PDO',
-          },
-        ],
-      },
-      {
-        key: 'pcctae-e-python',
-        title: 'Programação com Python',
-        priority: 'P3',
-        recurrenceBadge: '20/39 provas · 8/18 E · 2/6 Sist.',
-        infoTitle: 'Recorrência — Python',
-        infoItems: [
-          'Presente em 20/39 provas (51,3%) e 8/18 Classe E (44,4%), com 35 questões no acervo.',
-          'Questões típicas cobram fatiamento (slicing), compreensão de listas (list comprehension), dicionários/tuplas e mutabilidade.',
-        ],
-        subtopics: [
-          {
-            id: 'python-estruturas-slicing',
-            title: 'Tipos Nativos (Listas, Tuplas, Conjuntos, Dicionários), Slicing e List Comprehensions',
-          },
-          {
-            id: 'python-funcoes-poo',
-            title: 'Funções, Decorators, Geradores e Orientação a Objetos em Python',
-          },
-        ],
-      },
-      {
         key: 'pcctae-e-compiladores-paradigmas',
         title: 'Compiladores, Autômatos e Paradigmas de Linguagens',
         priority: 'P3',
@@ -281,23 +239,6 @@ export const PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES: PcctaeDiscipline[] = [
           {
             id: 'paradigmas-linguagens',
             title: 'Paradigmas de Programação: Imperativo, Declarativo, Funcional, Lógico e Orientado a Objetos',
-          },
-        ],
-      },
-      {
-        key: 'pcctae-e-cms-portais',
-        title: 'CMS e Portais Corporativos (WordPress, Drupal, Plone)',
-        priority: 'P4',
-        recurrenceBadge: '5/39 provas · 2/18 E · 1/6 Sist.',
-        infoTitle: 'Recorrência — CMS / Portais',
-        infoItems: [
-          'Baixa recorrência geral: 5/39 provas (12,8%) e 2/18 Classe E (11,1%).',
-          'Estudar apenas no pós-edital caso a universidade especifique WordPress (ex.: wp-config.php) ou Plone/Drupal.',
-        ],
-        subtopics: [
-          {
-            id: 'cms-arquitetura-config',
-            title: 'Configuração, Temas, Plugins e Segurança em CMS (WordPress / Drupal / Plone)',
           },
         ],
       },
@@ -672,27 +613,6 @@ export const PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES: PcctaeDiscipline[] = [
           },
         ],
       },
-      {
-        key: 'pcctae-e-bi-dw-nosql',
-        title: 'BI, Data Warehouse, OLAP e Bancos NoSQL / Big Data',
-        priority: 'P3',
-        recurrenceBadge: '13/39 provas · 6/18 E · 0/6 Sist.',
-        infoTitle: 'Recorrência — BI, DW e NoSQL',
-        infoItems: [
-          'Presente em 6/18 Classe E (33,3%), mais comum em editais de Analista de TI Geral do que nos específicos de Sistemas.',
-          'Modelagem dimensional (Star Schema / Snowflake), operações OLAP (Roll-up, Drill-down, Slice, Dice) e famílias NoSQL (Chave-Valor, Documento, Colunar, Grafo).',
-        ],
-        subtopics: [
-          {
-            id: 'dw-olap-etl',
-            title: 'Data Warehouse, Data Mart, ETL, Esquemas Estrela/Floco de Neve e Operações OLAP',
-          },
-          {
-            id: 'nosql-teorema-cap',
-            title: 'Bancos NoSQL (Documento/MongoDB, Chave-Valor/Redis, Colunar, Grafo) e Teorema CAP / BASE',
-          },
-        ],
-      },
     ],
   },
   {
@@ -1064,17 +984,97 @@ export const PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES: PcctaeDiscipline[] = [
   },
   {
     id: 'eventuais-governanca-basicas',
-    title: 'Disciplinas Eventuais e Pós-Edital (Governança de TI, RLM, Informática e Inglês)',
+    title: 'Disciplinas Eventuais e Pós-Edital (Governança de TI, PHP, Python, CMS, BI/NoSQL, RLM, Informática e Inglês)',
     category: 'basic',
     priority: 'P3',
     weeklyShareLabel: 'Sob demanda / Pós-edital',
-    recurrenceBadge: '11% a 39% Classe E',
+    recurrenceBadge: '11% a 61% Classe E',
     infoTitle: 'Recorrência e Estratégia — Disciplinas Eventuais',
     infoItems: [
-      'Agrupa matérias de menor recorrência para Nível E Sistemas: Governança de TI (ITIL/COBIT 33,3%, Contratações de TI 22,2%), Informática Básica (38,9%), Raciocínio Lógico (27,8%) e Inglês (11,1%).',
+      'Agrupa matérias eventuais ou de pós-edital para Nível E Sistemas: Governança de TI (ITIL/COBIT 33,3%, Contratações de TI 22,2%), PHP (61,1%), Python (44,4%), BI/DW/NoSQL (33,3%), CMS e Portais Corporativos (11,1%), Informática Básica (38,9%), Raciocínio Lógico (27,8%) e Inglês (11,1%).',
       'Não devem consumir carga horária fixa no pré-edital enquanto P1 e P2 não estiverem consolidados.',
     ],
     topics: [
+      {
+        key: 'pcctae-e-php',
+        title: 'Desenvolvimento Server-side com PHP',
+        priority: 'P2',
+        recurrenceBadge: '28/39 provas · 11/18 E · 4/6 Sist.',
+        infoTitle: 'Recorrência — PHP',
+        infoItems: [
+          'Presente em 28/39 provas (71,8%) e 11/18 Classe E (61,1%), com 48 questões no acervo.',
+          'Muito forte em editais da UFRJ e IFF/CEFET: PDO, sessões/cookies, POO em PHP, superglobais e prevenção contra SQL Injection/XSS.',
+        ],
+        subtopics: [
+          {
+            id: 'php-sintaxe-poo',
+            title: 'Sintaxe PHP, Tipagem, Arrays, Funções, Namespaces e POO em PHP',
+          },
+          {
+            id: 'php-web-pdo-seguranca',
+            title: 'Sessões, Cookies, Superglobais ($_GET, $_POST, $_SESSION) e Acesso a Dados com PDO',
+          },
+        ],
+      },
+      {
+        key: 'pcctae-e-python',
+        title: 'Programação com Python',
+        priority: 'P3',
+        recurrenceBadge: '20/39 provas · 8/18 E · 2/6 Sist.',
+        infoTitle: 'Recorrência — Python',
+        infoItems: [
+          'Presente em 20/39 provas (51,3%) e 8/18 Classe E (44,4%), com 35 questões no acervo.',
+          'Questões típicas cobram fatiamento (slicing), compreensão de listas (list comprehension), dicionários/tuplas e mutabilidade.',
+        ],
+        subtopics: [
+          {
+            id: 'python-estruturas-slicing',
+            title: 'Tipos Nativos (Listas, Tuplas, Conjuntos, Dicionários), Slicing e List Comprehensions',
+          },
+          {
+            id: 'python-funcoes-poo',
+            title: 'Funções, Decorators, Geradores e Orientação a Objetos em Python',
+          },
+        ],
+      },
+      {
+        key: 'pcctae-e-cms-portais',
+        title: 'CMS e Portais Corporativos (WordPress, Drupal, Plone)',
+        priority: 'P4',
+        recurrenceBadge: '5/39 provas · 2/18 E · 1/6 Sist.',
+        infoTitle: 'Recorrência — CMS / Portais',
+        infoItems: [
+          'Baixa recorrência geral: 5/39 provas (12,8%) e 2/18 Classe E (11,1%).',
+          'Estudar apenas no pós-edital caso a universidade especifique WordPress (ex.: wp-config.php) ou Plone/Drupal.',
+        ],
+        subtopics: [
+          {
+            id: 'cms-arquitetura-config',
+            title: 'Configuração, Temas, Plugins e Segurança em CMS (WordPress / Drupal / Plone)',
+          },
+        ],
+      },
+      {
+        key: 'pcctae-e-bi-dw-nosql',
+        title: 'BI, Data Warehouse, OLAP e Bancos NoSQL / Big Data',
+        priority: 'P3',
+        recurrenceBadge: '13/39 provas · 6/18 E · 0/6 Sist.',
+        infoTitle: 'Recorrência — BI, DW e NoSQL',
+        infoItems: [
+          'Presente em 6/18 Classe E (33,3%), mais comum em editais de Analista de TI Geral do que nos específicos de Sistemas.',
+          'Modelagem dimensional (Star Schema / Snowflake), operações OLAP (Roll-up, Drill-down, Slice, Dice) e famílias NoSQL (Chave-Valor, Documento, Colunar, Grafo).',
+        ],
+        subtopics: [
+          {
+            id: 'dw-olap-etl',
+            title: 'Data Warehouse, Data Mart, ETL, Esquemas Estrela/Floco de Neve e Operações OLAP',
+          },
+          {
+            id: 'nosql-teorema-cap',
+            title: 'Bancos NoSQL (Documento/MongoDB, Chave-Valor/Redis, Colunar, Grafo) e Teorema CAP / BASE',
+          },
+        ],
+      },
       {
         key: 'pcctae-e-governanca-itil-cobit',
         title: 'Governança e Gestão de TI (ITIL, COBIT, Governança de Dados e IN 94/2022)',

@@ -1,10 +1,11 @@
-import { CheckCircle2, ChevronDown, Circle, Clock } from 'lucide-react';
+import { CheckCircle2, ChevronDown, Circle, Clock, Eye, EyeOff } from 'lucide-react';
 import { useMemo } from 'react';
 import {
   PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES,
   type PcctaeTopic,
 } from '../../data/pcctaeLevelESystemsPlan';
 import { normalizeSearchQuery } from '../../services/studyContentsService';
+import { useStudyContentsUiStore } from '../../stores/useStudyContentsUiStore';
 import type { StudyChecklistStatus } from '../../utils/studyChecklistStorage';
 import { InfoPopoverButton } from '../common/InfoPopoverButton';
 
@@ -82,6 +83,13 @@ export function PcctaeLevelESystemsTab({
   onToggleSubtopic,
   onToggleSection,
 }: PcctaeLevelESystemsTabProps) {
+  const ignoreEventualInProgress = useStudyContentsUiStore(
+    (state) => state.ignoreEventualInProgress
+  );
+  const setIgnoreEventualInProgress = useStudyContentsUiStore(
+    (state) => state.setIgnoreEventualInProgress
+  );
+
   const getTopicProgress = (topic: PcctaeTopic) => {
     const totalSubtopics = topic.subtopics.length;
     const completedSubtopics = topic.subtopics.filter((subtopic) =>
@@ -113,7 +121,12 @@ export function PcctaeLevelESystemsTab({
   };
 
   const overallSummary = useMemo(() => {
-    const allTopics = PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.flatMap(
+    const countedDisciplines = ignoreEventualInProgress
+      ? PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.filter(
+          (discipline) => discipline.id !== 'eventuais-governanca-basicas'
+        )
+      : PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES;
+    const allTopics = countedDisciplines.flatMap(
       (discipline) => discipline.topics
     );
     const total = allTopics.length;
@@ -122,7 +135,7 @@ export function PcctaeLevelESystemsTab({
     ).length;
     const percentage = total > 0 ? Math.round((completed / total) * 100) : 0;
     return { total, completed, percentage };
-  }, [checklist, subtopicChecklist]);
+  }, [checklist, subtopicChecklist, ignoreEventualInProgress]);
 
   const normalizedQuery = normalizeSearchQuery(searchQuery);
 
@@ -227,6 +240,40 @@ export function PcctaeLevelESystemsTab({
                       items={discipline.infoItems}
                       ariaLabel={`Ver recorrência de ${discipline.title}`}
                     />
+                    {discipline.id === 'eventuais-governanca-basicas' && (
+                      <button
+                        type="button"
+                        aria-pressed={ignoreEventualInProgress}
+                        aria-label={
+                          ignoreEventualInProgress
+                            ? 'Incluir Disciplinas Eventuais e Pós-Edital no cálculo de progresso'
+                            : 'Ignorar Disciplinas Eventuais e Pós-Edital no cálculo de progresso'
+                        }
+                        title={
+                          ignoreEventualInProgress
+                            ? 'Ignorada no cálculo de progresso (clique para incluir)'
+                            : 'Incluída no cálculo de progresso (clique para ignorar)'
+                        }
+                        onClick={(event) => {
+                          event.preventDefault();
+                          event.stopPropagation();
+                          setIgnoreEventualInProgress(
+                            !ignoreEventualInProgress
+                          );
+                        }}
+                        className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full transition-colors ${
+                          ignoreEventualInProgress
+                            ? 'bg-amber-100 text-amber-700 hover:bg-amber-200'
+                            : 'text-slate-400 hover:bg-slate-200/70 hover:text-slate-700'
+                        }`}
+                      >
+                        {ignoreEventualInProgress ? (
+                          <EyeOff className="h-3.5 w-3.5" />
+                        ) : (
+                          <Eye className="h-3.5 w-3.5" />
+                        )}
+                      </button>
+                    )}
                   </div>
                   <ChevronDown className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-open/disc:rotate-180" />
                 </summary>
