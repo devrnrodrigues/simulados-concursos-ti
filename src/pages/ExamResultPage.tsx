@@ -240,7 +240,16 @@ export function ExamResultPage() {
   const [confirmAction, setConfirmAction] = useState<
     'start' | 'restart' | 'resume' | null
   >(null);
-  const [showCorrectAnswers, setShowCorrectAnswers] = useState(false);
+  const [revealedQuestionKeys, setRevealedQuestionKeys] = useState<
+    Record<string, boolean>
+  >({});
+
+  const toggleRevealQuestion = (key: string) => {
+    setRevealedQuestionKeys((prev) => ({
+      ...prev,
+      [key]: !prev[key],
+    }));
+  };
 
   const persistedAttempt = examId ? readPersistedAttempt(examId) : null;
 
@@ -734,15 +743,9 @@ export function ExamResultPage() {
       {summary.totalObjective > 0 && (
         <section className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-3">
-              <h3 className="text-base font-semibold text-slate-900">
-                Revisão das Questões Objetivas ({summary.totalObjective})
-              </h3>
-              <ResultAnswerToggleButton
-                showCorrectAnswers={showCorrectAnswers}
-                onToggle={() => setShowCorrectAnswers((prev) => !prev)}
-              />
-            </div>
+            <h3 className="text-base font-semibold text-slate-900">
+              Revisão das Questões Objetivas ({summary.totalObjective})
+            </h3>
 
             <div className="flex flex-wrap gap-2 text-xs font-medium">
               {(
@@ -773,8 +776,13 @@ export function ExamResultPage() {
           <div className="space-y-4">
             {filteredQuestions.map(({ question, selectedOption, status }) => {
               const badge = STATUS_BADGE_MAP[status];
-              const shouldRevealAnswer =
-                showCorrectAnswers || status === 'correct';
+              const canRevealAnswer =
+                status !== 'correct' &&
+                status !== 'no_answer_key' &&
+                !question.isAnnulled &&
+                Boolean(question.correctOption);
+              const isRevealed = Boolean(revealedQuestionKeys[question.id]);
+              const shouldRevealAnswer = status === 'correct' || isRevealed;
               const sharedContext = question.sharedContextId
                 ? sharedContexts.find((ctx) => ctx.id === question.sharedContextId)
                 : undefined;
@@ -797,6 +805,12 @@ export function ExamResultPage() {
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2">
+                      {canRevealAnswer && (
+                        <ResultAnswerToggleButton
+                          showCorrectAnswers={isRevealed}
+                          onToggle={() => toggleRevealQuestion(question.id)}
+                        />
+                      )}
                       {shouldRevealAnswer &&
                         !question.isAnnulled &&
                         question.correctOption && (

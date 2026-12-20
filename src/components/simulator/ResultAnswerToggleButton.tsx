@@ -23,12 +23,12 @@ export function ResultAnswerToggleButton({
       {showCorrectAnswers ? (
         <>
           <EyeOff className="h-3.5 w-3.5" />
-          Ocultar alternativas certas
+          Ocultar alternativa certa
         </>
       ) : (
         <>
           <Eye className="h-3.5 w-3.5" />
-          Ver alternativas certas
+          Ver alternativa certa
         </>
       )}
     </button>
