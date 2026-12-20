@@ -2,6 +2,7 @@ import {
   AlertTriangle,
   ArrowRight,
   Calendar,
+  Check,
   CheckCircle2,
   ChevronDown,
   ClipboardCheck,
@@ -10,6 +11,7 @@ import {
   Filter,
   Loader2,
   PauseCircle,
+  Pencil,
   Play,
   RotateCcw,
   Search,
@@ -43,6 +45,7 @@ import {
 import { useExamCatalogStore } from '../stores/useExamCatalogStore';
 import { useSettingsStore } from '../stores/useSettingsStore';
 import {
+  type ExamEducationLevelFilter,
   type ReviewFilterOption,
   useSimulatorDraftStore,
 } from '../stores/useSimulatorDraftStore';
@@ -56,6 +59,7 @@ import {
   deleteCustomSimulatorPermanently,
   readCompletedCustomResults,
   readCustomSimulators,
+  renameCustomSimulator,
   saveCustomSimulator,
 } from '../utils/customSimulatorStorage';
 import { readCompletedExamResults } from '../utils/examResultsStorage';
@@ -64,6 +68,15 @@ interface QuestionAttemptHistory {
   hasAttempted: boolean;
   hasIncorrect: boolean;
 }
+
+const EDUCATION_LEVEL_FILTER_OPTIONS: Array<{
+  value: ExamEducationLevelFilter;
+  label: string;
+}> = [
+  { value: 'all', label: 'Todos' },
+  { value: 'Nível Superior', label: 'Nível Superior' },
+  { value: 'Nível Médio', label: 'Nível Médio' },
+];
 
 const REVIEW_FILTER_OPTIONS: Array<{
   value: ReviewFilterOption;
@@ -306,6 +319,7 @@ export function SimulatorPage() {
   const [hasLoadedBank, setHasLoadedBank] = useState(false);
   const {
     selectedExamIds: persistedSelectedExamIds,
+    educationLevel,
     filters,
     reviewFilter,
     title,
@@ -314,6 +328,7 @@ export function SimulatorPage() {
     topicCounts,
     durationInput: persistedDurationInput,
     setSelectedExamIds: setPersistedSelectedExamIds,
+    setEducationLevel,
     setFilters,
     setReviewFilter,
     setTitle,
@@ -338,12 +353,17 @@ export function SimulatorPage() {
 
   usePersistedScroll(!isLoadingCatalog && !isLoadingBank && questionPool.length > 0);
   const [isInsufficientModalOpen, setIsInsufficientModalOpen] = useState(false);
+  const [examSearchQuery, setExamSearchQuery] = useState('');
   const [topicSearchQuery, setTopicSearchQuery] = useState('');
   const [savedSimulators, setSavedSimulators] = useState<CustomSimulatorConfig[]>(
     () => readCustomSimulators()
   );
   const [simulatorToDelete, setSimulatorToDelete] =
     useState<CustomSimulatorConfig | null>(null);
+  const [editingSimulatorId, setEditingSimulatorId] = useState<string | null>(
+    null
+  );
+  const [editingTitle, setEditingTitle] = useState('');
   const [simulatorToRedo, setSimulatorToRedo] =
     useState<CustomSimulatorConfig | null>(null);
   const [pendingSimulatorConfirmation, setPendingSimulatorConfirmation] =
@@ -451,11 +471,37 @@ export function SimulatorPage() {
   ]);
 
   const matchingExams = useMemo(() => {
-    if (filters.boards.length === 0) {
-      return exams;
+    return exams.filter((exam) => {
+      if (filters.boards.length > 0 && !filters.boards.includes(exam.board)) {
+        return false;
+      }
+      if (
+        educationLevel !== 'all' &&
+        exam.educationLevel !== educationLevel
+      ) {
+        return false;
+      }
+      return true;
+    });
+  }, [exams, filters.boards, educationLevel]);
+
+  const normalizedExamSearch = normalizeSearchQuery(examSearchQuery);
+
+  const visibleExams = useMemo(() => {
+    if (!normalizedExamSearch) {
+      return matchingExams;
     }
-    return exams.filter((exam) => filters.boards.includes(exam.board));
-  }, [exams, filters.boards]);
+    return matchingExams.filter((exam) =>
+      normalizeSearchQuery(
+        [exam.title, exam.board, exam.institution, exam.role].join(' ')
+      ).includes(normalizedExamSearch)
+    );
+  }, [matchingExams, normalizedExamSearch]);
+
+  const visibleExamIdSet = useMemo(
+    () => new Set(visibleExams.map((exam) => exam.id)),
+    [visibleExams]
+  );
 
   const matchingExamIdSet = useMemo(
     () => new Set(matchingExams.map((exam) => exam.id)),
@@ -778,6 +824,26 @@ export function SimulatorPage() {
     setSimulatorToDelete(null);
   };
 
+  const handleStartRename = (sim: CustomSimulatorConfig) => {
+    setEditingSimulatorId(sim.id);
+    setEditingTitle(sim.title);
+  };
+
+  const handleCancelRename = () => {
+    setEditingSimulatorId(null);
+    setEditingTitle('');
+  };
+
+  const handleConfirmRename = (customId: string) => {
+    const trimmedTitle = editingTitle.trim();
+    if (!trimmedTitle) {
+      return;
+    }
+    renameCustomSimulator(customId, trimmedTitle);
+    setSavedSimulators(readCustomSimulators());
+    handleCancelRename();
+  };
+
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
 
@@ -890,8 +956,8 @@ export function SimulatorPage() {
           </span>
         </div>
 
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <label className="text-sm font-medium text-slate-800">
               Provas de origem
             </label>
@@ -901,7 +967,7 @@ export function SimulatorPage() {
                 onClick={() =>
                   setSelectedExamIds((prev) =>
                     Array.from(
-                      new Set([...prev, ...matchingExams.map((e) => e.id)])
+                      new Set([...prev, ...visibleExams.map((e) => e.id)])
                     )
                   )
                 }
@@ -913,7 +979,7 @@ export function SimulatorPage() {
                 type="button"
                 onClick={() =>
                   setSelectedExamIds((prev) =>
-                    prev.filter((id) => !matchingExamIdSet.has(id))
+                    prev.filter((id) => !visibleExamIdSet.has(id))
                   )
                 }
                 className="text-slate-500 hover:text-slate-700"
@@ -923,16 +989,50 @@ export function SimulatorPage() {
             </div>
           </div>
 
-          {matchingExams.length === 0 ? (
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <div className="relative flex-1">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+              <input
+                type="search"
+                value={examSearchQuery}
+                onChange={(event) => setExamSearchQuery(event.target.value)}
+                placeholder="Buscar"
+                className="w-full rounded-lg border border-slate-200 bg-slate-50/60 py-1.5 pl-8 pr-3 text-xs text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:ring-1 focus:ring-indigo-600 focus:outline-none"
+              />
+            </div>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              {EDUCATION_LEVEL_FILTER_OPTIONS.map((option) => {
+                const active = educationLevel === option.value;
+                return (
+                  <button
+                    key={option.value}
+                    type="button"
+                    onClick={() => setEducationLevel(option.value)}
+                    className={`rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-colors ${
+                      active
+                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700'
+                        : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {visibleExams.length === 0 ? (
             <p className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs text-slate-500">
               Nenhuma prova corresponde aos filtros selecionados.
             </p>
           ) : (
             <div className="max-h-[33rem] overflow-y-auto pr-1">
               <div className="grid auto-rows-fr grid-cols-1 gap-2 sm:grid-cols-2">
-                {matchingExams.map((exam) => {
+                {visibleExams.map((exam) => {
                   const isChecked = effectiveSelectedExamIds.includes(exam.id);
                   const examAvailableCount = examFilteredCounts[exam.id] ?? 0;
+                  const examYear = exam.noticeYear ?? exam.examYear;
                   return (
                     <label
                       key={exam.id}
@@ -957,10 +1057,17 @@ export function SimulatorPage() {
                           {exam.title}
                         </p>
                         <p className="text-xs text-slate-500">
-                          {exam.board} · {examAvailableCount}{' '}
-                          {examAvailableCount === 1
-                            ? 'questão disponível'
-                            : 'questões disponíveis'}
+                          {[
+                            exam.board,
+                            examYear ? String(examYear) : null,
+                            `${examAvailableCount} ${
+                              examAvailableCount === 1
+                                ? 'questão disponível'
+                                : 'questões disponíveis'
+                            }`,
+                          ]
+                            .filter(Boolean)
+                            .join(' · ')}
                         </p>
                       </div>
                     </label>
@@ -1465,9 +1572,60 @@ export function SimulatorPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <h4 className="font-semibold text-slate-900">
-                        {sim.title}
-                      </h4>
+                      {editingSimulatorId === sim.id ? (
+                        <div className="flex min-w-0 flex-1 items-center gap-1.5">
+                          <input
+                            type="text"
+                            value={editingTitle}
+                            onChange={(event) =>
+                              setEditingTitle(event.target.value)
+                            }
+                            onKeyDown={(event) => {
+                              if (event.key === 'Enter') {
+                                event.preventDefault();
+                                handleConfirmRename(sim.id);
+                              } else if (event.key === 'Escape') {
+                                handleCancelRename();
+                              }
+                            }}
+                            autoFocus
+                            aria-label="Novo nome do simulado"
+                            className="min-w-0 flex-1 rounded-lg border border-indigo-300 px-2.5 py-1 text-sm font-semibold text-slate-900 focus:border-indigo-600 focus:ring-1 focus:ring-indigo-600 focus:outline-none"
+                          />
+                          <button
+                            type="button"
+                            onClick={() => handleConfirmRename(sim.id)}
+                            disabled={!editingTitle.trim()}
+                            aria-label="Salvar nome do simulado"
+                            className="rounded-lg bg-indigo-600 p-1.5 text-white transition-colors hover:bg-indigo-700 disabled:opacity-50"
+                          >
+                            <Check className="h-3.5 w-3.5" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={handleCancelRename}
+                            aria-label="Cancelar edição do nome"
+                            className="rounded-lg border border-slate-200 bg-white p-1.5 text-slate-600 transition-colors hover:bg-slate-50"
+                          >
+                            <X className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="flex min-w-0 items-center gap-1.5">
+                          <h4 className="truncate font-semibold text-slate-900">
+                            {sim.title}
+                          </h4>
+                          <button
+                            type="button"
+                            onClick={() => handleStartRename(sim)}
+                            aria-label={`Renomear ${sim.title}`}
+                            title="Renomear simulado"
+                            className="shrink-0 rounded-md p-1 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700"
+                          >
+                            <Pencil className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
+                      )}
                       {status === 'completed' && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
                           <CheckCircle2 className="h-3.5 w-3.5" />
@@ -1499,8 +1657,16 @@ export function SimulatorPage() {
                       </span>
                       <span className="inline-flex items-center gap-1">
                         <FileText className="h-3.5 w-3.5" />
-                        {answeredCount}/{sim.questionRefs.length} respondidas
+                        {answeredCount}/{sim.questionRefs.length}
                       </span>
+                      {status === 'completed' &&
+                        latestCompleted?.accuracyPercentage !== null &&
+                        latestCompleted?.accuracyPercentage !== undefined && (
+                          <span className="inline-flex items-center gap-1">
+                            <CheckCircle2 className="h-3.5 w-3.5" />
+                            {latestCompleted.accuracyPercentage}%
+                          </span>
+                        )}
                       {status === 'paused' &&
                       attempt?.remainingMs !== null &&
                       attempt?.remainingMs !== undefined ? (
@@ -1520,16 +1686,14 @@ export function SimulatorPage() {
                   </div>
 
                   <div className="flex flex-wrap items-center justify-end gap-2 border-t border-slate-100 pt-3">
-                    {status !== 'completed' && (
-                      <button
-                        type="button"
-                        onClick={() => setSimulatorToDelete(sim)}
-                        className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-rose-700 transition-colors hover:text-rose-800"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                        Excluir
-                      </button>
-                    )}
+                    <button
+                      type="button"
+                      onClick={() => setSimulatorToDelete(sim)}
+                      className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold text-rose-700 transition-colors hover:text-rose-800"
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                      Excluir
+                    </button>
 
                     {status === 'completed' && (
                       <>
@@ -1542,9 +1706,6 @@ export function SimulatorPage() {
                           className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700 hover:bg-emerald-100"
                         >
                           Ver resultado
-                          {latestCompleted
-                            ? ` (Tentativa nº ${latestCompleted.attemptNumber})`
-                            : ''}
                           <ArrowRight className="h-3.5 w-3.5" />
                         </Link>
                         <button
