@@ -7,8 +7,11 @@ export type ReviewFilterOption =
   | 'correct'
   | 'annulled';
 
+export type ExamEducationLevelFilter = 'all' | 'Nível Superior' | 'Nível Médio';
+
 export interface SimulatorDraftSnapshot {
   selectedExamIds: string[] | null;
+  educationLevel: ExamEducationLevelFilter;
   filters: CustomSimulatorFilters;
   reviewFilter: ReviewFilterOption[];
   title: string;
@@ -32,6 +35,7 @@ const DEFAULT_REVIEW_FILTER: ReviewFilterOption[] = ['unanswered', 'incorrect'];
 
 const DEFAULT_DRAFT: SimulatorDraftSnapshot = {
   selectedExamIds: null,
+  educationLevel: 'all',
   filters: DEFAULT_FILTERS,
   reviewFilter: DEFAULT_REVIEW_FILTER,
   title: '',
@@ -59,6 +63,13 @@ function sanitizeReviewFilter(value: unknown): ReviewFilterOption[] {
       item === 'correct' ||
       item === 'annulled'
   );
+}
+
+function sanitizeEducationLevel(value: unknown): ExamEducationLevelFilter {
+  if (value === 'Nível Superior' || value === 'Nível Médio') {
+    return value;
+  }
+  return 'all';
 }
 
 function sanitizeFilters(value: unknown): CustomSimulatorFilters {
@@ -109,6 +120,7 @@ function readPersistedDraft(): SimulatorDraftSnapshot {
       selectedExamIds: Array.isArray(candidate.selectedExamIds)
         ? sanitizeStringArray(candidate.selectedExamIds)
         : null,
+      educationLevel: sanitizeEducationLevel(candidate.educationLevel),
       filters: sanitizeFilters(candidate.filters),
       reviewFilter: sanitizeReviewFilter(candidate.reviewFilter),
       title: typeof candidate.title === 'string' ? candidate.title : '',
@@ -149,6 +161,7 @@ type Updater<T> = T | ((prev: T) => T);
 
 interface SimulatorDraftState extends SimulatorDraftSnapshot {
   setSelectedExamIds: (updater: Updater<string[] | null>) => void;
+  setEducationLevel: (level: ExamEducationLevelFilter) => void;
   setFilters: (updater: Updater<CustomSimulatorFilters>) => void;
   setReviewFilter: (updater: Updater<ReviewFilterOption[]>) => void;
   setTitle: (title: string) => void;
@@ -161,6 +174,7 @@ interface SimulatorDraftState extends SimulatorDraftSnapshot {
 function extractDraft(state: SimulatorDraftState): SimulatorDraftSnapshot {
   return {
     selectedExamIds: state.selectedExamIds,
+    educationLevel: state.educationLevel,
     filters: state.filters,
     reviewFilter: state.reviewFilter,
     title: state.title,
@@ -187,6 +201,7 @@ export const useSimulatorDraftStore = create<SimulatorDraftState>((set, get) => 
       const next = typeof updater === 'function' ? updater(prev) : updater;
       update({ selectedExamIds: next });
     },
+    setEducationLevel: (educationLevel) => update({ educationLevel }),
     setFilters: (updater) => {
       const prev = get().filters;
       const next = typeof updater === 'function' ? updater(prev) : updater;

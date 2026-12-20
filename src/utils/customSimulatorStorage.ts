@@ -89,6 +89,38 @@ export function saveCustomSimulator(config: CustomSimulatorConfig): void {
   }
 }
 
+export function renameCustomSimulator(
+  customId: string,
+  newTitle: string
+): void {
+  const trimmedTitle = newTitle.trim();
+  if (!trimmedTitle) {
+    return;
+  }
+
+  try {
+    const simulators = readCustomSimulators();
+    const updatedSimulators = simulators.map((item) =>
+      item.id === customId ? { ...item, title: trimmedTitle } : item
+    );
+    window.localStorage.setItem(
+      CUSTOM_SIMULATORS_KEY,
+      JSON.stringify(updatedSimulators)
+    );
+
+    const results = readCompletedCustomResults();
+    const updatedResults = results.map((item) =>
+      item.customId === customId ? { ...item, title: trimmedTitle } : item
+    );
+    window.localStorage.setItem(
+      COMPLETED_CUSTOM_RESULTS_KEY,
+      JSON.stringify(updatedResults)
+    );
+  } catch {
+    return;
+  }
+}
+
 export function readCompletedCustomResults(): CompletedCustomResultRecord[] {
   try {
     const raw = window.localStorage.getItem(COMPLETED_CUSTOM_RESULTS_KEY);
