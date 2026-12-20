@@ -14,6 +14,7 @@ export interface StudyContentsUiSnapshot {
   compareLeftId: string;
   compareRightId: string;
   expandedSections: Record<string, boolean>;
+  ignoreEventualInProgress: boolean;
 }
 
 const STUDY_CONTENTS_UI_STORAGE_KEY = 'simulados-ti:study-contents-ui';
@@ -26,6 +27,7 @@ const DEFAULT_STUDY_CONTENTS_UI: StudyContentsUiSnapshot = {
   compareLeftId: '',
   compareRightId: 'pre_edital',
   expandedSections: {},
+  ignoreEventualInProgress: false,
 };
 
 function sanitizeTab(value: unknown): StudyContentsTab {
@@ -94,6 +96,10 @@ function readPersistedStudyContentsUi(): StudyContentsUiSnapshot {
           ? candidate.compareRightId
           : DEFAULT_STUDY_CONTENTS_UI.compareRightId,
       expandedSections: sanitizeExpandedSections(candidate.expandedSections),
+      ignoreEventualInProgress:
+        typeof candidate.ignoreEventualInProgress === 'boolean'
+          ? candidate.ignoreEventualInProgress
+          : DEFAULT_STUDY_CONTENTS_UI.ignoreEventualInProgress,
     };
   } catch {
     return { ...DEFAULT_STUDY_CONTENTS_UI };
@@ -123,6 +129,7 @@ interface StudyContentsUiState extends StudyContentsUiSnapshot {
   setCompareLeftId: (compareLeftId: string) => void;
   setCompareRightId: (compareRightId: string) => void;
   setExpandedSection: (key: string, isOpen: boolean) => void;
+  setIgnoreEventualInProgress: (ignoreEventualInProgress: boolean) => void;
 }
 
 function extractSnapshot(
@@ -136,6 +143,7 @@ function extractSnapshot(
     compareLeftId: state.compareLeftId,
     compareRightId: state.compareRightId,
     expandedSections: state.expandedSections,
+    ignoreEventualInProgress: state.ignoreEventualInProgress,
   };
 }
 
@@ -169,6 +177,8 @@ export const useStudyContentsUiStore = create<StudyContentsUiState>(
           },
         });
       },
+      setIgnoreEventualInProgress: (ignoreEventualInProgress) =>
+        update({ ignoreEventualInProgress }),
     };
   }
 );
