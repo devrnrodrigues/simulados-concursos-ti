@@ -14,8 +14,14 @@ interface InfoPopoverAction {
   download?: string;
 }
 
+interface InfoPopoverTitleBadge {
+  label: string;
+  className?: string;
+}
+
 interface InfoPopoverButtonProps {
   title?: string;
+  titleBadge?: InfoPopoverTitleBadge;
   badge?: string;
   items: Array<string | null | undefined>;
   ariaLabel?: string;
@@ -36,6 +42,7 @@ const DESKTOP_POPOVER_WIDTH = 320;
 
 export function InfoPopoverButton({
   title = 'Referência no edital',
+  titleBadge,
   badge,
   items,
   ariaLabel = 'Ver referência no edital',
@@ -203,9 +210,21 @@ export function InfoPopoverButton({
               >
                 <div className="flex items-start justify-between gap-3 border-b border-slate-100 pb-2.5">
                   <div className="min-w-0 flex-1 space-y-1">
-                    <p className="text-sm font-semibold text-slate-800">
-                      {title}
-                    </p>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <p className="text-sm font-semibold text-slate-800">
+                        {title}
+                      </p>
+                      {titleBadge && (
+                        <span
+                          className={`inline-block rounded-md border px-2 py-0.5 text-[11px] font-medium ${
+                            titleBadge.className ??
+                            'border-slate-200 bg-slate-100 text-slate-600'
+                          }`}
+                        >
+                          {titleBadge.label}
+                        </span>
+                      )}
+                    </div>
                     {badge && (
                       <span className="inline-block rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
                         {badge}
@@ -259,17 +278,35 @@ export function InfoPopoverButton({
               }}
               className="fixed z-50 w-80 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-lg border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600 shadow-lg"
             >
-              {badge ? (
+              {badge || titleBadge ? (
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
-                  <p className="font-semibold text-slate-800">{title}</p>
-                  <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-                    {badge}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <p className="font-semibold text-slate-800">{title}</p>
+                    {titleBadge && (
+                      <span
+                        className={`rounded-md border px-1.5 py-0.5 text-[10px] font-medium ${
+                          titleBadge.className ??
+                          'border-slate-200 bg-slate-100 text-slate-600'
+                        }`}
+                      >
+                        {titleBadge.label}
+                      </span>
+                    )}
+                  </div>
+                  {badge && (
+                    <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                      {badge}
+                    </span>
+                  )}
                 </div>
               ) : (
                 <p className="font-semibold text-slate-800">{title}</p>
               )}
-              <div className={badge ? 'mt-2 space-y-1' : 'mt-1 space-y-1'}>
+              <div
+                className={
+                  badge || titleBadge ? 'mt-2 space-y-1' : 'mt-1 space-y-1'
+                }
+              >
                 {visibleItems.map((item) => (
                   <p key={item}>{item}</p>
                 ))}

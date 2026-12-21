@@ -3,6 +3,7 @@ import { useMemo } from 'react';
 import {
   PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES,
   type PcctaeTopic,
+  type StudyPriorityTier,
 } from '../../data/pcctaeLevelESystemsPlan';
 import { normalizeSearchQuery } from '../../services/studyContentsService';
 import { useStudyContentsUiStore } from '../../stores/useStudyContentsUiStore';
@@ -39,6 +40,28 @@ const CHECKLIST_STATUS_STYLE: Record<
     label: 'Concluído',
     className:
       'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100',
+  },
+};
+
+const PRIORITY_BADGE_STYLE: Record<
+  StudyPriorityTier,
+  { label: string; className: string }
+> = {
+  P1: {
+    label: 'Muito alta',
+    className: 'border-rose-200 bg-rose-50 text-rose-700',
+  },
+  P2: {
+    label: 'Alta',
+    className: 'border-amber-200 bg-amber-50 text-amber-700',
+  },
+  P3: {
+    label: 'Média',
+    className: 'border-sky-200 bg-sky-50 text-sky-700',
+  },
+  P4: {
+    label: 'Baixa',
+    className: 'border-slate-200 bg-slate-100 text-slate-600',
   },
 };
 
@@ -351,6 +374,7 @@ export function PcctaeLevelESystemsTab({
                           <InfoPopoverButton
                             align="right"
                             title={topic.infoTitle}
+                            titleBadge={PRIORITY_BADGE_STYLE[topic.priority]}
                             badge={topic.recurrenceBadge}
                             items={topic.infoItems}
                             ariaLabel={`Ver recorrência de ${topic.title}`}
