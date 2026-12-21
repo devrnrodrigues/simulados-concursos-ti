@@ -79,8 +79,8 @@ export function InfoPopoverButton({
         <div
           role="dialog"
           aria-label={title}
-          className={`absolute top-full z-20 mt-1.5 w-72 max-w-[calc(100vw-2rem)] rounded-lg border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600 shadow-lg sm:w-80 ${
-            align === 'right' ? 'right-0' : 'left-0'
+          className={`fixed inset-x-4 z-20 mt-2 rounded-lg border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600 shadow-lg sm:absolute sm:inset-x-auto sm:top-full sm:mt-1.5 sm:w-80 sm:max-w-[calc(100vw-2rem)] ${
+            align === 'right' ? 'sm:right-0' : 'sm:left-0'
           }`}
         >
           {badge ? (
