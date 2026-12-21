@@ -1,5 +1,12 @@
-import { Info } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { Info, X } from 'lucide-react';
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from 'react';
+import { createPortal } from 'react-dom';
 
 interface InfoPopoverButtonProps {
   title?: string;
@@ -9,6 +16,17 @@ interface InfoPopoverButtonProps {
   align?: 'left' | 'right';
 }
 
+interface PopoverCoords {
+  top: number;
+  left: number;
+  maxHeight: number;
+}
+
+const MOBILE_MEDIA_QUERY = '(max-width: 639px)';
+const VIEWPORT_PADDING = 16;
+const POPOVER_GAP = 6;
+const DESKTOP_POPOVER_WIDTH = 320;
+
 export function InfoPopoverButton({
   title = 'Referência no edital',
   badge,
@@ -17,24 +35,91 @@ export function InfoPopoverButton({
   align = 'left',
 }: InfoPopoverButtonProps) {
   const [isOpen, setIsOpen] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined'
+      ? window.matchMedia(MOBILE_MEDIA_QUERY).matches
+      : false
+  );
+  const [coords, setCoords] = useState<PopoverCoords | null>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const popoverRef = useRef<HTMLDivElement>(null);
 
   const visibleItems = items
     .map((item) => item?.trim())
     .filter((item): item is string => Boolean(item));
 
   useEffect(() => {
+    const mediaQuery = window.matchMedia(MOBILE_MEDIA_QUERY);
+    const handleChange = (event: MediaQueryListEvent) => {
+      setIsMobile(event.matches);
+    };
+    setIsMobile(mediaQuery.matches);
+    mediaQuery.addEventListener('change', handleChange);
+    return () => mediaQuery.removeEventListener('change', handleChange);
+  }, []);
+
+  const updatePosition = useCallback(() => {
+    const button = buttonRef.current;
+    if (!button || isMobile) {
+      return;
+    }
+
+    const rect = button.getBoundingClientRect();
+    const viewportWidth = window.innerWidth;
+    const viewportHeight = window.innerHeight;
+    const popoverWidth = Math.min(
+      DESKTOP_POPOVER_WIDTH,
+      viewportWidth - VIEWPORT_PADDING * 2
+    );
+
+    const rawLeft =
+      align === 'right' ? rect.right - popoverWidth : rect.left;
+    const left = Math.max(
+      VIEWPORT_PADDING,
+      Math.min(rawLeft, viewportWidth - popoverWidth - VIEWPORT_PADDING)
+    );
+
+    const measuredHeight = popoverRef.current?.offsetHeight ?? 180;
+    const spaceBelow = viewportHeight - rect.bottom - POPOVER_GAP - VIEWPORT_PADDING;
+    const spaceAbove = rect.top - POPOVER_GAP - VIEWPORT_PADDING;
+
+    let top = rect.bottom + POPOVER_GAP;
+    let maxHeight = Math.max(120, spaceBelow);
+
+    if (spaceBelow < measuredHeight && spaceAbove > spaceBelow) {
+      maxHeight = Math.max(120, spaceAbove);
+      const renderedHeight = Math.min(measuredHeight, maxHeight);
+      top = Math.max(VIEWPORT_PADDING, rect.top - POPOVER_GAP - renderedHeight);
+    }
+
+    setCoords({ top, left, maxHeight });
+  }, [align, isMobile]);
+
+  useLayoutEffect(() => {
+    if (!isOpen || isMobile) {
+      setCoords(null);
+      return;
+    }
+
+    updatePosition();
+    const rafId = window.requestAnimationFrame(updatePosition);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [isOpen, isMobile, updatePosition]);
+
+  useEffect(() => {
     if (!isOpen) {
       return;
     }
 
-    const handleMouseDown = (event: MouseEvent) => {
+    const handlePointerDown = (event: PointerEvent) => {
+      const target = event.target as Node;
       if (
-        containerRef.current &&
-        !containerRef.current.contains(event.target as Node)
+        buttonRef.current?.contains(target) ||
+        popoverRef.current?.contains(target)
       ) {
-        setIsOpen(false);
+        return;
       }
+      setIsOpen(false);
     };
 
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -43,30 +128,42 @@ export function InfoPopoverButton({
       }
     };
 
-    document.addEventListener('mousedown', handleMouseDown);
-    document.addEventListener('keydown', handleKeyDown);
-    return () => {
-      document.removeEventListener('mousedown', handleMouseDown);
-      document.removeEventListener('keydown', handleKeyDown);
+    const handleScrollOrResize = () => {
+      if (!isMobile) {
+        updatePosition();
+      }
     };
-  }, [isOpen]);
+
+    document.addEventListener('pointerdown', handlePointerDown);
+    document.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('scroll', handleScrollOrResize, true);
+    window.addEventListener('resize', handleScrollOrResize);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      document.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('scroll', handleScrollOrResize, true);
+      window.removeEventListener('resize', handleScrollOrResize);
+    };
+  }, [isOpen, isMobile, updatePosition]);
 
   if (visibleItems.length === 0) {
     return null;
   }
 
   return (
-    <div ref={containerRef} className="relative inline-flex items-center">
+    <div className="relative inline-flex shrink-0 items-center">
       <button
+        ref={buttonRef}
         type="button"
         onClick={(event) => {
+          event.preventDefault();
           event.stopPropagation();
           setIsOpen((previous) => !previous);
         }}
         aria-expanded={isOpen}
         aria-label={ariaLabel}
         title={ariaLabel}
-        className={`inline-flex h-6 w-6 cursor-pointer items-center justify-center rounded-full transition-colors ${
+        className={`inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-full transition-colors sm:h-6 sm:w-6 ${
           isOpen
             ? 'bg-indigo-50 text-indigo-600'
             : 'text-slate-400 hover:bg-slate-100 hover:text-slate-600'
@@ -75,31 +172,91 @@ export function InfoPopoverButton({
         <Info className="h-4 w-4" />
       </button>
 
-      {isOpen && (
-        <div
-          role="dialog"
-          aria-label={title}
-          className={`fixed inset-x-4 z-20 mt-2 rounded-lg border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600 shadow-lg sm:absolute sm:inset-x-auto sm:top-full sm:mt-1.5 sm:w-80 sm:max-w-[calc(100vw-2rem)] ${
-            align === 'right' ? 'sm:right-0' : 'sm:left-0'
-          }`}
-        >
-          {badge ? (
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
-              <p className="font-semibold text-slate-800">{title}</p>
-              <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-                {badge}
-              </span>
+      {isOpen &&
+        typeof document !== 'undefined' &&
+        createPortal(
+          isMobile ? (
+            <div
+              className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-[1px]"
+              onClick={(event) => {
+                event.preventDefault();
+                event.stopPropagation();
+                setIsOpen(false);
+              }}
+              onPointerDown={(event) => event.stopPropagation()}
+            >
+              <div
+                ref={popoverRef}
+                role="dialog"
+                aria-modal="true"
+                aria-label={title}
+                onClick={(event) => event.stopPropagation()}
+                className="w-full max-w-sm rounded-xl border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-600 shadow-xl"
+              >
+                <div className="flex items-start justify-between gap-3 border-b border-slate-100 pb-2.5">
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <p className="text-sm font-semibold text-slate-800">
+                      {title}
+                    </p>
+                    {badge && (
+                      <span className="inline-block rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                        {badge}
+                      </span>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={(event) => {
+                      event.preventDefault();
+                      event.stopPropagation();
+                      setIsOpen(false);
+                    }}
+                    aria-label="Fechar informações"
+                    className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600"
+                  >
+                    <X className="h-4 w-4" />
+                  </button>
+                </div>
+                <div className="mt-3 max-h-[60vh] space-y-1.5 overflow-y-auto text-sm leading-relaxed text-slate-600">
+                  {visibleItems.map((item) => (
+                    <p key={item}>{item}</p>
+                  ))}
+                </div>
+              </div>
             </div>
           ) : (
-            <p className="font-semibold text-slate-800">{title}</p>
-          )}
-          <div className={badge ? 'mt-2 space-y-1' : 'mt-1 space-y-1'}>
-            {visibleItems.map((item) => (
-              <p key={item}>{item}</p>
-            ))}
-          </div>
-        </div>
-      )}
+            <div
+              ref={popoverRef}
+              role="dialog"
+              aria-label={title}
+              onClick={(event) => event.stopPropagation()}
+              style={{
+                top: coords?.top ?? -9999,
+                left: coords?.left ?? -9999,
+                maxHeight: coords?.maxHeight,
+                visibility: coords ? 'visible' : 'hidden',
+              }}
+              className="fixed z-50 w-80 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-lg border border-slate-200 bg-white p-3 text-xs leading-relaxed text-slate-600 shadow-lg"
+            >
+              {badge ? (
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+                  <p className="font-semibold text-slate-800">{title}</p>
+                  <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                    {badge}
+                  </span>
+                </div>
+              ) : (
+                <p className="font-semibold text-slate-800">{title}</p>
+              )}
+              <div className={badge ? 'mt-2 space-y-1' : 'mt-1 space-y-1'}>
+                {visibleItems.map((item) => (
+                  <p key={item}>{item}</p>
+                ))}
+              </div>
+            </div>
+          ),
+          document.body
+        )}
     </div>
   );
 }
