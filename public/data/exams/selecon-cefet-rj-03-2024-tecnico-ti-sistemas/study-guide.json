@@ -125,18 +125,44 @@
             },
             {
               "id": "ce-5",
-              "title": "Desenvolvimento back-end e front-end",
+              "title": "Desenvolvimento back-end (PHP, Python e Django 4)",
               "subtopics": [
-                "Desenvolvimento back-end: PHP, Python e Framework Django 4.",
-                "Desenvolvimento front-end: usabilidade, acessibilidade, requisições cliente-servidor com HTTP, HTML, CSS, JavaScript/jQuery."
+                "PHP, Python e Framework Django 4."
               ]
             },
             {
               "id": "ce-6",
-              "title": "Sistemas operacionais e CMS",
+              "title": "Desenvolvimento front-end (HTML, CSS e HTTP)",
               "subtopics": [
-                "Sistemas Operacionais: instalação de programas em ambientes Linux e Windows; comandos Bash; configuração de servidor Web.",
-                "Sistema de Gerenciamento de Conteúdo (CMS): Joomla e WordPress."
+                "Requisições cliente-servidor com HTTP, HTML e CSS."
+              ]
+            },
+            {
+              "id": "ce-7",
+              "title": "JavaScript e jQuery",
+              "subtopics": [
+                "JavaScript/jQuery."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "Usabilidade e acessibilidade",
+              "subtopics": [
+                "Usabilidade e acessibilidade em aplicações front-end."
+              ]
+            },
+            {
+              "id": "ce-9",
+              "title": "Sistemas Operacionais",
+              "subtopics": [
+                "Instalação de programas em ambientes Linux e Windows; comandos Bash; configuração de servidor Web."
+              ]
+            },
+            {
+              "id": "ce-10",
+              "title": "Sistema de Gerenciamento de Conteúdo (CMS)",
+              "subtopics": [
+                "Joomla e WordPress."
               ]
             }
           ]
