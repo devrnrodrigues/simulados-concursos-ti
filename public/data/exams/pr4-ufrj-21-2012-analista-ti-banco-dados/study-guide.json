@@ -1,0 +1,90 @@
+{
+  "examId": "pr4-ufrj-21-2012-analista-ti-banco-dados",
+  "roleCode": "03",
+  "notice": "21/2012",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 7",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão e interpretação de texto. Adequação vocabular. Linguagem figurada."
+            },
+            {
+              "id": "lp-2",
+              "title": "Redação de frases. Reescritura de frases. Redação oficial: características e especificidades."
+            },
+            {
+              "id": "lp-3",
+              "title": "Ortografia oficial. Acentuação gráfica. Pontuação."
+            },
+            {
+              "id": "lp-4",
+              "title": "Flexão nominal e verbal. Pronomes: emprego, forma de tratamento e colocação."
+            },
+            {
+              "id": "lp-5",
+              "title": "Emprego de tempos e modos verbais. Regência nominal e verbal. Concordância nominal e verbal. Ocorrência de crase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regime-juridico",
+      "discipline": "Lei nº 8.112/1990 (RJU)",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 7",
+      "groups": [
+        {
+          "id": "rju-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "rju-1",
+              "title": "Lei nº 8.112/1990: Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 8",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "Conceitos básicos de Banco de Dados: esquema, campos, registros, índices, relacionamentos, transação, triggers, stored procedures, tipos de bancos de dados, modelo conceitual, modelo entidade x relacionamento, mapeamento do modelo entidade-relacionamento para o modelo objeto relacional."
+            },
+            {
+              "id": "esp-2",
+              "title": "Normalização de dados: conceitos, primeira, segunda e terceira formas normais. DML: Linguagem de manipulação de Dados. DDL: Linguagem de Definição de Dados. Banco de dados distribuídos. Administração de Dados: conceitos e técnicas."
+            },
+            {
+              "id": "esp-3",
+              "title": "Sistemas de apoio à decisão: Princípios e técnicas de modelagem dimensional (Star Schema, Snow Flake), arquitetura OLAP, ETL, Data Mining, Data Warehouse. Business Intelligence: Conceitos, princípios e processos."
+            },
+            {
+              "id": "esp-4",
+              "title": "Administração de Banco de Dados Relacionais: Projeto e implantação de SGBDs relacionais. Administração de usuários e perfis de acesso. Controle de proteção, integridade, concorrência e bloqueio de transações. Backup e restauração de dados. Tolerância de falhas e continuidade de operação. Monitoração e otimização de desempenho."
+            },
+            {
+              "id": "esp-5",
+              "title": "SQL Server: fundamentos, instalação, administração e configuração. MySQL: fundamentos, instalação, administração e configuração. PostgreSQL: fundamentos, instalação, administração e configuração."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

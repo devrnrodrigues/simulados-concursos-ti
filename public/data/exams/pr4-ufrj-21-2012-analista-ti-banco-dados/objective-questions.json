@@ -1,0 +1,1226 @@
+{
+  "examId": "pr4-ufrj-21-2012-analista-ti-banco-dados",
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO - PAZ GLOBAL IMPOSSÍVEL (Umberto Eco)",
+      "text": "Perto do final de dezembro, a Academia Universal das Culturas discutiu em Paris o tema de como se pode imaginar a paz nos dias de hoje. Não definir ou desejar, mas imaginar. Logo, a paz parece ainda ser não apenas uma meta distante, mas um objeto desconhecido. Os teólogos a definiram como a \"tranquillita ordinis\".\n\nA tranquilidade de que ordem? Somos todos vítimas de um mito original: havia uma condição edênica, depois essa tranquilidade foi violada pelo primeiro ato de violência. Mas Heráclito nos preveniu de que \"a luta é a regra do mundo, e a guerra é geradora comum e senhora de todas as coisas\". No início houve a guerra, e a evolução implica uma luta pela vida.\n\nAs grandes pazes que conhecemos na História, como a paz romana, ou, em nosso tempo, a paz americana (mas também já houve paz soviética, paz otomana, paz chinesa), foram resultados de uma conquista e uma pressão militar contínua através das quais se mantinha uma certa ordem e se reduzia o grau de conflitos no centro, à custa de algumas tantas pequenas, porém sangrentas, guerras periféricas. A coisa pode agradar a quem está no olho do furacão, mas quem está na periferia sofre a violência que serve para conservar o equilíbrio do sistema. \"Nossa\" paz se obtém sempre ao preço da guerra que sofrem os outros.\n\nIsso deveria nos levar a uma conclusão cínica, porém realista: se queres a paz (para ti), prepara a guerra (contra os outros). Entretanto, nas últimas décadas, a guerra se transformou em algo tão complexo que não costuma mais chegar ao fim com uma situação de paz, nem que seja apenas provisória. Ao longo dos séculos, a finalidade da guerra tem sido a de derrotar o inimigo em seu próprio território, mantendo-o no desconhecimento quanto a nossos movimentos para poder pegá-lo de surpresa, conseguindo forte solidariedade na frente interna. Hoje, depois das guerras do Golfo e de Kosovo, temos visto não apenas jornalistas ocidentais falando das cidades inimigas bombardeadas, como também os representantes dos países adversários expressando-se livremente em nossas telas de televisão. Os meios de comunicação informavam ao inimigo sobre as posições e os movimentos dos \"nossos\", como se Mata Hari tivesse se transformado em diretora da televisão local. Os chamados do inimigo dentro de nossa própria casa e a prova visual insuportável da destruição provocada pela guerra levaram a que se dissesse que não se deveriam assassinar os inimigos (ou mostrar que eram assassinados por engano), e, por outro lado, parecia insustentável a idéia de que um dos nossos pudesse morrer. Dá para se fazer uma guerra nessas condições?\n\nAs coisas ficaram ainda piores depois de 11 de setembro. O inimigo está em nossa casa, mas agora os meios de comunicação não podem mais monitorá-lo, porque ele está na clandestinidade. Cada ato terrorista vem ampliado pelos meios de comunicação, que, desse modo, fazem o jogo do adversário. Vão tirar de Saddam as armas que o Ocidente lhe ofereceu e que, talvez, ainda lhe esteja fornecendo, mas o verdadeiro inimigo nem sequer precisa mais de armas e tecnologias próprias: usa as daquele que quer destruir.",
+      "questionNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
+        11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A discussão sobre a paz referida no primeiro parágrafo do texto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apresenta a paz como algo bastante próximo da sociedade humana;" },
+        { "letter": "B", "text": "indica ser a paz uma criação da mente humana, não uma realidade;" },
+        { "letter": "C", "text": "refere-se à paz como um ideal a ser atingido pelo homem;" },
+        { "letter": "D", "text": "mostra a paz como um bem teológico, mas não humano;" },
+        { "letter": "E", "text": "demonstra que a paz não pode sequer ser imaginada pelo homem." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No texto há elementos chamados dêiticos, cujo significado é dado ao leitor pelo conhecimento da situação em que esse texto é produzido: assim, \"perto do final de dezembro\" só tem seu significado claramente estabelecido se o leitor souber em que ano o texto foi produzido. O mesmo ocorre em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Ao longo dos séculos, a finalidade da guerra tem sido a de derrotar o inimigo\";" },
+        { "letter": "B", "text": "\"...havia uma condição edênica, depois essa tranquilidade foi violada pelo primeiro ato de violência\";" },
+        { "letter": "C", "text": "\"a luta é a regra do mundo, e a guerra é a geradora comum e senhora de todas as coisas\";" },
+        { "letter": "D", "text": "\"No início houve a guerra, e a evolução implica uma luta pela vida\";" },
+        { "letter": "E", "text": "\"...a Academia Universal das Culturas discutiu em Paris o tema de como se pode imaginar a paz nos dias de hoje\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Considerando a frase adaptada do texto \"A Academia discutiu em Paris o tema de como se pode imaginar a paz nos dias de hoje\"; a forma de reescrevê-la que altera o seu sentido original é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "foi discutido em Paris o tema de como se pode imaginar a paz nos dias de hoje;" },
+        { "letter": "B", "text": "o tema de como se pode imaginar a paz nos dias de hoje foi discutido em Paris;" },
+        { "letter": "C", "text": "a Academia discutiu, nos dias de hoje, como se pode imaginar a paz;" },
+        { "letter": "D", "text": "a Academia discutiu em Paris de como pode ser imaginada a paz nos dias de hoje;" },
+        { "letter": "E", "text": "como pode ser imaginada a paz nos dias de hoje foi o tema discutido em Paris pela Academia." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Logo, a paz parece ainda não ser uma meta distante, mas um objeto desconhecido\"; assinale a frase correta sobre os componentes desse segmento do primeiro parágrafo do texto:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os termos \"meta distante\" e \"objeto desconhecido\" indicam características da paz que se somam;" },
+        { "letter": "B", "text": "o emprego da forma verbal \"parece\" mostra um ponto de vista firmemente estabelecido pela Academia;" },
+        { "letter": "C", "text": "o vocábulo \"ainda\" indica uma esperança do autor do texto a respeito da possibilidade da paz;" },
+        { "letter": "D", "text": "o vocábulo \"logo\" introduz uma conclusão retirada das informações anteriormente fornecidas;" },
+        { "letter": "E", "text": "a utilização do vocábulo \"meta\" indica que a discussão da Academia pretendia alcançar determinados objetivos." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O texto utiliza sinais gráficos para expressar o que deseja. A alternativa em que os sinais gráficos destacados estão adequadamente explicados é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "grafia em itálico e entre aspas em \"tranquillita ordinis\" para marcar o emprego de estrangeirismo;" },
+        { "letter": "B", "text": "emprego de aspas em \"a luta é a regra do mundo, e a guerra é geradora de todas as coisas\" para indicar que as palavras merecem atenção especial;" },
+        { "letter": "C", "text": "uso de parênteses em \"(mas também já houve paz soviética, paz otomana, paz chinesa)\" para retificar uma informação dada anteriormente;" },
+        { "letter": "D", "text": "emprego de parênteses em \"se queres a paz (para ti), prepara a guerra (contra os outros)\" para desfazer ambiguidades;" },
+        { "letter": "E", "text": "emprego de aspas em \"nossos\" (quarto parágrafo) para indicar uma ironia." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Somos todos vítimas de um mito original\". Nesse segmento do texto temos o que se chama de \"silepse de pessoa\", marcada pelo seguinte traço:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o vocábulo \"vítimas\" é empregado como masculina e não como feminina;" },
+        { "letter": "B", "text": "a concordância da forma verbal (somos) não está de acordo com o sujeito (vítimas);" },
+        { "letter": "C", "text": "a concordância nominal entre \"todos\" e \"vítimas\" não é gramaticalmente correta;" },
+        { "letter": "D", "text": "a forma verbal \"somos\" deveria ser empregada no passado e não no presente;" },
+        { "letter": "E", "text": "o autor se inclui entre as vítimas do mito original citado." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Somos todos vítimas de um mito original: havia uma condição edênica, depois essa tranquilidade foi violada pelo primeiro ato de violência\". Nesse segmento do texto há uma referência explícita:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ao mito do paraíso bíblico;" },
+        { "letter": "B", "text": "ao descobrimento do Brasil;" },
+        { "letter": "C", "text": "à criação do homem;" },
+        { "letter": "D", "text": "às guerras mitológicas entre deuses e homens;" },
+        { "letter": "E", "text": "aos conflitos naturais entre o céu e a terra." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Mas Heráclito nos preveniu de que 'a luta é a regra do mundo, e a guerra é a geradora comum e senhora de todas as coisas'\". O pensamento abaixo que repete a visão de Heráclito sobre a guerra é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Em meio às armas, as leis calam\". (Cícero)" },
+        { "letter": "B", "text": "\"É sábio experimentar todos os caminhos antes de chegar às armas\". (Terêncio)" },
+        { "letter": "C", "text": "\"Uma vez declarada a guerra, é impossível deter os poetas. A rima ainda é o melhor tambor\". (Giraudoux)" },
+        { "letter": "D", "text": "\"Enquanto o homem for um animal, viverá por meio de luta e à custa dos outros, temerá e odiará o próximo; a vida, portanto, é guerra\". (H. Hesse)" },
+        { "letter": "E", "text": "\"Quanto mais fortes somos, menos provável é a guerra\". (Bismarck)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O segmento do texto que mostra o valor semântico do vocábulo destacado de forma correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"...não costuma mais chegar ao fim com uma situação de paz...\" / comparação;" },
+        { "letter": "B", "text": "\"Isso deveria nos levar a uma conclusão cínica, porém, realista...\" / retificação;" },
+        { "letter": "C", "text": "\"As grandes pazes que conhecemos na História, como a paz romana\" / exemplificação;" },
+        { "letter": "D", "text": "\"O inimigo está em nossa casa, mas agora os meios de comunicação não podem mais monitorá-lo...\" / adição;" },
+        { "letter": "E", "text": "\"...mas também já houve paz soviética, paz otomana, paz chinesa...\" / concessão." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Entretanto, nas últimas décadas, a guerra se transformou em algo tão complexo, que não costuma mais chegar ao fim com uma situação de paz...\". A oração sublinhada (\"que não costuma mais chegar ao fim com uma situação de paz\") tem valor de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consequência;" },
+        { "letter": "B", "text": "causa;" },
+        { "letter": "C", "text": "comparação;" },
+        { "letter": "D", "text": "condição;" },
+        { "letter": "E", "text": "modo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Isso deveria nos levar a uma conclusão cínica, porém realista: se queres a paz (para ti), prepara a guerra (contra os outros)\". Tal situação pode ser designada de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "metafórica;" },
+        { "letter": "B", "text": "paradoxal;" },
+        { "letter": "C", "text": "sinestésica;" },
+        { "letter": "D", "text": "metonímica;" },
+        { "letter": "E", "text": "alegórica." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"...como se Mata Hari tivesse se transformado em diretora da televisão local\". Com essa referência a uma famosa espiã da Segunda Guerra Mundial, o autor quer dizer que os atuais meios de comunicação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "atuam como informantes do inimigo;" },
+        { "letter": "B", "text": "funcionam como espiões favoráveis a seus países;" },
+        { "letter": "C", "text": "denunciam as crueldades da guerra moderna;" },
+        { "letter": "D", "text": "informam o público sobre detalhes ocultos da guerra;" },
+        { "letter": "E", "text": "demonstram a fragilidade das informações secretas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Dá para se fazer uma guerra nessas condições?\" A marca da guerra moderna que mais acentuadamente provocou a reação do autor do texto, contida na frase destacada, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"mostrar que eram assassinados apenas por engano\";" },
+        { "letter": "B", "text": "\"Os chamados do inimigo dentro de nossa própria casa\";" },
+        { "letter": "C", "text": "\"a prova visual insuportável da destruição\";" },
+        { "letter": "D", "text": "\"não se deveriam assassinar os inimigos\";" },
+        { "letter": "E", "text": "\"parecia insustentável a idéia de que um dos nossos pudesse morrer\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Cada ato terrorista vem ampliado pelos meios de comunicação, que, desse modo, fazem o jogo do adversário\". Os meios de comunicação fazem o jogo do adversário porque:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "demonstram que a coragem leva ao triunfo de algumas idéias;" },
+        { "letter": "B", "text": "elogiam a coragem e a dedicação dos praticantes de atos terroristas;" },
+        { "letter": "C", "text": "condenam exageradamente os terroristas;" },
+        { "letter": "D", "text": "mostram as fraquezas dos sistemas de defesa do país;" },
+        { "letter": "E", "text": "propagam amplamente os atos terroristas praticados." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O texto tem as características básicas do modo de organização:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "narrativo;" },
+        { "letter": "B", "text": "argumentativo;" },
+        { "letter": "C", "text": "descritivo;" },
+        { "letter": "D", "text": "expositivo;" },
+        { "letter": "E", "text": "enunciativo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O segmento do texto que mostra uma variante coloquial de linguagem é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"O inimigo está em nossa casa...\"." },
+        { "letter": "B", "text": "\"Dá para se fazer uma guerra nessas condições?\"." },
+        { "letter": "C", "text": "\"Isso nos deveria levar a uma conclusão cínica, porém realista...\"." },
+        { "letter": "D", "text": "\"Somos todos vítimas de um mito original...\"." },
+        { "letter": "E", "text": "\"...a finalidade da guerra tem sido a de derrotar o inimigo em seu próprio território\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A distinção fundamental entre a guerra na atualidade e a guerra do passado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a divulgação da morte de \"nossos\" soldados;" },
+        { "letter": "B", "text": "a crueldade claramente divulgada pela mídia;" },
+        { "letter": "C", "text": "a abundância do noticiário, que transforma a guerra em algo banal;" },
+        { "letter": "D", "text": "a interferência da opinião pública nos destinos da guerra;" },
+        { "letter": "E", "text": "a presença do inimigo em nosso território através dos meios de comunicação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O segmento que mostra que o texto foi produzido já há algum tempo é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Somos todos vítimas de um mito original...\"." },
+        { "letter": "B", "text": "\"...como se Mata Hari tivesse se transformado em diretora da televisão local\"." },
+        { "letter": "C", "text": "\"Vão tirar de Saddam as armas que o Ocidente lhe forneceu...\"." },
+        { "letter": "D", "text": "\"Hoje, depois das guerras do Golfo e de Kosovo...\"." },
+        { "letter": "E", "text": "\"As coisas ficaram ainda piores depois de 11 de setembro\"." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A frase do texto que se encontra na voz passiva é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"...nem que seja apenas provisória\"." },
+        { "letter": "B", "text": "\"Somos todos vítimas de um mito original...\"." },
+        { "letter": "C", "text": "\"...foram resultados de uma conquista e uma pressão militar contínua...\"." },
+        { "letter": "D", "text": "\"...depois essa tranquilidade foi violada pelo primeiro ato de violência\"." },
+        { "letter": "E", "text": "\"...expressando-se livremente em nossos meios de comunicação\"." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Por tratar-se de um texto objetivo, são abundantes os encontros de substantivos + adjetivos objetivos. A alternativa que mostra um par de valor subjetivo é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "conclusão cínica;" },
+        { "letter": "B", "text": "objeto desconhecido;" },
+        { "letter": "C", "text": "mito original;" },
+        { "letter": "D", "text": "paz romana;" },
+        { "letter": "E", "text": "frente interna." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "A Constituição da República Federativa do Brasil, a Constituição Cidadã, como a definiu o deputado Ulisses Guimarães, presidente da Assembleia Nacional Constituinte (1987 e 1988), resulta do anseio e das lutas sociais pela democratização do Estado, da Sociedade e das relações entre essas esferas públicas, após mais de 20 anos de ditadura militar. Um dos avanços que promoveu foi o estabelecimento de um Regime Jurídico Único (RJU) para os servidores da administração pública direta, das autarquias e das fundações públicas. Para o cumprimento dessa determinação, foi aprovada, em 1990, a Lei nº 8.112. Considerado esse contexto, assinale qual dos dispositivos do RJU adiante relacionados expressa a ideia do exercício do controle social sobre a administração pública:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "se julgado incapaz para o serviço público, o readaptando será aposentado;" },
+        { "letter": "B", "text": "o estágio probatório ficará suspenso durante as licenças e os afastamentos previstos na Lei, bem assim na hipótese de participação em curso de formação, e será retomado a partir do término do impedimento;" },
+        { "letter": "C", "text": "a gratificação natalina não será considerada para cálculo de qualquer vantagem pecuniária;" },
+        { "letter": "D", "text": "os cargos públicos, acessíveis a todos os brasileiros, são criados por lei, com denominação própria e vencimento pago pelos cofres públicos, para provimento em caráter efetivo ou em comissão;" },
+        { "letter": "E", "text": "o retorno à atividade de servidor em disponibilidade far-se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Consideradas as circunstâncias histórico-políticas da transição do regime ditatorial militar para o regime democrático, operada em meados dos anos 1980, podemos identificar no corpo do Regime Jurídico Único diversas marcas do \"DNA\" da Constituição de 1988; especialmente no que se refere ao propósito de democratizar as relações entre Estado e Sociedade. Assim é que nas Disposições Gerais do Capítulo I da Lei nº 8.112, nos termos do Artigo 5º, estão estabelecidos os seis requisitos básicos para investidura em cargo público. Dentre as alternativas adiante, assinale aquela que menciona apenas os requisitos que têm relação direta com o conceito de cidadania. São requisitos básicos para investidura em cargo público:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a nacionalidade brasileira; o gozo dos direitos políticos; a quitação com as obrigações militares e eleitorais;" },
+        { "letter": "B", "text": "o nível de escolaridade exigido para o exercício do cargo; a idade mínima de dezoito anos; aptidão física e mental;" },
+        { "letter": "C", "text": "a nacionalidade brasileira; a idade mínima de dezoito anos; aptidão física e mental;" },
+        { "letter": "D", "text": "aptidão física e mental; o gozo dos direitos políticos; o nível de escolaridade exigido para o exercício do cargo;" },
+        { "letter": "E", "text": "o gozo dos direitos políticos; a idade mínima de dezoito anos; aptidão física e mental." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Um indicador importante da democratização do acesso aos cargos públicos regulamentada no RJU diz respeito ao estabelecimento de um percentual das vagas oferecidas em concursos para provimento de cargos destinado às pessoas portadoras de deficiência, conforme consta do parágrafo 2º do Artigo 5º. Assinale a alternativa que define corretamente essa norma de acesso.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; até 20% (vinte por cento) das vagas oferecidas no concurso serão reservadas exclusivamente para os portadores de deficiência visual." },
+        { "letter": "B", "text": "Apenas às pessoas portadoras de deficiência motora é assegurado o direito de se inscrever em concurso público para provimento de todos os cargos oferecidos; para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso." },
+        { "letter": "C", "text": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; para tais pessoas serão reservadas até 5% (cinco por cento) das vagas oferecidas no concurso." },
+        { "letter": "D", "text": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de todos os cargos oferecidos; para tais pessoas serão reservadas até 5% (cinco por cento) das vagas oferecidas no concurso." },
+        { "letter": "E", "text": "Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Ao refletir sobre a importância estratégica da gestão pública no Brasil, o ex-ministro do Desenvolvimento Social e Combate à Fome, Patrus Ananias, mencionou, em uma palestra, \"duas sombras que por muito tempo têm dificultado o desenvolvimento das potencialidades do nosso país\". Uma delas refere-se à falta de tradição de políticas públicas sociais voltadas para os mais pobres. A outra sombra, disse ele, \"diz respeito à burocracia, mas uma burocracia que paralisa, que se torna sinônimo de entrave, ineficiência e atraso e que aqui diz respeito principalmente a um perigoso processo de burocracia das almas, que conduz ao envelhecimento das práticas e à falta de motivação.\".\n\nO Artigo 81 do RJU concede licença ao servidor em oito situações distintas. Assinale a alternativa que contém apenas as situações estritamente relacionadas com a motivação profissional e com o desenvolvimento do servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "por motivo de doença em pessoa da família; para tratar de interesses particulares; por motivo de afastamento do cônjuge ou companheiro;" },
+        { "letter": "B", "text": "para capacitação; para desempenho de mandato classista; para atividade política;" },
+        { "letter": "C", "text": "por motivo de afastamento do cônjuge ou companheiro; para o serviço militar; para capacitação;" },
+        { "letter": "D", "text": "para atividade política; para desempenho de mandato classista; para tratar de interesses particulares;" },
+        { "letter": "E", "text": "para capacitação; para o serviço militar; por motivo de doença em pessoa da família." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "As universidades e demais instituições de ensino e pesquisa mantidas pela União se distinguem de quaisquer outros órgãos e estruturas do Estado, em razão das especificidades de sua missão social e da natureza especialíssima das atividades que desenvolvem. Por isso, está prevista no RJU, no caso dessas instituições, uma exceção quanto ao ingresso de estrangeiros nos quadros de cargos efetivos da administração pública federal; exceção essa incluída pela Lei nº 9.515, de 20.11.97. A alternativa que define corretamente essa norma de acesso é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as universidades e instituições de pesquisa científica e tecnológica federais, estaduais e municipais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, de acordo com as normas e os procedimentos desta Lei;" },
+        { "letter": "B", "text": "as universidades e instituições de pesquisa científica e tecnológica federais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, de acordo com as normas e os procedimentos desta Lei;" },
+        { "letter": "C", "text": "apenas as universidades e instituições de pesquisa científica e tecnológica estaduais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, de acordo com as normas e os procedimentos desta Lei;" },
+        { "letter": "D", "text": "as universidades e instituições de pesquisa científica e tecnológica federais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, desde que sejam originários de países integrantes do MERCOSUL;" },
+        { "letter": "E", "text": "as universidades e instituições de pesquisa científica e tecnológica federais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, desde que eles comprovem residência no Brasil há mais de 10 anos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Em seu Título IV, o RJU trata do Regime Disciplinar que regula as condutas dos servidores públicos. Na legislação e jurisprudência correlatas (pareceres, acórdãos, notas técnicas, de órgãos do controle externo, tribunais, ministérios) figura o detalhamento analítico dessas determinações. Desse modo, por exemplo, o Parecer da Advocacia Geral da União (AGU) nº GQ-164, vinculante, assim define uma das condutas proibidas pelo RJU:\n\n\"Desídia (e). É falta culposa, e não dolosa, ligada à negligência: costuma caracterizar-se pela prática ou omissão de vários atos (comparecimento impontual, ausências, produção imperfeita); excepcionalmente poderá estar configurada em um só ato culposo muito grave; (...) Quando a desídia é intencional, como na sabotagem, onde há a idéia preconcebida de causar prejuízos ao empregador, por esse aspecto doloso, ela se identifica com a improbidade. (...) (Mozart Victor Russomano - Comentários à CLT, 13ª ed, Rio de Janeiro: Forense, 1990, p. 561).\"\n\nA alternativa na qual consta o dispositivo do RJU a que se refere o Parecer da AGU citado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ao servidor é proibido praticar usura sob qualquer de suas formas;" },
+        { "letter": "B", "text": "é dever do servidor exercer com zelo e dedicação as atribuições do cargo;" },
+        { "letter": "C", "text": "ao servidor é proibido promover manifestação de apreço ou desapreço no recinto da repartição;" },
+        { "letter": "D", "text": "é dever do servidor ser leal às instituições a que servir;" },
+        { "letter": "E", "text": "ao servidor é proibido proceder de forma desidiosa." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Em sua perspectiva cidadã, a Constituição da República Federativa do Brasil, no artigo 37, estabelece os princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência, que devem ser obedecidos pela administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios. Determina, ainda, que \"as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.\".\n\nA alternativa em que NÃO figura dispositivo constante do Capítulo IV do RJU, que trata das \"Responsabilidades\" é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria;" },
+        { "letter": "B", "text": "o servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições;" },
+        { "letter": "C", "text": "por motivo de crença religiosa ou de convicção filosófica ou política, o servidor não poderá ser privado de quaisquer dos seus direitos, sofrer discriminação em sua vida funcional, nem eximir-se do cumprimento de seus deveres;" },
+        { "letter": "D", "text": "tratando-se de dano causado a terceiros, responderá o servidor perante a Fazenda Pública, em ação regressiva;" },
+        { "letter": "E", "text": "a indenização de prejuízo dolosamente causado ao erário somente será liquidada na forma prevista no art. 46, na falta de outros bens que assegurem a execução do débito pela via judicial." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Durante muitos anos, a legislação trabalhista brasileira, autoritariamente, não permitiu aos servidores públicos constituir ou participar de entidades sindicais. Na esteira da reordenação democrática consignada na Constituição, o RJU, em suas Disposições Gerais, reconhece esse direito à organização. Conforme disposto em seu artigo 240, \"Ao servidor público civil é assegurado, nos termos da Constituição Federal, o direito à livre associação sindical e os seguintes direitos, entre outros, dela decorrentes: (...)\".\n\nA alternativa em que NÃO figura qualquer dos direitos decorrentes da associação sindical a que se refere o artigo 240 mencionado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "de descontar em folha, sem ônus para a entidade sindical a que for filiado, o valor das mensalidades e contribuições definidas em assembléia geral da categoria;" },
+        { "letter": "B", "text": "de ser representado pelo sindicato, inclusive como substituto processual;" },
+        { "letter": "C", "text": "de inamovibilidade do dirigente sindical, até um ano após o final do mandato, exceto se a pedido;" },
+        { "letter": "D", "text": "de receber prêmios pela apresentação de idéias, inventos ou trabalhos que favoreçam o aumento de produtividade e a redução dos custos operacionais;" },
+        { "letter": "E", "text": "de participar de reuniões, congressos, encontros e demais eventos sindicais." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O Regime Disciplinar dos servidores é constituído de um conjunto de regras destinado a apurar a ocorrência de casos de irregularidades decorrentes de atos ou condutas administrativas. As questões disciplinares têm amplo destaque no RJU. A elas são dedicados dois Títulos (o Do Regime Disciplinar, IV, e o Do Processo Disciplinar, V); oito Capítulos (dos Deveres, das Proibições, da Acumulação, das Responsabilidades, das Penalidades, das Disposições Gerais, do Afastamento Preventivo, do Processo Disciplinar); 66 artigos (do 116 ao 182), além de vasta legislação correlata (com dezenas de Leis, Decretos, Portarias, Enunciados, Instruções Normativas, Manifestações diversas de Órgãos de Controle Externo e de Tribunais Superiores).\n\nA alternativa que se refere diretamente à revisão do processo, disciplinada na Seção III, do Capítulo III, do Título IV é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "extinta a punibilidade pela prescrição, a autoridade julgadora determinará o registro do fato nos assentamentos individuais do servidor;" },
+        { "letter": "B", "text": "no processo revisional, o ônus da prova cabe ao requerente;" },
+        { "letter": "C", "text": "verificada a ocorrência de vício insanável, a autoridade que determinou a instauração do processo ou outra de hierarquia superior declarará a sua nulidade, total ou parcial, e ordenará, no mesmo ato, a constituição de outra comissão para instauração de novo processo;" },
+        { "letter": "D", "text": "quando o relatório da comissão contrariar as provas dos autos, a autoridade julgadora poderá, motivadamente, agravar a penalidade proposta, abrandá-la ou isentar o servidor de responsabilidade;" },
+        { "letter": "E", "text": "as testemunhas serão inquiridas separadamente." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Em seu Título III, o RJU trata dos Direitos e Vantagens do servidor. No Capítulo I desse Título está definido o que é vencimento e o que é remuneração. O primeiro, nos termos do artigo 40, \"é a retribuição pecuniária pelo exercício de cargo público, com valor fixado em lei.\". A segunda, conforme estabelecido no artigo 41, \"é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei.\".\n\nConsiderando essa conceituação, assinale a alternativa que relaciona corretamente as vantagens que, nos termos do artigo 49, poderão ser pagas ao servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "bônus semestral por cumprimento do dever; adicional por assiduidade; indenizações;" },
+        { "letter": "B", "text": "indenizações, comissões, gratificação junina;" },
+        { "letter": "C", "text": "gratificações, adicional por assiduidade, indenizações;" },
+        { "letter": "D", "text": "adicionais, gratificação junina; premiação pecuniária por zelo e dedicação;" },
+        { "letter": "E", "text": "indenizações, gratificações, adicionais." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa correta sobre o comando EXPLAIN no POSTGRES:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é usado para explicar a causa de erros de execução (runtime), ou funcionamento incorreto do software, que fizeram com que o banco ficasse fora do ar;" },
+        { "letter": "B", "text": "é usado para sabermos por que o banco desabilitou o acesso de uma determinada conta ao banco;" },
+        { "letter": "C", "text": "pode ser usado para sabermos por que um comando SQL está demorando muito tempo para executar;" },
+        { "letter": "D", "text": "o parâmetro \"user\" serve para restringir o resultado do comando a um usuário específico do banco;" },
+        { "letter": "E", "text": "o parâmetro \"date between\" é usado para restringir o resultado do comando a um intervalo de datas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre Tablespaces, no POSTGRESQL, podemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são objetos do banco de dados que definem para cada tabela o espaço em disco máximo que cada uma pode ocupar, incluindo o espaço previsto para índices;" },
+        { "letter": "B", "text": "o comando: CREATE TABLESPACE teste LOCATION '/mnt/sda1/postgresql/data' cria uma Tablespace denominada teste no diretório /mnt/sda1/postgresql/data;" },
+        { "letter": "C", "text": "são objetos do banco de dados que definem para cada tabela o espaço em disco máximo que cada uma pode ocupar, sem considerar o espaço previsto para índices;" },
+        { "letter": "D", "text": "o Comando ALTER TABLESPACE -S 100 myTable é usado para alterar o espaço reservado para a tabela MyTable para 100 GB;" },
+        { "letter": "E", "text": "o comando CREATE TABLESPACE myTable 100 cria uma Tablespace com 100 GB de espaço em disco, reservados para a tabela MyTable." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação às seguintes afirmativas sobre o MySQL:\n\nI - INFORMATION_SCHEMA fornece acesso aos metadados de um banco MySQL, como, por exemplo, o tipo de dados de uma coluna de uma tabela desse banco.\nII - INFORMATION_SCHEMA é um banco de dados dentro de cada instância de MySQL.\nIII - Error log, Slow query log e General Query Log são exemplos de logs do MySQL usados para registrar atividades que ocorrem no banco.\nIV - Uma forma de limitar o uso dos recursos de conexão do MySQL é atribuir um valor diferente de zero para a variável global user_connections_limit.\n\npodemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa II é correta;" },
+        { "letter": "B", "text": "somente as afirmativas I e II são corretas;" },
+        { "letter": "C", "text": "somente a afirmativa I é correta;" },
+        { "letter": "D", "text": "somente as afirmativas I e IV são corretas;" },
+        { "letter": "E", "text": "somente as afirmativas I e II e III são corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No SQLServer, há papéis específicos voltados para permitirem ou restringirem determinadas tarefas a um usuário ou grupo de usuários. Esses papéis são voltados para ações executadas em nível do servidor. A alternativa correta sobre tais papéis é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Sysadmin permite ações de administração somente no banco mestre do sistema;" },
+        { "letter": "B", "text": "Public visualiza qualquer permissão nos bancos de dados, mas não altera nenhuma;" },
+        { "letter": "C", "text": "Serveradmin permite administrar de forma geral o servidor, exceto desligá-lo;" },
+        { "letter": "D", "text": "Dbcreator permite criar e restaurar bancos de usuários, mas não alterá-los;" },
+        { "letter": "E", "text": "Securityadmin permite gerenciar perfis de acesso, porém não permite trocar senhas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre a redução de tamanho de arquivos de log e de dados do SQL Server, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o comando DBCC SHRINKFILE, usado para reduzir o log de transações, pode ser executado sem problemas ao mesmo tempo que o backup do banco;" },
+        { "letter": "B", "text": "o comando DBCC SHRINKDATABASE pode ser usado apenas para reduzir o espaço de arquivos de dados do banco;" },
+        { "letter": "C", "text": "o banco de dados que é alvo da redução tem que estar em modo usuário único, não podendo estar liberado para uso geral;" },
+        { "letter": "D", "text": "um comando para reduzir o log de transações não será eficaz em arquivos de log virtuais ativos;" },
+        { "letter": "E", "text": "operações DBCC SHRINKDATABASE não podem ser interrompidas, uma vez iniciadas, pois corromperiam o banco." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem de definição de dados DDL permite não só a especificação de um conjunto de relações em um banco de dados, como também informações acerca de cada uma dessas relações. Analise as afirmativas a seguir sobre o que pode ser especificado pela linguagem DDL e após marque a opção correta:\n\nI - O esquema de cada relação.\nII - As regras de integridade.\nIII - O conjunto de índices para manutenção de cada relação.\nIV - Informações sobre segurança de cada relação.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa II é correta;" },
+        { "letter": "B", "text": "as afirmativas I e II são corretas;" },
+        { "letter": "C", "text": "todas as afirmativas são corretas;" },
+        { "letter": "D", "text": "as afirmativas I e III são corretas;" },
+        { "letter": "E", "text": "as afirmativas I, II e IV são corretas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "As alternativas abaixo contêm exemplos de uso da linguagem de manipulação de dados, DML (Data Manipulation Language), com EXCEÇÃO de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DROP table Aluno;" },
+        { "letter": "B", "text": "UPDATE Turma SET id = id + 1 ORDER BY id DESC;" },
+        { "letter": "C", "text": "SELECT * from Disciplina;" },
+        { "letter": "D", "text": "ALTER TABLE Funcionario ADD nome CHAR (80);" },
+        { "letter": "E", "text": "INSERT INTO Processo VALUES(1),(2),(3);" }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise a tabela Registro abaixo, contendo os seguintes dados: Nome do aluno, Matrícula do aluno, Código do curso que o aluno frequenta e o Nome do curso correspondente a esse código e, em seguida, assinale a alternativa correta:",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-21-2012-analista-ti-banco-dados/assets/q38-tabela-registro.png",
+          "alt": "Tabela Registro com os campos NomeAluno, MatriculaAluno, CodigoDoCurso e NomeDoCurso."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "a tabela está na terceira forma normal;" },
+        { "letter": "B", "text": "a tabela está na primeira forma normal;" },
+        { "letter": "C", "text": "a tabela está na segunda forma normal;" },
+        { "letter": "D", "text": "a tabela está na segunda e terceira forma normal;" },
+        { "letter": "E", "text": "a tabela não está sequer na primeira forma normal." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre Modelagem Dimensional, considere as afirmativas abaixo e em seguida marque a opção correta:\n\nI - Uma diferença básica entre um modelo de banco na Terceira forma normal e um modelo dimensional é o grau de normalização, sendo o modelo dimensional altamente desnormalizado.\nII - Todas as tabelas Fato têm duas ou mais chaves estrangeiras, as quais estão relacionadas às chaves primárias das tabelas de Dimensão.\nIII - Tabelas Fato contêm as medidas relacionadas às dimensões do modelo dimensional, possuindo pelo menos uma medida. Por exemplo, a medida do total de produtos vendidos por unidade da federação por ano.\nIV - A normalização de uma tabela Dimensão costuma ser denominada de snowflaking. O snowflaking, embora seja mais complexo de projetar, deve ser utilizado sempre que possível, pois promove um maior desempenho e flexibilidade nas operações de drill-down.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa II é correta;" },
+        { "letter": "B", "text": "somente as afirmativas I e II são corretas;" },
+        { "letter": "C", "text": "somente as afirmativas I e III são corretas;" },
+        { "letter": "D", "text": "somente as afirmativas I, II e IV são corretas;" },
+        { "letter": "E", "text": "todas as afirmativas são corretas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa correta sobre o conceito de esquema de banco de dados:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "quando um banco de dados novo é criado, o seu esquema não contém dado, estando vazio;" },
+        { "letter": "B", "text": "diz respeito ao conteúdo dos registros de uma tabela descrito em uma linguagem formal suportada pelo banco;" },
+        { "letter": "C", "text": "diz respeito ao conteúdo dos registros dos logs do sistema descrito em uma linguagem formal suportada pelo banco;" },
+        { "letter": "D", "text": "diz respeito à estrutura do banco de dados descrita em uma linguagem formal suportada pelo banco;" },
+        { "letter": "E", "text": "quando uma tabela ou uma relação é removida do banco, o seu esquema permanece inalterado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Após observar o modelo ER (entidade relacionamento) logo abaixo, analise as afirmativas seguintes sobre este modelo e marque a opção correta:\n\nI - Código, Nome e Endereço representam atributos, enquanto DataOcorrência representa um relacionamento.\nII - Um esquema relacional correspondente poderia ser Evento (Código, Nome, DataOcorrência, Endereço).\nIII - DataOcorrência deveria estar obrigatoriamente associado a Evento e não a Ocorrência.",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-21-2012-analista-ti-banco-dados/assets/q41-diagrama-er.png",
+          "alt": "Diagrama Entidade-Relacionamento com entidades Evento (atributos Código chave e Nome) e Local (atributo Endereço), conectadas pelo relacionamento Ocorrência com cardinalidades (1,1) e (1,1) e atributo DataOcorrência."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e III estão corretas;" },
+        { "letter": "B", "text": "somente a afirmativa I está correta;" },
+        { "letter": "C", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "D", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "E", "text": "somente a afirmativa II está correta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre Stored procedures, a alternativa correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Stored procedures, por motivos de segurança, não podem ser utilizadas para comandos DDL, apenas para comandos DML;" },
+        { "letter": "B", "text": "Stored procedures são sempre compiladas no momento de sua execução, o que pode significar uma perda de desempenho;" },
+        { "letter": "C", "text": "uma desvantagem do uso de Stored procedures em relação ao uso de funções, é que as Stored procedures não aceitam parâmetros;" },
+        { "letter": "D", "text": "uma desvantagem do uso de Stored procedures é que estas não permitem o uso de estruturas de controle do tipo IF then ELSE;" },
+        { "letter": "E", "text": "o uso de Stored procedures pode reduzir o tráfego entre a aplicação e o servidor do banco, quando utilizadas no lugar de comandos SQL extensos contidos na aplicação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre Triggers em bancos de dados (gatilhos), é correto afirmar que um Trigger:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "não pode ser executado ou chamado diretamente de um aplicativo, embora possa ser chamado de uma Stored procedure;" },
+        { "letter": "B", "text": "é um procedimento SQL semelhante a uma Stored procedure, porém utilizado apenas para manipular dados em tabelas privadas do sistema;" },
+        { "letter": "C", "text": "é um utilitário utilizado para, periodicamente, de forma automática, executar o backup do banco de dados;" },
+        { "letter": "D", "text": "é um comando que é executado automaticamente pelo SGBD em consequência de um evento específico ocorrido no banco de dados;" },
+        { "letter": "E", "text": "é sempre mais otimizado do que uma Stored procedure com mesmo código, pois o Trigger é sempre armazenado compilado." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sobre integridade em banco de dados, é correta a alternativa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "restrições sobre colunas no banco são propriedades que podem ser utilizadas para ajudar a reforçar a integridade referencial;" },
+        { "letter": "B", "text": "uma Stored procedure mantém a integridade referencial sempre que faz tratamento de transações;" },
+        { "letter": "C", "text": "para que haja integridade referencial, para cada chave primária em uma tabela deve existir uma chave secundária associada em outra tabela;" },
+        { "letter": "D", "text": "a integridade referencial garante que todos os dados serão mantidos íntegros desde que inseridos no contexto de uma transação;" },
+        { "letter": "E", "text": "é uma característica do fornecedor de banco de dados, sendo que os bancos mais maduros no mercado possuem integridade referencial." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A alternativa correta em relação à especificação de segurança em um banco de dados através da linguagem SQL é que o comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "deny grant option for select on Aluno from user1 revoga o direito do usuário user1 de usar o comando select na tabela Aluno;" },
+        { "letter": "B", "text": "select on Aluno to user1 with grant option garante ao usuário user1 o direito de usar o comando select na tabela Aluno;" },
+        { "letter": "C", "text": "grant update (table) on Contrato to user1 garante ao usuário user1 poder atualizar a tabela Contrato;" },
+        { "letter": "D", "text": "revoke grant option for select on Aluno from user1 revoga o direito do usuário user1 de usar o comando select na tabela Aluno;" },
+        { "letter": "E", "text": "grant select on Aluno to user1 with grant option garante ao usuário user1 o direito de leitura na tabela Aluno e ainda passar esse direito a outros usuários." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao tema \"backup e restauração de dados\" no SQL Server, analise as afirmativas a seguir e, após, assinale a opção CORRETA:\n\nI - Podem ser de três tipos: differential, full, transaction log;\nII - Um procedimento armazenado (stored procedure) de nome SP_REDOLOGS restaura os logs de transação de um determinado banco de dados;\nIII - O comando RESTORE MASTER KEYS restaura a integridade referencial entre as chaves primárias e estrangeiras dos bancos de dados do sistema após uma recuperação do banco SYSTEM.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa II está correta;" },
+        { "letter": "B", "text": "Somente a afirmativa I está correta;" },
+        { "letter": "C", "text": "somente a afirmativa III está correta;" },
+        { "letter": "D", "text": "as afirmativas I e II estão corretas;" },
+        { "letter": "E", "text": "todas as afirmativas estão corretas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os índices no SQL Server são organizados sob a forma de estruturas de dados do tipo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "árvores Hash;" },
+        { "letter": "B", "text": "árvores B-;" },
+        { "letter": "C", "text": "árvores Binárias;" },
+        { "letter": "D", "text": "árvores B;" },
+        { "letter": "E", "text": "árvores R." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um administrador de dados deseja criar um índice para um campo do tipo int de uma tabela. Os tipos de índice disponíveis no SQL Server são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "clustered, non-clustered e PrimaryXML;" },
+        { "letter": "B", "text": "ativo, passivo e transitivo;" },
+        { "letter": "C", "text": "single, duble e bidirectional;" },
+        { "letter": "D", "text": "simplex, duplex e XML;" },
+        { "letter": "E", "text": "internal, mixed e joinableXML." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o código descrito em T-SQL.\n\n```sql\nUSE BD\nGO\nEXEC sp_columns @table_name = N 'Tab1',\n @table_owner = N 'dbo';\n```\n\nA alternativa CORRETA dentre as informações recuperadas pelo administrador do SGBD, ao executar o código, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "TABLE_SIZE, TABLE_FACTOR, TABLE_NAME, COLUMN_NAME, DATA_TYPE e TYPE_NAME;" },
+        { "letter": "B", "text": "TABLE_QUALIFIER, TABLE_OWNER, TABLE_NAME, COLUMN_NAME, DATA_TYPE e TYPE_NAME;" },
+        { "letter": "C", "text": "TABLE_FACTOR, TABLE_INDEX, COLUMN_SIZE, COLUMN_TYPE, DATA_TYPE e TYPE_NAME;" },
+        { "letter": "D", "text": "TABLE_SCAN, TABLE_SPACE, COLUMN_SIZE, COLUMN_NAME, PRECISION e LENGHT." },
+        { "letter": "E", "text": "TABLE_PATH, TABLE_OWNER, COLUMN_DEF, COLUMN_NAME, PRECISION e IS_NULLABLE." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No SQL Server o banco de dados Master mantém informações sobre:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "backups, redo logs, table spaces e configurações gerais do SGBD;" },
+        { "letter": "B", "text": "contas de usuários, checkpoints, backups e restores;" },
+        { "letter": "C", "text": "contas de usuários, endpoints, linked servers e configurações gerais do SGBD;" },
+        { "letter": "D", "text": "contas de usuários, logs de transações, checkpoints e erros;" },
+        { "letter": "E", "text": "erros de sistema e informações sobre os demais bancos apenas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-51",
+      "number": 51,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o código descrito em T-SQL a seguir.\n\n```sql\nBACKUP DATABASE [MyBD] TO DISK = N 'E:\\bkp\\xxx\\MyBDback.bak' WITH NOFORMAT, NOINIT, NAME = N 'testeback24032012', SKIP, REWIND, NOUNLOAD, STATS = 10\nGO\n```\n\nApós sua execução no SQL server, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o nome do arquivo físico resultante é MyBDback.bak. O arquivo será sobrescrito na próxima vez que o código for executado pelo administrador;" },
+        { "letter": "B", "text": "o nome do arquivo físico resultante é testeback24032012. O arquivo gravado na partição N de um array de discos;" },
+        { "letter": "C", "text": "o nome do arquivo físico resultante é testeback24032012. O arquivo não será sobrescrito na próxima vez que o código for executado pelo administrador graças ao uso da opção SKIP;" },
+        { "letter": "D", "text": "o nome do arquivo físico resultante é MyBDback.bak. A opção REWIND somente se aplica em casos de backup que utilizam unidades de fita;" },
+        { "letter": "E", "text": "o nome do arquivo físico resultante é testeback2403201. As opções NOFORMAT, NOINIT, NOUNLOAD somente se aplicam para os casos em que o backup utilize unidades de fita." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um processo está em deadlock no SQL Server. Para finalizar o processo, o administrador do sistema deverá:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "identificar UID dos usuários e os SPID dos processos blocantes através da execução da stored procedure SP_WHO2 e posteriormente utilizar o comando KILLBLOCK;" },
+        { "letter": "B", "text": "identificar o SPID do processo blocante através da execução da stored procedure SP_BLOCKS e posteriormente utilizar o comando KILLALL;" },
+        { "letter": "C", "text": "identificar UID dos usuários que iniciaram o processo blocante e posteriormente utilizar o comando DROP BLOCK PROCESS para finalizar todos os processos bloqueados;" },
+        { "letter": "D", "text": "identificar o SPID do processo blocante e executar o comando SHUTDOWN WITH NOWAIT;" },
+        { "letter": "E", "text": "identificar o SPID do processo blocante através da execução da stored procedure SP_WHO e posteriormente utilizar o comando KILL." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao tema \"administração e configuração\" no MySQL, analise as afirmativas a seguir e marque a opção CORRETA:\n\nI - Por default os logs estão desabilitados.\nII - O log do tipo GENERAL QUERY LOG mantém registros de todas as conexões dos clientes e das declarações SQL por eles enviadas.\nIII - O log do tipo OPERATION LOG mantém registro de todas as inicializações e erros.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente apenas a afirmativa II está correta;" },
+        { "letter": "B", "text": "somente as afirmativas I e III estão corretas;" },
+        { "letter": "C", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "D", "text": "somente apenas a afirmativa I está correta;" },
+        { "letter": "E", "text": "somente as afirmativas I e II estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No MySQL as declarações DML que podem disparar um trigger são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "INSERT, UPDATE, DELETE e REPLACE;" },
+        { "letter": "B", "text": "SELECT, INSERT, UPDATE e DELETE;" },
+        { "letter": "C", "text": "LOAD, CREATE, MODIFY e DROP;" },
+        { "letter": "D", "text": "INSERT, REPLEACE, INPUT e DROP;" },
+        { "letter": "E", "text": "MERGE, EXCUTE, HANDLE, DELETE." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos tipos de dados disponíveis no POSTGRESQL, analise as afirmativas a seguir e assinale a opção CORRETA:\n\nI - O tipo timestamp é capaz de armazenar datas e horas em 8 bytes.\nII - O tipo cidr é utilizado para armazenar endereços IPv4 e IPv6 em até 19 bytes.\nIII - O tipo XML não é suportado pelo POSTGRESQL. Os documentos XML devem ser armazenados como varchar.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa I está correta;" },
+        { "letter": "B", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "C", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "D", "text": "somente a afirmativa II está correta;" },
+        { "letter": "E", "text": "somente a afirmativa III está correta." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-56",
+      "number": 56,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A definição correta de terceira forma normal (3FN) é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma relação R está em 3FN se cada atributo não chave A em R for parcialmente dependente de qualquer chave de R;" },
+        { "letter": "B", "text": "uma relação R está em 3FN se toda vez que uma dependência funcional não trivial X → A se mantiver apenas em R ou se X for uma superchave de R ou se A for um atributo identificador de R;" },
+        { "letter": "C", "text": "uma relação R está em 3FN se toda a vez que uma dependência funcional não transitiva X → A não se mantiver em R;" },
+        { "letter": "D", "text": "uma relação R está em 3FN se toda a vez que uma dependência parcial não trivial X → Y → A não se mantiver em R;" },
+        { "letter": "E", "text": "uma relação R está em 3FN se estiver em 2FN e se toda a vez que uma dependência parcial não trivial X → → A for parcialmente dependente de qualquer chave de R." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-57",
+      "number": 57,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A mineração de dados está intimamente relacionada à descoberta de novas informações em termos de padrões e regras com base em grandes volumes de dados. Dentre os principais objetivos da mineração de dados, destacam-se:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "limpeza de dados, identificação, simulação e otimização;" },
+        { "letter": "B", "text": "previsão, simulação, recuperação e otimização;" },
+        { "letter": "C", "text": "indução, simulação, classificação e associação;" },
+        { "letter": "D", "text": "previsão, identificação, classificação e otimização;" },
+        { "letter": "E", "text": "pré-processamento, rotulagem, identificação e classificação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-58",
+      "number": 58,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao processamento OLAP e aos Data Warehouses, analise as afirmativas a seguir e, após, assinale a opção CORRETA:\n\nI - Um data warehouse pode ser considerado como uma coleção de dados orientada a assunto, integrada, não volátil, variável no tempo e voltada para o suporte às decisões de gerência.\nII - As consultas SQL relacionadas com o processamento OLAP são do tipo repetitivas e requerem constantes otimizações nas estruturas relacionais das bases de dados subjacentes.\nIII - Um Data Warehouse é projetado para dar suporte à extração, processamento e apresentação de dados para fins analíticos e de tomada de decisão.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "B", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "C", "text": "somente as afirmativas I e III estão corretas;" },
+        { "letter": "D", "text": "somente a afirmativa II está correta;" },
+        { "letter": "E", "text": "somente a afirmativa III está correta." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um modelo dimensional do tipo estrela:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "possui uma tabela central de fatos relacionada com inúmeras tabelas de dimensões;" },
+        { "letter": "B", "text": "possui inúmeras tabelas de fatos relacionadas com uma tabela de dimensão;" },
+        { "letter": "C", "text": "é altamente normalizado e essencialmente composto por dimensões do tipo role-playing;" },
+        { "letter": "D", "text": "não suporta as operações de drill-down e roll-up;" },
+        { "letter": "E", "text": "não possui tabelas de fatos." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O utilitário MS SQL Server Profiler é utilizado para:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "monitorar a segurança do SQL Server permitindo que se criem usuários e papéis;" },
+        { "letter": "B", "text": "auditar e modelar bancos de dados relacionais no SQL Server;" },
+        { "letter": "C", "text": "desenvolver aplicações de Business Inteligence e realizar processamento OLAP;" },
+        { "letter": "D", "text": "criar índices, visões e triggers e monitorar perfis e as transações dos usuários;" },
+        { "letter": "E", "text": "monitorar o desempenho de uma instância do SQL Server e depurar declarações T-SQL e stored procedures." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

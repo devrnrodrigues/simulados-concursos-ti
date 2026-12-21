@@ -1,0 +1,139 @@
+{
+  "examId": "pr4-ufrj-21-2012-tecnico-ti-desenvolvimento",
+  "roleCode": "30",
+  "notice": "21/2012",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "lp-1",
+              "title": "Compreensão e interpretação de texto. Adequação vocabular. Linguagem figurada."
+            },
+            {
+              "id": "lp-2",
+              "title": "Redação de frases. Reescritura de frases. Redação oficial: características e especificidades."
+            },
+            {
+              "id": "lp-3",
+              "title": "Ortografia oficial. Acentuação gráfica. Pontuação."
+            },
+            {
+              "id": "lp-4",
+              "title": "Flexão nominal e verbal. Pronomes: emprego, forma de tratamento e colocação."
+            },
+            {
+              "id": "lp-5",
+              "title": "Emprego de tempos e modos verbais. Regência nominal e verbal. Concordância nominal e verbal. Ocorrência de crase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regime-juridico",
+      "discipline": "Lei nº 8.112/1990 (RJU)",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 1",
+      "groups": [
+        {
+          "id": "rju-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "rju-1",
+              "title": "Lei nº 8.112/1990: Regime Jurídico dos Servidores Públicos Civis da União, das autarquias e das fundações públicas federais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 1",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "Uso prático do sistema operacional Windows XP: principais comandos e funções."
+            },
+            {
+              "id": "inf-2",
+              "title": "Uso prático do MS Office 2003 (Word e Excel) e do BrOffice 3.2 (editor de textos e editor de planilhas)."
+            },
+            {
+              "id": "inf-3",
+              "title": "Noções de serviços Internet e Intranet. Vírus e antivírus; Spam."
+            },
+            {
+              "id": "inf-4",
+              "title": "Navegadores de navegação na Internet: Internet Explorer e Mozilla Firefox."
+            },
+            {
+              "id": "inf-5",
+              "title": "Ferramentas de Correio Eletrônico: MS Outlook e Mozilla Thunderbird."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Anexo IV (atualizado em 06/03/2012), p. 4",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "esp-1",
+              "title": "Lógica de programação: algoritmos, fluxogramas, depuração. Estrutura de dados e organização de arquivos."
+            },
+            {
+              "id": "esp-2",
+              "title": "Arquitetura cliente-servidor multicamadas. Conceitos básicos sobre desenvolvimento e manutenção de sistemas e aplicações. Paradigma de orientação a Objetos: conceitos e aplicações."
+            },
+            {
+              "id": "esp-3",
+              "title": "Banco de dados: conceitos básicos, características dos bancos relacionais (MS-SQLServer, PostGreSQL, MySQL) e a linguagem SQL."
+            },
+            {
+              "id": "esp-4",
+              "title": "Modelagem de dados: Diagramas Entidade-Relacionamento e mapeamento para modelo relacional. Noções sobre Metodologias de Análise, Projeto e Desenvolvimento de Sistemas."
+            },
+            {
+              "id": "esp-5",
+              "title": "Tecnologias WEB: Webservices, JAVA, AJAX, XML, DHTML, HTML5, CSS. Conhecimentos sobre Linguagens de programação WEB: PHP, Javascript e HTML."
+            },
+            {
+              "id": "esp-6",
+              "title": "Interface de interação com usuário: interface gráfica, ergonomia e usabilidade."
+            },
+            {
+              "id": "esp-7",
+              "title": "Noções básicas de arquitetura de computadores: barramento, processador, memória, E/S. Noções de sistemas operacionais: gerência de memória, sistema de E/S, sistemas de arquivos."
+            },
+            {
+              "id": "esp-8",
+              "title": "Instalação de software aplicativo, atualizações e manutenção de sistemas, configuração de ferramentas administrativas, máquinas virtuais, licença de software, software livre, código aberto."
+            },
+            {
+              "id": "esp-9",
+              "title": "Segurança da Informação: autenticação, certificação digital, chaves pública e privada, protocolos seguros, tipos de ataques, vírus, trojans, firewall, IDS, filtro de pacotes, proxy, malwares."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

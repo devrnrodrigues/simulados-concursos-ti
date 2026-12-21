@@ -1,0 +1,94 @@
+{
+  "examId": "coseac-uff-297-2011-analista-ti",
+  "roleCode": "103",
+  "notice": "297/2011",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Programas e Bibliografias UFF Edital 297/2011, p. 1",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e estruturação de textos" },
+            { "id": "lp-2", "title": "Coesão e coerência textual" },
+            { "id": "lp-3", "title": "Semântica: sinônimos, antônimos, polissemia, vocábulos homônimos e parônimos, denotação e conotação, sentido figurado" },
+            { "id": "lp-4", "title": "Sistema ortográfico em vigor: emprego das letras e acentuação gráfica" },
+            { "id": "lp-5", "title": "Formação de palavras: prefixos e sufixos" },
+            { "id": "lp-6", "title": "Flexão nominal de gênero e número" },
+            { "id": "lp-7", "title": "Flexão verbal: verbos regulares e irregulares, vozes verbais, emprego dos modos e tempos verbais" },
+            { "id": "lp-8", "title": "Emprego dos pronomes pessoais e das formas de tratamento; emprego do pronome relativo" },
+            { "id": "lp-9", "title": "Emprego das conjunções e das preposições" },
+            { "id": "lp-10", "title": "Sintaxe de colocação e colocação pronominal" },
+            { "id": "lp-11", "title": "Concordância nominal e verbal" },
+            { "id": "lp-12", "title": "Regência nominal e verbal" },
+            { "id": "lp-13", "title": "Emprego do acento da crase" },
+            { "id": "lp-14", "title": "Nexos semânticos e sintáticos entre as orações na construção do período" },
+            { "id": "lp-15", "title": "Emprego dos sinais de pontuação" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Programas e Bibliografias UFF Edital 297/2011, pp. 3 a 4",
+      "groups": [
+        {
+          "id": "ce-arquitetura",
+          "title": "Arquitetura de Computadores e Sistemas Operacionais",
+          "items": [
+            { "id": "ce-1", "title": "Fundamentos de computação, organização e arquitetura de computadores, componentes e periféricos" },
+            { "id": "ce-2", "title": "Sistemas operacionais: processos, ambientes monoprocessados, multiprocessados e paralelos, gerência de processador e memória, sistemas multiprogramáveis" },
+            { "id": "ce-3", "title": "Linux e Software Livre: conceitos, comandos básicos, sistema de arquivos, RAID, gerenciamento de usuários e processos" },
+            { "id": "ce-4", "title": "Montagem, compilação, linkedição, interpretação, organização de arquivos e aritmética computacional" },
+            { "id": "ce-5", "title": "Internet: conceito e padrões da tecnologia Web, Intranets e Extranets" }
+          ]
+        },
+        {
+          "id": "ce-programacao",
+          "title": "Linguagens de Programação e Engenharia de Software",
+          "items": [
+            { "id": "ce-6", "title": "Algoritmos, procedimentos, funções, bibliotecas, estruturas de dados e programação orientada a objetos" },
+            { "id": "ce-7", "title": "Linguagens de programação: Delphi, Java, Ruby, Python, PHP, AJAX, HTML e XML" },
+            { "id": "ce-8", "title": "Padrões de Projeto e desenvolvimento de aplicações com bancos de dados" },
+            { "id": "ce-9", "title": "Engenharia de software: ciclo de vida, modelos de processo, RUP, requisitos, qualidade, métricas e prototipagem" },
+            { "id": "ce-10", "title": "Gerenciamento de projetos e PMBOK" },
+            { "id": "ce-11", "title": "Projeto de arquitetura, sistemas distribuídos, OOP, tempo real, reuso, interface com usuário e sistemas críticos" },
+            { "id": "ce-12", "title": "Verificação, validação, garantia da qualidade, ferramentas CASE, UML, reengenharia e gerência de configuração" }
+          ]
+        },
+        {
+          "id": "ce-banco-dados",
+          "title": "Banco de Dados e Estruturas de Dados",
+          "items": [
+            { "id": "ce-13", "title": "Estruturas estáticas e dinâmicas, ordenação, pesquisa, recursividade e organização de arquivos" },
+            { "id": "ce-14", "title": "Arquitetura de SGBDs, modelo relacional, MER, álgebra relacional, dependências funcionais e normalização" },
+            { "id": "ce-15", "title": "Recuperação, concorrência, segurança, otimização e SQL" },
+            { "id": "ce-16", "title": "Arquitetura cliente-servidor, três camadas, OLAP e bancos de dados distribuídos" }
+          ]
+        },
+        {
+          "id": "ce-redes-seguranca",
+          "title": "Redes, Conectividade e Segurança",
+          "items": [
+            { "id": "ce-17", "title": "Arquiteturas, topologias, protocolos, meios físicos, modelos OSI e TCP/IP e hardware de redes" },
+            { "id": "ce-18", "title": "Sistemas operacionais de rede, redes ponto a ponto, Wi-Fi, cliente/servidor, integração de voz, VPN e VLANs" },
+            { "id": "ce-19", "title": "Segurança em sistemas de informação: vulnerabilidades, ataques, políticas, auditoria, criptografia e assinatura digital" }
+          ]
+        },
+        {
+          "id": "ce-governanca",
+          "title": "Governança de TI e Sistemas de Informação",
+          "items": [
+            { "id": "ce-20", "title": "Modelos CMM, COBIT e ITIL" },
+            { "id": "ce-21", "title": "Governança em TI, sistemas baseados na Web, comércio eletrônico, ERP, SCM, CRM e inteligência de negócios" },
+            { "id": "ce-22", "title": "Sistemas de apoio à tomada de decisão, gestão do conhecimento, Data Warehousing e Data Mining" }
+          ]
+        }
+      ]
+    }
+  ]
+}

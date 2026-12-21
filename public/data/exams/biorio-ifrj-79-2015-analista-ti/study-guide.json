@@ -1,0 +1,84 @@
+{
+  "examId": "biorio-ifrj-79-2015-analista-ti",
+  "roleCode": "NS-04 / NS-05",
+  "notice": "79/2015",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital IFRJ nº 79/2015, Anexo IV",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e interpretação de textos" },
+            { "id": "lp-2", "title": "Estrutura textual, inferência e objetividade" },
+            { "id": "lp-3", "title": "Semântica e formação de palavras" },
+            { "id": "lp-4", "title": "Correspondência verbal e morfossintaxe" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao-etica",
+      "discipline": "Legislação e Ética",
+      "sourceReference": "Edital IFRJ nº 79/2015, Anexo IV",
+      "groups": [
+        {
+          "id": "le-geral",
+          "title": "Conteúdo da disciplina",
+          "items": [
+            { "id": "le-1", "title": "Lei nº 11.892/2008: Institutos Federais de Educação, Ciência e Tecnologia" },
+            { "id": "le-2", "title": "Lei nº 8.027/1990: Normas de conduta dos servidores públicos civis" },
+            { "id": "le-3", "title": "Lei nº 12.527/2011: Lei de Acesso à Informação" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital IFRJ nº 79/2015, Anexo IV",
+      "groups": [
+        {
+          "id": "ce-algoritmos",
+          "title": "Algoritmos, Estruturas de Controle e POO",
+          "items": [
+            { "id": "ce-1", "title": "Algoritmos, vetores, matrizes, estruturas de repetição e passagem de parâmetros" },
+            { "id": "ce-2", "title": "Programação Orientada a Objetos: abstração, encapsulamento, herança e polimorfismo" }
+          ]
+        },
+        {
+          "id": "ce-web-java-php",
+          "title": "Java, PHP, JSF, JPA e Ferramentas",
+          "items": [
+            { "id": "ce-3", "title": "Java: fundamentos, operadores, métodos, Spring, Hibernate e JSF" },
+            { "id": "ce-4", "title": "JPA: entidades, anotações e persistência" },
+            { "id": "ce-5", "title": "PHP: arrays associativos e indexação" },
+            { "id": "ce-6", "title": "Eclipse IDE e Apache Tomcat" }
+          ]
+        },
+        {
+          "id": "ce-engenharia",
+          "title": "Engenharia de Software, UML, BPMN e Governança",
+          "items": [
+            { "id": "ce-7", "title": "Engenharia de processos de negócio, CMMI e requisitos de software" },
+            { "id": "ce-8", "title": "Modelos de processo: Cascata e Extreme Programming (XP)" },
+            { "id": "ce-9", "title": "UML: diagrama de casos de uso" },
+            { "id": "ce-10", "title": "Governança de TI (COBIT e ITIL), planejamento estratégico e BPMN 2.0" }
+          ]
+        },
+        {
+          "id": "ce-bd",
+          "title": "Banco de Dados e SQL",
+          "items": [
+            { "id": "ce-11", "title": "Modelo relacional, tuplas, chaves, integridade referencial e fases do projeto" },
+            { "id": "ce-12", "title": "Modelo Entidade-Relacionamento (MER): generalização, especialização e cardinalidade" },
+            { "id": "ce-13", "title": "SQL (DDL, DML, DCL), UPDATE, stored procedures e PostgreSQL" }
+          ]
+        }
+      ]
+    }
+  ]
+}

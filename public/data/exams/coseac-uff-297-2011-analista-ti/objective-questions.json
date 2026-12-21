@@ -1,0 +1,1229 @@
+{
+  "examId": "coseac-uff-297-2011-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "A leitura do parágrafo 1 permite depreender que, na visão do editorialista, a questão do desarmamento civil no país:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "só será resolvida se o Estado passar a controlar a circulação de armamento e limitar o seu uso a agentes legalmente ligados à segurança da sociedade;" },
+        { "letter": "B", "text": "depende da atuação de profissionais que, por força de suas atribuições, garantem o direito de autodefesa e segurança dos cidadãos;" },
+        { "letter": "C", "text": "vem sofrendo profundo desgaste à medida que passa por considerações de toda ordem contrárias ao efetivo controle das armas em mãos da população;" },
+        { "letter": "D", "text": "tem de ser analisada com dados objetivos, ou argumentos de provas concretas, não com contraditos movidos pela paixão;" },
+        { "letter": "E", "text": "precisa se apoiar em raciocínios amplos que vão da ideologia à defesa da indústria de fabricação de armas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "No parágrafo 2, o editorialista enumera os ganhos resultantes das campanhas de desarmamento, entre os quais NÃO se pode incluir o seguinte:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "teve enorme impacto sobre os índices de criminalidade, reduzindo drasticamente a ação da Polícia no sentido de coibir os homicídios por armas de fogo;" },
+        { "letter": "B", "text": "segundo estimativas do Ministério da Saúde, somente em 2004 foram poupadas mais de 3 mil vidas no país;" },
+        { "letter": "C", "text": "pelo viés social, foi considerável o número de famílias que deixaram de chorar a perda de parentes;" },
+        { "letter": "D", "text": "tirou de circulação mais de 400 mil armas, até outubro de 2005;" },
+        { "letter": "E", "text": "de 2003 a 2006, o SUS deixou de gastar R$ 93 milhões em internações de potenciais vítimas de ferimentos à bala." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "No parágrafo 3, o editorialista desenvolveu uma linha de raciocínio que, em relação ao parágrafo 2, se apresenta principalmente como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um conjunto de ideias que exprimem um efeito negativo das campanhas de desarmamento, ficando claro que só entregar armas não diminui os índices de violência;" },
+        { "letter": "B", "text": "um contraponto de ideias, em face da constatação de que, apesar das campanhas e do Estatuto do Desarmamento, o perfil da violência decorrente da criminalidade armada ainda assusta o país;" },
+        { "letter": "C", "text": "um resumo de ideias para explicar por que o Brasil, segundo o Ministério da Justiça, é o campeão mundial de mortes por armas de fogo;" },
+        { "letter": "D", "text": "um contra-argumento à iniciativa de desarmar a população civil, demonstrando que o país tem problemas sérios de gestão na área de segurança, estando ainda despreparado para o desarmamento;" },
+        { "letter": "E", "text": "um reforço a favor da ideia das campanhas e do Estatuto do Desarmamento, desde que sejam tomadas providências, como aumentar o rigor do controle de fronteiras, depurar organismos policiais e ter uma Justiça que aja com maior rigor." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "No parágrafo 4, ao abordar o plebiscito ocorrido em 2005, no qual foi rejeitada a proibição da venda de armas de fogo, o editorialista deixa clara a seguinte posição a respeito desse resultado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ceticismo em relação ao resultado, pois é uma realidade em todo o país que grande parte do armamento usado pelo narcotráfico provém do comércio legalmente estabelecido;" },
+        { "letter": "B", "text": "acatamento, por ter sido uma decisão tomada pela maioria da população, cabendo às autoridades o desafio de travar a guerra contra os armamentos que cevam a criminalidade e a violência;" },
+        { "letter": "C", "text": "inconformidade em relação ao resultado, pois, como ficou provado num documento da CPI da Assembleia Legislativa do Rio, 86% do armamento usado por criminosos saem de lojas legalmente estabelecidas;" },
+        { "letter": "D", "text": "certeza de que foi uma sábia decisão, uma vez que se trata de contencioso social que pressupõe ações tópicas e providências estratégicas de uma permanente política de Estado;" },
+        { "letter": "E", "text": "respeito à decisão soberana da maioria dos cidadãos, mas defesa do ponto de vista de que se perdeu uma grande oportunidade de ampliar o alcance do Estatuto do Desarmamento." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "A conjunção em caixa alta no período “Há, PORTANTO, desafios inescapáveis no front da guerra contra os armamentos que cevam a criminalidade e a violência, dela decorrente ou não” (parágrafo 4) pode ser substituída, sem alteração de sentido, por todas as formas relacionadas abaixo, EXCETO por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "conquanto;" },
+        { "letter": "B", "text": "por conseguinte;" },
+        { "letter": "C", "text": "pois;" },
+        { "letter": "D", "text": "à vista disso;" },
+        { "letter": "E", "text": "dessa maneira." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Os dois fragmentos destacados no trecho “não basta tentar demover os cidadãos a entregar suas armas, POR MAIS CRUCIAL QUE SEJA essa questão no combate à violência armada, e adotar uma legislação, POR MAIS AVANÇADA QUE SEJA” (parágrafo 3) exprimem o sentido de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa;" },
+        { "letter": "B", "text": "finalidade;" },
+        { "letter": "C", "text": "concessão;" },
+        { "letter": "D", "text": "consequência;" },
+        { "letter": "E", "text": "comparação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Das alterações feitas abaixo na redação do período “Há considerações de toda ordem contra o desarmamento civil do país” (parágrafo 1), aquela que está INCORRETA, quanto à concordância, de acordo com a norma culta da língua, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Poderão existir considerações de toda ordem contra o desarmamento civil do país." },
+        { "letter": "B", "text": "Devem ocorrer considerações de toda ordem contra o desarmamento civil do país." },
+        { "letter": "C", "text": "Existem considerações de toda ordem contra o desarmamento civil do país." },
+        { "letter": "D", "text": "Hão de haver considerações de toda ordem contra o desarmamento civil do país." },
+        { "letter": "E", "text": "Tem de haver considerações de toda ordem contra o desarmamento civil do país." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Lendo-se com atenção o período “Porque É em números e estatísticas, dados bem objetivos, QUE se assentam a defesa das ações de recolhimento voluntário de armas e as campanhas que pregam a pacificação social” (parágrafo 1) e analisando-se o valor discursivo dos termos em caixa alta, pode-se afirmar que, das frases abaixo, aquela em que NÃO se registra o mesmo valor discursivo é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Sem o respeito às normas do Estatuto do Desarmamento, a população é que sofre." },
+        { "letter": "B", "text": "É numa atuação mais consistente das autoridades que repousa a esperança da população." },
+        { "letter": "C", "text": "É pela consciência ativa da população que se vai encontrar a solução para o problema." },
+        { "letter": "D", "text": "Do comércio legal é que sai a maior parte do armamento usado pelos criminosos." },
+        { "letter": "E", "text": "A esperança é que haja um controle rigoroso das armas nas mãos da população civil." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Na estruturação do período “Mas, apesar das ações diretas de desarmamento e da vigência do Estatuto, em números absolutos o perfil da violência decorrente da criminalidade armada ainda assusta o país” (parágrafo 3), o editorialista desenvolveu seu pensamento com base em três relações de sentido, as quais, na ordem em que ocorrem no texto, são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concessão / meio / finalidade;" },
+        { "letter": "B", "text": "causa / consequência / modo;" },
+        { "letter": "C", "text": "concessão / consequência / causa;" },
+        { "letter": "D", "text": "consequência / concessão / modo;" },
+        { "letter": "E", "text": "meio / finalidade / causa." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Nos itens abaixo, foram extraídas orações do texto e, ao lado de cada uma, foi feita a conversão de voz verbal. Houve INCORREÇÃO na conversão da voz verbal em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“o Estado controlar a circulação de armamento” (parágrafo 1) / a circulação de armamento ser controlada pelo Estado." },
+        { "letter": "B", "text": "“Somente em 2004 estimou-se que mais de 3 mil vidas tenham sido poupadas” (parágrafo 2) / Somente em 2004 estimou-se que tenham poupado mais de 3 mil vidas." },
+        { "letter": "C", "text": "“É um dado que precisa ser avaliado” (parágrafo 2) / É um dado que precisam avaliar." },
+        { "letter": "D", "text": "“o perfil da violência decorrente da criminalidade armada ainda assusta o país” (parágrafo 3) / o país ainda se assusta com o perfil da violência decorrente da criminalidade armada." },
+        { "letter": "E", "text": "“perdeu-se uma grande oportunidade de ampliar o alcance do Estatuto do Desarmamento” (parágrafo 4) / perderam uma grande oportunidade de ampliar o alcance do Estatuto do Desarmamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Das alterações feitas abaixo na redação do trecho “um arco que se abre da ideologia à defesa da indústria de fabricação de armas” (parágrafo 1), aquela em que está INCORRETO o emprego do acento indicativo da crase é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um arco que se abre da ideologia àquilo que é do interesse da indústria de fabricação de armas." },
+        { "letter": "B", "text": "um arco que se abre da ideologia à toda e qualquer defesa da indústria de fabricação de armas." },
+        { "letter": "C", "text": "um arco que se abre da ideologia àqueles que defendem os interesses da indústria de fabricação de armas." },
+        { "letter": "D", "text": "um arco que se abre da ideologia à própria identidade de defesa da indústria de fabricação de armas." },
+        { "letter": "E", "text": "um arco que se abre da ideologia à imprensa, desde que haja defesa da indústria de fabricação de armas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Das alterações feitas abaixo na redação da oração adjetiva do período “A correlação foi semelhante nas outras duas campanhas que se seguiram” (parágrafo 2), aquela em que está INCORRETO o emprego do pronome relativo, na perspectiva da regência, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A correlação foi semelhante nas outras duas campanhas nas quais milhares de pessoas se engajaram." },
+        { "letter": "B", "text": "A correlação foi semelhante nas outras duas campanhas em cujo lema foi denominado “Ação de Desarmamento”." },
+        { "letter": "C", "text": "A correlação foi semelhante nas outras duas campanhas durante as quais houve muitos incidentes." },
+        { "letter": "D", "text": "A correlação foi semelhante nas outras duas campanhas às quais a imprensa se referiu." },
+        { "letter": "E", "text": "A correlação foi semelhante nas outras duas campanhas em consequência das quais houve substancial redução no número de armas." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Observe as vírgulas empregadas no trecho “com 34,3 mil homicídios por ano, indicador aterrorizante até para nações em guerra, é o campeão mundial de mortes por armas de fogo” (parágrafo 3). Pode-se afirmar que, entre os trechos abaixo, aquele em que o emprego de vírgula obedeceu à mesma regra de pontuação das vírgulas empregadas no trecho acima é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“Porque é em números e estatísticas, dados bem objetivos, que se assentam a defesa das ações” (parágrafo 1);" },
+        { "letter": "B", "text": "“tirou de circulação mais de 400 mil armas, até outubro de 2005” (parágrafo 2);" },
+        { "letter": "C", "text": "“Segundo o Ministério da Saúde, entre 2003 e 2006 houve uma queda de 17% no número de mortes por armas de fogo em todo o país” (parágrafo 2);" },
+        { "letter": "D", "text": "“sem fazê-la vigorar na prática via operações de fiscalização, campanhas desarmamentistas e outras iniciativas” (parágrafo 3);" },
+        { "letter": "E", "text": "“no Estado do Rio, 86% do armamento usado por criminosos saem de lojas legalmente estabelecidas” (parágrafo 4)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Os termos destacados no trecho “É um dado que precisa ser avaliado NÃO SÓ pelo ângulo do combate à violência, MAS TAMBÉM da saúde pública” (parágrafo 2) são responsáveis, entre os constituintes do período, por uma correlação de sentido:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adversativo;" },
+        { "letter": "B", "text": "explicativo;" },
+        { "letter": "C", "text": "aditivo;" },
+        { "letter": "D", "text": "alternativo;" },
+        { "letter": "E", "text": "conclusivo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "O nome em caixa alta no trecho “decisão soberana da maioria dos CIDADÃOS” (parágrafo 4) está corretamente flexionado para o plural. Dos pares abaixo, com nomes flexionados para o plural, o par em que um dos nomes está INCORRETAMENTE flexionado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vulcões / guardiões;" },
+        { "letter": "B", "text": "cristãos / anciãos;" },
+        { "letter": "C", "text": "ermitães / capitães;" },
+        { "letter": "D", "text": "catalães / sacristãos;" },
+        { "letter": "E", "text": "tabeliães / escrivãos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "No trecho “PORQUE é em números e estatísticas, dados bem objetivos, que se assentam a defesa das ações de recolhimento voluntário de armas” (parágrafo 1), o termo em caixa alta está corretamente grafado. Sabendo-se que o referido termo pode ser grafado de quatro formas distintas, pode-se afirmar que está INCORRETA a frase:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Por que havia tantas armas nas mãos dos cidadãos?" },
+        { "letter": "B", "text": "Quero saber por que há tantas armas nas mãos dos cidadãos." },
+        { "letter": "C", "text": "Não se sabia o porquê de haver tantas armas em poder dos cidadãos." },
+        { "letter": "D", "text": "Havia muitas armas em poder dos cidadãos por quê?" },
+        { "letter": "E", "text": "Desconhecia-se a razão porque ainda havia muitas armas em poder dos cidadãos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "O nome em caixa alta no trecho “em internações de potenciais VÍTIMAS de ferimentos à bala” (parágrafo 2), do ponto de vista do gênero, é feminino, mas pode ser usado para indivíduos de ambos os sexos (são chamados sobrecomuns). Nas frases abaixo também foram usados nomes sobrecomuns, entre os quais está com emprego INCORRETO o seguinte:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Quem anda armado pode tornar-se um algoz para seus semelhantes." },
+        { "letter": "B", "text": "O marido descobriu que sua cônjuge portava uma arma." },
+        { "letter": "C", "text": "É preciso fazer a defesa de nossos entes queridos." },
+        { "letter": "D", "text": "Havia uma testemunha que ainda iria depor." },
+        { "letter": "E", "text": "Um marginal armado pode tornar-se um verdadeiro verdugo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "A forma verbal em caixa alta no trecho “contra os armamentos que CEVAM a criminalidade e a violência” (parágrafo 4), que significa “alimentam”, “nutrem”, é homônima da forma SEVAM, do verbo “sevar”, usada no sentido de “raspam” (sevar a mandioca para fazer farinha). Considerando-se a necessidade de se ajustar ao contexto o emprego de termos homônimos, pode-se afirmar que, das frases abaixo, aquela em que a lacuna é preenchida pelo segundo termo indicado entre parênteses é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Para se ____ (ascender / acender) socialmente, é preciso boa educação." },
+        { "letter": "B", "text": "A Justiça determinou que o sentenciado ____ (expiasse / espiasse) seus crimes em regime fechado." },
+        { "letter": "C", "text": "A criminalidade costuma ser maior nos ____ (extratos / estratos) menos favorecidos da sociedade." },
+        { "letter": "D", "text": "Os que portam armas podem ser ____ (tachados / taxados) de perigosos." },
+        { "letter": "E", "text": "Com a greve, somente a ____ (seção / sessão) de telegramas estava atendendo." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Tomando-se os vocábulos “discussão” (parágrafo 1) e “adoção” (parágrafo 2), constata-se que em ambos, na última sílaba, o mesmo som é grafado de formas distintas (com SS e com Ç), fato que constitui um problema ortográfico em português. Nos pares abaixo, aquele em que uma das palavras foi grafada INCORRETAMENTE, por ter-se confundido as duas formas acima descritas, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "digreção / progressão;" },
+        { "letter": "B", "text": "infração / admissão;" },
+        { "letter": "C", "text": "ereção / concessão;" },
+        { "letter": "D", "text": "exceção / submissão;" },
+        { "letter": "E", "text": "execução / repressão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "O verbo em caixa alta no trecho “Trata-se de contencioso social que PRESSUPÕE não só ações tópicas” (parágrafo 4) é derivado do verbo PÔR, cuja flexão é irregular. Das frases abaixo, com derivados do verbo PÔR, está INCORRETA quanto à flexão verbal a seguinte:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os estados não dispõem de fiscais suficientes para exigir o cumprimento das leis." },
+        { "letter": "B", "text": "Os policiais compuseram um grupo de elite que inibiu o uso de armas." },
+        { "letter": "C", "text": "Naquele tempo, as pessoas contrapunham-se à ordem constituída." },
+        { "letter": "D", "text": "As pessoas anteporam seus interesses aos da coletividade." },
+        { "letter": "E", "text": "Esperava-se que o plebiscito repusesse os ganhos do Estatuto do Desarmamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O comando df é usado para exibir o número de blocos livres no HD. A opção -l:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exibe as informações tanto de ícones como de blocos alocados;" },
+        { "letter": "B", "text": "faz com que o sistema conte os blocos na lista de blocos livres;" },
+        { "letter": "C", "text": "informa o número de ícones livres;" },
+        { "letter": "D", "text": "repete tudo que já foi digitado;" },
+        { "letter": "E", "text": "delega uma lista de blocos alterados." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O comando que funciona como um filtro em conexões com vários comandos atuando como um ponto de interseção entre comandos, observando os fluxos de dados em um pipeline, é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "su;" },
+        { "letter": "B", "text": "tar;" },
+        { "letter": "C", "text": "tee;" },
+        { "letter": "D", "text": "tail;" },
+        { "letter": "E", "text": "spell." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Digitando o comando wc sem qualquer opção, o usuário terá como resultado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "lista de terminais que não estão em uso;" },
+        { "letter": "B", "text": "tabela de informações resumidas;" },
+        { "letter": "C", "text": "remoção das permissões em palavras e linhas;" },
+        { "letter": "D", "text": "número de caracteres, palavras e linhas;" },
+        { "letter": "E", "text": "dados do arquivo de entrada padrão." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Baseado em orientação a objetos, as classes normalmente ocultam os detalhes de sua implementação dos clientes de classes. Isso se chama:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "abstração;" },
+        { "letter": "B", "text": "encapsulamento;" },
+        { "letter": "C", "text": "referência;" },
+        { "letter": "D", "text": "proteção;" },
+        { "letter": "E", "text": "polimorfismo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O método ShowDialog possui vários argumentos básicos. É um argumento pertencente a este método:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Light;" },
+        { "letter": "B", "text": "Repaint;" },
+        { "letter": "C", "text": "Color;" },
+        { "letter": "D", "text": "Speaker;" },
+        { "letter": "E", "text": "Print." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os programas Java normalmente passam por 5 (cinco) fases: Edição, Compilação, Carga, Verificação e Execução. O processo ocorre de acordo com as seguintes fases:\n- 1ª, o programa é criado no editor e armazenado em disco.\n- 2ª, o compilador cria o COMPONENTE e o armazena em disco.\n- 3ª, o carregador de classe coloca o COMPONENTE na memória.\n- 4ª, o verificador confere se o COMPONENTE é válido e não viola as restrições de segurança do Java.\n- 5ª, o interpretador lê o COMPONENTE e faz a tradução para uma linguagem que o computador possa entender, possivelmente armazenando valores de dados enquanto executa o programa.\n\nNeste contexto, o COMPONENTE em questão, representa os(as):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Classes;" },
+        { "letter": "B", "text": "Instâncias;" },
+        { "letter": "C", "text": "Bytecodes;" },
+        { "letter": "D", "text": "Framecodes;" },
+        { "letter": "E", "text": "Firmwares." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O método que é chamado com um argumento que especifica quanto tempo a Thread, atualmente em execução, deve dormir, dando oportunidade de outras threads de prioridades mais baixas serem executadas, é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Static Alive;" },
+        { "letter": "B", "text": "IsSleep;" },
+        { "letter": "C", "text": "Interrupt;" },
+        { "letter": "D", "text": "Static Sleep;" },
+        { "letter": "E", "text": "IsAlive." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os padrões estruturais de projetos descrevem maneiras comuns de organizar classes e objetos em um sistema. Os 7 (sete) padrões descritos pela “gangue dos quatro” são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Brigde, Adapter, State, Strategy, Template Method, Visitor, Singleton;" },
+        { "letter": "B", "text": "Decorator, Composite, Command, Interpreter, Iterator, Mediator, Memento;" },
+        { "letter": "C", "text": "Proxy, Flyweight, Facade, Decorator, Composite, Bridge, Adapter;" },
+        { "letter": "D", "text": "Abstract Factory, Builder, Factory Method, Prototype, Singleton, Proxy, Decorator;" },
+        { "letter": "E", "text": "Facade, Composite, Proxy, Command, Memento, Visitor, State." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Cada classe e cada interface na JAVA API pertence a um pacote específico que contém um grupo de classes e interfaces relacionadas. À medida que os aplicativos se tornam mais complexos, os pacotes ajudam os programadores a administrar a complexidade dos componentes dos aplicativos. Neste contexto os pacotes facilitam o(a):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "mapeamento de cadeias de software;" },
+        { "letter": "B", "text": "desenvolvimento de blocos orientados a eventos;" },
+        { "letter": "C", "text": "utilização de ferramentas de baixo nível de programação;" },
+        { "letter": "D", "text": "reutilização de softwares;" },
+        { "letter": "E", "text": "análise sintética de cada linha de código." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A camada que trata da transmissão de bits brutos por um canal de comunicação, garantindo que, quando um lado enviar um bit 0, o outro lado receba um bit 0 também, é a camada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "transporte;" },
+        { "letter": "B", "text": "rede;" },
+        { "letter": "C", "text": "física;" },
+        { "letter": "D", "text": "apresentação;" },
+        { "letter": "E", "text": "aplicação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo OSI possui 3 (três) conceitos fundamentais. O conceito que especifica quais são os parâmetros e os resultados a serem esperados, e que não revela o funcionamento interno da camada é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "enlace de dados;" },
+        { "letter": "B", "text": "referências;" },
+        { "letter": "C", "text": "protocolos;" },
+        { "letter": "D", "text": "interfaces;" },
+        { "letter": "E", "text": "serviços." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma conexão que possui uma fibra óptica com um laser em uma extremidade e um detector de luz na outra extremidade é chamada de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Half-duplex;" },
+        { "letter": "B", "text": "Simplex;" },
+        { "letter": "C", "text": "Full-duplex;" },
+        { "letter": "D", "text": "Uniplex;" },
+        { "letter": "E", "text": "Duplex." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na camada de Internet do modelo TCP/IP existem vários protocolos que operam, inclusive o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "HTTP;" },
+        { "letter": "B", "text": "FTP;" },
+        { "letter": "C", "text": "TCP;" },
+        { "letter": "D", "text": "SMPT;" },
+        { "letter": "E", "text": "RARP." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na hora de se escolher um roteador ou desenhar um esquema de rede com roteadores, devem-se levar em consideração algumas características básicas encontradas nestes elementos ativos. Uma delas é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "velocidade de cabo de rede;" },
+        { "letter": "B", "text": "tolerância a falhas, balanceamento de carga;" },
+        { "letter": "C", "text": "range de IP liberado;" },
+        { "letter": "D", "text": "antivírus e Firewall incremental;" },
+        { "letter": "E", "text": "distâncias de dispositivos móveis." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O resultado, de acordo com o algoritmo abaixo, considerando-se a ordem em que os números serão impressos, é:",
+      "codeBlock": {
+        "language": "java",
+        "content": "public class Increment {\n  public static void main ( String args[] )\n  {\n    int c;\n    c=3;\n    System.out.println(c);\n    System.out.println(c++);\n    System.out.println(c);\n    c=5;\n    System.out.println(c);\n    System.out.println(++c);\n    System.out.println(c);\n  }\n}"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "3 - 3 - 3 - 5 - 5 - 6;" },
+        { "letter": "B", "text": "3 - 4 - 4 - 5 - 6 - 6;" },
+        { "letter": "C", "text": "3 - 3 - 4 - 5 - 5 - 6;" },
+        { "letter": "D", "text": "3 - 3 - 4 - 5 - 6 - 6;" },
+        { "letter": "E", "text": "3 - 4 - 4 - 5 - 5 - 6." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O objetivo da engenharia de software moderna é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aumentar a interoperabilidade entre softwares, plataforma livres e seus usuários;" },
+        { "letter": "B", "text": "evitar modificações contínuas para não afetarem o código até sua implantação;" },
+        { "letter": "C", "text": "conceber novos softwares a partir de velhos softwares, não atualizando códigos;" },
+        { "letter": "D", "text": "prover uma estrutura hierárquica para torná-lo viável no ambiente de desenvolvimento;" },
+        { "letter": "E", "text": "conceber metodologias que sejam fundamentais na noção da evolução." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo de desenvolvimento que, à medida que cada circuito é completado o custo do projeto é revisitado e revisado, é o modelo:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "RAD;" },
+        { "letter": "B", "text": "Espiral;" },
+        { "letter": "C", "text": "Cascata;" },
+        { "letter": "D", "text": "Prototipação;" },
+        { "letter": "E", "text": "Incremental." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em 2001, Kent Beck e 16 outros notáveis desenvolvedores, produtores e consultores de software (conhecidos como \"Aliança Ágil\") assinaram o \"Manifesto para o desenvolvimento ágil de software\". Eles declararam que estavam descobrindo melhores modos de desenvolvimento de software, fazendo-o e ajudando os outros a fazê-lo. Por meio desse trabalho passaram a valorizar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "processos e ferramentas, em vez de indivíduos e interações;" },
+        { "letter": "B", "text": "animações e interoperabilidade, em vez de documentações simples;" },
+        { "letter": "C", "text": "documentação abrangente, em vez de resposta a modificações;" },
+        { "letter": "D", "text": "colaboração do cliente, em vez de negociação de contratos;" },
+        { "letter": "E", "text": "seguir um plano, em vez de softwares funcionando." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Extreme Programming é uma disciplina de desenvolvimento de software baseado em valores de simplicidade, comunicação, feedback e:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "coragem;" },
+        { "letter": "B", "text": "lucro;" },
+        { "letter": "C", "text": "complexidade;" },
+        { "letter": "D", "text": "organização;" },
+        { "letter": "E", "text": "cautela." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os princípios SCRUM são usados para guiar as atividades de desenvolvimento dentro de um processo que incorpora as seguintes atividades de arcabouço: requisitos, análise, projeto, evolução e:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "planejamento;" },
+        { "letter": "B", "text": "modelagem;" },
+        { "letter": "C", "text": "construção;" },
+        { "letter": "D", "text": "comunicação;" },
+        { "letter": "E", "text": "entrega." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em se tratando de sistemas baseados em computador, o elemento que pode ser definido como uma coleção de informações grande e organizada, à qual se tem acesso por intermédio de software e persiste ao longo do tempo, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "software;" },
+        { "letter": "B", "text": "hardware;" },
+        { "letter": "C", "text": "processamento;" },
+        { "letter": "D", "text": "procedimentos;" },
+        { "letter": "E", "text": "banco de dados." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando-se as “Estratégias de testes de Softwares”, o teste de sistema que verifica se os mecanismos de proteção incorporados a um sistema vão de fato protegê-lo de uma invasão é conhecido como teste de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "segurança;" },
+        { "letter": "B", "text": "recuperação;" },
+        { "letter": "C", "text": "estresse;" },
+        { "letter": "D", "text": "depuração;" },
+        { "letter": "E", "text": "compilação." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação às conhecidas “Técnicas de teste de Softwares”, o teste que só pode ser projetado depois que o projeto, a nível de componente (o código fonte) existir, e que se baseia em um exame rigoroso de detalhe procedimental, é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "caixa preta;" },
+        { "letter": "B", "text": "baseado em grafo;" },
+        { "letter": "C", "text": "matriz ortogonal;" },
+        { "letter": "D", "text": "caixa branca;" },
+        { "letter": "E", "text": "componente store." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os documentos padronizados pela IETF são denominados RFCs, e definem protocolos, tais como o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "SMTP;" },
+        { "letter": "B", "text": "ALM;" },
+        { "letter": "C", "text": "FDID;" },
+        { "letter": "D", "text": "ASDL;" },
+        { "letter": "E", "text": "LLHS." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentro do assunto rede de computadores, a denominação usual dos computadores conectados na periferia da Internet é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "internet pública;" },
+        { "letter": "B", "text": "wireless;" },
+        { "letter": "C", "text": "aplicação de periferia;" },
+        { "letter": "D", "text": "sistemas periféricos;" },
+        { "letter": "E", "text": "sistemas finais." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A Internet disponibiliza dois protocolos de transporte para a aplicação: UDP e TCP. O modelo de serviço TCP inclui um serviço orientado à conexão e um serviço confiável de transferência de dados. Um tipo de aplicação que não depende da largura de banda, não suporta perda de dados e que não é sensível ao atraso é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "jogos interativos;" },
+        { "letter": "B", "text": "áudio / vídeos armazenado;" },
+        { "letter": "C", "text": "bate-papo;" },
+        { "letter": "D", "text": "softwares on line;" },
+        { "letter": "E", "text": "e-mail." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com os protocolos de transporte usados por algumas aplicações populares da Internet, uma das aplicações que funcionam tipicamente em UDP, enviando dados pela rede a uma taxa mínima e sendo tolerável às perdas, ou seja, não necessitam do serviço confiável de transferência de dados provido pelo TCP, e quase sempre é proprietária, é a aplicação chamada de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "correio eletrônico;" },
+        { "letter": "B", "text": "acesso a terminal remoto;" },
+        { "letter": "C", "text": "transferência de arquivo;" },
+        { "letter": "D", "text": "telefonia por Internet;" },
+        { "letter": "E", "text": "Web." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Ao utilizar a Internet, o serviço que é um banco de dados distribuído, implementado em uma hierarquia de servidores de nome, e um protocolo da camada de aplicação, que permite que hospedeiros consultem o banco de dados distribuídos, é o serviço de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DHCP;" },
+        { "letter": "B", "text": "DNS;" },
+        { "letter": "C", "text": "FTP;" },
+        { "letter": "D", "text": "TCP;" },
+        { "letter": "E", "text": "HTTP." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o IT Governance Institute (2005), “A Governança de TI” é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "“usar mecanismos tais como comitês de projetos para decidir sobre prioridades de desenvolvimento ou implantação de aplicações”;" },
+        { "letter": "B", "text": "“somente a implantação de modelos de melhores práticas, tais como COBIT, ITIL, CMMI;" },
+        { "letter": "C", "text": "“a avaliação da infraestrutura de TI com o objetivo verificar se a mesma está alinhada com os objetivos estratégicos e com os requisitos de continuidade do projeto”;" },
+        { "letter": "D", "text": "“identificar novas tecnologias ou atualizações tecnológicas disponíveis no mercado e que atendem a objetivos estratégicos da empresa”;" },
+        { "letter": "E", "text": "“de responsabilidade da alta administração, na liderança, nas estruturas organizacionais e nos processos que garantem que a TI da empresa sustente e estenda as estratégias e objetivos da organização”." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em governança de TI, existe o termo “Ciclo de governança de TI”, que é composto por 4 grandes etapas. São elas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "alinhamento estratégico e compliance; decisão, compromisso, priorização e alocação de recursos; estrutura, processos, operações e gestão; medição do desempenho;" },
+        { "letter": "B", "text": "identificação da informação; tratamento da informação; execução da informação; análise e estudo de seus resultados;" },
+        { "letter": "C", "text": "estabelecimento de regras e procedimentos; detalhamento dos projetos para auditorias; estabelecimento de regras para a comunicação; atuação no mercado;" },
+        { "letter": "D", "text": "implantação de novos processos de TI; ajuste ou melhoras nos processos existentes; ajuste na estrutura organizacional da TI; tratamento da gestão de riscos;" },
+        { "letter": "E", "text": "crescimento pela aquisição de componentes; obtenção de um \"time-to-market\"; decisão dos serviços a serem implantados; expansão territorial da atuação empresarial." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando-se os processos de TI, o SOA possui diversas implicações bastante significativas. Um dos requisitos de qualidade da informação que influenciam na segurança da informação referente ao controle de acessos e privilégios e no controle de autorizações é que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os dados e as informações estão corretos;" },
+        { "letter": "B", "text": "o conteúdo da informação deve ser apropriado;" },
+        { "letter": "C", "text": "a informação é atual e complexa;" },
+        { "letter": "D", "text": "há um sistema de controle interno sobre relatórios financeiros;" },
+        { "letter": "E", "text": "a informação é acessível aos usuários interessados." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "\"Os princípios de TI em uma empresa são derivados diretamente da estratégia desta empresa e das necessidades do seu negócio. Servem também de orientadores para o desdobramento das ações necessárias em projetos e serviços. Considere a frase: “Sempre compraremos antes de construir e quando houver compra, implantaremos com o mínimo de customização.” O princípio de TI a que o exemplo acima se refere, de acordo com Weill & Ross (2004) e Broadbent & Kitzes (2005), é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ativos de TI (gestão de ativos);" },
+        { "letter": "B", "text": "compra - venda - implantação;" },
+        { "letter": "C", "text": "comunicações;" },
+        { "letter": "D", "text": "padrões de arquitetura e serviços de TI;" },
+        { "letter": "E", "text": "informação e dados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Conforme o modelo de “governança de TI”, a operação de infraestrutura compreende 4 pacotes de serviços que são baseados na biblioteca ITIL. São eles:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "plataforma distribuída - estudo de tecnologias - implantação de tecnologias - serviços de infraestrutura;" },
+        { "letter": "B", "text": "segurança da informação - serviços de entrega - controle de ativos - gerenciamento da rede;" },
+        { "letter": "C", "text": "usuários de negócio - clientes dos serviços - profissionais de TIC - Service desk;" },
+        { "letter": "D", "text": "entrega de serviços - suporte a serviços - serviços de infraestrutura de TIC - gestão de ativos de software;" },
+        { "letter": "E", "text": "tratamento de serviços - cursos sobre serviços - segurança de serviços - cálculo estrutural avaliado pra implantação de serviços." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo de melhores práticas, que é abrangente e pode ser aplicado para controle de processos de TI, desde o planejamento da tecnologia até a monitoração e auditoria de todos os processos, é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "VAL IT;" },
+        { "letter": "B", "text": "COBIT;" },
+        { "letter": "C", "text": "CMMI;" },
+        { "letter": "D", "text": "ITIL;" },
+        { "letter": "E", "text": "BSC." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um nível de maturidade pode ser considerado um degrau evolucionário para a melhoria do processo organizacional como um todo. Consiste em práticas específicas e genéricas que integram um conjunto predefinido de áreas de processo. O CMM possui 5 níveis de maturidade que são:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inicial - gerenciado - definido - gerenciado quantitativamente - otimizado;" },
+        { "letter": "B", "text": "princípio - meio - meio estudado - meio definido - meio otimizado;" },
+        { "letter": "C", "text": "estudo - análise - projeto - inovação - solução técnica;" },
+        { "letter": "D", "text": "gestão de requisitos - controle e monitoração de projeto - garantia e otimização - gestão de configuração;" },
+        { "letter": "E", "text": "validação - verificação - integração - gestão de riscos - gestão quantitativa." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o PMI, o principal objetivo do guia PMBOK é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fornecer uma descrição detalhada do conjunto de conhecimento;" },
+        { "letter": "B", "text": "identificar o subconjunto do conjunto de conhecimento em gerenciamento de projetos que é amplamente reconhecido como boa prática;" },
+        { "letter": "C", "text": "definir e autorizar as fases de um projeto e realizar o seu gerenciamento;" },
+        { "letter": "D", "text": "integrar pessoas no projeto e realizar o seu gerenciamento à distância;" },
+        { "letter": "E", "text": "alinhar de forma estratégica e definir o projeto do seu início ao fim, seguindo a sua metodologia própria de gerenciamento." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No emprego de PHP com MySQL, a conexão com o servidor de dados e a seleção do banco de dados são feitas por duas funções específicas, que são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "$conexao=connection(\"localhost\",\"uff\",123\"); e $banco=db(\"reitoria\");" },
+        { "letter": "B", "text": "$conexao=mysql_connect(\"localhost\",\"uff\",\"123\"); e $banco=mysql_select_db(\"reitoria\");" },
+        { "letter": "C", "text": "$conexao=mysql_connect(\"localhost\",\"uff\",123\"); e $banco=bd_select(\"reitoria\");" },
+        { "letter": "D", "text": "$conexao=bd_connection(\"localhost\",\"uff\",\"123\"); e $banco=bd_select(\"reitoria\");" },
+        { "letter": "E", "text": "$conexao=bd_connection(\"localhost\",\"uff\",\"123\"); e $banco=mysql_select_db(\"reitoria\")." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O método GET utiliza a própria URL para enviar dados ao servidor, quando se envia um formulário. O recebimento dos dados de um formulário HTML em uma página em PHP utiliza este método digitando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "_GET_$[\"informacao\"];" },
+        { "letter": "B", "text": "$GET[\"informacao\"];" },
+        { "letter": "C", "text": "_GET$[\"informacao\"];" },
+        { "letter": "D", "text": "_$GET[\"informacao\"];" },
+        { "letter": "E", "text": "$_GET[\"informacao\"]." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Os comandos DROP e UPDATE possuem funções distintas na linguagem SQL que são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "apagar e alterar;" },
+        { "letter": "B", "text": "apagar e datar;" },
+        { "letter": "C", "text": "selecionar e atualizar;" },
+        { "letter": "D", "text": "selecionar e alterar;" },
+        { "letter": "E", "text": "concatenar e excluir." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Metadados são informações sobre dados, sendo que se pode utilizar do XML para definir estas informações. No HTML há um local apropriado pra definir metadados que é entre as tags:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "textin;" },
+        { "letter": "B", "text": "body;" },
+        { "letter": "C", "text": "head;" },
+        { "letter": "D", "text": "font;" },
+        { "letter": "E", "text": "body-meta-full." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

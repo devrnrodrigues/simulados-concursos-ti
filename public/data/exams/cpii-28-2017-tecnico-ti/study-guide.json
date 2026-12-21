@@ -1,0 +1,174 @@
+{
+  "examId": "cpii-28-2017-tecnico-ti",
+  "roleCode": null,
+  "notice": "28/2017",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 28/2017, Anexo I, Classe D, p. 20",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "lp-1", "title": "1. Compreensão e interpretação de texto" },
+            { "id": "lp-2", "title": "2. Tipos e gêneros textuais" },
+            { "id": "lp-3", "title": "3. Norma padrão e variantes linguísticas" },
+            { "id": "lp-4", "title": "4. Ortografia oficial em vigor" },
+            { "id": "lp-5", "title": "5. Pontuação" },
+            { "id": "lp-6", "title": "6. O processo de comunicação e as funções da linguagem" },
+            { "id": "lp-7", "title": "7. Coerência e coesão textual" },
+            { "id": "lp-8", "title": "8. Estrutura morfossintática: frase, oração, períodos compostos por coordenação e subordinação" },
+            { "id": "lp-9", "title": "9. Conectivos: valores lógico-semânticos" },
+            { "id": "lp-10", "title": "10. Regências verbal e nominal" },
+            { "id": "lp-11", "title": "11. Colocação pronominal" },
+            { "id": "lp-12", "title": "12. Uso do sinal indicativo de crase" },
+            { "id": "lp-13", "title": "13. Emprego de nomes, pronomes, conjunções, advérbios, preposições, modos e tempos verbais, pronomes pessoais e formas de tratamento" },
+            { "id": "lp-14", "title": "14. Emprego do pronome relativo" },
+            { "id": "lp-15", "title": "15. Emprego das conjunções e das preposições" },
+            { "id": "lp-16", "title": "16. Semântica: polissemia, sinonímia, paronímia, homonímia, denotação e conotação, figuras de linguagem" },
+            { "id": "lp-17", "title": "17. Processos de formação de palavras: prefixo e sufixo" },
+            { "id": "lp-18", "title": "18. Derivação e composição" },
+            { "id": "lp-19", "title": "19. Neologismos e estrangeirismos" },
+            { "id": "lp-20", "title": "20. Normas técnicas de redação oficial" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico",
+      "discipline": "Raciocínio Lógico e Quantitativo",
+      "sourceReference": "Edital nº 28/2017, Anexo I, Classe D, p. 20",
+      "groups": [
+        {
+          "id": "rlq-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "rlq-1",
+              "title": "1. Raciocínio Lógico",
+              "subtopics": [
+                "Lógica de argumentação: analogias, inferências, deduções e conclusões.",
+                "Lógica das proposições, uso dos conectivos, tabelas verdade e equivalências.",
+                "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios.",
+                "Diagramas lógicos e resolução de situações-problema envolvendo raciocínio lógico."
+              ]
+            },
+            {
+              "id": "rlq-2",
+              "title": "2. Raciocínio lógico-matemático",
+              "subtopics": [
+                "Operações com números reais, radiciação e potenciação.",
+                "Razão e proporção, regra de três simples e composta, porcentagem, juros simples e compostos.",
+                "Arranjos, permutações, combinações e princípio aditivo.",
+                "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "discipline": "Informática",
+      "sourceReference": "Edital nº 28/2017, Anexo I, Classe D, pp. 20 e 21",
+      "groups": [
+        {
+          "id": "inf-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            {
+              "id": "inf-1",
+              "title": "1. Conceitos e Aplicações",
+              "subtopics": [
+                "Informática, computador, hardware, software, tipos de computador e sistema operacional.",
+                "Dispositivos de armazenamento, periféricos e unidades de medida (bit, byte, KB, MB, GB, TB).",
+                "Internet, Intranet, Extranet e redes de computadores.",
+                "Vírus, worms, Cavalo de Troia, antivírus e firewall."
+              ]
+            },
+            { "id": "inf-2", "title": "2. Sistema Operacional: recursos disponíveis no Microsoft Windows 7" },
+            { "id": "inf-3", "title": "3. Editor de texto: recursos disponíveis no Microsoft Word 2013" },
+            { "id": "inf-4", "title": "4. Planilha eletrônica: recursos disponíveis no Microsoft Excel 2013" },
+            { "id": "inf-5", "title": "5. Gerador de Apresentações: recursos disponíveis no Microsoft PowerPoint 2013" },
+            {
+              "id": "inf-6",
+              "title": "6. Internet",
+              "subtopics": [
+                "Navegadores: Internet Explorer v.11, Firefox v.53 e Chrome v.58.",
+                "Navegação, impressão, busca e pesquisa, URL, links, homepage e sites.",
+                "Correio eletrônico (e-mail): uso, envio, anexos, destinatários, responder e encaminhar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Edital nº 28/2017, Anexo I, Classe D, p. 21",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "leg-1", "title": "1. Constituição Federal de 1988: Título III, Capítulo VII, Seções I e II" },
+            { "id": "leg-2", "title": "2. Lei nº 8.112/1990 e alterações (Títulos I, II, III e IV)" },
+            { "id": "leg-3", "title": "3. Decreto nº 1.171/1994 e alterações (Código de Ética Profissional do Servidor Público Civil)" },
+            { "id": "leg-4", "title": "4. Lei nº 11.091/2005 e alterações (PCCTAE)" },
+            { "id": "leg-5", "title": "5. Decreto nº 5.824/2006 e alterações (Incentivo à Qualificação e enquadramento)" },
+            { "id": "leg-6", "title": "6. Lei nº 11.892/2008 e alterações (Rede Federal de Educação Profissional, Científica e Tecnológica)" },
+            { "id": "leg-7", "title": "7. Lei nº 9.394/1996 e alterações (LDB: Título II e Título V, Capítulo II)" },
+            { "id": "leg-8", "title": "8. Lei nº 8.429/1992 e alterações (Lei de Improbidade Administrativa: Capítulos I e II)" },
+            { "id": "leg-9", "title": "9. Lei nº 9.784/1999 e alterações (Processo administrativo federal)" },
+            { "id": "leg-10", "title": "10. Lei nº 13.146/2015 e alterações (Estatuto da Pessoa com Deficiência)" },
+            { "id": "leg-11", "title": "11. Lei nº 12.527/2011 (Lei de Acesso à Informação)" },
+            { "id": "leg-12", "title": "12. Decreto nº 7.724/2012 (Regulamentação da LAI)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "discipline": "Conhecimentos Específicos",
+      "sourceReference": "Edital nº 28/2017, Anexo I, Técnico em Tecnologia da Informação, p. 25",
+      "groups": [
+        {
+          "id": "esp-geral",
+          "title": "Conteúdo oficial da disciplina",
+          "items": [
+            { "id": "esp-1", "title": "1. Sistemas Operacionais: Linux (Debian e derivados), instalação de programas e serviços" },
+            {
+              "id": "esp-2",
+              "title": "2. Construção de algoritmos e estrutura de dados",
+              "subtopics": [
+                "Programação estruturada e orientada a objetos.",
+                "Vetores, matrizes, listas, pilhas, filas e árvores.",
+                "Algoritmos de pesquisa e ordenação, árvore binária de busca e busca em cadeia de caracteres.",
+                "Organização de arquivos, noções de Design Patterns e SOA/SOAP."
+              ]
+            },
+            { "id": "esp-3", "title": "3. Sistema de Gerenciamento de Conteúdo (CMS): Joomla e WordPress" },
+            {
+              "id": "esp-4",
+              "title": "4. Linguagens de Programação e Web",
+              "subtopics": [
+                "ShellScript (Bash), Delphi, HTML/XHTML/XML/XSLT, CSS, JavaScript/Ajax.",
+                "PHP, Symfony, Doctrine, FOS, KNP, Sonata.",
+                "Python, Django e versionamento com Git/Gitlab."
+              ]
+            },
+            { "id": "esp-5", "title": "5. Modelagem: UML 2.0 (diagrama de classes e diagrama de casos de uso) e modelagem de dados" },
+            { "id": "esp-6", "title": "6. Banco de Dados: SQL, MySQL, SQL Server, PostgreSQL e Stored Procedures" },
+            { "id": "esp-7", "title": "7. Tecnologias de Switching e Telecomunicações: STP, RSTP, VLAN, 802.1q, 802.1x, DHCP, DNS, redes sem fio, NAT/PAT, VoIP, SIP, RTP/RTCP" },
+            { "id": "esp-8", "title": "8. Protocolos de roteamento: redundância de gateway padrão, TCP/IP, endereçamento IP, sub-rede, VLSM, sumarização de rotas e MPLS" },
+            { "id": "esp-9", "title": "9. Microsoft Windows Server 2008/2012 (AD, DNS, DHCP, IIS) e administração Linux" },
+            { "id": "esp-10", "title": "10. Virtualização e clusterização de servidores: balanceamento de carga, alta disponibilidade, SAN, NAS e DAS" }
+          ]
+        }
+      ]
+    }
+  ]
+}

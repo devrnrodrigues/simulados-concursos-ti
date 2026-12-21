@@ -1,0 +1,1037 @@
+{
+  "examId": "biorio-ifrj-79-2015-analista-ti",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 3,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "O título dado ao texto representa (consulte o enunciado integral e o texto na página 3 do caderno oficial anexo):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alternativa A (ver página 3 do PDF oficial)" },
+        { "letter": "B", "text": "Alternativa B (ver página 3 do PDF oficial)" },
+        { "letter": "C", "text": "Alternativa C (ver página 3 do PDF oficial)" },
+        { "letter": "D", "text": "Alternativa D (ver página 3 do PDF oficial)" },
+        { "letter": "E", "text": "Alternativa E (ver página 3 do PDF oficial)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 3,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Análise da estruturação do primeiro período do texto (consulte a página 3 do caderno oficial anexo):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a partir da antítese de elementos diversos." },
+        { "letter": "B", "text": "no confronto entre duas épocas de valores distintos." },
+        { "letter": "C", "text": "com base na comparação de duas civilizações diferentes." },
+        { "letter": "D", "text": "com fundamento na oposição política e religiosa." },
+        { "letter": "E", "text": "na semelhança entre regiões europeias, africanas e asiáticas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 3,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Questão de inferência textual sobre o trecho destacado na página 3 do caderno oficial anexo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alternativa A (ver página 3 do PDF oficial)" },
+        { "letter": "B", "text": "Alternativa B (ver página 3 do PDF oficial)" },
+        { "letter": "C", "text": "Alternativa C (ver página 3 do PDF oficial)" },
+        { "letter": "D", "text": "Alternativa D (ver página 3 do PDF oficial)" },
+        { "letter": "E", "text": "Alternativa E (ver página 3 do PDF oficial)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 3,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "Identificação do segmento do texto em que predomina uma visão objetiva (consulte a página 3 do caderno oficial anexo).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alternativa A (ver página 3 do PDF oficial)" },
+        { "letter": "B", "text": "Alternativa B (ver página 3 do PDF oficial)" },
+        { "letter": "C", "text": "Alternativa C (ver página 3 do PDF oficial)" },
+        { "letter": "D", "text": "Alternativa D (ver página 3 do PDF oficial)" },
+        { "letter": "E", "text": "Alternativa E (ver página 3 do PDF oficial)" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "A palavra abaixo cuja explicação etimológica está correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fotofobia / aversão por fotografias." },
+        { "letter": "B", "text": "acrofobia / aversão por locais altos." },
+        { "letter": "C", "text": "aerofobia / aversão por viagens aéreas." },
+        { "letter": "D", "text": "homofobia / aversão ao gênero humano." },
+        { "letter": "E", "text": "tanatofobia / aversão por doenças." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "“O futuro da União Europeia será moldado pelo que fizermos”; a forma inadequada da correspondência entre os tempos verbais sublinhados é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "seria/fizessem." },
+        { "letter": "B", "text": "é/fazem." },
+        { "letter": "C", "text": "era/faziam." },
+        { "letter": "D", "text": "fora/fizeram." },
+        { "letter": "E", "text": "foi/façam." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "“Em tempos normais, os portais da União Europeia estão abertos para os refugiados, mas fechados para os imigrantes”. Entre “refugiados” e “imigrantes” há uma diferença:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "econômica e religiosa." },
+        { "letter": "B", "text": "religiosa e política." },
+        { "letter": "C", "text": "política e causal." },
+        { "letter": "D", "text": "causal e social." },
+        { "letter": "E", "text": "social e econômica." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "needs_review",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-lp-1",
+      "statement": "O autor do texto mostra um conjunto de posições políticas; o posicionamento que não é defendido no texto é (consulte a página 4 do caderno oficial anexo):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "favorável à política adotada pela Alemanha." },
+        { "letter": "B", "text": "oposta ao posicionamento da Inglaterra." },
+        { "letter": "C", "text": "condenatória dos imigrantes e favorável aos refugiados." },
+        { "letter": "D", "text": "contrária aos políticos da extrema-direita." },
+        { "letter": "E", "text": "irônica em relação à posição da França." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "De acordo com a Lei 11.892/2008, os Institutos Federais de Educação, Ciência e Tecnologia - Institutos Federais possuem natureza jurídica de ______, detentoras de ______ administrativa, patrimonial, financeira, didático-pedagógica e disciplinar. As lacunas ficam corretamente preenchidas respectivamente por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "fundações públicas / autonomia." },
+        { "letter": "B", "text": "autarquia / autonomia." },
+        { "letter": "C", "text": "fundações públicas / dependência." },
+        { "letter": "D", "text": "autarquia / dependência." },
+        { "letter": "E", "text": "empresas públicas / tutela." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Avalie se os Institutos Federais têm, entre outras, as seguintes finalidades e características:\n\nI. Ofertar educação profissional e tecnológica, em todos os seus níveis e modalidades, formando e qualificando cidadãos com vistas na atuação profissional nos diversos setores da economia, com ênfase no desenvolvimento socioeconômico local, regional e nacional.\nII. Desenvolver a educação profissional e tecnológica como processo educativo e investigativo de geração e adaptação de soluções técnicas e tecnológicas às demandas sociais e peculiaridades regionais.\nIII. Promover a integração e a verticalização da educação básica à educação profissional e educação superior, otimizando a infraestrutura física, os quadros de pessoal e os recursos de gestão.\nIV. Promover a produção, o desenvolvimento e a transferência de tecnologias sociais, notadamente as voltadas à preservação do meio ambiente.\n\nEstão corretos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e III, apenas." },
+        { "letter": "B", "text": "II e IV, apenas." },
+        { "letter": "C", "text": "I, II e IV, apenas." },
+        { "letter": "D", "text": "II, III e IV, apenas." },
+        { "letter": "E", "text": "I, II, III e IV." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Avalie se os objetivos dos Institutos Federais incluem ministrar, em nível de educação superior, as seguintes modalidades de cursos:\n\nI. Cursos superiores de tecnologia visando à formação de profissionais para os diferentes setores da economia.\nII. Cursos de licenciatura, bem como programas especiais de formação pedagógica, com vistas à formação de professores para a educação básica, sobretudo nas áreas de língua portuguesa, ciências sociais e matemática, e para a educação profissional.\nIII. Cursos de bacharelado e engenharia, visando à formação de profissionais para os diferentes setores da economia e áreas do conhecimento.\nIV. Cursos de pós-graduação lato sensu de aperfeiçoamento e especialização, visando à formação de especialistas nas diferentes áreas do conhecimento.\nV. Cursos de pós-graduação stricto sensu de mestrado e doutorado que contribuam para promover o estabelecimento de bases sólidas em educação, ciência e tecnologia, com vistas no processo de geração e inovação tecnológica.\n\nEstão corretos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I, II e III, apenas." },
+        { "letter": "B", "text": "III, IV e V, apenas." },
+        { "letter": "C", "text": "I, II, III e IV, apenas." },
+        { "letter": "D", "text": "I, III, IV e V, apenas." },
+        { "letter": "E", "text": "I, II, III, IV e V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "De acordo com a Lei 8027/90, que dispõe sobre normas de conduta dos servidores públicos civis da União, das Autarquias e das Fundações Públicas, são faltas administrativas puníveis com a pena de suspensão por até noventa dias, cumulada, se couber, com a destituição do cargo em comissão, entre outras, as seguintes, EXCETO UMA, que está ERRADA. Assinale-a.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "retirar, sem prévia autorização, por escrito, da autoridade competente, qualquer documento ou objeto da repartição." },
+        { "letter": "B", "text": "opor resistência ao andamento de documento, processo ou à execução de serviço." },
+        { "letter": "C", "text": "recusar fé a documentos públicos." },
+        { "letter": "D", "text": "atuar como procurador ou intermediário junto a repartições públicas." },
+        { "letter": "E", "text": "atribuir a outro servidor público funções ou atividades estranhas às do cargo, emprego ou função que ocupa, exceto em situação de emergência e transitoriedade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Avalie se, de acordo com a Lei 8027/90, as seguintes afirmativas são falsas (F) ou verdadeiras (V):\n\n- Aos casos de improbidade administrativa, insubordinação grave em serviço e revelação de segredo de que teve conhecimento em função do cargo ou emprego, entre outros, aplica-se a penalidade de demissão.\n- Constitui infração grave, passível de aplicação da pena de demissão, a acumulação remunerada de cargos, empregos e funções públicas, vedada pela Constituição Federal, estendendo-se às autarquias, empresas públicas, sociedades de economia mista da União, dos Estados, do Distrito Federal e dos Municípios, e fundações mantidas pelo Poder Público.\n- Os servidores públicos civis são obrigados a declarar, no ato de investidura e sob as penas da lei, quais os cargos públicos, empregos e funções que exercem, abrangidos ou não pela vedação constitucional, devendo fazer prova de exoneração ou demissão, na data da investidura, na hipótese de acumulação constitucionalmente vedada.\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, V e V." },
+        { "letter": "B", "text": "V, F e F." },
+        { "letter": "C", "text": "F, V e F." },
+        { "letter": "D", "text": "F, V e V." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "A Lei nº 12.527/11 preconiza que os procedimentos nela previstos destinam-se a assegurar o direito fundamental de acesso à informação e devem ser executados em conformidade com os princípios básicos da administração pública e com as seguintes diretrizes, EXCETO UMA, que está ERRADA. Assinale-a.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Observância da publicidade como preceito geral e do sigilo como exceção." },
+        { "letter": "B", "text": "Divulgação de informações de interesse público tão somente mediante solicitação." },
+        { "letter": "C", "text": "Utilização de meios de comunicação viabilizados pela tecnologia da informação." },
+        { "letter": "D", "text": "Fomento ao desenvolvimento da cultura de transparência na administração pública." },
+        { "letter": "E", "text": "Desenvolvimento do controle social da administração pública." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao-etica",
+      "subjectName": "Legislação e Ética",
+      "statement": "Avalie se as definições a seguir estão corretas, de acordo com a Lei nº 12.527/11:\n\nI. autenticidade: qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados.\nII. disponibilidade: qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema.\nIII. integridade: qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino.\nIV. primariedade: qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações.\n\nEstão corretas apenas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e II." },
+        { "letter": "B", "text": "I e IV." },
+        { "letter": "C", "text": "III e IV." },
+        { "letter": "D", "text": "I, II e III." },
+        { "letter": "E", "text": "II, III e IV." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A figura ilustra o arranjo matemático conhecido por Triângulo de Pascal. Os elementos da 1ª coluna e os da diagonal são iguais a 1, e os demais são resultado da soma dos elementos da linha anterior, o da mesma coluna com o da coluna anterior. As instruções que devem substituir o BLOCO DE INSTRUÇÕES no procedimento GERAR_TP estão indicadas na seguinte opção:",
+      "codeBlock": {
+        "language": "text",
+        "content": "algoritmo \"TRIANGULO_DE_PASCAL\"\nvar\n  TP : vetor[1..7, 1..7] de inteiro\n  L, C : inteiro\nprocedimento GERAR_TP\ninicio\n  escreval(\"<<< GERANDO TRIÂNGULO DE PASCAL >>>\")\n  BLOCO DE INSTRUÇÕES\nfimprocedimento"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "codeBlock": { "language": "text", "content": "para L de 1 ate 7 faca\n  para C de 1 ate L faca\n    se ((C=1) ou (L=C)) entao\n      TP[L,C] <- 1\n    senao\n      TP[L,C] <- TP[L-1,C] + TP[L-1,C-1]\n    fimse\n  fimpara\nfimpara" } },
+        { "letter": "B", "codeBlock": { "language": "text", "content": "para C de 1 ate 7 faca\n  para L de 1 ate L faca\n    se ((C=1) ou (L=C)) entao\n      TP[L,C] <- 1\n    senao\n      TP[L,C] <- TP[L-1,C] + TP[L-1,C-1]\n    fimse\n  fimpara\nfimpara" } },
+        { "letter": "C", "codeBlock": { "language": "text", "content": "para L de 1 ate 7 faca\n  para C de 1 ate L faca\n    se ((C=1) ou (L=1)) entao\n      TP[L,C] <- 1\n    senao\n      TP[L,C] <- TP[L-1,C] + TP[L-1,C-1]\n    fimse\n  fimpara\nfimpara" } },
+        { "letter": "D", "codeBlock": { "language": "text", "content": "para L de 1 ate 7 faca\n  para C de 1 ate L faca\n    se ((L=1) ou (L=C)) entao\n      TP[L,C] <- 1\n    senao\n      TP[L,C] <- TP[L-1,C] + TP[L-1,C-1]\n    fimse\n  fimpara\nfimpara" } },
+        { "letter": "E", "codeBlock": { "language": "text", "content": "para C de 1 ate 7 faca\n  para L de 1 ate L faca\n    se ((L=1) ou (L=C)) entao\n      TP[L,C] <- 1\n    senao\n      TP[L,C] <- TP[L-1,C] + TP[L-1,C-1]\n    fimse\n  fimpara\nfimpara" } }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale EQ (enquanto... faca... fimenquanto) ou RP (repita... ate... fimrepita) no QUADRO I, se a característica descrita é VERDADEIRA para as estruturas de controle indicadas no QUADRO II.\n\n1. O teste de controle é realizado no fim da estrutura de controle.\n2. O teste de controle é realizado no início da estrutura de controle.\n3. A condição de saída do loop ocorre quando o teste é FALSO.\n4. A condição de saída do loop ocorre quando o teste é VERDADEIRO.\n5. Se o resultado do teste for FALSO, a execução do programa permanece no loop.\n6. Se o resultado do teste for VERDADEIRO, a execução do programa permanece no loop.\n\nTendo por foco o QUADRO I, de cima para baixo a sequência correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "EQ - RP - EQ - RP - RP - EQ" },
+        { "letter": "B", "text": "RP - EQ - RP - EQ - EQ - RP" },
+        { "letter": "C", "text": "RP - EQ - RP - EQ - RP - EQ" },
+        { "letter": "D", "text": "RP - EQ - EQ - RP - RP - EQ" },
+        { "letter": "E", "text": "EQ - RP - RP - EQ - EQ - RP" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o algoritmo abaixo, que utiliza um procedimento com passagem de parâmetro por valor e por referência. Ao final do processamento, serão impressos para as variáveis NUM, ALFA e BETA, respectivamente, os seguintes valores:",
+      "codeBlock": {
+        "language": "text",
+        "content": "algoritmo \"IFRJ\"\nvar\n  NUM : inteiro\n  ALFA : caractere\n  BETA : logico\nprocedimento P2015(var NR:inteiro; ST:caractere; var LG:logico)\ninicio\n  NR <- 19\n  LG <- VERDADEIRO\n  se (NR MOD 4 = 3) entao\n    ST <- \"OUTONO\"\n  senao\n    ST <- \"VERÃO\"\n  fimse\nfimprocedimento\ninicio\n  NUM <- 27\n  ALFA <- \"PRIMAVERA\"\n  BETA <- FALSO\n  P2015(NUM, ALFA, BETA)\n  NUM <- NUM MOD 7\n  se BETA = VERDADEIRO entao\n    ALFA <- \"INVERNO\"\n  fimse\n  escreval(NUM:5, ALFA:10, \" \", BETA)\nfimalgoritmo"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "6, INVERNO e FALSO" },
+        { "letter": "B", "text": "5, OUTONO e FALSO" },
+        { "letter": "C", "text": "5, INVERNO e VERDADEIRO" },
+        { "letter": "D", "text": "5, PRIMAVERA e VERDADEIRO" },
+        { "letter": "E", "text": "6, OUTONO e VERDADEIRO" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o algoritmo abaixo, que ordena 9 números em ordem crescente. As instruções que devem substituir .... INSTRUÇÕES - ORDENAÇÃO ... estão indicadas na seguinte opção:",
+      "codeBlock": {
+        "language": "text",
+        "content": "algoritmo \"NRS_CRESCENTE\"\nvar\n  TAB : vetor[1..9] de inteiro\n  K, AUX : inteiro\n  TROCA : logico\nprocedimento CLASSIFICAR_NRS\ninicio\n  .... INSTRUÇÕES - ORDENAÇÃO ...\nfimprocedimento"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "codeBlock": { "language": "text", "content": "TROCA <- VERDADEIRO\nrepetir\n  para K de 1 ate 9 faca\n    se TAB[K] > TAB[K+1] entao\n      AUX <- TAB[K]\n      TAB[K] <- TAB[K+1]\n      TAB[K+1] <- AUX\n      TROCA <- FALSO\n    fimse\n  ate TROCA\nfimrepita" } },
+        { "letter": "B", "codeBlock": { "language": "text", "content": "TROCA <- VERDADEIRO\nrepetir\n  para K de 1 ate 9 faca\n    se TAB[K] > TAB[K+1] entao\n      AUX <- TAB[K]\n      TAB[K] <- TAB[K+1]\n      TAB[K+1] <- AUX\n    fimse\n  ate TROCA\nfimrepita" } },
+        { "letter": "C", "codeBlock": { "language": "text", "content": "TROCA <- VERDADEIRO\nrepetir\n  para K de 1 ate 9 faca\n    se TAB[K] > TAB[K+1] entao\n      AUX <- TAB[K]\n      TAB[K] <- TAB[K+1]\n      TAB[K+1] <- AUX\n      TROCA <- FALSO\n    fimse\n  ate TROCA\nfimrepita" } },
+        { "letter": "D", "codeBlock": { "language": "text", "content": "TROCA <- VERDADEIRO\nrepetir\n  para K de 1 ate 8 faca\n    se TAB[K] < TAB[K+1] entao\n      AUX <- TAB[K]\n      TAB[K] <- TAB[K+1]\n      TAB[K+1] <- AUX\n    fimse\n  ate TROCA\nfimrepita" } },
+        { "letter": "E", "codeBlock": { "language": "text", "content": "TROCA <- VERDADEIRO\nrepetir\n  para K de 1 ate 8 faca\n    se TAB[K] > TAB[K+1] entao\n      AUX <- TAB[K]\n      TAB[K] <- TAB[K+1]\n      TAB[K+1] <- AUX\n      TROCA <- FALSO\n    fimse\n  ate TROCA\nfimrepita" } }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o algoritmo abaixo. Após a execução, esse algoritmo irá gerar os seguintes números:",
+      "codeBlock": {
+        "language": "text",
+        "content": "algoritmo \"ALG\"\nvar\n  N : vetor[1..6] de inteiro\n  K : inteiro\nprocedimento GERAR_SERIE\ninicio\n  para K de 1 ate 6 faca\n    se K < 3 entao\n      N[K] <- 1\n    senao\n      N[K] <- N[K-1] + N[K-2]\n    fimse\n  fimpara\nfimprocedimento\nprocedimento IMPRIMIR_SERIE\ninicio\n  para K de 1 ate 6 faca\n    escreva(N[K]:3)\n  fimpara\nfimprocedimento\ninicio\n  GERAR_SERIE\n  IMPRIMIR_SERIE\nfimalgoritmo"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "2 3 4 5 6 7" },
+        { "letter": "B", "text": "1 1 2 3 5 8" },
+        { "letter": "C", "text": "2 4 6 8 10 12" },
+        { "letter": "D", "text": "1 3 5 7 9 11" },
+        { "letter": "E", "text": "2 1 3 2 4 3" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Entre os princípios da Programação Orientada a Objetos (POO), um representa uma técnica avançada de programação e seu uso pode gerar economia de recursos computacionais. A ideia central é que uma determinada classe mais genérica (a superclasse) possa assumir diferentes comportamentos gerando objetos distintos, dependendo de certas condições. Esse princípio da POO é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "coesão." },
+        { "letter": "B", "text": "abstração." },
+        { "letter": "C", "text": "acoplamento." },
+        { "letter": "D", "text": "polimorfismo." },
+        { "letter": "E", "text": "encapsulamento." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito à linguagem Java, analise as afirmativas a seguir:\n\nI. Main é o nome do método que indica ao compilador o início do programa. É o método principal, em que todas as variáveis, argumentos e instruções são interpretados e processados para a execução do programa.\nII. Void é o valor de retorno do método. Quando não retorna nenhum valor, ela retorna void, uma espécie de valor vazio que deve ser especificado.\nIII. Public é um qualificador do método que indica que ele é acessível externamente à classe. Isso é útil quando uma classe necessita utilizar alguma funcionalidade de outra classe, característica muito comum em Java.\n\nAssinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa I está correta." },
+        { "letter": "B", "text": "somente a afirmativa II está correta." },
+        { "letter": "C", "text": "somente a afirmativa III está correta." },
+        { "letter": "D", "text": "somente as afirmativas II e III estão corretas." },
+        { "letter": "E", "text": "todas as afirmativas estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Java oferece um amplo conjunto de operadores destinados à realização de operações aritméticas, lógicas e relacionais. Nesse contexto, os símbolos utilizados para os operadores “resto da divisão inteira” do tipo aritmético, diferente do tipo relacional e OU inclusivo do tipo lógico são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "#, <> e ||" },
+        { "letter": "B", "text": "%, <> e ^^" },
+        { "letter": "C", "text": "%, != e ||" },
+        { "letter": "D", "text": "%, != e ^^" },
+        { "letter": "E", "text": "#, != e ^^" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o código abaixo em Java. A execução do código irá gerar o seguinte resultado:",
+      "codeBlock": {
+        "language": "java",
+        "content": "class Px {\n  void py(int n) {\n    for (int i=0; i < n; i++) {\n      System.out.print(((2*i) + 1) + \", \");\n    }\n    System.out.println(\"\\b\\b.\");\n  }\n  public static void main(String[] args) {\n    new Px().py(10);\n  }\n}"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9." },
+        { "letter": "B", "text": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10." },
+        { "letter": "C", "text": "0, 1, 3, 5, 7, 9, 11, 13, 15, 17." },
+        { "letter": "D", "text": "1, 3, 5, 7, 9, 11, 13, 15, 17, 19." },
+        { "letter": "E", "text": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Observe o código abaixo em PHP. A partir desse código, após a execução as instruções echo $x[\"y\"][5]; e echo $x[\"info\"][\"a\"]; irão gerar, respectivamente, os seguintes resultados:",
+      "codeBlock": {
+        "language": "php",
+        "content": "<?php\n$x = array(\n  \"info\" => array(\"a\" => \"pendrive\", \"c\" => \"mouse\"),\n  \"n\" => array(1, 2, 3, 4, 5, 6),\n  \"y\" => array(\"primeiro\", 5 => \"segundo\", \"terceiro\")\n);\n?>"
+      },
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "primeiro e pendrive" },
+        { "letter": "B", "text": "segundo e pendrive" },
+        { "letter": "C", "text": "terceiro e pendrive" },
+        { "letter": "D", "text": "segundo e mouse" },
+        { "letter": "E", "text": "primeiro e mouse" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito à linguagem Java, analise as afirmativas a seguir:\n\nI. JavaServer Faces é o framework de aplicações Web da Sun Microsystems, desenhado para simplificar o desenvolvimento de aplicações Web, através do conceito baseado em componentes.\nII. Hibernate procura ter uma completa solução para o problema de dados persistentes em Java, e é um framework que se relaciona com o banco de dados, relacionamento conhecido como mapeamento objeto/relacional para Java.\nIII. Spring Framework é uma das diversas soluções criadas pela comunidade Java, com o objetivo de amenizar a complexidade que a plataforma traz para o desenvolvimento, principalmente no das aplicações web.\n\nAssinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa I está correta." },
+        { "letter": "B", "text": "somente a afirmativa II está correta." },
+        { "letter": "C", "text": "somente a afirmativa III está correta." },
+        { "letter": "D", "text": "somente as afirmativas II e III estão corretas." },
+        { "letter": "E", "text": "todas as afirmativas estão corretas." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um ciclo de vida em JSF é composto pelas seis fases listadas a seguir:\n\n(I) Invocar a aplicação\n(II) Processar validações\n(III) Renderizar a resposta\n(IV) Restaurar a apresentação\n(V) Atualizar valores do Modelo\n(VI) Aplicar os valores da requisição\n\nAs seis fases são executadas na seguinte sequência lógica:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "(V) - (I) - (III) - (IV) - (VI) - (II)" },
+        { "letter": "B", "text": "(I) - (III) - (IV) - (VI) - (II) - (V)" },
+        { "letter": "C", "text": "(IV) - (VI) - (II) - (V) - (I) - (III)" },
+        { "letter": "D", "text": "(VI) - (II) - (V) - (I) - (III) - (IV)" },
+        { "letter": "E", "text": "(II) - (V) - (I) - (III) - (IV) - (VI)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos conceitos de JPA, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\n- Até a versão J2EE 1.4, a plataforma Java não possuía uma forma simples de mapear objetos em um banco de dados. Com a JPA (Java Persistence API), houve uma padronização do mapeamento objeto/relacional na plataforma Java.\n- A JPA é baseada no conceito POJO (Plain Old Java Object) em que os objetos persistentes são denominados entidades. Como entidades não são definidas por classes Java comuns, sem relação com frameworks ou bibliotecas, elas podem ser abstratas ou herdar de outras classes, sem restrições.\n- As classes e interfaces da JPA estão localizadas no pacote javax.persistence, com isso pode-se fazer o mapeamento da aplicação utilizando anotações (@Entity, @Table, @Id e @Column).\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F, V e F." },
+        { "letter": "B", "text": "V, F e V." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "V, V e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Desenvolver em JSF requer conhecimento em suas tags. Neste contexto, três tags são descritas a seguir:\n\nI - Campo oculto: <input type=\"hidden\"/>\nII - Uma caixa de texto de múltiplas linhas: <textarea/>\nIII - Mostra uma imagem <img/>\n\nAs descrições I, II e III correspondem, respectivamente às seguintes tags:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "inputHidden, inputTextarea e graphicImage." },
+        { "letter": "B", "text": "inputHidden, boxTextarea e graphicImage." },
+        { "letter": "C", "text": "inputHidden, inputTextarea e showImage." },
+        { "letter": "D", "text": "fieldHidden, boxTextarea e graphicImage." },
+        { "letter": "E", "text": "fieldHidden, inputTextarea e showImage." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na interface do Eclipse Java, um componente é utilizado para mostrar o conteúdo do projeto e, hierarquicamente pacotes do projeto, classes nos pacotes e métodos nas classes, como ilustrado na figura da página 10 do caderno oficial anexo. Esse componente é conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Eclipse Explorer." },
+        { "letter": "B", "text": "Package Explorer." },
+        { "letter": "C", "text": "Launch Configurations." },
+        { "letter": "D", "text": "Java Projects." },
+        { "letter": "E", "text": "Outline." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Tomcat é um servidor HTTP, e também um servlet container que pode executar Java Servlet, JSP e JSF para Java Servlet. O arquivo de configuração no diretório <CATALINA_HOME>\\conf directory é armazenado por default. Esse arquivo é conhecido por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "server.xml" },
+        { "letter": "B", "text": "tomcat.xml" },
+        { "letter": "C", "text": "config.xml" },
+        { "letter": "D", "text": "server.cfg" },
+        { "letter": "E", "text": "tomcat.cfg" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para modelar as arquiteturas de sistemas, uma hierarquia de atividades de engenharia de processos de negócio é definida e ilustrada na figura da página 11 do caderno oficial anexo (visão de mundo -> visão de domínio A1 -> visão de elemento A2 -> visão detalhada A3). As atividades A1 / A2 / A3 são denominadas respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Análise da Área de Negócio / Projeto de Sistema de Negócio / Construção e Integração." },
+        { "letter": "B", "text": "Análise da Área de Negócio / Construção e Integração / Projeto de Sistema de Negócio." },
+        { "letter": "C", "text": "Construção e Integração / Projeto de Sistema de Negócio / Análise da Área de Negócio." },
+        { "letter": "D", "text": "Projeto de Sistema de Negócio / Análise da Área de Negócio / Construção e Integração." },
+        { "letter": "E", "text": "Projeto de Sistema de Negócio / Construção e Integração / Análise da Área de Negócio." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No metamodelo CMMI, cada área de processo é avaliada formalmente e classificada de acordo com os níveis de capacitação listados a seguir:\n\n(I) Gerido\n(II) Definido\n(III) Realizado\n(IV) Otimizado\n(V) Incompleto\n(VI) Quantitativamente gerido\n\nOs níveis de (I) a (VI) da lista acima correspondem, respectivamente, aos níveis 0 - 1 - 2 - 3 - 4 - 5:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "(IV) - (III) - (I) - (II) - (VI) - (V)" },
+        { "letter": "B", "text": "(IV) - (II) - (VI) - (III) - (I) - (V)" },
+        { "letter": "C", "text": "(V) - (III) - (I) - (II) - (VI) - (IV)" },
+        { "letter": "D", "text": "(V) - (II) - (VI) - (III) - (I) - (IV)" },
+        { "letter": "E", "text": "(V) - (I) - (II) - (VI) - (III) - (IV)" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação aos Requisitos de Software, avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V):\n\n- Requisitos funcionais são as declarações de serviços que o sistema deve fornecer, como o sistema deve reagir a entradas específicas e como o sistema deve se comportar em determinadas situações.\n- Requisitos não funcionais são restrições sobre os serviços ou as funções oferecidas pelo sistema, incluindo restrições de timing, sobre o processamento de desenvolvimento e padrões, aplicam-se frequentemente ao sistema como um todo.\n- Requisitos funcionais são aqueles não diretamente relacionados às funções fornecidas pelo sistema, enquanto que os não funcionais descrevem a função do sistema detalhadamente, incluindo as entradas e saídas.\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "V, F e V." },
+        { "letter": "B", "text": "F, V e F." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "F, F e V." },
+        { "letter": "E", "text": "V, V e F." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O modelo em cascata sugere uma abordagem sistemática e sequencial para o desenvolvimento de softwares, que começa com a especificação dos requisitos pelo cliente e progride ao longo das fases F1 (iniciação do projeto e levantamento de requisitos), F2 (estimativas, cronograma e monitoração), F3 (análise e projeto), F4 (codificação e teste) e F5 (entrega, manutenção e feedback). As fases F1, F2, F3, F4 e F5 são denominadas respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Planejamento, Modelagem, Construção, Implantação e Comunicação." },
+        { "letter": "B", "text": "Modelagem, Construção, Implantação, Comunicação e Planejamento." },
+        { "letter": "C", "text": "Construção, Implantação, Comunicação, Planejamento e Modelagem." },
+        { "letter": "D", "text": "Implantação, Comunicação, Planejamento, Modelagem e Construção." },
+        { "letter": "E", "text": "Comunicação, Planejamento, Modelagem, Construção e Implantação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Na arquitetura em alto nível do JavaServer Faces (JSF), ilustrada na página 12 do caderno oficial anexo, entre os módulos, um é responsável por exibir um componente e traduzir uma entrada de valor realizada por um usuário em componente, enquanto outro representa a lógica do negócio que controla inclusive a navegação entre páginas. Esses módulos são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Validator e Faces Servlet." },
+        { "letter": "B", "text": "Renderer e Faces Servlet." },
+        { "letter": "C", "text": "Managed Bean e Validator." },
+        { "letter": "D", "text": "Renderer e Managed Bean." },
+        { "letter": "E", "text": "Validator e Managed Bean." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A figura da página 12 do caderno oficial anexo apresenta uma ferramenta utilizada no desenvolvimento UML, que tem por objetivo mostrar relacionamentos e representações de funções, dos usuários e outros sistemas que interagem com o produto. Essa ferramenta é conhecida como diagrama de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "casos de uso." },
+        { "letter": "B", "text": "casos do negócio." },
+        { "letter": "C", "text": "funções do sistema." },
+        { "letter": "D", "text": "fluxo de processos." },
+        { "letter": "E", "text": "fluxo de dados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A abordagem orientada a objetos denominada “Extreme Programming (XP)” inclui quatro atividades de arcabouço indicadas na figura da página 13 do caderno oficial anexo (ALFA: histórias do usuário, valores, critérios de aceite, plano de iteração; BETA: projeto simples, cartões CRC, soluções de ponta, protótipos; GAMA: refatoração, programação em pares; DELTA: teste unitário, integração contínua, teste de aceitação). As fases ALFA, BETA, GAMA e DELTA são denominadas respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Requisitos, Planejamento, Projeto e Codificação." },
+        { "letter": "B", "text": "Planejamento, Projeto, Codificação e Teste." },
+        { "letter": "C", "text": "Testes, Requisitos, Projeto e Codificação." },
+        { "letter": "D", "text": "Planejamento, Requisitos, Codificação e Teste." },
+        { "letter": "E", "text": "Requisitos, Testes, Planejamento e Codificação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Bancos de Dados Relacionais empregam um modelo utilizado por um SGBD que se baseia num princípio em que os dados são armazenados em tabelas. Nestas tabelas, cada linha por uma lista ordenada de colunas representa um registro que recebe a seguinte denominação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "instância." },
+        { "letter": "B", "text": "atributo." },
+        { "letter": "C", "text": "índice." },
+        { "letter": "D", "text": "chave." },
+        { "letter": "E", "text": "tupla." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um conceito básico de banco de dados garante que os relacionamentos entre registros de tabelas relacionadas sejam válidos e que não exclui ou altera, acidentalmente, dados relacionados. Por exemplo, em um relacionamento do tipo 1:n entre a tabela Clientes e a tabela Pedidos, o banco verifica se o código do cliente digitado já existe na tabela Clientes. Esse conceito é denominado:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Integridade Funcional." },
+        { "letter": "B", "text": "Integridade Referencial." },
+        { "letter": "C", "text": "Integridade Relacional." },
+        { "letter": "D", "text": "Dependência Referencial." },
+        { "letter": "E", "text": "Dependência Funcional." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um Banco de Dados Relacional contém uma tabela que possui as colunas CPF, NOME, ENDEREÇO, DATA_NASCIMENTO, RG e ÓRGÃO_EMISSOR. Considerando as premissas básicas que definem as condições para que um atributo possa ser usado como chave primária, podem ser usadas como chave primária as informações das seguintes colunas:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "DATA_NASCIMENTO e CPF" },
+        { "letter": "B", "text": "RG e NOME" },
+        { "letter": "C", "text": "CPF e RG" },
+        { "letter": "D", "text": "NOME e ENDEREÇO" },
+        { "letter": "E", "text": "ENDEREÇO e DATA_NASCIMENTO" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um projeto de banco de dados abrange as três fases descritas a seguir:\n\nI - Modelo de dados de alto nível que constitui uma descrição concisa dos requerimentos do usuário, usando um modelo como o MER, sem preocupação com armazenamento físico.\nII - Modelo de dados representativo ou de implementação que constitui a descrição das estruturas de representação da base de dados usada pelo SGBD, normalmente o relacional.\nIII - Modelo de dados de baixo nível que constitui a descrição das estruturas internas de armazenamento, dos esquemas utilizando a DDL (Data Definition Language).\n\nAs fases I, II e III são denominadas, respectivamente, Projetos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Lógico, Físico e Conceitual." },
+        { "letter": "B", "text": "Lógico, Conceitual e Físico." },
+        { "letter": "C", "text": "Físico, Lógico e Conceitual." },
+        { "letter": "D", "text": "Conceitual, Lógico e Físico." },
+        { "letter": "E", "text": "Conceitual, Físico e Lógico." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao Modelo Entidade-Relacionamento (MER), avalie se as afirmativas a seguir são falsas (F) ou verdadeiras (V) (consulte os diagramas na página 14 do caderno oficial anexo):\n\n- Generalização é o resultado da união de dois ou mais conjuntos de entidades de nível mais baixo produzindo um conjunto de nível mais alto, enquanto que Especialização é o resultado da separação de um conjunto de entidades de nível mais alto formando um conjunto de nível mais baixo.\n- Entidade é representada por um retângulo e representa um conjunto de objetos da realidade modelada sobre os quais se deseja manter informações no banco de dados, enquanto que um relacionamento é representado por um losango.\n- O diagrama Estado - Cidade constitui um exemplo de associação de “Muitos para Muitos”, enquanto que o diagrama Advogado - Processo constitui outro exemplo de associação “Um para Muitos”.\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F, V e F." },
+        { "letter": "B", "text": "V, F e V." },
+        { "letter": "C", "text": "V, V e F." },
+        { "letter": "D", "text": "V, F e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito a SQL, assinale D, M ou C na lista abaixo, se o comando indicado faz parte da Data Definition Language (DDL), Data Manipulation Language (DML) ou Data Control Language (DCL), respectivamente:\n\n( ) SELECT\n( ) CREATE\n( ) GRANT\n( ) UPDATE\n( ) DROP\n\nDe cima para baixo a sequência correta é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "M - D - M - D - C." },
+        { "letter": "B", "text": "D - C - M - D - M." },
+        { "letter": "C", "text": "C - M - D - M - D." },
+        { "letter": "D", "text": "D - M - D - C - M." },
+        { "letter": "E", "text": "M - D - C - M - D." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A tabela (II) na página 14 do caderno oficial anexo foi gerada a partir de (I) por meio do uso de um comando SQL que insere o número do celular da empresa (coluna TM) em todas as pessoas que tem um “c” no nome. Considerando que a tabela (I) tem por nome Pessoa, o comando SQL é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "codeBlock": { "language": "sql", "content": "ALTER Pessoa\nCHANGE TM='961234567'\nWHERE Nome LIKE '%c%';" } },
+        { "letter": "B", "codeBlock": { "language": "sql", "content": "UPDATE Pessoa\nSET TM='961234567'\nWHERE Nome LIKE '%c%';" } },
+        { "letter": "C", "codeBlock": { "language": "sql", "content": "MODIFY Pessoa\nSET TM='961234567'\nBY Nome LIKE '%c%';" } },
+        { "letter": "D", "codeBlock": { "language": "sql", "content": "UPDATE Pessoa\nCHANGE TM='961234567'\nWHERE Nome AS '%c%';" } },
+        { "letter": "E", "codeBlock": { "language": "sql", "content": "ALTER Pessoa\nSET TM='961234567'\nWHERE Nome AS '%c%';" } }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 14,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No que diz respeito às procedures em bancos de dados, analise as afirmativas a seguir:\n\nI. Procedimentos de Sistema: armazenados no banco de dados padrão do SQL Server (Master), pode-se identificá-los com as siglas sp, que se origina de stored procedure. Tais procedimentos executam as tarefas administrativas e podem ser executadas a partir de qualquer banco de dados.\nII. Procedimentos Locais: existem dois tipos, os Globais, que devem começar com & e Temporários, que devem começar com &&.\nIII. Procedimentos Remotos: identificados com o prefixo rp, este tipo de procedimento recebe a extensão .dll e são executados fora do SGBD.\n\nAssinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente a afirmativa I está correta." },
+        { "letter": "B", "text": "somente a afirmativa II está correta." },
+        { "letter": "C", "text": "somente a afirmativa III está correta." },
+        { "letter": "D", "text": "somente as afirmativas II e III estão corretas." },
+        { "letter": "E", "text": "todas as afirmativas estão corretas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação à arquitetura de banco de dados relacional PostgreSQL, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\n- Usa um “processo por usuário” no modelo cliente/servidor.\n- Uma sessão Postgres consiste dos seguintes processos: i) um processo daemon supervisor (postmaster); ii) uma aplicação frontend do usuário; e iii) um ou mais servidores backend do próprio banco de dados PostgreSQL.\n- O kernel é responsável pelas requisições de fluxo de dados, estabelecendo a comunicação direta entre uma aplicação backend - frontend.\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F, V e F." },
+        { "letter": "B", "text": "V, F e V." },
+        { "letter": "C", "text": "V, F e F." },
+        { "letter": "D", "text": "V, V e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Planejamento Estratégico é um processo gerencial que se refere à formulação de objetivos para a seleção de programas de ação e para sua execução. Na figura da página 15 do caderno oficial anexo, são apresentadas 6 etapas (I a VI) seguidas de Feedback e Controle. Relacione:\n\nX1 - Análise Interna - Situação Atual\nX2 - Desdobramentos da Estratégia\nX3 - Definição da Estratégia\nX4 - Análise dos ambientes\nX5 - Definição de Objetivos\nX6 - Missão e Visão\n\nAs atividades de X1 a X6 que correspondem às fases I - II - III - IV - V - VI são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "X5 - X3 - X2 - X6 - X4 - X1" },
+        { "letter": "B", "text": "X3 - X2 - X6 - X4 - X1 - X5" },
+        { "letter": "C", "text": "X6 - X4 - X1 - X5 - X3 - X2" },
+        { "letter": "D", "text": "X4 - X1 - X5 - X3 - X2 - X6" },
+        { "letter": "E", "text": "X1 - X5 - X3 - X2 - X6 - X4" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação à Governança de TI, ao COBIT e ao ITIL, avalie se são verdadeiras (V) ou falsas (F) as afirmativas a seguir:\n\n- COBIT: um conjunto de diretrizes baseadas em auditoria para processos, práticas e controles de TI, voltado para redução de risco, enfoca integridade, confiabilidade e segurança, além de abordar quatro domínios.\n- ITIL: conjunto de melhores práticas para operações de serviços de TI, como gerenciamento de service desk, incidente, mudança, capacidade, nível de serviço e segurança.\n- COBIT trata das melhores práticas para TI como negócio, com foco na gestão dos serviços de TI, enquanto que ITIL trata da governança em TI, com foco no controle.\n\nAs afirmativas são respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "F, V e F." },
+        { "letter": "B", "text": "V, F e V." },
+        { "letter": "C", "text": "V, V e F." },
+        { "letter": "D", "text": "V, F e F." },
+        { "letter": "E", "text": "F, F e V." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 15,
+      "validationStatus": "validated",
+      "subjectId": "conhecimentos-especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o Guia de Referência BPMN 2.0:\n\nI. Um símbolo é utilizado para tarefas de envio (envelope preenchido no canto superior esquerdo).\nII. Um símbolo é utilizado para indicar que o processo está passando por exceção de negócio, lançando o evento de erro para ser capturado pelo processo que está um nível acima (raio preenchido em círculo).\n\nConsulte as opções gráficas na página 15 do caderno oficial anexo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Alternativa A (ver página 15 do PDF oficial)" },
+        { "letter": "B", "text": "Alternativa B (ver página 15 do PDF oficial)" },
+        { "letter": "C", "text": "Alternativa C (ver página 15 do PDF oficial)" },
+        { "letter": "D", "text": "Alternativa D (ver página 15 do PDF oficial)" },
+        { "letter": "E", "text": "Alternativa E (ver página 15 do PDF oficial)" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

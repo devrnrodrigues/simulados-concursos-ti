@@ -1,0 +1,152 @@
+{
+  "id": "pr4-ufrj-255-2019-tecnico-ti-desenvolvimento",
+  "title": "UFRJ - Técnico de Tecnologia da Informação - Desenvolvimento",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "A-118",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFRJ nº 255/2019, Anexo I (opção A-118)",
+  "vacanciesByLocation": [
+    {
+      "location": "Macaé",
+      "vacancies": 1,
+      "details": "Opção A-118 (40h semanais)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 255/2019, item 2.3 (Lei Federal nº 11.091/2005, art. 8º)",
+  "roleDuties": [
+    "Planejar, organizar, executar ou avaliar as atividades inerentes ao apoio técnico-administrativo ao ensino na UFRJ.",
+    "Planejar, organizar, executar ou avaliar as atividades técnico-administrativas inerentes à pesquisa e à extensão na UFRJ.",
+    "Executar tarefas específicas, utilizando-se de recursos materiais, financeiros e outros de que a UFRJ disponha, a fim de assegurar a eficiência, a eficácia e a efetividade das atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "255/2019",
+  "noticeYear": 2019,
+  "examYear": 2021,
+  "noticePublishedAt": "2019-05-29",
+  "examAppliedAt": "2021-07-25",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30,
+      "minimumPercentage": 50
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1: FUGA",
+      "sourcePage": 2,
+      "questionRange": "1 a 10",
+      "caption": "SABINO, Fernando. Fuga. In: Os melhores contos. Rio de Janeiro: Record, 1986. p. 122-123.",
+      "paragraphs": [
+        "Mal colocou o papel na máquina, o menino começou a empurrar uma cadeira pela sala, fazendo um barulho infernal.",
+        "- Para com esse barulho, meu filho - falou, sem se voltar.",
+        "Com três anos, já sabia reagir como homem ao impacto das grandes injustiças paternas: não estava fazendo barulho, estava só empurrando uma cadeira.",
+        "- Pois então para de empurrar a cadeira.",
+        "- Eu vou embora - foi a resposta.",
+        "Distraído, o pai não reparou que ele juntava ação às palavras, no ato de juntar do chão suas coisinhas, enrolando-as num pedaço de pano. Era a sua bagagem: um caminhão de plástico com apenas três rodas, um resto de biscoito, uma chave (onde diabo meteram a chave da despensa? a mãe mais tarde irá dizer), metade de uma tesourinha enferrujada, sua única arma para a grande aventura, um botão amarrado num barbante.",
+        "A calma que baixou então na sala era vagamente inquietante. De repente o pai olhou ao redor e não viu o menino. Deu com a porta da rua aberta, correu até o portão:",
+        "- Viu um menino saindo desta casa? - gritou para o operário que descansava diante da obra, do outro lado da rua, sentado no meio-fio.",
+        "- Saiu agora mesmo com uma trouxinha - informou ele.",
+        "Correu até a esquina e teve tempo de vê-lo ao longe, caminhando cabisbaixo ao longo do muro. A trouxa, arrastada no chão, ia deixando pelo caminho alguns de seus pertences: o botão, o pedaço de biscoito e (saíra de casa prevenido) uma moeda de um cruzeiro. Chamou-o, mas ele apertou o passinho e abriu a correr em direção à avenida, como disposto a atirar-se diante do ônibus que surgia à distância.",
+        "- Meu filho, cuidado!",
+        "O ônibus deu uma freada brusca, uma guinada para a esquerda, os pneus cantaram no asfalto. O menino, assustado, arrepiou carreira. O pai precipitou-se e o arrebanhou com o braço como um animalzinho:",
+        "- Que susto você me passou, meu filho - e apertava-o contra o peito comovido.",
+        "- Deixa eu descer, papai. Você está me machucando.",
+        "Irresoluto, o pai pensava agora se não seria o caso de lhe dar umas palmadas:",
+        "- Machucando, é? Fazer uma coisa dessas com seu pai.",
+        "- Me larga. Eu quero ir embora.",
+        "Trouxe-o para casa e o largou novamente na sala, tendo antes o cuidado de fechar a porta da rua e retirar a chave, como ele fizera com a da despensa.",
+        "- Fique aí quietinho, está ouvindo? Papai está trabalhando.",
+        "- Fico, mas vou empurrar esta cadeira.",
+        "E o barulho recomeçou."
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2: FUGA",
+      "sourcePage": 3,
+      "questionRange": "11 a 20",
+      "caption": "ANDRADE, Carlos Drummond de. Fuga. In: Menino antigo. Rio de Janeiro: José Olympio, 1973. p. 155-156.",
+      "paragraphs": [
+        "De repente você resolve: fugir.\nNão sabe para onde nem como\nnem por quê (no fundo você sabe\na razão de fugir; nasce com a gente).\nÉ preciso FUGIR.\nSem dinheiro sem roupa sem destino.\nEsta noite mesmo. Quando os outros\nestiverem dormindo.\nIr a pé, de pés nus.\nCalçar botina era acordar os gritos\nque dormem na textura do soalho.\nLevar pão e rosca; para o dia.\nComida sobra em árvores\ninfinitas, do outro lado do projeto:\num verdor\neterno, frutescente (deve ser).",
+        "Tem à beira da estrada, numa venda.\nO dono viu passar muitos meninos\nque tinham necessidade de fugir\ne compreende.\nToda estrada, uma venda\npara a fuga.\nFugir rumo da fuga\nque não se sabe onde acaba\nmas começa em você, ponta dos dedos.\nCabe pouco em duas algibeiras\ne você não tem mais do que duas.\nCanivete, lenço, figurinhas\nde que não vai se separar\n(custou tanto a juntar).\nAs mãos devem ser livres\npara pessoas, trabalhos, onças\nque virão.",
+        "Fugir agora ou nunca. Vão chorar,\nvão esquecer você? ou vão lembrar-se?\n(lembrar é que é preciso,\ncompensa toda fuga.)\nOu vão amaldiçoá-lo, pais da Bíblia?\nVocê não vai saber. Você não volta nunca.\n(Essa palavra nunca, deliciosa.)\nSe irão sofrer, tanto melhor.\nVocê não volta nunca nunca nunca.\nE será esta noite, meia-noite\nEm ponto.\nVocê dormindo à meia-noite."
+      ]
+    }
+  ],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/images/stories/_concursos_PR4/Edital-255-2019/1-Edital-e-anexos/Edital-255-2019.pdf",
+    "noticeFile": "pr4-ufrj-edital-255-2019-abertura.pdf",
+    "examFile": "pr4-ufrj-255-2019-tecnico-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-255-2019-tecnico-ti-desenvolvimento-gabarito.pdf",
+    "answerKeyRoleIdentifier": "A-118 - Técnico de Tecnologia da Informação (Desenvolvimento)",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 45,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Maior idade entre os candidatos com idade igual ou superior a 60 anos",
+      "Maior pontuação em Conhecimentos Específicos (PES)",
+      "Maior pontuação em Língua Portuguesa (PLP)",
+      "Maior idade dentre os candidatos com idade inferior a 60 anos"
+    ],
+    "notes": "Prova Objetiva do Grupo 1 com 60 questões (LP: 20 x 1 pt, mínimo 10; Legislação: 10 x 1 pt, mínimo 5; Específicos: 30 x 2 pts, mínimo 30). Fórmula da nota do edital: NPO = (PLP + PLE + 3*PES) / 5 e NFC = NPO. Aplicação realizada em 25/07/2021 em razão da pandemia.",
+    "sourcePages": "Edital nº 255/2019 pp. 1, 13, 19-20; Anexo III (Grupo 1)"
+  }
+}

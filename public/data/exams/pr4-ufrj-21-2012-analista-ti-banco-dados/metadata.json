@@ -1,0 +1,118 @@
+{
+  "id": "pr4-ufrj-21-2012-analista-ti-banco-dados",
+  "title": "UFRJ - Analista de Tecnologia da Informação - Banco de Dados",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "PR-4/UFRJ - Pró-Reitoria de Pessoal",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Analista de Tecnologia da Informação - Administração de Banco de Dados",
+  "roleCode": "03",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 2.989,33",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFRJ nº 21/2012, Anexo I (atualizado em 06/03/2012)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 1,
+      "details": "Anexo I do Edital nº 21/2012 (AC: 1, PD: 0, Total: 1)",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 21/2012, Anexo II (atualizado em 13/03/2012), Analista de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados, dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas, codificando aplicativos.",
+    "Administrar ambientes informatizados.",
+    "Prestar treinamento e suporte técnico ao usuário.",
+    "Elaborar documentação técnica.",
+    "Estabelecer padrões.",
+    "Coordenar projetos e oferecer soluções para ambientes informatizados.",
+    "Pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "21/2012",
+  "noticeYear": 2012,
+  "examYear": 2012,
+  "noticePublishedAt": "2012-02-10",
+  "examAppliedAt": "2012-04-14",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    1,
+    9,
+    29,
+    37
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 20,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "regime-juridico",
+      "name": "Lei nº 8.112/1990 (RJU)",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 60,
+      "questionCount": 30,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 30,
+      "minimumPercentage": 50
+    }
+  ],
+  "sources": {
+    "examFile": "pr4-ufrj-21-2012-analista-ti-banco-dados-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-21-2012-analista-ti-banco-dados-gabarito.pdf",
+    "noticeFile": "pr4-ufrj-edital-21-2012.pdf",
+    "answerKeyRoleIdentifier": "Cargo 03 - Analista de Tecnologia da Informação / Ênfase em Administração de Bancos de Dados",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 110,
+    "discursiveMaxScore": 0,
+    "passingScore": 55,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Maior idade dentre os de idade igual ou superior a 60 anos, completos até o último dia de inscrição (quando aplicável)",
+      "Maior pontuação nas questões Específicas da Prova Objetiva",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior idade",
+      "Sorteio em sessão pública caso permaneça o empate na última posição dentro do número de vagas"
+    ],
+    "notes": "Pesos, pontuações máximas e mínimas por disciplina obtidos do Anexo III do Edital nº 21/2012. Questões 1, 9, 29 e 37 anuladas no gabarito oficial definitivo pós-recursos.",
+    "sourcePages": "Edital pp. 1, 2, 6, 8, 9; Anexo I p. 2; Anexo II p. 3; Anexo III p. 1"
+  }
+}

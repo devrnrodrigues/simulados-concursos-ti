@@ -1,0 +1,186 @@
+{
+  "id": "pr4-ufrj-190-2022-tecnico-ti-desenvolvimento",
+  "title": "UFRJ - Técnico de Tecnologia da Informação - Desenvolvimento",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "Pró-Reitoria de Pessoal - PR-4 / UFRJ",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "D-011",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 2.446,96",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital UFRJ nº 190/2022, Anexo I (Quadro de Vagas, opção D-011)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 1,
+      "details": "Opção D-011 (40h semanais, Ensino Médio completo)",
+      "modalities": {
+        "broadCompetition": 0,
+        "ppp": 1,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 190/2022, item 2.3 (Lei Federal nº 11.091/2005, art. 8º)",
+  "roleDuties": [
+    "Planejar, organizar, executar ou avaliar as atividades inerentes ao apoio técnico-administrativo ao ensino na UFRJ.",
+    "Planejar, organizar, executar ou avaliar as atividades técnico-administrativas inerentes à pesquisa e à extensão na UFRJ.",
+    "Executar tarefas específicas, utilizando-se de recursos materiais, financeiros e outros de que a UFRJ disponha, a fim de assegurar a eficiência, a eficácia e a efetividade das atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "190/2022",
+  "noticeYear": 2022,
+  "examYear": 2022,
+  "noticePublishedAt": "2022-03-11",
+  "examAppliedAt": "2022-07-17",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    18
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 31,
+      "endQuestion": 50,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 20,
+      "minimumPercentage": 50
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO 1: RÚSSIA BOMBARDEIA LESTE DA UCRÂNIA, CENTRO DOS DEBATES EM DAVOS",
+      "sourcePage": 3,
+      "questionRange": "1 a 8 e 20",
+      "caption": "https://www.cartacapital.com.br/mundo/russia-bombardeia-leste-da-ucrania-centro-dos-debates-em-davos/ Texto Adaptado. Último acesso 23/05/2022.",
+      "paragraphs": [
+        "Depois de fracassar em sua tentativa de assumir o controle da capital ucraniana, Kiev, as tropas russas agora concentram seus esforços no leste do país.",
+        "A Rússia continua neste domingo 22 com seus bombardeios no leste da Ucrânia cujo Presidente Volodymyr Zelensky, em um movimento de contra-ofensiva diplomática, prepara-se para se dirigir nesta segunda-feira às elites políticas e econômicas mundiais reunidas em Davos.",
+        "Depois de fracassar em sua tentativa de assumir o controle da capital ucraniana, Kiev, as tropas russas agora concentram seus esforços no leste do país. Lá os combates não dão trégua.",
+        "Nesse contexto, o Parlamento ucraniano aprovou a prorrogação da lei marcial e a de mobilização geral até 23 de agosto.",
+        "Segundo a presidência ucraniana, os bombardeios russos atingiram as cidades de Mykolaiv, Kharkiv e Zaporizhia na noite de sábado. Na véspera, sete civis morreram, e dez ficaram feridos em Donetsk e, na região de Luhansk, uma pessoa faleceu, e duas ficaram feridas - todas em bombardeios, relatam os respectivos governadores.",
+        "\"Os russos estão voltando todos os seus esforços para conquistar severodonetsk\", afirmou o governador de Luhansk, Sergei Gaidaim, referindo-se a uma cidade que é estratégica para se conquistar toda a região de Luhansk.",
+        "\"A cidade está sendo destruída, como antes destruíram Rubizhne e Popasna\", denunciou Gaidai no sábado acrescentando que os russos destruíram a ponte de Pavlograd, o que complicará muito a retirada de civis e o fornecimento de ajuda humanitária\".",
+        "Em seu relatório diário, o Estado-Maior ucraniano informou neste domingo que o Exército Russo seguia com seus ataques com mísseis e meios aéreos em todo território e até \"aumentou a intensidade usando a força aérea para destruir infraestruturas cruciais\".",
+        "Ontem, em entrevista a um canal de televisão ucraniano, o presidente Zelensky disse acreditar que \"o fim [do conflito] será diplomático\". Segundo ele, a guerra \"será Sangrenta, haverá combates, mas definitivamente terminará pelos canais diplomáticos\".",
+        "Até o momento, foram realizadas várias reuniões entre negociadores de ambos os lados, mas sem resultados concretos.",
+        "O presidente polonês, Andrzej Duda, que visitou Kiev neste domingo, assegurou que, a partir de agora será impossível lidar com a Rússia \"como sempre se fez\".",
+        "\"Depois de Bucha, Borodianka, Mariupol, não pode mais haver 'business as usual' ('negócios como de costume', em tradução literal do inglês) com a Rússia\", declarou, em discurso no Parlamento ucraniano em que é sendo o primeiro chefe de estado estrangeiro a fazê-lo desde o início da invasão russa em 24 de fevereiro.",
+        "Em Bucha e Borodianka, ocupadas e posteriormente abandonadas pelo Exército Russo, centenas de civis foram encontrados mortos após a passagem das forças de Moscou. E no Sudeste da Ucrânia, a cidade portuária de Mariupol foi deixada em ruínas após meses de cerco e bombardeios incessantes que mataram pelo menos 20.000 civis, segundo as autoridades ucranianas.",
+        "O presidente polonês também disse que não descansará \"até que a ucrânia seja membro da União Europeia\".",
+        "Em uma entrevista hoje à rádio local J, o ministro-delegado francês para Assuntos Europeus, Clément Beaune, insistiu, porém, em que a adesão de Kiev à UE levará, provavelmente, 15, ou 20, anos\".",
+        "\"Enquanto isso, devemos aos ucranianos (...) um projeto político, no qual eles possam entrar\", continuou referindo-se à proposta do presidente francês, Emmanuel Macron, de que a Ucrânia entre em uma \"comunidade política europeia\" um \"complemento\" ao processo de adesão.",
+        "Zelensky, que rejeita o plano de Macron, prepara-se para discursar, por videoconferência, no Fórum Econômico de Davos, que acontece na Suíça a partir de segunda-feira 23, após uma pausa de dois anos pela pandemia da covid-19.",
+        "A expectativa é que ele usará esta nova tribuna para pedir aos líderes mundiais que forneçam mais ajuda a Kiev, tanto financeira quanto militar.",
+        "Zelensky será o primeiro chefe de Estado a discursar amanhã. Muitos políticos ucranianos estarão presentes em Davos, de onde os russos foram excluídos.",
+        "Para o fundador do Fórum de Davos, Klaus Schwab, a edição de 2022 chega no momento mais oportuno e é o mais importante desde sua criação, há mais de 50 anos.",
+        "\"A agressão da Rússia (...) será vista nos livros de história como o colapso da ordem nascida após a Segunda Guerra Mundial e a Guerra Fria\" afirmou ele, em um \"briefing\" realizado esta semana.",
+        "A Ucrânia continuará sua ofensiva diplomática na assembleia da Organização Mundial da Saúde (OMS), inaugurada neste domingo e onde apresenta, na próxima terça-feira, um projeto de resolução a seus 194 Estados-membros.",
+        "No texto, deve denunciar os ataques cometidos por Moscou contra seu sistema de saúde, condenar as consequências gravíssimas da invasão e do bloqueio dos portos ucranianos no abastecimento mundial de grãos, assim como no aumento dos preços.",
+        "Neste fim de semana, a Rússia publicou uma lista de 963 personalidades americanas proibidas de entrarem no país, em represália por sanções similares adotadas por Washington. A relação de nomes inclui Biden, seus secretários de Estado (Antony Blinken) e da Defesa (Lloyd Austin) e até o presidente da Meta, Mark Zuckerberg."
+      ]
+    },
+    {
+      "id": "texto-2",
+      "title": "TEXTO 2: TENSÃO ENTRE UCRÂNIA E RÚSSIA (J. BOSCO)",
+      "sourcePage": 4,
+      "questionRange": "9, 10 e 20",
+      "caption": "https://www.oliberal.com/belem/tensao-entre-ucrania-e-russia-1.500033 Último acesso em 23/05/2022.",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-190-2022-tecnico-ti-desenvolvimento/assets/charge-tensao-ucrania-russia-q09-q10.jpg",
+          "alt": "Charge de J. Bosco intitulada Tensão entre Ucrânia e Rússia mostrando líder entre figura de diabo pedindo silêncio e anjo tocando trombeta"
+        }
+      ],
+      "paragraphs": []
+    },
+    {
+      "id": "texto-3",
+      "title": "TEXTO 3: DIAS DE GUERRA",
+      "sourcePage": 5,
+      "questionRange": "11 a 20",
+      "caption": "Marina Manda Lembranças, Quinta-Feira, 3 de Março de 2022. https://www.marinacolasanti.com/2022/03/dias-de-guerra.html Último acesso em 23/05/2022.",
+      "paragraphs": [
+        "Escrevo na terça-feira, portanto impedida de saber qual será a evolução do ataque da Rússia contra a Ucrânia.",
+        "Passei cinco anos na guerra. Mas não presenciei bombardeios como aqueles a que estão sendo submetidos os ucranianos. Somente uma vez assisti a um bombardeio, mas na varanda do nosso chalé e protegida pelos braços da minha mãe.",
+        "Conto como isso aconteceu.",
+        "Estava com minha prima na estação esperando o trenzinho que nos levaria para Como, que ficava a vinte minutos de distância, para tomarmos aulas de piano.",
+        "Mas antes do trem chegar, apareceu um bando de bombardeiros em formação de ataque. Havia, perto da estação, uma base de treinamento para jovens oficiais da aeronáutica. Os camisas azuis debandaram, pensando que os bombardeiros estavam destinados a eles. Não estavam.",
+        "Minha prima ordenou: \"Você volta para casa!\" Ela ficaria esperando o trem e seguiria para Como.",
+        "Fui correndo. E comecei a chorar assim que senti o chão estremecer debaixo dos meus pés. Era muita distância e nosso chalé ficava numa encosta, o que me obrigou a subir a ladeira enquanto chorava. Lembro que apelava à minha mãe, que viesse me salvar, embora ela não soubesse que só minha prima tinha ido para Como e eu estava subindo o declive aos prantos.",
+        "Depois, eu amparada no colo da minha mãe, nossa família ficou olhando estarrecida uma cidade próxima pegar fogo. A espionagem dos aliados tinha descoberto que, embaixo daquela cidade havia um depósito de combustível ou de munições. A maioria dos civis moradores da cidade, que a eles parecia calma e pacífica, morreu no incêndio. Aquele bombardeio foi uma carnificina.",
+        "Olho as fotos dos ucranianos refugiados em bunkers e recordo que, quando ainda morávamos em Como, nosso pai nunca permitiu que nos refugiássemos em abrigos que, entretanto, pareciam seguros. Estava certo de que os bombardeios, quando acontecessem, romperiam as tubulações e libertariam as águas do lago de Como, cantado em prosa e verso pelos autores românticos. E nós morreríamos afogados. \"A morrer como ratos - dizia - prefiro morrer de pé\".",
+        "Cerca de um ano depois da guerra terminar, viajei de ônibus com minha mãe, meu irmão e nossa prima, tentando alcançar a costa adriática que havia sido nosso refúgio. Através das janelas empoeiradas vi muita destruição. Vi tanques e trens destroçados, lavouras com buracos enormes, provocados por obuses ou bombardeios. O mundo ao meu redor parecia ser uma ruína só.",
+        "E finalmente atravessamos Milão. Quando morávamos no chalé, olhava o horizonte e sempre via uma coluna de fumaça. Era Milão, centro da indústria italiana, que estava sendo bombardeada. Este tipo de bombardeio constante se chamava \"em tapete\", ignoro qual seja o nome disso em português.",
+        "Atravessamos Milão quando já começava a escurecer. Vi edifícios desventrados, alguns com retratos pendurados nas paredes, outros com a marca de escadas agora inexistentes, outros ainda com ladrilhos onde ficava a cozinha e parte dos armários destroçados. Esses edifícios esvaziados de todos os seus andares, só as paredes em pé, foram os que mais impressionaram meus olhos de criança.",
+        "Milão estava toda destruída.",
+        "Dormimos num hotel sórdido, a cama cheia de percevejos.",
+        "Na manhã seguinte voltamos ao ônibus, onde tínhamos nossos lugares e já nos sentíamos amparados.",
+        "Que alívio!, quando vislumbrei pela janela entreaberta a primeira nesga de mar, espremida entre duas construções.",
+        "Havia chegado ao meu lugar."
+      ]
+    }
+  ],
+  "sources": {
+    "noticeUrl": "https://concursos.pr4.ufrj.br/images/Edital-190-2022/1-Editais-Anexos-e-Legislacao/Edital_190-2022_-_Edital_de_abertura-.pdf",
+    "noticeFile": "pr4-ufrj-edital-190-2022-abertura.pdf",
+    "examFile": "pr4-ufrj-190-2022-tecnico-ti-desenvolvimento-prova.pdf",
+    "answerKeyUrl": "https://concursos.pr4.ufrj.br/images/Edital-190-2022/31-resultado-recurso-e-gabarito-definitivo-tec-lab-tec-tec-inf/Gabarito_definitivo_Tcnico_de_Tecnologia_da_Informao_-_Desenvolvimento.pdf",
+    "answerKeyFile": "pr4-ufrj-190-2022-tecnico-ti-desenvolvimento-gabarito.pdf",
+    "answerKeyRoleIdentifier": "Técnico de Tecnologia da Informação - Desenvolvimento (D-011)",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 70,
+    "discursiveMaxScore": 0,
+    "passingScore": 35,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior nota em Conhecimentos Específicos",
+      "Maior nota em Língua Portuguesa",
+      "Maior idade"
+    ],
+    "notes": "Prova Objetiva com 50 questões (LP: 20 x 1 pt, mínimo 10; Legislação: 10 x 1 pt, mínimo 5; Específicos: 20 x 2 pts, mínimo 20). Nota final: NFI = NPO. Questão 18 anulada no gabarito definitivo.",
+    "sourcePages": "Edital nº 190/2022 pp. 1, 13, 18-19; Anexo I; Anexo III"
+  }
+}
