@@ -9,6 +9,7 @@ import { ExamSimulatorPage } from './pages/ExamSimulatorPage';
 import { ExamsPage } from './pages/ExamsPage';
 import { HomePage } from './pages/HomePage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { NoticesPage } from './pages/NoticesPage';
 import { PerformancePage } from './pages/PerformancePage';
 import { SettingsPage } from './pages/SettingsPage';
 import { SimulatorPage } from './pages/SimulatorPage';
@@ -59,6 +60,7 @@ export function App() {
           />
           <Route path="resultado/:examId" element={<ExamResultPage />} />
           <Route path="desempenho" element={<PerformancePage />} />
+          <Route path="editais" element={<NoticesPage />} />
           <Route path="configuracoes" element={<SettingsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
