@@ -3,6 +3,7 @@ import {
   BarChart3,
   BookOpen,
   ClipboardCheck,
+  FileText,
   Home,
   Layers,
   Settings,
@@ -51,6 +52,13 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
     path: '/desempenho',
     icon: BarChart3,
     title: 'Desempenho',
+  },
+  {
+    id: 'notices',
+    label: 'Editais',
+    path: '/editais',
+    icon: FileText,
+    title: 'Editais',
   },
   {
     id: 'settings',
