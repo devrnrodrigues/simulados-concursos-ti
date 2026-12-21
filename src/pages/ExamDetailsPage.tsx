@@ -692,7 +692,7 @@ export function ExamDetailsPage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+      <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-xs sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-base font-semibold text-slate-900">
             Disciplinas e pontuação
@@ -709,71 +709,138 @@ export function ExamDetailsPage() {
             Nenhuma disciplina cadastrada para esta prova.
           </p>
         ) : (
-          <div className="mt-4 overflow-x-auto">
-            <table className="w-full min-w-[520px] text-left text-sm">
-              <thead>
-                <tr className="border-b border-slate-200 text-xs font-semibold uppercase tracking-wide text-slate-500">
-                  <th className="pb-3 pr-4">Disciplina</th>
-                  <th className="pb-3 pr-4">Questões</th>
-                  <th className="pb-3 pr-4 text-right">Qtd</th>
-                  <th className="pb-3 pr-4 text-right">Pts/Q</th>
-                  <th className="pb-3 text-right">Mínimo</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {metadata.subjects.map((subject) => {
-                  const minimumParts: string[] = [];
-                  if (
-                    subject.minimumScore !== undefined &&
-                    subject.minimumScore !== null
-                  ) {
-                    minimumParts.push(`${subject.minimumScore} pts`);
-                  }
-                  if (
-                    subject.minimumPercentage !== undefined &&
-                    subject.minimumPercentage !== null
-                  ) {
-                    minimumParts.push(`${subject.minimumPercentage}%`);
-                  }
-                  if (subject.mustNotZero) {
-                    minimumParts.push('Não zerar');
-                  }
-                  if (minimumParts.length === 0 && subject.minimumNote) {
-                    minimumParts.push(subject.minimumNote);
-                  }
+          <>
+            <div className="mt-4 space-y-2.5 sm:hidden">
+              {metadata.subjects.map((subject) => {
+                const minimumParts: string[] = [];
+                if (
+                  subject.minimumScore !== undefined &&
+                  subject.minimumScore !== null
+                ) {
+                  minimumParts.push(`${subject.minimumScore} pts`);
+                }
+                if (
+                  subject.minimumPercentage !== undefined &&
+                  subject.minimumPercentage !== null
+                ) {
+                  minimumParts.push(`${subject.minimumPercentage}%`);
+                }
+                if (subject.mustNotZero) {
+                  minimumParts.push('Não zerar');
+                }
+                if (minimumParts.length === 0 && subject.minimumNote) {
+                  minimumParts.push(subject.minimumNote);
+                }
 
-                  return (
-                    <tr key={subject.id}>
-                      <td className="py-2.5 pr-4 font-medium text-slate-800">
-                        {subject.name}
-                      </td>
-                      <td className="py-2.5 pr-4 text-slate-600">
-                        {formatSubjectRange(subject)}
-                      </td>
-                      <td className="py-2.5 pr-4 text-right text-slate-600">
-                        {subject.questionCount}
-                      </td>
-                      <td className="py-2.5 pr-4 text-right text-slate-600">
-                        {subject.pointsPerQuestion !== undefined
-                          ? subject.pointsPerQuestion
-                          : '—'}
-                      </td>
-                      <td className="py-2.5 text-right text-slate-600">
-                        {minimumParts.length > 0
-                          ? minimumParts.join(' · ')
-                          : '—'}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
+                return (
+                  <div
+                    key={subject.id}
+                    className="rounded-lg border border-slate-200 bg-slate-50 p-3.5"
+                  >
+                    <p className="text-sm font-semibold leading-snug text-slate-800">
+                      {subject.name}
+                    </p>
+                    <dl className="mt-2.5 grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
+                      <div>
+                        <dt className="text-slate-500">Questões</dt>
+                        <dd className="font-medium tabular-nums text-slate-800">
+                          {formatSubjectRange(subject)}
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-slate-500">Qtd</dt>
+                        <dd className="font-medium tabular-nums text-slate-800">
+                          {subject.questionCount}
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-slate-500">Pts/Q</dt>
+                        <dd className="font-medium tabular-nums text-slate-800">
+                          {subject.pointsPerQuestion !== undefined
+                            ? subject.pointsPerQuestion
+                            : '—'}
+                        </dd>
+                      </div>
+                      <div>
+                        <dt className="text-slate-500">Mínimo</dt>
+                        <dd className="font-medium text-slate-800">
+                          {minimumParts.length > 0
+                            ? minimumParts.join(' · ')
+                            : '—'}
+                        </dd>
+                      </div>
+                    </dl>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="mt-4 hidden overflow-x-auto sm:block">
+              <table className="w-full min-w-[520px] text-left text-sm">
+                <thead>
+                  <tr className="border-b border-slate-200 text-xs font-semibold uppercase tracking-wide text-slate-500">
+                    <th className="pb-3 pr-4">Disciplina</th>
+                    <th className="pb-3 pr-4">Questões</th>
+                    <th className="pb-3 pr-4 text-right">Qtd</th>
+                    <th className="pb-3 pr-4 text-right">Pts/Q</th>
+                    <th className="pb-3 text-right">Mínimo</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {metadata.subjects.map((subject) => {
+                    const minimumParts: string[] = [];
+                    if (
+                      subject.minimumScore !== undefined &&
+                      subject.minimumScore !== null
+                    ) {
+                      minimumParts.push(`${subject.minimumScore} pts`);
+                    }
+                    if (
+                      subject.minimumPercentage !== undefined &&
+                      subject.minimumPercentage !== null
+                    ) {
+                      minimumParts.push(`${subject.minimumPercentage}%`);
+                    }
+                    if (subject.mustNotZero) {
+                      minimumParts.push('Não zerar');
+                    }
+                    if (minimumParts.length === 0 && subject.minimumNote) {
+                      minimumParts.push(subject.minimumNote);
+                    }
+
+                    return (
+                      <tr key={subject.id}>
+                        <td className="py-2.5 pr-4 align-top font-medium text-slate-800">
+                          {subject.name}
+                        </td>
+                        <td className="py-2.5 pr-4 align-top tabular-nums text-slate-600">
+                          {formatSubjectRange(subject)}
+                        </td>
+                        <td className="py-2.5 pr-4 text-right align-top tabular-nums text-slate-600">
+                          {subject.questionCount}
+                        </td>
+                        <td className="py-2.5 pr-4 text-right align-top tabular-nums text-slate-600">
+                          {subject.pointsPerQuestion !== undefined
+                            ? subject.pointsPerQuestion
+                            : '—'}
+                        </td>
+                        <td className="py-2.5 text-right align-top text-slate-600">
+                          {minimumParts.length > 0
+                            ? minimumParts.join(' · ')
+                            : '—'}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </>
         )}
 
         {metadata.scoring && (
           <details className="group mt-4 border-t border-slate-100 pt-3">
-            <summary className="cursor-pointer list-none text-xs font-semibold text-slate-700 hover:text-slate-900">
+            <summary className="cursor-pointer list-none py-1 text-xs font-semibold text-slate-700 hover:text-slate-900">
               <span className="inline-flex items-center gap-1.5">
                 <Scale className="h-3.5 w-3.5 text-slate-500" />
                 Critérios
@@ -974,7 +1041,7 @@ export function ExamDetailsPage() {
             <div className="flex flex-wrap items-center gap-2">
               <MapPin className="h-4 w-4 text-slate-500" />
               <h3 className="text-base font-semibold text-slate-900">
-                Vagas por localidade e modalidade
+                Vagas por localidade
               </h3>
               {metadata.totalVacancies !== null &&
                 metadata.totalVacancies !== undefined && (
