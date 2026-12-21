@@ -88,57 +88,200 @@
           "items": [
             {
               "id": "ce-1",
-              "title": "Lógica de programação e estruturas de dados",
+              "title": "Lógica de Programação",
               "subtopics": [
-                "Construção de algoritmos, tipos de dados, variáveis, constantes, estruturas de controle, seleção, repetição e desvio, passagem de parâmetros, recursividade, programação estruturada e OO.",
-                "Métodos de ordenação, pesquisa e hashing; listas lineares (ordenadas, encadeadas, pilhas e filas) e árvores."
+                "Construção de algoritmos; tipos de dados simples e estruturados; variáveis e constantes; comandos de atribuição, entrada e saída; avaliação de expressões; funções pré-definidas; conceito de bloco de comandos.",
+                "Estruturas de controle, seleção, repetição e desvio; operadores e expressões; passagem de parâmetros; recursividade; conceitos básicos de programação estruturada e orientada a objetos; métodos de ordenação, pesquisa e hashing."
               ]
             },
             {
               "id": "ce-2",
-              "title": "Engenharia de software, requisitos, métodos ágeis e qualidade",
+              "title": "Estrutura de Dados",
               "subtopics": [
-                "Arquitetura de software: multicamadas, padrões de projeto, MVC, SOA, arquitetura web.",
-                "Engenharia de requisitos: elicitação, gerenciamento, especificação, validação e prototipação.",
-                "Métodos ágeis: Scrum, XP, Kanban, user stories, product backlog, entrega e integração contínuas, TDD, ATDD, BDD e automação de testes.",
-                "Qualidade e testes de software: Processo Unificado, Análise por Pontos de Função (IFPUG e NESMA), CMMI, ISO 9001, ISO/IEC 12207 e ISO/IEC 25000.",
-                "Análise e projeto orientados a objetos: UML, padrões de projeto; POO (classes, objetos, herança, polimorfismo, interfaces, exceções)."
+                "Tipos básicos de dados; algoritmos para pesquisa e ordenação.",
+                "Listas lineares e suas generalizações: listas ordenadas, listas encadeadas, pilhas e filas; árvores."
               ]
             },
             {
               "id": "ce-3",
-              "title": "Bancos de dados, BI e linguagem/tecnologias de programação",
+              "title": "Arquitetura de Software",
               "subtopics": [
-                "SGBDs (IBM DB2 e MS SQL Server), SQL (consultas, subconsultas, triggers, views, functions, stored procedures, cursores), modelagem relacional, normalização, self BI, governança de dados, Data Warehouse, Data Mining e OLAP.",
-                "Linguagens e tecnologias: Java EE, .NET, JavaScript, AJAX, HTML, CSS, XML/XSD/XSLT, SOAP, REST, JSON, AngularJS, microsserviços, DevOps, mobile (Android/iOS), JPA/JSF/JNDI/JDBC.",
-                "Interação Homem-Máquina (IHC), usabilidade e segurança no desenvolvimento (SDL, revisão de código, controles web)."
+                "Terminologia, estrutura e componentes, características e potencialidades, serviços, comunicações e protocolos.",
+                "Arquiteturas multicamadas, vantagens e desvantagens, padrões de projeto, padrão Model-View-Controller (MVC); Service Oriented Architecture (SOA); arquitetura de aplicações para ambiente web."
               ]
             },
             {
               "id": "ce-4",
-              "title": "Gestão de projetos, governança e serviços de TI",
+              "title": "Engenharia de Requisitos",
               "subtopics": [
-                "Computação em nuvem (IaaS, PaaS, SaaS; privada, pública, híbrida), middlewares, mensageria, BPEL e BPMN.",
-                "Gerência de projetos: PMBoK, Lean, Kanban e Scrum.",
-                "Gerenciamento de serviços de TI: ITIL v3 (estratégia, desenho, transição, operação e melhoria).",
-                "Governança de TI: COBIT 5 (domínios, processos e objetivos de controle)."
+                "Conceitos básicos; técnicas de elicitação de requisitos; gerenciamento de requisitos.",
+                "Especificação de requisitos; técnicas de validação de requisitos; prototipação."
               ]
             },
             {
               "id": "ce-5",
-              "title": "Sistemas de computação e sistemas operacionais",
+              "title": "Métodos e Técnicas Ágeis",
               "subtopics": [
-                "Organização de computadores, álgebra booleana, Von Neumann, RISC/CISC, compiladores, ligadores e interpretadores.",
-                "Sistemas operacionais: gerenciamento de memória, processador, periféricos, sistemas de arquivos, SAN/NAS, virtualização e RAID."
+                "Scrum, XP e Kanban; user stories e product backlog; desenvolvimento incremental, entregas contínuas, integração contínua.",
+                "Test Driven Development (TDD), Acceptance Test Driven Development (ATDD) e Behavior Driven Development (BDD); automação de testes."
               ]
             },
             {
               "id": "ce-6",
-              "title": "Redes de computadores, telecomunicações e segurança corporativa",
+              "title": "Qualidade de Software",
               "subtopics": [
-                "Comunicação de dados, switching/roteamento (RIP, OSPF, BGP), Ethernet, GPON, MPLS, QoS, família TCP/IP, IPv4/IPv6, cabeamento estruturado, redes sem fio (802.1x, EAP, WEP, WPA, WPA2).",
-                "Perímetro de segurança (firewalls, IDS/IPS, proxies, NAT), SAN/Fibre Channel, VPNs (IPSec, L2TP), gerenciamento (SNMP, RMON) e VoIP.",
-                "Segurança corporativa: NGFW, EPP, DLP, WAF, SSO, DNSSEC, SIEM, PAM, criptografia, ataques TCP/IP, SAST/DAST/PenTest, NBR ISO/IEC 27001:2013 e 27002:2013, LGPD (Lei nº 13.709/2018)."
+                "Metodologias de desenvolvimento de software; processo unificado: conceitos, diretrizes, disciplinas; metodologias ágeis.",
+                "Métricas e estimativas para tamanho de software; análise por pontos de função (IFPUG e NESMA); CMMI, ISO 9001, ISO/IEC 12207 e ISO/IEC 25000."
+              ]
+            },
+            {
+              "id": "ce-7",
+              "title": "Testes de Software",
+              "subtopics": [
+                "Processo de testes, modelos de melhoria, planejamento, técnicas e tipos de testes."
+              ]
+            },
+            {
+              "id": "ce-8",
+              "title": "Análise e Projeto Orientados a Objetos e UML",
+              "subtopics": [
+                "Conceitos básicos, padrões de projetos; UML: visão geral, modelos e diagramas."
+              ]
+            },
+            {
+              "id": "ce-9",
+              "title": "Programação Orientada a Objetos",
+              "subtopics": [
+                "Conceitos básicos: classes, objetos, métodos, mensagens, sobrecarga, herança, polimorfismo, interfaces e pacotes; tratamento de exceção."
+              ]
+            },
+            {
+              "id": "ce-10",
+              "title": "Bancos de Dados e BI",
+              "subtopics": [
+                "Conceitos e fundamentos; noções de administração de SGBD: IBM DB2 e MS SQL Server.",
+                "Linguagem SQL: consultas e subconsultas; gatilho (trigger), visão (view), function e stored procedure, cursores.",
+                "Projeto e modelagem de banco de dados relacional; normalização; administração de dados.",
+                "Self BI; governança de dados; conceitos de Data Warehouse, Data Mining e OLAP."
+              ]
+            },
+            {
+              "id": "ce-11",
+              "title": "Java EE, JPA, JSF, JNDI e JDBC",
+              "subtopics": [
+                "JAVA EE, JPA, JSF, JNDI, JDBC; ambiente de desenvolvimento Eclipse."
+              ]
+            },
+            {
+              "id": "ce-12",
+              "title": "Plataforma .NET",
+              "subtopics": [
+                ".NET e ambiente de desenvolvimento Visual Studio."
+              ]
+            },
+            {
+              "id": "ce-13",
+              "title": "JavaScript, AJAX e AngularJS",
+              "subtopics": [
+                "JavaScript, AJAX e AngularJS."
+              ]
+            },
+            {
+              "id": "ce-14",
+              "title": "HTML, CSS, XML, Web Services e Microsserviços",
+              "subtopics": [
+                "HTML, CSS, XML, XSD e XSLT.",
+                "SOAP, REST, JSON, Microsserviços, Test-Driven-Development (TDD), Refactoring, Fundamentos de DevOps, Ferramentas CASE e desenvolvimento para plataforma mobile (Android, iOS)."
+              ]
+            },
+            {
+              "id": "ce-15",
+              "title": "Interface de Interação com Usuário (IHC) e Usabilidade",
+              "subtopics": [
+                "Conceitos de interação homem-máquina; interfaces gráficas; aspectos cognitivos e ergonômicos; avaliação de usabilidade; interfaces Web; modelos, métodos e ferramentas."
+              ]
+            },
+            {
+              "id": "ce-16",
+              "title": "Segurança no Desenvolvimento",
+              "subtopics": [
+                "Práticas de programação segura e revisão de código; controles e testes de segurança para aplicações web; SDL, SAST, DAST e PenTest."
+              ]
+            },
+            {
+              "id": "ce-17",
+              "title": "Criptografia e Certificação Digital",
+              "subtopics": [
+                "Conceitos básicos e aplicações; noções de criptografia simétrica e assimétrica, algoritmos de Hash; assinatura e certificação digital."
+              ]
+            },
+            {
+              "id": "ce-18",
+              "title": "Cloud Computing",
+              "subtopics": [
+                "Conceitos básicos; tipologia (IaaS, PaaS, SaaS); modelos: privada, pública, híbrida."
+              ]
+            },
+            {
+              "id": "ce-19",
+              "title": "Soluções em Tecnologia (Middlewares, Mensageria, BPEL e BPMN)",
+              "subtopics": [
+                "Middlewares, sistemas de mensageria, BPEL e BPMN."
+              ]
+            },
+            {
+              "id": "ce-20",
+              "title": "Gerência de Projetos (PMBoK, Lean, Kanban e Scrum)",
+              "subtopics": [
+                "Conceitos de gestão de projetos; abordagens: PMBoK, Lean, Kanban e Scrum; metodologias, técnicas e ferramentas da gerência de projetos."
+              ]
+            },
+            {
+              "id": "ce-21",
+              "title": "Gerenciamento de Serviços de TI (ITIL v3)",
+              "subtopics": [
+                "Conceitos básicos, estrutura e objetivos; processos e funções de estratégia, desenho, transição, operação e melhoria de serviços."
+              ]
+            },
+            {
+              "id": "ce-22",
+              "title": "Governança de TI (COBIT 5)",
+              "subtopics": [
+                "Conceitos básicos, estrutura e objetivos; requisitos da informação; recursos de TI; domínios, processos e objetivos de controle."
+              ]
+            },
+            {
+              "id": "ce-23",
+              "title": "Sistemas de Computação",
+              "subtopics": [
+                "Organização de computadores, álgebra booleana, representação de dados (binário, hexadecimal, decimal), Máquinas de Von Neumann, RISC/CISC, microprocessadores, periféricos, interrupções e endereçamento.",
+                "Compiladores, ligadores (link-editor) e interpretadores."
+              ]
+            },
+            {
+              "id": "ce-24",
+              "title": "Sistemas Operacionais, Armazenamento e Virtualização",
+              "subtopics": [
+                "Gerenciamento de memória (alocação, paginação, segmentação, memória virtual), processador (IPC, agendamento, multiprogramação, concorrência, sincronização), periféricos, impasses e balanceamento de carga.",
+                "Linguagens script e de controle; sistemas de arquivos (FAT, NTFS, ReiserFS, Ext2, Ext3, i-node, VFAT, XFS); gerenciamento lógico de volumes.",
+                "Armazenamento distribuído, SAN/NAS, serviços de nomes e diretório, servidores Web/e-mail/DNS/aplicação/BD/mensagens; virtualização de plataformas; RAID."
+              ]
+            },
+            {
+              "id": "ce-25",
+              "title": "Redes e Telecomunicações",
+              "subtopics": [
+                "Comunicação de dados, switches/roteadores, RIP/OSPF/BGP, Ethernet, GPON, MPLS, QoS, família TCP/IP, sub-redes, IPv4/IPv6, sockets.",
+                "Redes sem fio (802.1x, EAP, WEP, WPA, WPA2), perímetro de segurança (firewalls, IDS/IPS, NAT), SAN/Fibre Channel, VPNs (IPSec, PPTP, L2TP), SNMP/RMON, cabeamento estruturado, VoIP (SIP, H.323, codecs) e SDN."
+              ]
+            },
+            {
+              "id": "ce-26",
+              "title": "Segurança Corporativa, ISO 27001/27002 e LGPD",
+              "subtopics": [
+                "Monitoramento e análise de tráfego, NGFW, IDS/IPS, EPP, DLP, WAF, Proxy/Web Filter, VLAN 802.1Q, gestão de identidades/SSO, DNSSEC, SIEM, PAM.",
+                "Classificação e controle de ativos, ataques TCP/IP, engenharia social, forense computacional.",
+                "Normas NBR ISO/IEC 27001:2013 e 27002:2013, Resolução BACEN nº 4.658/2018 e LGPD (Lei nº 13.709/2018)."
               ]
             }
           ]
