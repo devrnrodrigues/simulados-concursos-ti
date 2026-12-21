@@ -461,10 +461,6 @@ export function StudyContentsPage() {
             </button>
           </div>
 
-          <span className="text-xs text-slate-500">
-            {filteredEntries.length}{' '}
-            {filteredEntries.length === 1 ? 'edital' : 'editais'} considerados
-          </span>
         </div>
       </section>
 
