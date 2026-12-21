@@ -263,8 +263,8 @@ export function PcctaeLevelESystemsTab({
                         }}
                         className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full transition-colors ${
                           ignoreEventualInProgress
-                            ? 'bg-amber-100 text-amber-700 hover:bg-amber-200'
-                            : 'text-slate-400 hover:bg-slate-200/70 hover:text-slate-700'
+                            ? 'text-slate-400 hover:bg-slate-200/70 hover:text-slate-700'
+                            : 'bg-amber-100 text-amber-700 hover:bg-amber-200'
                         }`}
                       >
                         {ignoreEventualInProgress ? (
