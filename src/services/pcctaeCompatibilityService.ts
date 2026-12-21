@@ -134,7 +134,8 @@ const PCCTAE_TOPIC_PATTERNS: Record<string, string[]> = {
     'linguagem formal',
     'linguagens formais',
     'linkedicao',
-    'interpretacao',
+    'interpretador',
+    'interpretadores',
   ],
   'pcctae-e-processos-ciclo-vida': [
     'processo de software',
@@ -494,7 +495,7 @@ const PCCTAE_TOPIC_PATTERNS: Record<string, string[]> = {
     'formacao de palavras',
     'preposicoes',
   ],
-  'pcctae-e-pt-pontuacao-crase': [
+  'pcctae-e-pt-pontuacao-crase-ortografia': [
     'pontuacao',
     'crase',
     'ortografia',
