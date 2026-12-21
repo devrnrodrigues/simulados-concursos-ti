@@ -4,7 +4,7 @@ export type StudyContentsTab =
   | 'pre_edital'
   | 'pcctae_e_sistemas'
   | 'all_exams'
-  | 'compare';
+  | 'duties';
 
 export interface StudyContentsUiSnapshot {
   activeTab: StudyContentsTab;
@@ -20,14 +20,14 @@ export interface StudyContentsUiSnapshot {
 const STUDY_CONTENTS_UI_STORAGE_KEY = 'simulados-ti:study-contents-ui';
 
 const DEFAULT_STUDY_CONTENTS_UI: StudyContentsUiSnapshot = {
-  activeTab: 'pre_edital',
+  activeTab: 'pcctae_e_sistemas',
   searchQuery: '',
   selectedBoard: 'all',
   selectedLevel: 'all',
   compareLeftId: '',
   compareRightId: 'pre_edital',
   expandedSections: {},
-  ignoreEventualInProgress: false,
+  ignoreEventualInProgress: true,
 };
 
 function sanitizeTab(value: unknown): StudyContentsTab {
@@ -35,7 +35,7 @@ function sanitizeTab(value: unknown): StudyContentsTab {
     value === 'pre_edital' ||
     value === 'pcctae_e_sistemas' ||
     value === 'all_exams' ||
-    value === 'compare'
+    value === 'duties'
   ) {
     return value;
   }
