@@ -186,6 +186,11 @@ export function PcctaeLevelESystemsTab({
               'Clique no status à esquerda de cada tópico para alternar entre Não iniciado, Estudando e Concluído.',
             ]}
             ariaLabel="Como funciona a preparação pré-edital PCCTAE Nível E"
+            action={{
+              label: 'Baixar PDF do plano de estudos',
+              href: '/materiais-de-estudo/pre-edital-pcctae-nivel-e-sistemas.pdf',
+              download: 'pre-edital-pcctae-nivel-e-sistemas.pdf',
+            }}
           />
         </div>
 
