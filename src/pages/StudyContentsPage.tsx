@@ -1,9 +1,11 @@
 import {
+  BookOpen,
   CheckCircle2,
   ChevronDown,
   Circle,
   Clock,
   FileText,
+  GitCompare,
   Layers,
   Loader2,
   Search,
@@ -11,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { InfoPopoverButton } from '../components/common/InfoPopoverButton';
+import { PcctaeExamComparatorTab } from '../components/contents/PcctaeExamComparatorTab';
 import { PcctaeLevelESystemsTab } from '../components/contents/PcctaeLevelESystemsTab';
 import { PcctaeRoleDutiesTab } from '../components/contents/PcctaeRoleDutiesTab';
 import { usePersistedScroll } from '../hooks/usePersistedScroll';
@@ -313,6 +316,26 @@ export function StudyContentsPage() {
 
     return filteredEntries
       .map((entry) => {
+        const year = entry.exam.examYear ?? entry.exam.noticeYear;
+        const examMatches = normalizeSearchQuery(
+          [
+            entry.exam.title,
+            entry.exam.board,
+            entry.exam.institution,
+            entry.exam.role,
+            entry.exam.roleCode ?? '',
+            entry.studyGuide.roleCode ?? '',
+            entry.exam.notice ?? '',
+            entry.studyGuide.notice ?? '',
+            entry.exam.educationLevel ?? '',
+            year ? String(year) : '',
+          ].join(' ')
+        ).includes(normalizedQuery);
+
+        if (examMatches) {
+          return entry;
+        }
+
         const matchingSyllabus = entry.studyGuide.syllabus
           .map((section) => {
             const disciplineMatches = normalizeSearchQuery(
@@ -407,6 +430,19 @@ export function StudyContentsPage() {
                 </option>
               ))}
             </select>
+
+            {(selectedLevel !== 'all' || selectedBoard !== 'all') && (
+              <button
+                type="button"
+                onClick={() => {
+                  setSelectedLevel('all');
+                  setSelectedBoard('all');
+                }}
+                className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900"
+              >
+                Limpar filtros
+              </button>
+            )}
           </div>
         </div>
 
@@ -439,13 +475,26 @@ export function StudyContentsPage() {
             <button
               type="button"
               onClick={() => setActiveTab('all_exams')}
-              className={`rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+              className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
                 activeTab === 'all_exams'
                   ? 'bg-white text-slate-900 shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
+              <BookOpen className="h-3.5 w-3.5" />
               Todos os Editais ({filteredEntries.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('compare')}
+              className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors ${
+                activeTab === 'compare'
+                  ? 'bg-white text-slate-900 shadow-xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <GitCompare className="h-3.5 w-3.5" />
+              Comparador
             </button>
             <button
               type="button"
@@ -723,6 +772,11 @@ export function StudyContentsPage() {
                     <div className="flex min-w-0 flex-1 items-start gap-2 sm:items-center">
                       <span className="break-words text-sm font-semibold leading-snug text-slate-900">
                         {entry.exam.title}
+                        {(entry.exam.examYear ?? entry.exam.noticeYear) && (
+                          <span className="ml-1.5 text-xs font-medium text-slate-500">
+                            ({entry.exam.examYear ?? entry.exam.noticeYear})
+                          </span>
+                        )}
                       </span>
                       <InfoPopoverButton
                         title="Detalhes do edital"
@@ -819,6 +873,10 @@ export function StudyContentsPage() {
             })
           )}
         </section>
+      )}
+
+      {activeTab === 'compare' && (
+        <PcctaeExamComparatorTab entries={entries} />
       )}
 
       {activeTab === 'duties' && <PcctaeRoleDutiesTab />}

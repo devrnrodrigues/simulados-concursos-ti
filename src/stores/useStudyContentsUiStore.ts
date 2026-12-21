@@ -4,6 +4,7 @@ export type StudyContentsTab =
   | 'pre_edital'
   | 'pcctae_e_sistemas'
   | 'all_exams'
+  | 'compare'
   | 'duties';
 
 export interface StudyContentsUiSnapshot {
@@ -15,6 +16,7 @@ export interface StudyContentsUiSnapshot {
   compareRightId: string;
   expandedSections: Record<string, boolean>;
   ignoreEventualInProgress: boolean;
+  includePostEditalInCompare: boolean;
 }
 
 const STUDY_CONTENTS_UI_STORAGE_KEY = 'simulados-ti:study-contents-ui';
@@ -28,6 +30,7 @@ const DEFAULT_STUDY_CONTENTS_UI: StudyContentsUiSnapshot = {
   compareRightId: 'pre_edital',
   expandedSections: {},
   ignoreEventualInProgress: true,
+  includePostEditalInCompare: false,
 };
 
 function sanitizeTab(value: unknown): StudyContentsTab {
@@ -35,6 +38,7 @@ function sanitizeTab(value: unknown): StudyContentsTab {
     value === 'pre_edital' ||
     value === 'pcctae_e_sistemas' ||
     value === 'all_exams' ||
+    value === 'compare' ||
     value === 'duties'
   ) {
     return value;
@@ -100,6 +104,10 @@ function readPersistedStudyContentsUi(): StudyContentsUiSnapshot {
         typeof candidate.ignoreEventualInProgress === 'boolean'
           ? candidate.ignoreEventualInProgress
           : DEFAULT_STUDY_CONTENTS_UI.ignoreEventualInProgress,
+      includePostEditalInCompare:
+        typeof candidate.includePostEditalInCompare === 'boolean'
+          ? candidate.includePostEditalInCompare
+          : DEFAULT_STUDY_CONTENTS_UI.includePostEditalInCompare,
     };
   } catch {
     return { ...DEFAULT_STUDY_CONTENTS_UI };
@@ -130,6 +138,7 @@ interface StudyContentsUiState extends StudyContentsUiSnapshot {
   setCompareRightId: (compareRightId: string) => void;
   setExpandedSection: (key: string, isOpen: boolean) => void;
   setIgnoreEventualInProgress: (ignoreEventualInProgress: boolean) => void;
+  setIncludePostEditalInCompare: (includePostEditalInCompare: boolean) => void;
 }
 
 function extractSnapshot(
@@ -144,6 +153,7 @@ function extractSnapshot(
     compareRightId: state.compareRightId,
     expandedSections: state.expandedSections,
     ignoreEventualInProgress: state.ignoreEventualInProgress,
+    includePostEditalInCompare: state.includePostEditalInCompare,
   };
 }
 
@@ -179,6 +189,8 @@ export const useStudyContentsUiStore = create<StudyContentsUiState>(
       },
       setIgnoreEventualInProgress: (ignoreEventualInProgress) =>
         update({ ignoreEventualInProgress }),
+      setIncludePostEditalInCompare: (includePostEditalInCompare) =>
+        update({ includePostEditalInCompare }),
     };
   }
 );
