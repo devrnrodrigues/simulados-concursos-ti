@@ -16,8 +16,8 @@ interface PcctaeLevelESystemsTabProps {
   expandedSections: Record<string, boolean>;
   onToggleTopic: (
     topicKey: string,
-    totalSubtopics: number,
-    completedSubtopics: number
+    subtopicKeys: string[],
+    currentStatus: StudyChecklistStatus
   ) => void;
   onToggleSubtopic: (topicKey: string, subtopicKey: string) => void;
   onToggleSection: (sectionKey: string, isOpen: boolean) => void;
@@ -312,8 +312,8 @@ export function PcctaeLevelESystemsTab({
                                 event.stopPropagation();
                                 onToggleTopic(
                                   topic.key,
-                                  totalSubtopics,
-                                  completedSubtopics
+                                  topic.subtopics.map((subtopic) => subtopic.id),
+                                  status
                                 );
                               }}
                               aria-label={statusConfig.label}
