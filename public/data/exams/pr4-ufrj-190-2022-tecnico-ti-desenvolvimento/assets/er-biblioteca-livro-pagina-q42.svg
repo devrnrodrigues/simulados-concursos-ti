@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" width="460" height="460" font-family="Arial, Helvetica, sans-serif">
+  <rect width="460" height="460" fill="#ffffff"/>
+  <line x1="170" y1="54" x2="290" y2="30" stroke="#000000" stroke-width="1.5"/>
+  <line x1="170" y1="62" x2="290" y2="85" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="78" x2="100" y2="108" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="168" x2="100" y2="198" stroke="#000000" stroke-width="1.5"/>
+  <line x1="170" y1="214" x2="290" y2="185" stroke="#000000" stroke-width="1.5"/>
+  <line x1="170" y1="224" x2="290" y2="245" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="242" x2="100" y2="275" stroke="#000000" stroke-width="1.5"/>
+  <line x1="100" y1="343" x2="100" y2="378" stroke="#000000" stroke-width="1.5"/>
+  <line x1="178" y1="398" x2="290" y2="368" stroke="#000000" stroke-width="1.5"/>
+  <line x1="178" y1="408" x2="290" y2="430" stroke="#000000" stroke-width="1.5"/>
+
+  <rect x="30" y="34" width="140" height="44" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+  <text x="100" y="61" text-anchor="middle" font-size="13" fill="#000000">BIBLIOTECA</text>
+
+  <ellipse cx="355" cy="30" rx="66" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="35" text-anchor="middle" font-size="12" fill="#000000">Razão_Social</text>
+
+  <ellipse cx="355" cy="85" rx="62" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="89" text-anchor="middle" font-size="12" fill="#000000" text-decoration="underline">CNPJ</text>
+
+  <text x="86" y="100" font-size="13" fill="#000000">1</text>
+  <polygon points="100,108 158,138 100,168 42,138" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+  <text x="100" y="143" text-anchor="middle" font-size="12" fill="#000000">GUARDA</text>
+  <text x="84" y="186" font-size="13" fill="#000000">N</text>
+
+  <rect x="30" y="198" width="140" height="44" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+  <text x="100" y="225" text-anchor="middle" font-size="13" fill="#000000">LIVRO</text>
+
+  <ellipse cx="355" cy="185" rx="66" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="189" text-anchor="middle" font-size="12" fill="#000000" text-decoration="underline">Código ISBN</text>
+
+  <ellipse cx="355" cy="245" rx="62" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="250" text-anchor="middle" font-size="12" fill="#000000">Título</text>
+
+  <text x="86" y="266" font-size="13" fill="#000000">1</text>
+  <polygon points="100,275 162,309 100,343 38,309" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+  <polygon points="100,282 152,309 100,336 48,309" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+  <text x="100" y="314" text-anchor="middle" font-size="12" fill="#000000">POSSUI</text>
+  <text x="84" y="364" font-size="13" fill="#000000">N</text>
+
+  <rect x="22" y="378" width="156" height="48" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+  <rect x="27" y="383" width="146" height="38" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+  <text x="100" y="407" text-anchor="middle" font-size="12" fill="#000000">PÁGINA DO LIVRO</text>
+
+  <ellipse cx="355" cy="368" rx="62" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="371" text-anchor="middle" font-size="12" fill="#000000">Número</text>
+  <line x1="333" y1="375" x2="377" y2="375" stroke="#000000" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+  <ellipse cx="355" cy="430" rx="62" ry="20" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+  <text x="355" y="435" text-anchor="middle" font-size="12" fill="#000000">Conteúdo</text>
+</svg>

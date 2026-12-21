@@ -1,0 +1,1033 @@
+{
+  "examId": "pr4-ufrj-190-2022-tecnico-ti-desenvolvimento",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O objetivo do texto foi mostrar:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os horrores da guerra." },
+        { "letter": "B", "text": "a negociação entre os países envolvidos." },
+        { "letter": "C", "text": "a continuidade da guerra." },
+        { "letter": "D", "text": "os acordos de paz." },
+        { "letter": "E", "text": "os debates em Davos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Sobre a estrutura desse texto, é correto afirmar que ele é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "dissertativo-expositivo." },
+        { "letter": "B", "text": "narrativo." },
+        { "letter": "C", "text": "dissertativo-argumentativo." },
+        { "letter": "D", "text": "narrativo-descritivo." },
+        { "letter": "E", "text": "injuntivo." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"Depois de fracassar em sua tentativa de assumir o controle da capital ucraniana, Kiev, as tropas russas agora concentram seus esforços no leste do país. **Lá** os combates não dão trégua.\" O termo em destaque (em negrito e sublinhado) exerce, entre as partes, uma relação:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concessiva." },
+        { "letter": "B", "text": "causal." },
+        { "letter": "C", "text": "catafórica." },
+        { "letter": "D", "text": "consecutiva." },
+        { "letter": "E", "text": "anafórica." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"A cidade está sendo destruída, como antes destruíram Rubizhn e Popasna\", denunciou Gaidai no sábado acrescentando que os russos destruíram a ponte de Pavlograd, **o** que complicará muito a retirada de civis e **o** fornecimento de ajuda humanitária\", os dois elementos destacados (em negrito e sublinhado) são, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pronome demonstrativo e artigo definido." },
+        { "letter": "B", "text": "pronome oblíquo e artigo definido." },
+        { "letter": "C", "text": "objeto direto e sujeito acusativo." },
+        { "letter": "D", "text": "pronome pessoal e artigo definido." },
+        { "letter": "E", "text": "objeto direto e sujeito." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "O Texto 1 é uma notícia. Assinale a alternativa que NÃO apresenta uma característica linguístico-discursiva desse gênero textual:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "linguagem formal." },
+        { "letter": "B", "text": "citação direta." },
+        { "letter": "C", "text": "discurso direto." },
+        { "letter": "D", "text": "linguagem não verbal." },
+        { "letter": "E", "text": "fatos reais e atuais." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Um recurso discursivo explorado neste texto foi o argumento de autoridade. Assinale a alternativa em que NÃO há esse recurso:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Segundo a presidência ucraniana, os bombardeiros russos atingiram as cidades de Mykolaiv, Kharkiv e Zaporizhia na noite de sábado." },
+        { "letter": "B", "text": "\"A cidade está sendo destruída, como antes destruíram Rubizhn e Popasna\", denunciou Gaidai [..]" },
+        { "letter": "C", "text": "[...] o presidente Zelensky disse acreditar que \"o fim [do conflito] será diplomático\"." },
+        { "letter": "D", "text": "Para o fundador do Fórum de Davos, klaus Schwab, a edição de 2022 chega no momento mais oportuno e é o mais importante desde sua criação, há mais de 50 anos." },
+        { "letter": "E", "text": "Zelensky, que rejeita o plano de Macron, prepara-se para discursar, por videoconferência, no Fórum Econômico de Davos, que acontece na Suiça a partir de segunda-feira 23." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"Nesse contexto, o Parlamento ucraniano aprovou a prorrogação da lei marcial **e** a de mobilização geral até 23 de agosto.\", o emprego do termo em destaque (em negrito e sublinhado), se justifica por conectar termos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "com a mesma função sintática." },
+        { "letter": "B", "text": "com a mesma função morfossintática." },
+        { "letter": "C", "text": "de função morfossintática diferentes." },
+        { "letter": "D", "text": "de função morfológica diferentes." },
+        { "letter": "E", "text": "com a mesma função morfológica." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"O presidente polonês, Andrzej Duda, **que** visitou Kiev neste domingo, assegurou **que**, a partir de agora será impossível lidar com a Rússia \"como sempre se fez\".\", no 11º parágrafo do Texto 1, há duas orações subordinadas. Conforme destacado, assinale a alternativa que contém, respectivamente, a classificação dessas orações:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "adverbial e adjetiva." },
+        { "letter": "B", "text": "substantiva e adverbial." },
+        { "letter": "C", "text": "adjetiva e substantiva." },
+        { "letter": "D", "text": "adjetiva e conclusiva." },
+        { "letter": "E", "text": "substantiva e explicativa." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Sobre o Texto 2, é correto afirmar, pelos elementos textuais, que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O diabo pede paz, por isso, o gesto de silêncio." },
+        { "letter": "B", "text": "O anjo é mudo, por isso, toca seu instrumento." },
+        { "letter": "C", "text": "O presidente já optou por uma das partes." },
+        { "letter": "D", "text": "O diabo não faz uso de sua ferramenta de trabalho." },
+        { "letter": "E", "text": "O presidente se mostra esperançoso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Há uma visão maniqueísta explicita entre o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "presidente e o diabo." },
+        { "letter": "B", "text": "anjo e o diabo." },
+        { "letter": "C", "text": "anjo e o míssil." },
+        { "letter": "D", "text": "míssil e o diabo." },
+        { "letter": "E", "text": "presidente e o míssil." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "O texto de Marina Colasanti tem uma função social explícita por meio de seus elementos linguísticos e discursivos. De acordo com essa informação, o Texto 3 caracteriza-se por ser:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma notícia." },
+        { "letter": "B", "text": "um artigo." },
+        { "letter": "C", "text": "uma reportagem." },
+        { "letter": "D", "text": "uma entrevista." },
+        { "letter": "E", "text": "uma crônica." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Em \"Esses edifícios esvaziados de todos os seus andares, **só as paredes em pé**, foram os que mais impressionaram meus olhos de criança.\", o termo destacado é uma figura de linguagem. Assinale a alternativa que contêm sua classificação.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Hipérbole." },
+        { "letter": "B", "text": "Ironia." },
+        { "letter": "C", "text": "Antítese." },
+        { "letter": "D", "text": "Metáfora." },
+        { "letter": "E", "text": "Personificação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false,
+      "notes": "Gabarito alterado após recursos no gabarito definitivo (destacado em amarelo no PDF oficial)."
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Assinale a alternativa em que há o emprego de uma figura de linguagem.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Milão estava toda destruída." },
+        { "letter": "B", "text": "Fui correndo." },
+        { "letter": "C", "text": "[...] nossa família ficou olhando estarrecida[...]." },
+        { "letter": "D", "text": "Através das janelas empoeiradas [...]." },
+        { "letter": "E", "text": "Aquele bombardeio foi uma carnificina." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Em \"Lembro que apelava à minha mãe, que viesse me salvar, **embora** ela não soubesse que só minha prima tinha ido para Como e eu estava subindo o declive aos prantos.\", o termo destacado exerce uma função semântica:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "consecutiva." },
+        { "letter": "B", "text": "causal." },
+        { "letter": "C", "text": "aditiva." },
+        { "letter": "D", "text": "adversativa." },
+        { "letter": "E", "text": "concessiva." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Assinale a alternativa em que o sujeito da oração é o pai do narrador.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"Estava com minha prima na estação esperando o trenzinho que nos levaria para Como, que ficava a vinte minutos de distância, para tomarmos aulas de piano.\"." },
+        { "letter": "B", "text": "\"Quando morávamos no chalé, olhava o horizonte e sempre via uma coluna de fumaça.\"." },
+        { "letter": "C", "text": "\"Era muita distância e nosso chalé ficava numa encosta, o que me obrigou a subir a ladeira enquanto chorava.\"." },
+        { "letter": "D", "text": "\"Dormimos num hotel sórdido, a cama cheia de percevejos.\"." },
+        { "letter": "E", "text": "\"Estava certo de que os bombardeios, quando acontecessem, romperiam as tubulações e libertariam as águas do lago de Como, cantado em prosa e verso pelos autores românticos.\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Em \"Que alívio!, quando vislumbrei pela janela entreaberta a primeira **nesga** de mar, espremida entre duas construções.\", a palavra em destaque significa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "terra." },
+        { "letter": "B", "text": "faixa." },
+        { "letter": "C", "text": "farpela." },
+        { "letter": "D", "text": "fatiota." },
+        { "letter": "E", "text": "lugar." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Em \"Minha prima ordenou: **\"Você volta para casa!\"** Ela ficaria esperando o trem e seguiria para Como.\", o uso das aspas se justifica porque o termo em destaque representa um discurso:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "indireto." },
+        { "letter": "B", "text": "de autoridade." },
+        { "letter": "C", "text": "direto." },
+        { "letter": "D", "text": "indireto livre." },
+        { "letter": "E", "text": "do narrador." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Os termos em destaque no parágrafo \"Estava com minha prima na estação esperando o trenzinho **que** nos levaria para Como, **que** ficava a vinte minutos de distância, **para** tomarmos aulas de piano.\", indicam relações morfossintáticas aos elementos linguísticos que se referem. Assinale a alternativa que explicita, respectivamente, essas relações.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "restrição; explicação; finalidade." },
+        { "letter": "B", "text": "qualificação; qualificação; finalidade." },
+        { "letter": "C", "text": "explicação; finalidade; finalidade." },
+        { "letter": "D", "text": "restrição; qualificação; explicação." },
+        { "letter": "E", "text": "qualificação; explicação; qualificação." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false,
+      "notes": "Questão anulada no gabarito definitivo oficial."
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-3",
+      "statement": "Em \"Dormimos num hotel **sórdido**, a cama cheia de percevejos.\", a palavra em destaque pode ser substituída, sem prejuízo de sentido por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "baixo." },
+        { "letter": "B", "text": "sujo." },
+        { "letter": "C", "text": "vil." },
+        { "letter": "D", "text": "torpe." },
+        { "letter": "E", "text": "sabujo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Levando-se em consideração a análise dos elementos semânticos e formais dos Textos 1, 2 e 3, é correto afirmar que eles apresentam:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "discursividade." },
+        { "letter": "B", "text": "informatividade." },
+        { "letter": "C", "text": "intertextualidade." },
+        { "letter": "D", "text": "interdisciplinaridade." },
+        { "letter": "E", "text": "inteligibilidade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando os artigos da Constituição Federal que versam sobre a Administração Pública e sobre os Servidores Públicos, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, inclusive as nomeações para cargo em comissão." },
+        { "letter": "B", "text": "As funções de confiança, exercidas por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, não se destinam às atribuições de direção, chefia e assessoramento." },
+        { "letter": "C", "text": "Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social." },
+        { "letter": "D", "text": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos." },
+        { "letter": "E", "text": "Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, inclusive para promoção por merecimento." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei nº 8.112/1990, dispõe sobre o Regime Jurídico dos Servidores da União, das Autarquias e das Fundações Públicas Federais. Assinale a alternativa correta acerca da referida lei:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Conceder-se-á indenização de transporte ao servidor que realizar despesas com a utilização de meio próprio de locomoção para a execução de serviços externos, por força das atribuições próprias do cargo, conforme se dispuser em regulamento." },
+        { "letter": "B", "text": "Os servidores poderão perceber, mensalmente, a título de remuneração, importância superior à soma dos valores percebidos como remuneração, em espécie, a qualquer título, no âmbito dos respectivos Poderes, pelos Ministros de Estado, por membros do Congresso Nacional e Ministros do STF." },
+        { "letter": "C", "text": "O servidor em débito com o erário, que for demitido, exonerado ou que tiver sua aposentadoria ou disponibilidade cassada, terá o prazo de trinta dias para quitar o débito. A não quitação do débito no prazo previsto implicará sua inscrição em dívida ativa." },
+        { "letter": "D", "text": "A gratificação natalina corresponde a 1/12 (um doze avos) da remuneração a que o servidor fizer jus no mês de dezembro, por mês de exercício no respectivo ano: a fração igual ou superior a 20 (vinte) dias será considerada como mês integral e será paga até o dia 15 (quinze) do mês de dezembro de cada ano." },
+        { "letter": "E", "text": "O servidor que fizer jus aos adicionais de insalubridade e de periculosidade receberá os valores correspondentes a ambos. Entretanto, o direito ao adicional de insalubridade ou periculosidade cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "A Lei Federal nº 12.527/2011, estabelece procedimentos a serem observados pela União, Estados, Distrito Federal e Municípios, com o fim de garantir o acesso a informações previsto na Constituição Federal. Diante do exposto, indique a opção INCORRETA:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Cabe aos órgãos e entidades do poder público, observadas as normas e procedimentos específicos aplicáveis, assegurar a proteção da informação, garantindo-se sua disponibilidade, autenticidade e integridade." },
+        { "letter": "B", "text": "O acesso à informação de que trata esta Lei compreende, entre outros, os direitos de obter informação contida em registros ou documentos, produzidos ou acumulados por seus órgãos ou entidades, recolhidos ou não a arquivos públicos." },
+        { "letter": "C", "text": "O órgão ou a entidade poderá cobrar exclusivamente o valor necessário ao ressarcimento dos custos dos serviços e dos materiais utilizados, quando o serviço de busca e de fornecimento da informação exigir reprodução de documentos pelo órgão ou pela entidade pública consultada." },
+        { "letter": "D", "text": "Mesmo quando se tratar de acesso à informação contida em documento cuja manipulação possa prejudicar sua integridade, não poderá ser oferecida a consulta de cópia, ainda que contenha certificação de que confere com o original." },
+        { "letter": "E", "text": "O órgão ou entidade pública deverá autorizar ou conceder acesso imediato à informação disponível. Não sendo possível o acesso imediato, o órgão ou entidade que receber o pedido deverá, em prazo não superior a 20 (vinte) dias, comunicar a data, local e modo para se realizar a consulta, efetuar a reprodução ou obter a certidão." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O tratamento dos Dados Pessoais Sensíveis, previsto na Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), somente poderá ocorrer sem o consentimento do titular nas hipóteses em que forem indispensáveis. Nesse caso, assinale a opção INCORRETA:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Para tratamento compartilhado de dados necessários à execução, pela administração pública, de políticas públicas previstas em leis ou regulamentos." },
+        { "letter": "B", "text": "Para a realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais sensíveis." },
+        { "letter": "C", "text": "Para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária." },
+        { "letter": "D", "text": "Para o exercício regular de direitos, inclusive em contrato e em processo judicial, administrativo e arbitral." },
+        { "letter": "E", "text": "Para permitir às operadoras de planos privados de assistência à saúde o tratamento de dados de saúde para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e exclusão de beneficiários." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O Decreto Federal nº 7.724/2012, regulamenta a Lei de Acesso à Informação. Para produzir seus efeitos, este Decreto apresenta as seguintes definições, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A informação atualizada é a informação que reúne os dados mais recentes sobre o tema, de acordo com sua natureza, com os prazos previstos em normas específicas ou conforme a periodicidade estabelecida nos sistemas informatizados que a organizam." },
+        { "letter": "B", "text": "O documento preparatório é o documento formal utilizado como fundamento da tomada de decisão ou de ato administrativo, a exemplo de pareceres e notas técnicas." },
+        { "letter": "C", "text": "Informação atualizada é a informação que reúne os dados mais recentes sobre o tema, de acordo com sua natureza, sem prazo previsto em normas específicas ou sem periodicidade estabelecida nos sistemas informatizados que a organizam." },
+        { "letter": "D", "text": "O tratamento da informação é o conjunto de ações referentes à produção, recepção, classificação, utilização, acesso, reprodução, transporte, transmissão, distribuição, arquivamento, armazenamento, eliminação, avaliação, destinação ou controle da informação." },
+        { "letter": "E", "text": "A disponibilidade é a qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Dentre as alternativas abaixo, assinale a opção correta quanto aos principais deveres do Servidor Público descritos no Decreto nº 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal).",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Ter respeito à hierarquia, porém sem nenhum temor de representar contra qualquer comprometimento indevido da estrutura em que se funda o Poder Estatal." },
+        { "letter": "B", "text": "Facilitar a fiscalização de determinados atos ou serviços por quem de direito." },
+        { "letter": "C", "text": "Abster-se, apenas em casos específicos, de exercer sua função, poder ou autoridade com finalidade estranha ao interesse público, exceto quando observadas as formalidades legais." },
+        { "letter": "D", "text": "Jamais retardar qualquer prestação de contas, exceto se for condição essencial para a gestão dos bens, direitos e serviços da coletividade a seu cargo." },
+        { "letter": "E", "text": "Comunicar imediatamente a seus superiores todo e qualquer ato ou fato contrário ao interesse público, mas sem exigir a adoção das providências cabíveis." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando a quem se aplica o que versa o Decreto nº 9.758/2019 (que dispõe sobre a forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal), assinale a opção INCORRETA:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Aos militares das Forças Armadas ou das forças auxiliares." },
+        { "letter": "B", "text": "Às autoridades públicas de qualquer nível hierárquico, incluídos os Ministros de Estado." },
+        { "letter": "C", "text": "Ao Vice-Presidente e ao Presidente da República." },
+        { "letter": "D", "text": "Às comunicações entre agentes públicos federais e autoridades estrangeiras ou de organismos internacionais." },
+        { "letter": "E", "text": "Ao pessoal temporário." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Considerando a Lei nº 8.666/1993, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Não poderá ser estabelecida margem de preferência adicional para produtos manufaturados e para serviços nacionais que atendam a normas técnicas brasileiras." },
+        { "letter": "B", "text": "As normas de licitações e contratos não podem privilegiar o tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte na forma da lei." },
+        { "letter": "C", "text": "É permitido aos agentes públicos, em casos específicos, estabelecer tratamento diferenciado de natureza comercial, legal, trabalhista, previdenciária ou qualquer outra, entre empresas brasileiras e estrangeiras." },
+        { "letter": "D", "text": "Em igualdade de condições, como critério de desempate, não será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por empresas brasileiras." },
+        { "letter": "E", "text": "O procedimento licitatório previsto nesta lei caracteriza ato administrativo formal, seja ele praticado em qualquer esfera da Administração Pública." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Acerca da Lei Federal nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública Federal, marque a opção correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Os atos do processo administrativo devem sempre possuir forma determinada e ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável." },
+        { "letter": "B", "text": "A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, mas a omissão da comunicação do impedimento não constitui falta grave para efeitos disciplinares." },
+        { "letter": "C", "text": "São legitimados como interessados no processo administrativo, aqueles que, sem terem iniciado o processo, têm direitos ou interesses que possam ser afetados pela decisão a ser adotada." },
+        { "letter": "D", "text": "Mesmo quando os pedidos de uma pluralidade de interessados tiverem conteúdo e fundamentos idênticos, não poderão ser formulados em um único requerimento." },
+        { "letter": "E", "text": "Podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência do órgão ou autoridade." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "O processo administrativo no âmbito da Administração Pública Federal é regulado pela Lei Federal nº 9.784/1999. Considerando a referida lei, assinale a opção INCORRETA:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O desatendimento da intimação não importa o reconhecimento da verdade dos fatos, nem a renúncia a direito pelo administrado." },
+        { "letter": "B", "text": "Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo máximo de trinta dias, salvo se outro prazo for legalmente fixado." },
+        { "letter": "C", "text": "Os atos do processo devem realizar-se preferencialmente na sede do órgão, cientificando-se o interessado se outro for o local de realização." },
+        { "letter": "D", "text": "Quando for necessária a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, serão expedidas intimações para esse fim, mencionando-se data, prazo, forma e condições de atendimento." },
+        { "letter": "E", "text": "Concluída a instrução de processo administrativo, a Administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A preocupação com processo usado no desenvolvimento de software tem como resultado direto na qualidade do que é entregue. Seguir padrões, aplicar revisões, inspeções e medição são ações para garantir qualidade. Sobre esses conceitos, analise:\n\nI - Revisões e inspeções são atividades de controle de qualidade que verificam a qualidade da entrega do projeto\nII - O tamanho de um software em linhas de código é um cálculo subjetivo não associado à qualidade de software\nIII - Confiança, usabilidade, eficiência e manutenibilidade de software são, dentre outros, atributos relacionados com a qualidade de software\n\nEm relação aos itens acima, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente o item III é verdadeiro." },
+        { "letter": "B", "text": "os itens II e III são verdadeiros." },
+        { "letter": "C", "text": "somente o item I é verdadeiro." },
+        { "letter": "D", "text": "os itens I e III são verdadeiros." },
+        { "letter": "E", "text": "somente o item II é verdadeiro." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma das principais características na programação orientada a objetos é a possibilidade de retratar objetos do mundo real dentro do código da aplicação incluindo características como estado e comportamento. Observe os quadros a seguir:\n\nJogador.java\n```java\n1: public abstract class Jogador {\n2:     public abstract void agir ();\n3: }\n```\n\nBasquete.java\n```java\n1: public class Basquete extends Jogador {\n2:     public void agir () {\n3:         System.out.println (\"ARREMESSAR\");\n4:     }\n5: }\n```\n\nFutebol.java\n```java\n1: public class Futebol extends Jogador {\n2:     public void agir () {\n3:         System.out.println (\"CHUTAR\");\n4:     }\n5: }\n```\n\nJogadores.java\n```java\n1: public class Jogadores {\n2:     public static void main (String args[]) {\n3:         Jogador basquete = new Basquete();\n4:         Jogador futebol = new Futebol();\n5:         basquete.agir();\n6:         futebol.agir();\n7:     }\n8: }\n```\n\nAcerca dessas características, pode-se afirmar que no código da classe Jogadores é demonstrado o uso de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "herança." },
+        { "letter": "B", "text": "sobrecarga." },
+        { "letter": "C", "text": "polimorfismo." },
+        { "letter": "D", "text": "pacote." },
+        { "letter": "E", "text": "interface." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A linguagem Java foi criada, dentre outras finalidades, para permitir que se desenvolvesse uma solução que funcionasse em sistemas operacionais ou dispositivos distintos sem que precisasse reescrever seu código, apenas compilando-o e executando em uma Maquina Virtual Java (JVM) localizada no sistema operacional ou dispositivo destino. Observe o código a seguir:\n\n```java\n1: package prova;\n2:\n3: public class Calculadora {\n4:\n5:     static double divisao(int dividendo, int divisor) {\n6:         return dividendo / divisor;\n7:     }\n8:\n9:     public static void main(String[] args) {\n10:         System.out.println(\"O resultado é:\" + divisao(0, 0))\n11:     }\n12:\n13: }\n```\n\nAo executar o código exibido no quadro anterior ocorrerá um erro. Assinale a alternativa que apresenta esse erro:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "lógico." },
+        { "letter": "B", "text": "de tempo de execução." },
+        { "letter": "C", "text": "de tempo de compilação." },
+        { "letter": "D", "text": "de matemática." },
+        { "letter": "E", "text": "aritmético." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com a sua documentação oficial, PostgreSQL é um sistema de gerenciamento de banco de dados relacional de objeto (SGBDRO ou ORDBMS - em inglês) de código aberto suporta grande parte do padrão SQL (Structured Query Language, ou Linguagem de Consulta Estruturada, em português) e oferece muitos recursos modernos. Observe e analise o código a seguir:\n\n```sql\n1: CREATE TABLE public.veiculo\n2: (\n3:     placa character(7),\n4:     marca character varying(50),\n5:     modelo character varying(50),\n6:     CONSTRAINT veiculo_pk PRIMARY KEY (placa)\n7: );\n8:\n9: CREATE TABLE public.concessionaria\n10: (\n11:     cnpj character(14),\n12:     nome_fantazia character varying(50),\n13:     CONSTRAINT concessionaria_pk PRIMARY KEY (cnpj)\n14: );\n15:\n16: CREATE TABLE public.concessionaria_veiculo\n17: (\n18:     concessionaria character(14),\n19:     veiculo character(7),\n20:     CONSTRAINT concessionaria_veiculo_pk PRIMARY KEY (concessionaria, veiculo),\n21:     CONSTRAINT concessionaria_fk FOREIGN KEY (concessionaria)\n22:         REFERENCES public.concessionaria (cnpj) MATCH SIMPLE\n23:         ON UPDATE NO ACTION\n24:         ON DELETE CASCADE\n25:         NOT VALID,\n26:     CONSTRAINT veiculo_fk FOREIGN KEY (veiculo)\n27:         REFERENCES public.veiculo (placa) MATCH SIMPLE\n28:         ON UPDATE NO ACTION\n29:         ON DELETE CASCADE\n30:         NOT VALID\n31: );\n32:\n33: INSERT INTO public.veiculo(placa, marca, modelo) VALUES ('AAA0000', 'FIAT', 'ARGO');\n34: INSERT INTO public.veiculo(placa, marca, modelo) VALUES ('BBB1111', 'FIAT', 'TORO');\n35: INSERT INTO public.veiculo(placa, marca, modelo) VALUES ('CCC2222', 'GM', 'ONIX');\n36: INSERT INTO public.veiculo(placa, marca, modelo) VALUES ('DDD3333', 'VW', 'T-CROSS');\n37:\n38: INSERT INTO public.concessionaria(cnpj, nome_fantazia) VALUES ('00000000000000', 'CAR MAX');\n39: INSERT INTO public.concessionaria(cnpj, nome_fantazia) VALUES ('11111111111111', 'JR AUTOMOVEIS');\n40:\n41: INSERT INTO public.concessionaria_veiculo(concessionaria, veiculo) VALUES ('00000000000000', 'AAA0000');\n42: INSERT INTO public.concessionaria_veiculo(concessionaria, veiculo) VALUES ('00000000000000', 'DDD3333');\n43: INSERT INTO public.concessionaria_veiculo(concessionaria, veiculo) VALUES ('11111111111111', 'CCC2222');\n44: INSERT INTO public.concessionaria_veiculo(concessionaria, veiculo) VALUES ('11111111111111', 'BBB1111');\n45:\n46: DELETE FROM public.concessionaria WHERE cnpj = '11111111111111';\n```\n\nApós ter executado com sucesso os comandos de CREATE e INSERT, ao tentar executar o trecho do código do comando DELETE conforme apresentado, o PostgreSQL:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vai manter os registros relacionados ao CNPJ 11111111111111 nas tabelas concessionaria e concessionaria_veiculo." },
+        { "letter": "B", "text": "vai excluir os registros relacionados ao CNPJ 11111111111111 na tabela concessionaria e vai manter os registros na tabela concessionaria_veiculo, também relacionados ao CNPJ 11111111111111." },
+        { "letter": "C", "text": "vai excluir os registros relacionados ao CNPJ 11111111111111 na tabela concessionaria_veiculo e vai manter os registros, na tabela concessionaria, também relacionados ao CNPJ 11111111111111." },
+        { "letter": "D", "text": "vai manter os registros relacionados ao CNPJ 11111111111111 na tabela concessionaria e vai excluir os registros na tabela concessionaria_veiculo, também relacionados ao CNPJ 11111111111111." },
+        { "letter": "E", "text": "vai excluir os registros relacionados ao CNPJ 11111111111111 nas tabelas concessionaria e concessionaria_veiculo." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Testar um sistema é importante para evitar problemas na entrega do produto e minimizar o custo da sua produção. A utilização de técnicas de desenvolvimento de softwares como o TDD (Desenvolvimento Guiado por Testes ou Test-Driven Development, em inglês) ajuda na busca desses objetivos, na aplicação de ciclo de repetições. Em cada ciclo, podem ser aplicados os seguintes passos:\n\nI - Um teste deve ser escrito para uma funcionalidade criada.\nII - O teste é executado resultando em falha esperada.\nIII - O código do teste é escrito mais simples a solucionar a falha.\nIV - Executa-se o teste novamente sem falha.\nV - Refatore o código do teste a fim de melhorá-lo.\n\nEm relação aos itens apresentados, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os itens I, III e V são verdadeiros." },
+        { "letter": "B", "text": "os itens I, II, III e V são verdadeiros." },
+        { "letter": "C", "text": "todos os itens são verdadeiros." },
+        { "letter": "D", "text": "os itens II, III e IV são verdadeiros." },
+        { "letter": "E", "text": "os itens I e V são verdadeiros." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em projetos de desenvolvimento de software, é comum a utilização de metodologias ágeis para organização de equipes, respectivas tarefas etc. Dentre as utilizadas, o Scrum utiliza de uma visão iterativa e incremental de pequenos ciclos de atividades, buscando aperfeiçoar a previsibilidade e controle de riscos dos processos, observando o conhecimento adquirido da experiência e das decisões vivenciadas. Assim, pode-se afirmar que no Scrum:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a entrega de uma versão incremental potencialmente utilizável do produto é realizada ao final de uma Sprint." },
+        { "letter": "B", "text": "interação é um dos três pilares que apoiam a implementação de controle de processo baseado na experiência e na observação." },
+        { "letter": "C", "text": "é permitido que um ou mais Dono do Produto ou Product Owner garanta que o Time de Desenvolvimento entenda os itens do Backlog do Produto." },
+        { "letter": "D", "text": "a retrospectiva da Sprint ocorre depois da reunião de planejamento da próxima Sprint e antes da Revisão da Sprint." },
+        { "letter": "E", "text": "o Backlog do Produto é uma lista do que deve ser necessário no produto e o Scrum Master é o responsável por este artefato." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o desenvolvimento de um software, é importante a atenção em relação a quesitos de segurança. Observe o código PHP a seguir:\n\n```php\n<?php\n/**/\n$nome_produto = $_POST['nome_produto'];\n$script = \"SELECT produto, preco FROM produtos WHERE produto = '$nome_produto';\";\n/**/\n?>\n```\n\nSupondo que um agente consiga atribuir à variável $nome_produto a seguinte linha de caracteres:\n\n```sql\n'; DELETE FROM produtos; --\n```\n\nAo executar a query, sem tratamento seguro, os registros da tabela produtos deverão ser apagados. Na forma como foi escrito, o desenvolvedor está permitindo que um agente malicioso execute operações danosas em scripts de SQL diretamente no banco de dados. Para evitar esta falha pode ser utilizado o seguinte recurso PHP:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "real_escape_string" },
+        { "letter": "B", "text": "prepare" },
+        { "letter": "C", "text": "urlencode" },
+        { "letter": "D", "text": "parse_url" },
+        { "letter": "E", "text": "is_numeric" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O desenvolvimento de um sistema web tem como característica possibilitar o seu acesso por meio de diversos dispositivos e diversas plataformas. Entretanto, existem riscos que precisam ser observados como caso de uma aplicação web que permite escrita de comandos script em postagem na sua página de comentários, onde ao postá-la, esta aplicação execute os comandos comprometendo a sua segurança entre os usuários. Marque a resposta que apresenta como a tal vulnerabilidade é conhecida:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "spoofing" },
+        { "letter": "B", "text": "cross-site request forgery" },
+        { "letter": "C", "text": "backdoor" },
+        { "letter": "D", "text": "cross-site scripting" },
+        { "letter": "E", "text": "access deni" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Para um desenvolvedor, atuar em projetos que demandam aplicação em diferentes sistemas, versões de bibliotecas, linguagens de programação, e que precise configurar todos esses requisitos em sua estação de trabalho pode tornar uma experiência custosa. A utilização do Docker tende a facilitar esse processo permitindo que o desenvolvedor foque maior parte de seus esforços ao projeto. O Docker permite que se virtualize os ambientes em contêiners, isolando os processos ali encapsulados dos demais contêineres e do sistema operacional da própria máquina física hospedeira. Entre as funcionalidades disponíveis no Docker, no caso de contêiner que contem dados que devem ser copiados, é possível gerar uma nova imagem a partir das alterações desse contêiner através do comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "docker images" },
+        { "letter": "B", "text": "docker container logs" },
+        { "letter": "C", "text": "docker create" },
+        { "letter": "D", "text": "docker container commit" },
+        { "letter": "E", "text": "docker run" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Poder ser instalado sobre sistemas operacionais de interface gráfica (Microsoft Windows, Linux etc), disponível gratuitamente como software de código aberto sob os termos da GNU General Public License v2, permitindo rodar diversos sistemas operacionais em máquinas virtuais ao mesmo tempo. As características apresentadas são do aplicativo de virtualização multiplataforma conhecido como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "KVM" },
+        { "letter": "B", "text": "Hyper-V" },
+        { "letter": "C", "text": "VirtualBox" },
+        { "letter": "D", "text": "Xen" },
+        { "letter": "E", "text": "Docker" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Atuar em projetos de desenvolvimento de software requer organização na construção dos códigos, principalmente, trabalhando em um time de desenvolvedores que estão em tarefas paralelas do projeto. Ajudar no controle do que está sendo construído, gerando histórico do que fora feito e mantendo integridade de todo trabalho realizado pela equipe são características da solução Git, um sistema de controle de versão gratuito e de código aberto. Com base em conhecimento do Git, para que um desenvolvedor consiga integrar algumas alterações do commit 4c6de46 da branch Paulo na branch master, é possível utilizar o comando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "git diff" },
+        { "letter": "B", "text": "git rebase" },
+        { "letter": "C", "text": "git clone" },
+        { "letter": "D", "text": "git checkout" },
+        { "letter": "E", "text": "git merge" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Durante o desenvolvimento de um projeto, a modelagem conceitual, que é representada pelo modelo de alto nível de Entidade-Relacionamento, há uma etapa relevante para a construção do modelo relacional. Observe:\n{{img:0}}\nSob a análise conceitual da modelagem de dados, usando o modelo Entidade-Relacionamento, o tipo de entidade PÁGINA_DO_LIVRO integrante do diagrama exemplo abaixo é considerado uma:",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-190-2022-tecnico-ti-desenvolvimento/assets/er-biblioteca-livro-pagina-q42.svg",
+          "alt": "Diagrama Entidade-Relacionamento contendo as entidades BIBLIOTECA, LIVRO e PÁGINA DO LIVRO com relacionamentos GUARDA (1:N) e POSSUI (1:N)",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "entidade associativa." },
+        { "letter": "B", "text": "entidade forte." },
+        { "letter": "C", "text": "entidade fraca." },
+        { "letter": "D", "text": "entidade proprietário." },
+        { "letter": "E", "text": "entidade de identificação." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 12,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O desenvolvimento de um software, em projeto envolvendo uma equipe multiprofissional, sem aplicação de padrões de um framework não é uma prática recomendável. O Laravel é um framework moderno muito utilizado por diversas instituições de grande porte para construção de suas aplicações Web. Sobre os conceitos desse framework pode-se afirmar:\n\nI - Os parâmetros de conexão email smtp (como host, port, username, password) são configurados no arquivo \"mail.php\" localizado no diretório \"app/Mail\"\nII - Os arquivos \"composer.json\" e \"composer.lock\" são utilizados pelo composer para gerenciar as dependências do projeto\nIII - Artisan é a interface de linha de comando do Laravel que permite executar inúmeros comandos já fornecidos, inclusive permite criar comando personalizado\n\nEm relação às afirmativas apresentadas, assinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os itens II e III são verdadeiros." },
+        { "letter": "B", "text": "somente o item I é verdadeiro." },
+        { "letter": "C", "text": "os itens I e II são verdadeiros." },
+        { "letter": "D", "text": "somente o item III é verdadeiro." },
+        { "letter": "E", "text": "todos os itens são verdadeiros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Após a codificação, faz-se importante que se teste o que fora escrito. O processo de teste de software é significativo para uma entrega com qualidade minimizando o risco de defeitos de software. Durante o teste de desenvolvimento, três níveis conhecidos de granularidade podem ser aplicados:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "teste de cenário, teste de componentes e teste de sistema." },
+        { "letter": "B", "text": "teste unitário, teste de release e teste de sistema." },
+        { "letter": "C", "text": "teste de cenário, teste de release e teste de sistema." },
+        { "letter": "D", "text": "teste unitário, teste de componentes e teste de desempenho." },
+        { "letter": "E", "text": "teste unitário, teste de componentes e teste de sistema." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Algoritmos servem para soluções de diversos tipos de situações cotidianas como uma otimização na linha de produção de uma indústria, organização das tarefas de trabalhos de uma equipe dentre outros. Analise o algoritmo a seguir:\n\n```text\n1: algoritmo \"prova\"\n2:\n3: var\n4:\n5: i : inteiro\n6: valores : vetor [2..6] de inteiro\n7:\n8: inicio\n9:\n10: para i de 2 ate 6 faca\n11:     valores[i] <- i % 2\n12:     escreval(valores[i])\n13: fimpara\n14:\n15: fimalgoritmo\n```\n\nAssinale a alternativa que indica qual será o resultado gerado na saída:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "4 6 8 10 12" },
+        { "letter": "B", "text": "0 1 0 1 0" },
+        { "letter": "C", "text": "4 5 6 7 8" },
+        { "letter": "D", "text": "0 1 2 3 4" },
+        { "letter": "E", "text": "1 0 1 0 1" }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A utilização de Padrões de projeto tende a facilitar a construção de software orientado a objetos. Entender seus conceitos é importante para o andamento das atividades do time em que estiver atuando. Sobre os conceitos de Padrão de projeto, uma situação em que não se deseja que detalhes estruturais sejam vistos por outros é possível com a implementação do padrão:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "prototype" },
+        { "letter": "B", "text": "builder" },
+        { "letter": "C", "text": "facade" },
+        { "letter": "D", "text": "state" },
+        { "letter": "E", "text": "abstract factory" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Aspectos que envolvem a interação entre usuários e sistemas são tratados nos conceitos de Interface homem-máquina em projetos de desenvolvimento de software. A usabilidade deve assegurar uma boa experiência do usuário. Sobre os conceitos de usabilidade, assinale fator que NÃO deve ser relacionado à usabilidade:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "eficiência (efficiency)" },
+        { "letter": "B", "text": "facilidade de aprendizado (learnability)" },
+        { "letter": "C", "text": "facilidade de recordação (memorability)" },
+        { "letter": "D", "text": "economicidade (economicy)" },
+        { "letter": "E", "text": "segurança no uso (safety)" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A utilização de webservices para troca de informações entre sistemas possibilitando a integração da comunicação distribuída é uma possibilidade em desenvolvimento de soluções web. Essa interação entre as plataformas é possível utilizando protocolos de comunicação. Observe os Elementos SOAP nos itens abaixo:\n\nI - Envelope é um elemento principal responsável pelo início e fim das mensagens.\nII - Header ou cabeçalho é um subelemento obrigatório que contem informações como opção de processamento de mensagem por nó intermediário.\nIII - Body ou corpo é um subelemento do envelope que pode conter um seu subelemento utilizado para informações de erro.\n\nEm relação aos itens apresentados, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "os itens I e II são verdadeiros." },
+        { "letter": "B", "text": "os itens I, II e III são falsos." },
+        { "letter": "C", "text": "somente o item III é verdadeiro." },
+        { "letter": "D", "text": "o item II é verdadeiro." },
+        { "letter": "E", "text": "os itens I e III são verdadeiros." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A disponibilização de uma solução web que está organizada em componentes separados, mas interligados em uma infraestrutura segura, que se dividem em serviços de aplicação, banco de dados, controle, lógica de negócios e outras, são características de arquitetura:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "ponto-a-ponto." },
+        { "letter": "B", "text": "mestre-escravo." },
+        { "letter": "C", "text": "cliente-servidor de duas camadas." },
+        { "letter": "D", "text": "cliente-servidor multicamadas." },
+        { "letter": "E", "text": "modelo de camada." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 13,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Desenvolver aplicações web que permitam que o usuário consiga ter uma boa experiência de navegabilidade em diferentes dispositivos e diferentes displays (telas) é uma boa prática de desenvolvimento. Acerca de construção de uma interface web, utilizando de recursos de folhas de estilo em cascata, como as medias queries, para que uma página seja responsiva e que navegadores de versões não compatíveis com media queries não sejam afetados. Assinale a alternativa correta de qual será a forma inicial de media query:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "@media embossed" },
+        { "letter": "B", "text": "@media print" },
+        { "letter": "C", "text": "@media not all" },
+        { "letter": "D", "text": "@media handheld" },
+        { "letter": "E", "text": "@media only screen" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

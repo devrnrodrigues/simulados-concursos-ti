@@ -1,0 +1,1260 @@
+{
+  "examId": "pr4-ufrj-255-2019-tecnico-ti-desenvolvimento",
+  "questions": [
+    {
+      "id": "q01",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Levando-se em consideração apenas o primeiro parágrafo do texto 1, assinale a afirmativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O autor utiliza somente adjetivação para veicular uma visão negativa da ação do menino." },
+        { "letter": "B", "text": "O autor apresenta as circunstâncias em que protagonista e antagonista são colocados em conflito." },
+        { "letter": "C", "text": "Não há elementos que permitem identificar o tipo de máquina a que o narrador se refere." },
+        { "letter": "D", "text": "A história narrada inicia-se com um momento de harmonia que é interrompido por um fato desequilibrador." },
+        { "letter": "E", "text": "Os quatro fatos apresentados em sequência cronológica são identificados pela quantidade de verbos existentes no parágrafo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q02",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "A respeito do trecho \"Com três anos já sabia reagir como homem ao impacto das grandes injustiças paternas (...)\", assinale a afirmativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A fuga da criança tem como causa uma vingança contra a repreensão do pai." },
+        { "letter": "B", "text": "A expressão \"injustiça paterna\" tem como causa o fato de o pai atribuir à criança uma intenção que ela não tinha." },
+        { "letter": "C", "text": "A situação é percebida pela criança como ação e, pelo pai, como consequência." },
+        { "letter": "D", "text": "A reação da criança comparada à de um homem é identificada pela defesa de uma acusação." },
+        { "letter": "E", "text": "O uso do advérbio \"já\" expressa uma visão pessoal do narrador em relação à situação de conflito." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q03",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "No cotidiano, o diminutivo pode ser usado para expressar tamanho pequeno, tom pejorativo ou mesmo afetivo. Assinale a alternativa em que o diminutivo utilizado no texto 1 expressa tom pejorativo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) no ato de juntar do chão suas coisinhas (...)\"." },
+        { "letter": "B", "text": "\"Saiu agora mesmo com uma trouxinha.\"" },
+        { "letter": "C", "text": "\"(...) metade de uma tesourinha enferrujada (...)\"." },
+        { "letter": "D", "text": "\"Chamou-o, mas ele apertou o passinho.\"" },
+        { "letter": "E", "text": "\"(...) e o arrebanhou com o braço como a um animalzinho.\"" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q04",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que a reescrita do trecho \"Mal colocou o papel na máquina (...)\" altera o sentido original veiculado no texto 1.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Enquanto colocava o papel na máquina (...)." },
+        { "letter": "B", "text": "Tão logo colocou o papel na máquina (...)." },
+        { "letter": "C", "text": "Assim que colocou o papel na máquina (...)." },
+        { "letter": "D", "text": "Após colocar o papel na máquina (...)." },
+        { "letter": "E", "text": "Logo que colocou o papel na máquina (...)." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q05",
+      "number": 5,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o termo destacado apresenta relação de complementação distinta dos demais.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As coisinhas eram úteis ao menino." },
+        { "letter": "B", "text": "O pai teve o cuidado de defender o menino." },
+        { "letter": "C", "text": "O menino parecia disposto a fugir." },
+        { "letter": "D", "text": "O menino já sabia reagir ao impacto da injustiça paterna." },
+        { "letter": "E", "text": "O pai estava certo de que o filho estava presente na sala." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q06",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"A calma que então baixou na sala era vagamente inquietante\", há uma figura de linguagem chamada:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "anáfora." },
+        { "letter": "B", "text": "zeugma." },
+        { "letter": "C", "text": "eufemismo." },
+        { "letter": "D", "text": "antítese." },
+        { "letter": "E", "text": "pleonasmo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q07",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"(...) saíra de casa prevenido (...)\", a forma verbal sublinhada poderia ser substituída por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "teria saído." },
+        { "letter": "B", "text": "tivesse saído." },
+        { "letter": "C", "text": "tinha saído." },
+        { "letter": "D", "text": "tem saído." },
+        { "letter": "E", "text": "terá saído." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q08",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Em \"Saiu agora mesmo com uma trouxinha (...)\", a palavra destacada apresenta valor adverbial, o que NÃO ocorre em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O filho deu mesmo um susto em seu pai." },
+        { "letter": "B", "text": "Onde está mesmo a chave da despensa?" },
+        { "letter": "C", "text": "O filho mesmo decidiu fugir de casa." },
+        { "letter": "D", "text": "O menino reagiu mesmo como um adulto." },
+        { "letter": "E", "text": "O barulho continuou mesmo, acredita?" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q09",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "Assinale a alternativa em que o uso do acento indicativo de crase seja facultativo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"(...) uma guinada para a esquerda (...)\"." },
+        { "letter": "B", "text": "\"Correu até a esquina (...)\"." },
+        { "letter": "C", "text": "\"(...) correr em direção à avenida (...)\"." },
+        { "letter": "D", "text": "\"(...) como ele fizera com a da despensa.\"" },
+        { "letter": "E", "text": "\"(...) ele juntava ação às palavras (...)\"." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-1",
+      "statement": "\"Distraído, o pai não reparou que ele juntava ação às palavras, no ato de juntar do chão suas coisinhas, enrolando-as num pedaço de pano.\". Assinale a afirmativa INCORRETA em relação a esse trecho do sexto parágrafo.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "A primeira vírgula é utilizada para marcar deslocamento de adjunto." },
+        { "letter": "B", "text": "O fato de o pai estar distraído, concentrado em seu trabalho, já havia sido apontado em momento anterior do texto." },
+        { "letter": "C", "text": "O segmento \"ele juntava ação às palavras\" mostra que o menino começava a agir conforme o que havia dito no texto." },
+        { "letter": "D", "text": "O gerúndio \"enrolando-as\" pode ser substituído pela estrutura \"de modo a enrolá-las\" sem que haja alteração nos sentidos do texto." },
+        { "letter": "E", "text": "A forma verbal \"juntar\" apresenta somente um complemento: \"suas coisinhas\"." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Em \"(...) no fundo você sabe a razão de fugir (...)\" (versos 3 e 4), a expressão destacada significa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "aparentemente." },
+        { "letter": "B", "text": "exteriormente." },
+        { "letter": "C", "text": "claramente." },
+        { "letter": "D", "text": "intimamente." },
+        { "letter": "E", "text": "ilusoriamente." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "A partir dos versos \"De repente você resolve: fugir.\" (verso 1) e \"É preciso FUGIR.\" (verso 5), assinale a alternativa que apresenta a causa para a decisão e a necessidade de fugir.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Todo ser humano possui um desejo interior de fugir." },
+        { "letter": "B", "text": "Todo menino tende a uma aventura de fuga." },
+        { "letter": "C", "text": "O eu-lírico desejava fazer as pessoas sofrerem por sua ausência." },
+        { "letter": "D", "text": "Fugir é uma forma de fazer-se lembrado por outras pessoas." },
+        { "letter": "E", "text": "A fuga é a única forma de se libertar das perturbações alheias." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Entre a decisão \"E será esta noite, meia-noite. / Em ponto.\" (versos 43 e 44) e a ação \"Você dormindo à meia-noite\" (verso 45), existe uma incoerência, a qual nos indica que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o eu-lírico não fugiu porque dormiu à meia-noite." },
+        { "letter": "B", "text": "o projeto de fugir é apenas uma fantasia." },
+        { "letter": "C", "text": "o eu-lírico sonhava com a fuga durante o sono da meia-noite." },
+        { "letter": "D", "text": "o eu-lírico não teve coragem de fugir à meia-noite." },
+        { "letter": "E", "text": "o projeto de fugir é uma loucura." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "O autor do texto 2 propõe-se a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "contar uma experiência pessoal e única." },
+        { "letter": "B", "text": "contar a experiência de um leitor qualquer." },
+        { "letter": "C", "text": "descrever uma experiência do leitor." },
+        { "letter": "D", "text": "contar uma experiência possível a todo ser humano." },
+        { "letter": "E", "text": "contar uma experiência vivida por ele e pelo leitor." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Observe as regências dos verbos destacados e a colocação do pronome oblíquo átono em \"vão esquecer você? ou vão lembrar-se?\" (verso 35). Assinale a alternativa em que há um desvio formal de regência verbal e/ou de colocação do pronome oblíquo átono.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Será que vão esquecer-se de você ou vão lembrar-se de você?" },
+        { "letter": "B", "text": "Será que vão esquecer você ou vão lembrar-se de você?" },
+        { "letter": "C", "text": "Será que vão se esquecer de você ou vão se lembrar de você?" },
+        { "letter": "D", "text": "Será que vão se esquecer de você ou vão lembrar-se de você?" },
+        { "letter": "E", "text": "Será que vão esquecer de você ou vão se lembrar de você?" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale a alternativa em que a segunda oração NÃO veicula ideia de causa em relação ao fato expresso na primeira oração.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Às vezes, sentimo-nos desesperados. Pensamos na fuga como saída." },
+        { "letter": "B", "text": "Fugimos para longe. Sofríamos muito na fazenda." },
+        { "letter": "C", "text": "Fugiremos descalços. Os calçados fariam algum ruído." },
+        { "letter": "D", "text": "Já sonhamos com uma fuga. A vida cotidiana é muito estressante." },
+        { "letter": "E", "text": "Poucas pessoas desejam fugir. A fuga parece ser, de longe, uma fantasia." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Em \"(...) figurinhas / de que não vai se separar\" (versos 28 e 29), o termo sublinhado foi estruturado a partir de uma motivação sintática. Assinale a alternativa que apresenta uma estrutura sintática INADEQUADA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Aquele era a despensa de cuja chave o menino se apoderou." },
+        { "letter": "B", "text": "Aquela era a porta por que saiu o menino." },
+        { "letter": "C", "text": "Aquela era a felicidade que se sentíamos falta." },
+        { "letter": "D", "text": "Aquilo era tudo a que aspirava." },
+        { "letter": "E", "text": "Aquele era o momento pelo qual tanto se esperava." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "A respeito dos pronomes destacados em \"Para com esse barulho\" (texto 1) e \"Esta noite mesmo\" (texto 2), assinale a afirmativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O demonstrativo \"Esta\" é utilizado em relação a um referente temporal presente." },
+        { "letter": "B", "text": "Tanto \"esse\" quanto \"Esta\" poderiam ser substituídos por \"este\" e \"Essa\", respectivamente." },
+        { "letter": "C", "text": "O demonstrativo \"esse\" poderia ser substituído por \"este\" caso a forma imperativa \"Para\" fosse substituída por \"Pare\"." },
+        { "letter": "D", "text": "O demonstrativo \"Esta\" poderia ser substituído por \"Aquela\" devido ao fato de a fuga não ter sido possível." },
+        { "letter": "E", "text": "O demonstrativo \"esse\" é usado para sinalizar que o barulho está longe de quem pronuncia a frase." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale a alternativa em que a palavra seja obrigatoriamente acentuada.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Está." },
+        { "letter": "B", "text": "Aí." },
+        { "letter": "C", "text": "Irá." },
+        { "letter": "D", "text": "Distraído." },
+        { "letter": "E", "text": "Máquina." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "sharedContextId": "texto-2",
+      "statement": "Assinale o fragmento do texto 2 que NÃO apresenta qualquer recurso expressivo empregado pelo autor.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"De repente você resolve: fugir\" (v. 1)." },
+        { "letter": "B", "text": "\"que não se sabe onde acaba\" (v. 24)." },
+        { "letter": "C", "text": "\"É preciso FUGIR\" (v. 5)." },
+        { "letter": "D", "text": "\"você não volta nunca nunca nunca\" (v. 42)." },
+        { "letter": "E", "text": "\"(Essa palavra nunca, deliciosa.)\" (v. 40)." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Ao entrar em exercício, o servidor nomeado para cargo de provimento efetivo ficará sujeito a estágio probatório, durante o qual a sua aptidão e capacidade serão objeto de avaliação para o desempenho do cargo. De acordo com a Lei nº 8.112/1990, pode-se afirmar que o servidor não aprovado em estágio probatório será:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "reconduzido a outro cargo, ainda que não seja estável." },
+        { "letter": "B", "text": "posto em disponibilidade até que seja feita nova avaliação." },
+        { "letter": "C", "text": "exonerado ou, se estável, reconduzido ao cargo anteriormente ocupado, observado o disposto na lei." },
+        { "letter": "D", "text": "exonerado, ainda que seja estável." },
+        { "letter": "E", "text": "aproveitado em outro cargo e terá início um novo estágio probatório." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com José dos Santos Carvalho Filho, \"a estabilidade é a garantia constitucional do servidor público estatutário de permanecer no serviço público, após três anos de efetivo exercício\". CARVALHO FILHO, 2019, p. 729.\nConsiderando o que dispõe a Constituição da República Federativa do Brasil (1988) sobre o Instituto da Estabilidade, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "são estáveis, após dois anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público." },
+        { "letter": "B", "text": "o servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado." },
+        { "letter": "C", "text": "são estáveis, após três anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público." },
+        { "letter": "D", "text": "o servidor público só perderá o cargo mediante processo administrativo em que lhe seja assegurada ampla defesa." },
+        { "letter": "E", "text": "o servidor demitido não pode ser reintegrado, ainda que sua demissão seja invalidada por sentença judicial, em razão da supremacia da decisão administrativa." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Carla Beatriz, servidora pública federal, investida, há dois anos, no cargo efetivo de Assistente em Administração da UFRJ, solicita licença para capacitação, nos termos da Lei nº 8.112/1990. A referida licença, ainda que interessante para a Administração, não foi aprovada, considerando que a servidora não havia completado o tempo necessário de efetivo exercício exigido por lei. Sobre essa decisão administrativa, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "está correta, pois a legislação determina que, após cada quinquênio de efetivo exercício, o servidor poderá, no interesse da Administração, afastar-se do exercício do cargo efetivo com a respectiva remuneração, por até três meses, para participar de curso de capacitação profissional." },
+        { "letter": "B", "text": "está correta, pois a legislação determina que, após cada quinquênio de efetivo exercício, o servidor poderá afastar-se do exercício do cargo efetivo, por até um ano, sem a respectiva remuneração, para participar de curso de capacitação profissional." },
+        { "letter": "C", "text": "não está correta, pois a legislação determina que, após dois anos de efetivo exercício, o servidor poderá, ainda que não seja interesse da Administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, para participar de curso de capacitação profissional." },
+        { "letter": "D", "text": "não está correta, pois a legislação não determina tempo de efetivo exercício para o servidor se afastar do cargo, por até três meses e sem remuneração, para participar de curso de capacitação profissional." },
+        { "letter": "E", "text": "está correta, pois a legislação determina que, após seis anos de efetivo exercício, o servidor poderá, ainda que não seja interesse da Administração, afastar-se do exercício do cargo efetivo, sem a respectiva remuneração, por até seis meses." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Charles Maia, estudante de Direito, solicitou à UFRJ informações sobre valores contratuais da reforma do Palácio Universitário, no Campus da Praia Vermelha. Ao receber o pedido de acesso à informação, a Administração exigiu do interessado os motivos determinantes da solicitação, sob pena de não atender à demanda de imediato. Nos termos da Lei nº 12.527/2011, que regula o acesso a informações, a respectiva exigência:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "tem amparo legal, considerando que a lei de acesso à informação condiciona o atendimento da demanda à apresentação dos motivos determinantes da solicitação." },
+        { "letter": "B", "text": "tem amparo legal, porque o motivo apresentado pelo requerente vai determinar o prazo para o acesso à informação, que pode ser de até 60 (sessenta) dias." },
+        { "letter": "C", "text": "não tem amparo legal, considerando que a legislação só veda exigências relativas à identificação do requerente." },
+        { "letter": "D", "text": "não tem amparo legal, tendo em vista que são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de informações de interesse público." },
+        { "letter": "E", "text": "tem amparo legal, pois o cidadão não pode solicitar informação relativa a valores de contratos administrativos porque trata-se de informação sigilosa." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre o Código de Ética do Servidor Público do Poder Executivo Federal, é INCORRETO afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a remuneração do servidor público é custeada pelos tributos pagos direta e indiretamente por todos, até por ele próprio, e por isso se exige, como contrapartida, que a moralidade administrativa se integre no Direito como elemento indissociável de sua aplicação e de sua finalidade, erigindo-se, como consequência, em fator de legalidade." },
+        { "letter": "B", "text": "é dever do servidor público facilitar a fiscalização de todos atos ou serviços por quem de direito." },
+        { "letter": "C", "text": "é vedado ao servidor público deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento de seu mister." },
+        { "letter": "D", "text": "toda ausência injustificada do servidor ao seu local de trabalho é fator de desmoralização do serviço público, o que quase sempre conduz à desordem nas relações humanas." },
+        { "letter": "E", "text": "toda pessoa tem direito à verdade, mas o servidor pode omiti-la, quando contrária aos interesses da Administração Pública, devido ao princípio da primazia do interesse público." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Para José dos Santos Carvalho Filho, \"podemos conceituar a licitação como o procedimento administrativo vinculado por meio do qual os entes da Administração Pública e aqueles por ela controlados selecionam a melhor proposta entre as oferecidas pelos vários interessados, com dois objetivos: a celebração de contratos, ou a obtenção do melhor trabalho técnico, artístico ou científico\". CARVALHO FILHO, 2019, p. 246.\nA licitação é norteada por alguns princípios, os quais definem os lineamentos em que se deve situar o procedimento licitatório. De acordo com a Lei nº 8.666/1993, assinale a alternativa que NÃO apresenta um princípio fundamental da licitação.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Legalidade." },
+        { "letter": "B", "text": "Impessoalidade." },
+        { "letter": "C", "text": "Moralidade." },
+        { "letter": "D", "text": "Julgamento subjetivo." },
+        { "letter": "E", "text": "Publicidade." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Luiz Alfredo, servidor público federal, investido no cargo de administrador na UFRJ e localizado no Setor de Licitações e Contratos, foi nomeado para compor Comissão de Processo Administrativo Disciplinar com vistas a apurar possível fraude em procedimento licitatório, realizado por ele e por sua equipe de trabalho. Diante desta nomeação, cabe ao servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "comunicar à autoridade competente que está impedido de atuar no processo administrativo disciplinar, porque tem interesse direto na matéria." },
+        { "letter": "B", "text": "aceitar a nomeação e atuar como presidente da comissão, considerando que tem interesse direto na matéria, objeto do processo administrativo disciplinar." },
+        { "letter": "C", "text": "omitir-se no dever de comunicar o impedimento à autoridade competente, considerando o princípio da indisponibilidade do interesse público." },
+        { "letter": "D", "text": "realizar o trabalho para o qual foi nomeado, seguindo os ritos processuais que delimitam o processo administrativo disciplinar no âmbito da Administração Pública." },
+        { "letter": "E", "text": "comunicar à autoridade competente que tal apuração só pode ser realizada no âmbito do judiciário, tendo em vista que a Administração Pública não tem competência para investigar fraudes." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "\"A expressão administração pública admite mais de um sentido. No sentido objetivo, exprime a ideia de atividade, tarefa, ação, enfim a própria função administrativa, constituindo-se como o alvo que o governo quer alcançar. No sentido subjetivo, ao contrário, a expressão indica o universo de órgãos e pessoas que desempenham a mesma função.\" CARVALHO FILHO, 2019, p. 483.\nSobre a Administração Pública, de acordo com a Constituição da República Federativa do Brasil (1988), assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "É composta somente pela administração indireta, cujo objetivo é o de desempenhar as atividades administrativas de forma descentralizada." },
+        { "letter": "B", "text": "É composta somente pela administração direta, órgãos que integram as pessoas federativa, aos quais foi atribuída a competência para o exercício, de forma centralizada, das atividades administrativas do Estado." },
+        { "letter": "C", "text": "É composta pela administração direta, cujas entidades são as autarquias, as empresas públicas, as sociedades de economia mista e as fundações públicas." },
+        { "letter": "D", "text": "É composta pela administração indireta, que abrange as pessoas políticas da federação, cuja competência é a de exercer a atividade administrativa." },
+        { "letter": "E", "text": "Divide-se em administração direta e indireta, as quais obedecem aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "Sobre os direitos e vantagens do servidor público federal, amparados pela Lei nº 8.112/1990, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Remuneração é o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei." },
+        { "letter": "B", "text": "As faltas justificadas decorrentes de caso fortuito ou de força maior poderão ser compensadas a critério da chefia imediata, sendo, assim, consideradas como efetivo exercício." },
+        { "letter": "C", "text": "O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é redutível, em qualquer hipótese." },
+        { "letter": "D", "text": "O vencimento, a remuneração e o provento não serão objeto de arresto, sequestro ou penhora, exceto nos casos de prestação de alimentos resultante de decisão judicial." },
+        { "letter": "E", "text": "O servidor perderá a remuneração do dia em que faltar ao serviço, sem motivo justificado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "legislacao",
+      "subjectName": "Legislação",
+      "statement": "De acordo com a Lei nº 13.460/2017, que dispõe sobre participação, proteção e defesa dos direitos do usuário dos serviços públicos da administração pública, o usuário de serviço público tem direito à adequada prestação dos serviços, devendo os agentes públicos e prestadores de serviços públicos observar as seguintes diretrizes, EXCETO:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "autenticação de documentos pelo próprio agente público, à vista dos originais apresentados pelo usuário, vedada a exigência de reconhecimento de firma, salvo em caso de dúvida de autenticidade." },
+        { "letter": "B", "text": "utilização de linguagem simples e compreensível, evitando o uso de siglas, jargões e estrangeirismos." },
+        { "letter": "C", "text": "aplicação de soluções tecnológicas que visem a simplificar processos e procedimentos de atendimento ao usuário e a propiciar melhores condições para o compartilhamento das informações." },
+        { "letter": "D", "text": "presunção de boa-fé do usuário." },
+        { "letter": "E", "text": "adequação entre meios e fins, permitida a imposição de exigências, obrigações, restrições e sanções, ainda que não previstas na legislação." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No contexto da orientação a objetos, a capacidade de substituir objetos com interfaces coincidentes por outro objeto em tempo de execução tem o nome de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "encapsulamento." },
+        { "letter": "B", "text": "herança." },
+        { "letter": "C", "text": "polimorfismo." },
+        { "letter": "D", "text": "sobrecarga." },
+        { "letter": "E", "text": "coerção." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta o padrão de projeto que fornece uma interface para criação de famílias de objetos relacionados ou dependentes, sem especificar suas classes concretas.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Builder." },
+        { "letter": "B", "text": "Abstract Factory." },
+        { "letter": "C", "text": "Observer." },
+        { "letter": "D", "text": "Template Method." },
+        { "letter": "E", "text": "Adapter." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Um product backlog pode representar muitas semanas ou meses de trabalho, que é muito mais do que pode ser completado em único sprint de curta duração. Para determinar o subconjunto mais importante de itens do product backlog a serem construídos no sprint seguinte, o product owner, a equipe de desenvolvimento e o scrum master realizam um:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "review meeting." },
+        { "letter": "B", "text": "daily meeting." },
+        { "letter": "C", "text": "weekly meeting." },
+        { "letter": "D", "text": "planning meeting." },
+        { "letter": "E", "text": "retro meeting." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Levando em consideração o modelo de dados a seguir, responda às questões de número 34 e 35.\n{{img:0}}\nO código a seguir pretende apresentar o nome dos alunos que tenham tirado alguma nota maior ou igual a 7, sem repetições. Neste sentido, assinale a alternativa que melhor completa o código para que o objetivo seja alcançado.\n\n1. select\n2. alunos.nome, MAX(notas.valor)\n3. from alunos\n4. inner join notas on alunos.id = notas.aluno_id",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-255-2019-tecnico-ti-desenvolvimento/assets/modelo-dados-q34-q35.jpg",
+          "alt": "Modelo de dados relacional com as tabelas notas, alunos, disciplinas e aluno_disciplina",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "where notas.valor >= 7 group by alunos;" },
+        { "letter": "B", "text": "where notas.valor >= 7 group by notas.valor;" },
+        { "letter": "C", "text": "where notas.valor >= 7;" },
+        { "letter": "D", "text": "where notas.valor <= 7 group by alunos.nome;" },
+        { "letter": "E", "text": "where notas.valor >= 7 group by alunos.nome;" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Levando em consideração o modelo de dados a seguir, responda às questões de número 34 e 35.\n{{img:0}}\nO código a seguir pretende apresentar a disciplina que teve a maior média das notas. Para alcançar este objetivo, indique qual das alternativas melhor completa o código.\n\n1. select\n2. disciplinas.nome, avg(notas.valor) as media\n3. from disciplinas\n4. inner join notas on notas.disciplina_id = disciplinas.id",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-255-2019-tecnico-ti-desenvolvimento/assets/modelo-dados-q34-q35.jpg",
+          "alt": "Modelo de dados relacional com as tabelas notas, alunos, disciplinas e aluno_disciplina",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "group by disciplinas.nome order by nome desc limit 1;" },
+        { "letter": "B", "text": "group by disciplinas.nome order by media;" },
+        { "letter": "C", "text": "group by disciplinas.nome order by media limit 1;" },
+        { "letter": "D", "text": "group by disciplinas.nome order by media desc limit 1;" },
+        { "letter": "E", "text": "group by disciplinas.nome order by valor desc limit 1;" }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta uma afirmação correta em relação ao código CSS apresentado a seguir.\n\n1. body {\n2.   font-family: Arial, Verdana, Helvetica;\n3.   background-color: green;\n4.   max-height: 50px;\n5. }",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O código acima contém erros de sintaxe." },
+        { "letter": "B", "text": "O trecho \"background-color: green;\" define que as fontes citadas acima terão cor de fundo verde." },
+        { "letter": "C", "text": "O trecho \"max-height: 50px;\" define que as fontes terão largura máxima de 50px." },
+        { "letter": "D", "text": "O comando \"body\" indica que as definições são aplicadas ao cabeçalho de cada página ou documento." },
+        { "letter": "E", "text": "O trecho \"font-family: Arial, Verdana, Helvetica;\" define a fonte Arial como padrão; caso não exista, utiliza-se a fonte Verdana, mas caso também não haja, utiliza-se qualquer fonte do tipo Helvética." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No Scrum, recomenda-se que o trabalho realizado em iterações ou ciclos, chamados de Sprints, tenha duração de até:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "quinze dias." },
+        { "letter": "B", "text": "um mês." },
+        { "letter": "C", "text": "uma semana." },
+        { "letter": "D", "text": "quarenta e cinco dias." },
+        { "letter": "E", "text": "dez dias." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "De acordo com o \"Guia de Referência Rápida - Melhores Práticas de Codificação Segura OWASP\", a opção que indica o que deve ser feito caso a aplicação não consiga ter acesso às informações contidas na configuração de segurança é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "permitir todos os acessos de forma permanente." },
+        { "letter": "B", "text": "negar acesso apenas aos conteúdos dinâmicos." },
+        { "letter": "C", "text": "negar todos os acessos." },
+        { "letter": "D", "text": "negar acesso apenas aos conteúdos estáticos." },
+        { "letter": "E", "text": "permitir todos os acessos de forma temporária." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Utilizando-se do recurso de provedores de dados do PHPUnit, assinale a alternativa que representa corretamente o tipo de dado que deve ser retornado por este provedor.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Um vetor de vetores ou um objeto que estende a classe Provider." },
+        { "letter": "B", "text": "Um vetor de booleanos ou um objeto que implemente a interface Provider." },
+        { "letter": "C", "text": "Um vetor de booleanos ou um objeto que implemente a interface Iterator." },
+        { "letter": "D", "text": "Um vetor de vetores ou um objeto que implemente a interface Iterator." },
+        { "letter": "E", "text": "Um vetor de vetores ou um objeto que estende a classe DataProvider." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Das alternativas a seguir, assinale a que define a qualidade de um objeto possuir propriedades que indiquem a sua forma de uso, quanto à Interface Homem-Máquina.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Feedback." },
+        { "letter": "B", "text": "Design Thinking." },
+        { "letter": "C", "text": "Findability." },
+        { "letter": "D", "text": "Affordance." },
+        { "letter": "E", "text": "Wireframe." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em uma arquitetura cliente/servidor, um dispositivo é nomeado \"cliente\" quando:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "torna a rede transparente ao usuário." },
+        { "letter": "B", "text": "possui uma execução contínua." },
+        { "letter": "C", "text": "presta serviços distribuídos." },
+        { "letter": "D", "text": "é o processo reativo na relação cliente/servidor." },
+        { "letter": "E", "text": "recebe e responde às solicitações dos clientes." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, implementado em Java, para responder à questão 42.\n\n1. Aluno aluno = new Aluno(\"Aluno 1\", \"aluno@ufrj.br\");\n2. Calculadora.configurar(aluno).calcularMedia();\n\nQuanto à correta implementação das classes Calculadora e Aluno, pode-se afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o método Calculadora.configurar é privado e tem como retorno uma instância da classe Calculadora." },
+        { "letter": "B", "text": "o método calcularMedia é privado e estático, assim como o método Calculadora.configurar." },
+        { "letter": "C", "text": "o método Calculadora.configurar é estático e tem como retorno uma instância da classe que implementa o método calcularMedia." },
+        { "letter": "D", "text": "o método calcularMedia tem como parâmetro de entrada um objeto do tipo Aluno, assim como o método Calculadora.configurar." },
+        { "letter": "E", "text": "a classe Calculadora é abstrata e Aluno é uma interface." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação à ferramenta GIT, a afirmação \"é um repositório incorporado dentro de outro repositório, e tem seu próprio histórico\" refere-se a:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "branch." },
+        { "letter": "B", "text": "tag." },
+        { "letter": "C", "text": "worktree." },
+        { "letter": "D", "text": "submodules." },
+        { "letter": "E", "text": "stash." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Assinale, dentre as alternativas a seguir, uma das heurísticas de Nielsen, responsável por nortear as definições básicas de usabilidade na área de Interface Homem-Máquina.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Transparência quando na ocorrência de erros." },
+        { "letter": "B", "text": "Limitação de controle para evitar erros." },
+        { "letter": "C", "text": "Visualização do estado do sistema." },
+        { "letter": "D", "text": "Memorização em vez de reconhecimento." },
+        { "letter": "E", "text": "Estética e design maximalista." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "No uso da classe java.lang.Thread, para permitir a implementação de processos paralelos na linguagem Java, é possível aguardar a completa execução de uma Thread, utilizando-se do método apresentado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "'join()', que aguarda a Thread finalizar." },
+        { "letter": "B", "text": "'resume()', que aguarda o retorno da Thread." },
+        { "letter": "C", "text": "'run()', que indica o processamento da Thread." },
+        { "letter": "D", "text": "'stop()', que notifica a finalização da Thread." },
+        { "letter": "E", "text": "'interrupt()', que indica a interrupção da Thread." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, implementado em Java, para responder às questões 46 e 47.\n\n1. public class UFRJ{\n2.   public static void main(String[] args) {\n3.     List<Aluno> alunos = Arrays.asList(\n4.       new Aluno(\"Aluno 1\", \"1@aluno.com\"),\n5.       new Aluno(\"Aluno 2\", \"2@aluno.com\"),\n6.       new Aluno(\"Aluno 3\", \"3@aluno.com\")\n7.     );\n8.     alunos.forEach(System.out::println);\n9.   }\n10. }\n\nConsiderando o trecho da linha 8, é possível afirmar que, por padrão, será impresso no console o retorno do método indicado em:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "toString() da classe UFRJ." },
+        { "letter": "B", "text": "toString() da classe Aluno." },
+        { "letter": "C", "text": "toString() da classe List." },
+        { "letter": "D", "text": "toString() da classe System." },
+        { "letter": "E", "text": "toString() da classe Arrays." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Das opções a seguir, a que apresenta uma implementação para obter o mesmo resultado do código apresentado nas questões 46 e 47 é:\n\n1. public class UFRJ{\n2.   public static void main(String[] args) {\n3.     List<Aluno> alunos = Arrays.asList(\n4.       new Aluno(\"Aluno 1\", \"1@aluno.com\"),\n5.       new Aluno(\"Aluno 2\", \"2@aluno.com\"),\n6.       new Aluno(\"Aluno 3\", \"3@aluno.com\")\n7.     );\n8.     alunos.forEach(System.out::println);\n9.   }\n10. }",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "alunos.forEach((Aluno a) -> {System.out::println});" },
+        { "letter": "B", "text": "alunos.forEach(a -> {Aluno::toString});" },
+        { "letter": "C", "text": "alunos(a -> {System.out.println(a.toString());});" },
+        { "letter": "D", "text": "new Lambda(a -> {System.out.println(a.toString());});" },
+        { "letter": "E", "text": "alunos.forEach(a -> System.out.println(a.toString()));" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, implementado em Java, para responder às questões 48 e 49.\n\n1. Printer printer = new Printer();\n2. printer.setInPrintListener(msg -> {\n3.   System.out.println(\"Mensagem: \"+msg);\n4. });\n5. printer.toPrint(\"Minha mensagem.\");\n\nQuanto ao parâmetro de entrada do método setInPrintListener da classe Printer, é correto afirmar que é uma:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "variável do tipo String." },
+        { "letter": "B", "text": "instância de uma classe com vários métodos abstratos." },
+        { "letter": "C", "text": "implementação de uma interface com apenas um método." },
+        { "letter": "D", "text": "implementação de uma interface com vários métodos." },
+        { "letter": "E", "text": "implementação de uma interface com nenhum método." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código a seguir, implementado em Java, para responder às questões 48 e 49.\n\n1. Printer printer = new Printer();\n2. printer.setInPrintListener(msg -> {\n3.   System.out.println(\"Mensagem: \"+msg);\n4. });\n5. printer.toPrint(\"Minha mensagem.\");\n\nDas alternativas a seguir, a que melhor define o tipo de implementação apresentada nas linhas de 2 a 4 é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "anonymous classes." },
+        { "letter": "B", "text": "lambda expressions." },
+        { "letter": "C", "text": "method references." },
+        { "letter": "D", "text": "inner class." },
+        { "letter": "E", "text": "overriding method." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando a declaração corretamente implementada da rota a seguir, em uma aplicação com o framework Laravel, responda à questão 50.\n\nRoute::resource('alunos', 'AlunoController');\n\nUma chamada HTTP corretamente implementada, com os verbos GET e DELETE para a rota /alunos/{aluno}, sendo {aluno} uma passagem de parâmetro, deverá chamar, respectivamente, os métodos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "show e destroy." },
+        { "letter": "B", "text": "show e update." },
+        { "letter": "C", "text": "update e destroy." },
+        { "letter": "D", "text": "destroy e create." },
+        { "letter": "E", "text": "create e show." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Marque a alternativa que apresenta o resultado da execução do trecho de código a seguir, implementado em Java.\n\n1. int a = 10, b = 7, c = 18;\n2. String situacao = a < b ?\n3.     a < c ? \"Situação 1\" :\n4.     \"Situação 2\" :\n5.     b < c ? \"Situação 3\" :\n6.     \"Situação 4\";\n7. System.out.println(situacao);",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Situação 3." },
+        { "letter": "B", "text": "Situação 1." },
+        { "letter": "C", "text": "Situação 4." },
+        { "letter": "D", "text": "null." },
+        { "letter": "E", "text": "Situação 2." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o trecho de código a seguir, em uma aplicação php, responda às questões 52 a 54.\n\n1. class Aluno {\n2.   public $nome, $matricula;\n3.   public function __construct($nome, $matricula){\n4.     $this->nome = $nome;\n5.     $this->matricula = $matricula;\n6.   }\n7.   public function toString(){\n8.     return $this->matricula . \": \".$this->nome;\n9.   }\n10. }\n11. $alunos = array();\n12. array_push($alunos,\n13.   new Aluno(\"Aluno 1\", 1001),\n14.   new Aluno(\"Aluno 2\", 1002),\n15.   new Aluno(\"Aluno 3\", 1003),\n16.   new Aluno(\"Aluno 4\", 1004)\n17. );\n18. print_r(array_pop($alunos)->toString());\n\nAssinale a alternativa que melhor define o resultado da execução do programa apresentado.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As informações do \"Aluno 1\", visto que a função \"array_pop\" trabalha como uma estrutura de pilha." },
+        { "letter": "B", "text": "As informações do \"Aluno 4\", visto que a função \"array_pop\" trabalha como uma estrutura de fila." },
+        { "letter": "C", "text": "As informações de todos os alunos, visto que a função \"array_pop\" percorre todos os elementos do array." },
+        { "letter": "D", "text": "As informações do \"Aluno 1\", visto que a função \"array_pop\" trabalha como uma estrutura de fila." },
+        { "letter": "E", "text": "As informações do \"Aluno 4\", visto que a função \"array_pop\" trabalha como uma estrutura de pilha." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o trecho de código PHP das questões 52 a 54, se alterada a função \"array_pop\" da linha 18 pela função \"array_shift\", a alternativa que melhor definirá o resultado da execução do programa apresentado será:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "As informações do \"Aluno 4\", visto que a função \"array_shift\" trabalha como uma estrutura de pilha." },
+        { "letter": "B", "text": "As informações do \"Aluno 1\", visto que a função \"array_shift\" trabalha como uma estrutura de pilha." },
+        { "letter": "C", "text": "As informações do \"Aluno 4\", visto que a função \"array_shift\" trabalha como uma estrutura de fila." },
+        { "letter": "D", "text": "As informações do \"Aluno 1\", visto que a função \"array_shift\" trabalha como uma estrutura de fila." },
+        { "letter": "E", "text": "As informações de todos os alunos, visto que a função \"array_shift\" percorre todos os elementos do array." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o trecho de código PHP das questões 52 a 54, um método para apagar o array pode ser identificado na alternativa:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "array_unshift($alunos)" },
+        { "letter": "B", "text": "array_splice($alunos)" },
+        { "letter": "C", "text": "array_merge($alunos)" },
+        { "letter": "D", "text": "array_combine($alunos)" },
+        { "letter": "E", "text": "unset($alunos)" }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o trecho de código a seguir, em uma aplicação php com PHPUnit, responda às questões 55 e 56.\n\n1. public function testPrimeiro(){\n2.   $nome = \"Aluno 1\";\n3.   $this->assertEquals('Aluno 1', $nome);\n4.   return $nome;\n5. }\n6. public function testSegundo($nome){\n7.   $tratamento = \"Prezado(a) \".$nome;\n8.   $this->assertEquals('Prezado(a) Aluno 1', $tratamento);\n9. }\n\nAssinale a alternativa que, utilizando-se do PHPUnit, melhor completa a implementação para que o segundo teste seja dependente do retorno do primeiro teste.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Declarar no primeiro teste a anotação '@returnTo testSegundo'." },
+        { "letter": "B", "text": "Declarar no segundo teste a anotação '@depends testPrimeiro'." },
+        { "letter": "C", "text": "Declarar no segundo teste a anotação '@returnFrom testePrimeiro'." },
+        { "letter": "D", "text": "Declarar no primeiro teste a anotação '@binding testSegunto'." },
+        { "letter": "E", "text": "Declarar no segundo teste a anotação '@getFrom testPrimeiro'." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o trecho de código PHP com PHPUnit das questões 55 e 56, em relação ao método de teste testSegundo, assinale a alternativa correta.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "O seu parâmetro de entrada deve ter, obrigatoriamente, o mesmo nome da variável de retorno do testPrimeiro." },
+        { "letter": "B", "text": "Só pode haver um parâmetro de entrada, por conseguinte depender somente de um outro teste." },
+        { "letter": "C", "text": "O seu parâmetro de entrada respeita a ordem de declaração das dependências, caso haja várias." },
+        { "letter": "D", "text": "Só pode haver um parâmetro de entrada, por conseguinte na dependência de mais testes, trabalha-se com array." },
+        { "letter": "E", "text": "O seu parâmetro de entrada deve ser declarado, também, utilizando-se a anotação '@args' seguido do nome da variável." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o diagrama de classes a seguir e, sabendo que a classe ClienteDAO precisa de uma instância da classe SQLiteOpenHelper, responda às questões 57, 58 e 59.\n{{img:0}}\nÉ possível identificar no diagrama exemplo da implementação dos padrões de projeto:",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-255-2019-tecnico-ti-desenvolvimento/assets/diagrama-classes-q57-q59.jpg",
+          "alt": "Diagrama de classes UML contendo ClienteDAO, DBController e DBHelper",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "singleton e facade." },
+        { "letter": "B", "text": "facade e gateway." },
+        { "letter": "C", "text": "facade e decorator." },
+        { "letter": "D", "text": "singleton e gateway." },
+        { "letter": "E", "text": "decorator e singleton." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o diagrama de classes das questões 57, 58 e 59:\n{{img:0}}\nAssinale a alternativa que melhor discursa sobre algumas características do diagrama.",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-255-2019-tecnico-ti-desenvolvimento/assets/diagrama-classes-q57-q59.jpg",
+          "alt": "Diagrama de classes UML contendo ClienteDAO, DBController e DBHelper",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "ClienteDAO e DBHelper, somente os atributos são privados. DBController tem o seu construtor privado." },
+        { "letter": "B", "text": "O atributo ClienteDAO.dbController é privado e o atributo DBController.dbController é público." },
+        { "letter": "C", "text": "Todos os métodos de todas as classes são públicos, inclusive os seus construtores." },
+        { "letter": "D", "text": "Somente uma das classes possui método estático, que é a classe DBHelper." },
+        { "letter": "E", "text": "Nenhuma das classes tem uma declaração explícita de herança, logo elas possuem apenas heranças padrões da linguagem." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considerando o diagrama de classes das questões 57, 58 e 59:\n{{img:0}}\nCom base no diagrama apresentado, assinale a alternativa que apresenta o tipo de relacionamento entre classes identificado.",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-255-2019-tecnico-ti-desenvolvimento/assets/diagrama-classes-q57-q59.jpg",
+          "alt": "Diagrama de classes UML contendo ClienteDAO, DBController e DBHelper",
+          "placement": "block",
+          "inlineIndex": 0
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "Herança." },
+        { "letter": "B", "text": "Agregação." },
+        { "letter": "C", "text": "Associação." },
+        { "letter": "D", "text": "Implementação." },
+        { "letter": "E", "text": "Instanciação." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o código resumido a seguir, implementado em PHP, para responder à questão 60.\n\n1. class Pessoa {\n2.   public static function salvar($nome, $email) {/*...*/ return $id;}\n3. }\n4. class Aluno {\n5.   public static function salvar($id, $matricula) {/*...*/}\n6. }\n7. class Registro {\n8.   public static function registrar($nome, $email, $matricula) {\n9.     Aluno::salvar(Pessoa::salvar($nome, $email), $matricula);\n10.   }\n11. }\n12. Registro::registrar(\"Aluno 1\", \"1@luno.com\", 1001);\n\nQuanto aos padrões de projeto, o que melhor representa a implementação do código apresentado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "gateway." },
+        { "letter": "B", "text": "singleton." },
+        { "letter": "C", "text": "observer." },
+        { "letter": "D", "text": "bridge." },
+        { "letter": "E", "text": "facade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

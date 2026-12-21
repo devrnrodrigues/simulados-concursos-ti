@@ -1,0 +1,103 @@
+{
+  "id": "biorio-ifrj-79-2015-analista-ti",
+  "title": "IFRJ - Analista de Tecnologia da Informação",
+  "institution": "Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro (IFRJ)",
+  "institutionAcronym": "IFRJ",
+  "board": "Fundação Bio-Rio",
+  "boardAcronym": "BIO-RIO",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "NS-04 / NS-05",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 3.666,54",
+  "totalVacancies": 8,
+  "vacanciesSource": "Edital IFRJ nº 79/2015 (Anexo I)",
+  "vacanciesByLocation": [
+    {
+      "location": "Reitoria (NS-04)",
+      "vacancies": 7,
+      "details": "Edital nº 79/2015",
+      "modalities": {
+        "broadCompetition": 4,
+        "ppp": 2,
+        "pcdAndOthers": 1
+      }
+    },
+    {
+      "location": "Campus Volta Redonda (NS-05)",
+      "vacancies": 1,
+      "details": "Edital nº 79/2015",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "notice": "79/2015",
+  "noticeYear": 2015,
+  "examYear": 2015,
+  "noticePublishedAt": "2015-10-06",
+  "examAppliedAt": "2015-12-06",
+  "durationMinutes": 240,
+  "objectiveCount": 50,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "preliminary",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 8,
+      "questionCount": 8,
+      "weight": 1,
+      "pointsPerQuestion": 1
+    },
+    {
+      "id": "legislacao-etica",
+      "name": "Legislação e Ética",
+      "startQuestion": 9,
+      "endQuestion": 15,
+      "questionCount": 7,
+      "weight": 1,
+      "pointsPerQuestion": 1
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 16,
+      "endQuestion": 50,
+      "questionCount": 35,
+      "weight": 2,
+      "pointsPerQuestion": 2
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-lp-1",
+      "title": "Texto de Língua Portuguesa (Saltando as Muralhas da Europa)",
+      "text": "Consulte o texto integral na página 3 do caderno oficial anexo (biorio-2015-ifrj-analista-ti-prova.pdf). Fonte: Mundo, outubro 2015.",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8]
+    }
+  ],
+  "sources": {
+    "examFile": "biorio-2015-ifrj-analista-ti-prova.pdf",
+    "answerKeyFile": "biorio-2015-ifrj-analista-ti-gabarito-preliminar.pdf",
+    "noticeFile": "biorio-ifrj-edital-79-2015-completo.pdf",
+    "answerKeyRoleIdentifier": "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO - CADERNO 1",
+    "answerKeyPage": 9
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 85,
+    "notes": "Gabarito cadastrado com base no Gabarito Preliminar oficial de 07/12/2015 fornecido (biorio-2015-ifrj-analista-ti-gabarito-preliminar.pdf, p. 9). O gabarito definitivo pós-recursos não foi incluído."
+  }
+}

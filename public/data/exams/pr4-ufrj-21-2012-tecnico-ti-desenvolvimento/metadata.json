@@ -1,0 +1,124 @@
+{
+  "id": "pr4-ufrj-21-2012-tecnico-ti-desenvolvimento",
+  "title": "UFRJ - Técnico de Tecnologia da Informação - Desenvolvimento",
+  "institution": "Universidade Federal do Rio de Janeiro (UFRJ)",
+  "institutionAcronym": "UFRJ",
+  "board": "PR-4/UFRJ - Pró-Reitoria de Pessoal",
+  "boardAcronym": "PR-4/UFRJ",
+  "role": "Técnico de Tecnologia da Informação - Desenvolvimento",
+  "roleCode": "30",
+  "careerClass": "Classe D",
+  "educationLevel": "Nível Médio",
+  "initialSalary": "R$ 1.821,94",
+  "totalVacancies": 4,
+  "vacanciesSource": "Edital UFRJ nº 21/2012, Anexo I (atualizado em 06/03/2012)",
+  "vacanciesByLocation": [
+    {
+      "location": "Rio de Janeiro",
+      "vacancies": 4,
+      "details": "Anexo I do Edital nº 21/2012 (AC: 4, PD: 0, Total: 4)",
+      "modalities": {
+        "broadCompetition": 4,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital UFRJ nº 21/2012, Anexo II (atualizado em 13/03/2012), Técnico de Tecnologia da Informação",
+  "roleDuties": [
+    "Desenvolver sistemas e aplicações, determinando interface gráfica, critérios ergonômicos de navegação, montagem da estrutura de banco de dados e codificação de programas.",
+    "Projetar, implantar e realizar manutenção de sistemas e aplicações.",
+    "Selecionar recursos de trabalho, tais como metodologias de desenvolvimento de sistemas, linguagem de programação e ferramentas de desenvolvimento.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "21/2012",
+  "noticeYear": 2012,
+  "examYear": 2012,
+  "noticePublishedAt": "2012-02-10",
+  "examAppliedAt": "2012-04-14",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    30,
+    31
+  ],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 10,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "regime-juridico",
+      "name": "Lei nº 8.112/1990 (RJU)",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 5,
+      "minimumPercentage": 50
+    },
+    {
+      "id": "especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 41,
+      "endQuestion": 60,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 20,
+      "minimumPercentage": 50
+    }
+  ],
+  "sources": {
+    "examFile": "pr4-ufrj-21-2012-tecnico-ti-desenvolvimento-prova.pdf",
+    "answerKeyFile": "pr4-ufrj-21-2012-tecnico-ti-desenvolvimento-gabarito.pdf",
+    "noticeFile": "pr4-ufrj-edital-21-2012.pdf",
+    "answerKeyRoleIdentifier": "Cargo 30 - Técnico de Tecnologia da Informação / Ênfase em Desenvolvimento",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 80,
+    "discursiveMaxScore": 0,
+    "passingScore": 40,
+    "passingPercentage": 50,
+    "tieBreakers": [
+      "Maior idade dentre os de idade igual ou superior a 60 anos, completos até o último dia de inscrição (quando aplicável)",
+      "Maior pontuação nas questões específicas da Prova Objetiva",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Informática",
+      "Maior idade",
+      "Sorteio em sessão pública caso permaneça o empate na última posição dentro do número de vagas"
+    ],
+    "notes": "Pesos, pontuações máximas e mínimas por disciplina obtidos do Anexo III do Edital nº 21/2012. Questões 30 e 31 anuladas no gabarito oficial definitivo pós-recursos.",
+    "sourcePages": "Edital pp. 1, 2, 6, 8, 10; Anexo I pp. 1; Anexo II p. 2; Anexo III p. 1"
+  }
+}

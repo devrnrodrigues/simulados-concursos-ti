@@ -1,0 +1,138 @@
+{
+  "id": "cpii-28-2017-analista-ti",
+  "title": "CPII: Analista de Tecnologia da Informação",
+  "institution": "Colégio Pedro II (CPII)",
+  "institutionAcronym": "CPII",
+  "board": "Banca Própria (CPII)",
+  "boardAcronym": "CPII",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": null,
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 4.180,66",
+  "totalVacancies": 1,
+  "vacanciesSource": "Edital CPII nº 28/2017, item 2 (p. 2)",
+  "vacanciesByLocation": [
+    {
+      "location": "Campi do Colégio Pedro II e Reitoria (RJ, Niterói e Duque de Caxias)",
+      "vacancies": 1,
+      "details": "Lotação conforme necessidade e conveniência do Colégio Pedro II nos campi Engenho Novo I e II, Humaitá I e II, Realengo I e II, São Cristóvão I, II e III, Tijuca I e II, Centro, Duque de Caxias, Niterói, Centro de Referência em Educação Infantil ou Reitoria.",
+      "modalities": {
+        "broadCompetition": 1,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "roleDutiesSource": "Edital CPII nº 28/2017, Anexo II, Analista de Tecnologia da Informação (pp. 30 e 31)",
+  "roleDuties": [
+    "Desenvolver e implantar sistemas informatizados dimensionando requisitos e funcionalidades do sistema, especificando sua arquitetura, escolhendo ferramentas de desenvolvimento, especificando programas e codificando aplicativos.",
+    "Administrar ambientes informatizados, prestar suporte técnico ao usuário e treinamento, e elaborar documentação técnica.",
+    "Estabelecer padrões, coordenar projetos e oferecer soluções para ambientes informatizados e pesquisar tecnologias em informática.",
+    "Assessorar nas atividades de ensino, pesquisa e extensão."
+  ],
+  "notice": "28/2017",
+  "noticeYear": 2017,
+  "examYear": 2017,
+  "noticePublishedAt": "2017-05-23",
+  "examAppliedAt": "2017-09-03",
+  "durationMinutes": 240,
+  "objectiveCount": 70,
+  "discursiveCount": 0,
+  "annulledQuestions": [
+    31,
+    47,
+    63
+  ],
+  "answerKeyStatus": "official_definitive",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "raciocinio-logico",
+      "name": "Raciocínio Lógico e Quantitativo",
+      "startQuestion": 21,
+      "endQuestion": 30,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "informatica",
+      "name": "Informática",
+      "startQuestion": 31,
+      "endQuestion": 40,
+      "questionCount": 10,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "legislacao",
+      "name": "Legislação",
+      "startQuestion": 41,
+      "endQuestion": 50,
+      "questionCount": 10,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 51,
+      "endQuestion": 70,
+      "questionCount": 20,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "mustNotZero": true,
+      "minimumNote": "Não obter zero ponto na disciplina (item 7.1.1.2)."
+    }
+  ],
+  "sources": {
+    "examFile": "ANALISTA_EM_TECNOLOGIA_DA_INFORMACAO.pdf",
+    "answerKeyFile": "GABARITO_DEFINITIVO_3_DE_SETEMBRO.pdf",
+    "noticeFile": "Edital_Concurso_TAE2017.pdf",
+    "answerKeyRoleIdentifier": "Analista TI",
+    "answerKeyPage": 3
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "discursiveMaxScore": 0,
+    "passingScore": 70,
+    "passingPercentage": 70,
+    "tieBreakers": [
+      "Maior idade dentre os com 60 anos ou mais (quando aplicável)",
+      "Maior pontuação nas questões de Conhecimentos Relativos à área de atuação (Conhecimentos Específicos)",
+      "Maior pontuação nas questões de Língua Portuguesa",
+      "Maior pontuação nas questões de Legislação",
+      "Maior pontuação nas questões de Raciocínio Lógico",
+      "Maior pontuação nas questões de Informática",
+      "Maior idade",
+      "Exercício da função de jurado no período de 09/06/2008 a 29/06/2017 (art. 440 da Lei nº 11.689/2008)"
+    ],
+    "notes": "Pontuação total da prova objetiva varia de 0 a 100 pontos, exigindo aproveitamento igual ou superior a 70 pontos e não zerar nenhuma disciplina. Questões 31, 47 e 63 anuladas após recursos (Comunicado de 18/09/2017), com pontuação atribuída a todos os candidatos.",
+    "sourcePages": "Edital pp. 1, 2, 11, 12, 15, 30, 31; Retificação de cronograma (04/07/2017); Comunicado de recursos (18/09/2017)"
+  }
+}

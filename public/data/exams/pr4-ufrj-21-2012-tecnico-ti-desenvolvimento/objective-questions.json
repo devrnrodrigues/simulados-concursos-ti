@@ -1,0 +1,1226 @@
+{
+  "examId": "pr4-ufrj-21-2012-tecnico-ti-desenvolvimento",
+  "sharedContexts": [
+    {
+      "id": "texto-1",
+      "title": "TEXTO - O COTIDIANO DAS CIDADES CONTEMPORÂNEAS (Roberto Catelli Junior, História em rede)",
+      "text": "Conforme o censo demográfico 2010 realizado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), 84,3% da população brasileira vivia nas grandes cidades; em 2000, esse percentual era de 81,2%. Isso quer dizer que, no ano 2000, 137.670.088 brasileiros viviam nas cidades, enquanto em 2010 esse número chegava a mais de 160 milhões. Além disso, 775 municípios brasileiros possuíam mais de 90% de sua população vivendo em áreas urbanas.\n\nEm um passado não tão distante, entretanto, a situação era bastante diferente. Em 1940, apenas 31,4% dos brasileiros viviam em cidades; somente em 1970 a população urbana ultrapassou a rural. Dessa forma, só podemos falar na predominância da vida urbana no Brasil há poucas décadas, pois durante mais de quatrocentos anos predominou a vida agrícola.\n\nOutro fenômeno importante a ser observado é o crescimento acelerado da população brasileira. Estima-se que em 1550, no início da colonização do Brasil, havia cerca de 15 mil habitantes europeus e 5 milhões de indígenas. Em 1700, seriam 300 mil habitantes no total, já tendo sido exterminados muitos povos indígenas. Em 1872, a população passou para quase 10 milhões de habitantes; em 1900, era quase o dobro (mais de 17 milhões), e, em 1920, atingia cerca de 30 milhões de habitantes. Em 1960, essa população já havia duplicado (mais de 70 milhões de habitantes), o que se repetiu em 1991, chegando a mais de 145 milhões de habitantes. Em 2000, conforme o censo demográfico, o Brasil já tinha quase 170 milhões de brasileiros, e, em 2010, mais de 190 milhões de habitantes. Em 2009, segundo o Instituto Socioambiental (ISA), existiam, em contrapartida, cerca de 600 mil indígenas.\n\nO cientista americano Carl Sagan, em seu livro Bilhões e bilhões, de 1998, considera que, se as populações continuarem a crescer de forma exponencial, como vem ocorrendo nos últimos séculos, a população mundial poderá dobrar a cada quarenta anos, tornando pouco provável que nosso planeta possa garantir condições de sobrevivência a todos. No caso do Brasil, no século XX, a população aumentou quase nove vezes, dobrando a cada trinta ou quarenta anos. Caso continuemos nesse ritmo, seremos cerca de 300 milhões de brasileiros no ano 2040 e cerca de 600 milhões no ano 2080, com, provavelmente, mais de 90% dessa população vivendo nas cidades. Como seria, assim, nossa vida urbana?",
+      "questionNumbers": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10,
+        11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1",
+      "number": 1,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Na primeira frase do texto, o conectivo \"conforme\" pode ser substituído, de forma a manter o sentido original da frase, por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "por conseguinte;" },
+        { "letter": "B", "text": "embora;" },
+        { "letter": "C", "text": "por meio de;" },
+        { "letter": "D", "text": "à medida que;" },
+        { "letter": "E", "text": "de acordo com." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-2",
+      "number": 2,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"84,3% da população brasileira vivia nas grandes cidades\"; \"apenas 31,4% dos brasileiros viviam em cidades\". Nessas duas frases do texto observamos a concordância verbal estabelecida de forma diferente: o verbo viver aparece, respectivamente, no singular (vivia) e no plural (viviam). Considerando a norma culta da língua portuguesa, podemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as duas formas de concordância estão corretas;" },
+        { "letter": "B", "text": "só a primeira forma de concordância está correta, pois concorda com 84%;" },
+        { "letter": "C", "text": "só a primeira forma de concordância está correta, pois concorda com \"população\";" },
+        { "letter": "D", "text": "só a segunda forma de concordância está correta, pois concorda com \"brasileiros\";" },
+        { "letter": "E", "text": "só a segunda forma de concordância está correta, pois concorda com 31,4%." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Deduz-se do primeiro parágrafo do texto que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a população rural procura vender seus produtos nas grandes cidades;" },
+        { "letter": "B", "text": "o Brasil está abandonando a agricultura;" },
+        { "letter": "C", "text": "a população do Brasil está progredindo culturalmente;" },
+        { "letter": "D", "text": "a população brasileira está concentrando-se nas áreas urbanas;" },
+        { "letter": "E", "text": "as grandes companhias multinacionais estão ocupando a zona rural." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Além disso, 775 municípios brasileiros possuíam mais de 90% de sua população vivendo em áreas urbanas\"; isso significa que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "mais de 90% da população dos municípios brasileiros vive nas grandes capitais do país;" },
+        { "letter": "B", "text": "mesmo nos municípios dedicados à agricultura, grande parte da população se dirige para as grandes cidades;" },
+        { "letter": "C", "text": "mesmo em municípios interioranos, a grande parte de sua população prefere viver nas áreas urbanas desses municípios;" },
+        { "letter": "D", "text": "as áreas urbanas dos pequenos municípios brasileiros estão recebendo migrantes de muitos municípios menores;" },
+        { "letter": "E", "text": "grande parte da população brasileira dos municípios já vive como imigrante nas grandes áreas urbanas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "sourcePage": 2,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No texto há uma série de afirmações no terreno das probabilidades; a alternativa que apresenta um tipo diverso é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"...tornando pouco provável que nosso planeta possa garantir condições de sobrevivência a todos\";" },
+        { "letter": "B", "text": "\"O cientista americano Carl Sagan, em seu livro Bilhões e bilhões, de 1998, considera que, se as populações continuarem a crescer de forma exponencial, como vem ocorrendo nos últimos séculos, a população mundial poderá dobrar a cada quarenta anos...\";" },
+        { "letter": "C", "text": "\"Estima-se que em 1550, no início da colonização do Brasil, havia cerca de 15 mil habitantes europeus e 5 milhões de indígenas\";" },
+        { "letter": "D", "text": "\"Em 1700, seriam 300 mil habitantes no total, já tendo sido exterminados muitos povos indígenas\";" },
+        { "letter": "E", "text": "\"Dessa forma, só podemos falar na predominância da vida urbana no Brasil há poucas décadas, pois durante mais de quatrocentos anos predominou a vida agrícola\"." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O texto foi retirado de um livro destinado ao ensino de História. Uma das marcas da estruturação do texto que apresenta caráter nitidamente histórico é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o caráter autoritário das afirmações apresentadas;" },
+        { "letter": "B", "text": "a apresentação dos fatos em ordem cronológica;" },
+        { "letter": "C", "text": "a criação de explicações de base científica;" },
+        { "letter": "D", "text": "a formulação de diferentes hipóteses para o mesmo fato;" },
+        { "letter": "E", "text": "as afirmações com base em documentos antigos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O texto, em seu todo, funciona como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma defesa de uma preocupação internacional, que o Brasil deve seguir;" },
+        { "letter": "B", "text": "uma crítica aos governos, que descuidam do planejamento futuro;" },
+        { "letter": "C", "text": "uma informação à população a fim de que adote o planejamento familiar;" },
+        { "letter": "D", "text": "um elogio ao trabalho do IBGE, que fornece informações importantes;" },
+        { "letter": "E", "text": "um alerta contra futuros problemas demográficos e de sobrevivência." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Outro fenômeno importante a ser observado é o crescimento acelerado da população brasileira. Estima-se que em 1550, no início da colonização do Brasil, havia cerca de 15 mil habitantes europeus e 5 milhões de indígenas\". Nesse segmento do texto ocorre a utilização da voz passiva duas vezes (formas \"a ser observado\" e \"Estima-se\"); uma das marcas dessa voz, nas formas apresentadas, é a de que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "as ações verbais não possuem sujeito;" },
+        { "letter": "B", "text": "localizam-se os fatos no passado;" },
+        { "letter": "C", "text": "omite-se o agente da ação;" },
+        { "letter": "D", "text": "os fatos citados são atemporais;" },
+        { "letter": "E", "text": "os sujeitos deixam de ser pacientes." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"só podemos falar na predominância da vida urbana no Brasil há poucas décadas\". Outra forma de escrever esse mesmo segmento, mantendo-se o sentido original é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "podemos falar na predominância da vida urbana no Brasil há só poucas décadas;" },
+        { "letter": "B", "text": "podemos só falar na predominância da vida urbana no Brasil há poucas décadas;" },
+        { "letter": "C", "text": "podemos falar só na predominância da vida urbana no Brasil há poucas décadas;" },
+        { "letter": "D", "text": "podemos falar na predominância só da vida urbana no Brasil há poucas décadas;" },
+        { "letter": "E", "text": "há poucas décadas só podemos falar na predominância da vida urbana no Brasil." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "O título \"o cotidiano nas cidades contemporâneas\" pode ser considerado no texto como:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "um assunto pouco relevante em nosso momento histórico;" },
+        { "letter": "B", "text": "um tema a ser abordado na continuidade do texto;" },
+        { "letter": "C", "text": "um aviso diante de certos perigos ambientais;" },
+        { "letter": "D", "text": "uma crítica em face das dificuldades na vida urbana;" },
+        { "letter": "E", "text": "um motivo de preocupação no passado, hoje superado." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"O cientista americano Carl Sagan, em seu livro Bilhões e bilhões, de 1998, considera que, se as populações continuarem a crescer de forma exponencial, como vem ocorrendo nos últimos séculos, a população mundial poderá dobrar a cada quarenta anos...\". As três orações destacadas (\"se as populações continuarem a crescer de forma exponencial\", \"como vem ocorrendo nos últimos séculos\" e \"a população mundial poderá dobrar a cada quarenta anos\") indicam, respectivamente:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "causa / comparação / consequência;" },
+        { "letter": "B", "text": "modo / modo / explicação;" },
+        { "letter": "C", "text": "condição / modo / explicação;" },
+        { "letter": "D", "text": "condição / comparação / consequência;" },
+        { "letter": "E", "text": "causa / modo / explicação." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"O cientista americano Carl Sagan, em seu livro Bilhões e bilhões, de 1998, considera que, se as populações continuarem a crescer de forma exponencial, como vem ocorrendo nos últimos séculos, a população mundial poderá dobrar a cada quarenta anos, tornando pouco provável que nosso planeta possa garantir condições de sobrevivência a todos. No caso do Brasil, no século XX, a população aumentou quase nove vezes, dobrando a cada trinta ou quarenta anos\". Lendo-se esse segmento do último parágrafo, conclui-se que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a população brasileira aumentou acima da expectativa de Carl Sagan;" },
+        { "letter": "B", "text": "a consideração de Carl Sagan se efetivou em nosso país;" },
+        { "letter": "C", "text": "a população brasileira cresceu abaixo da expectativa de Carl Sagan;" },
+        { "letter": "D", "text": "as previsões de Carl Sagan não se efetivaram em qualquer país do mundo;" },
+        { "letter": "E", "text": "as considerações do autor americano tiveram influência sobre nosso crescimento demográfico." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "A indicação do livro de Carl Sagan no último parágrafo do texto \"O cotidiano das cidades Contemporâneas\":",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "desacredita as afirmações anteriores do texto;" },
+        { "letter": "B", "text": "provoca suspense na apresentação dos fatos;" },
+        { "letter": "C", "text": "atribui mais qualidade ao tema tratado;" },
+        { "letter": "D", "text": "retifica os dados fornecidos anteriormente;" },
+        { "letter": "E", "text": "localiza a preocupação com o crescimento demográfico fora do país." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Caso encaminhássemos um requerimento ao cientista Carl Sagan, deveríamos empregar o seguinte tratamento:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Vossa Magnificência;" },
+        { "letter": "B", "text": "Vossa Senhoria;" },
+        { "letter": "C", "text": "Vossa Alteza;" },
+        { "letter": "D", "text": "Vossa Reverendíssima;" },
+        { "letter": "E", "text": "Vossa Excelência." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "sourcePage": 3,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Conforme o censo demográfico 2010 realizado pelo Instituto Brasileiro de Geografia e Estatística (IBGE), 84,3% da população brasileira vivia nas grandes cidades; em 2000, esse percentual era de 81,2%. Isso quer dizer que, no ano 2000, 137.670.088 brasileiros viviam nas cidades, enquanto em 2010 esse número chegava a mais de 160 milhões. Além disso, 775 municípios brasileiros possuíam mais de 90% de sua população vivendo em áreas urbanas\". Nesse primeiro parágrafo os vocábulos destacados substituíram ou se referem a elementos anteriores, trazendo coesão ao texto. O elemento destacado que tem seu referente anterior indicado corretamente é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sua - cidades;" },
+        { "letter": "B", "text": "isso - o censo demográfico;" },
+        { "letter": "C", "text": "esse número - 81,2%;" },
+        { "letter": "D", "text": "esse percentual - 84,3%;" },
+        { "letter": "E", "text": "urbanas - municípios." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "No início do segundo parágrafo, aparece o segmento \"Em um passado não tão distante...\". Essa referência a um tempo passado é feita:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em referência a nossos primeiros resultados dos censos;" },
+        { "letter": "B", "text": "em comparação com a data de 1940;" },
+        { "letter": "C", "text": "em comparação com as datas citadas no primeiro parágrafo;" },
+        { "letter": "D", "text": "em relação ao ano 2000;" },
+        { "letter": "E", "text": "sem nenhuma comparação com qualquer data do texto." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Sabemos que os adjetivos, em sua grande parte, podem sofrer variação de grau; o único adjetivo destacado abaixo que admite essa alteração é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "passado distante;" },
+        { "letter": "B", "text": "população europeia;" },
+        { "letter": "C", "text": "censo demográfico;" },
+        { "letter": "D", "text": "cientista americano;" },
+        { "letter": "E", "text": "população mundial." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Em um passado não tão distante, entretanto, a situação era bastante diferente. Em 1940, apenas 31,4% dos brasileiros viviam em cidades; somente em 1970 a população urbana ultrapassou a rural. Dessa forma, só podemos falar na predominância da vida urbana no Brasil há poucas décadas, pois durante mais de quatrocentos anos predominou a vida agrícola\". Os vocábulos destacados são conectores, e o único deles a ter seu valor semântico corretamente indicado é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "pois - consequência;" },
+        { "letter": "B", "text": "entretanto - comparação;" },
+        { "letter": "C", "text": "em (um passado) - lugar;" },
+        { "letter": "D", "text": "dessa forma - conclusão;" },
+        { "letter": "E", "text": "em (cidades) - tempo." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "\"Como seria, assim, nossa vida urbana?\". Essa frase final do texto pode ser reescrita de várias formas; a forma abaixo que modifica o seu sentido original é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Assim, nossa vida urbana seria como?" },
+        { "letter": "B", "text": "Assim, como seria nossa vida urbana?" },
+        { "letter": "C", "text": "Como assim seria nossa vida urbana?" },
+        { "letter": "D", "text": "Nossa vida urbana, assim, seria como?" },
+        { "letter": "E", "text": "Assim, seria como nossa vida urbana?" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "lingua-portuguesa",
+      "subjectName": "Língua Portuguesa",
+      "statement": "Segundo o texto, o problema nas grandes cidades futuras advirá da:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "concentração de uma enorme população no espaço urbano;" },
+        { "letter": "B", "text": "falta de população rural que possa produzir alimentos;" },
+        { "letter": "C", "text": "carência de empregos para uma população urbana gigantesca;" },
+        { "letter": "D", "text": "ausência de controle sobre imigrações internas;" },
+        { "letter": "E", "text": "necessidade de espaço vital para outros países densamente povoados." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Em seu artigo Reforma do Estado e relações de trabalho, a experiência brasileira nos anos 90, Cândida da Costa, professora do Departamento de Serviço Social da Universidade Federal do Maranhão, afirma que:\n\n\"É interessante registrar que a Constituição de 1988 inovou, em termos de administração pública no Brasil, ao sugerir a bilateralidade nas relações de trabalho, ao introduzir mecanismos de controle social e a descentralização administrativa. Tais elementos apontavam claramente para a democratização da máquina pública no Brasil, rompendo com a verticalização, até então, presente. Essa democratização expressava o desejo de grandes parcelas da sociedade em alterar as relações entre Estado e sociedade no Brasil, inserindo-se no movimento geral de democratização da sociedade brasileira.\"\n\nConsiderado esse contexto, assinale qual dos dispositivos da Lei nº 8.112/1990, que instituiu o Regime Jurídico dos Servidores Públicos Civis da União, das autarquias, inclusive as em regime especial, e das fundações públicas federais (RJU), adiante relacionados NÃO expressa essa ideia de democratização da administração pública no Brasil:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "\"A reintegração é a reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens.\";" },
+        { "letter": "B", "text": "\"Os cargos públicos, acessíveis a todos os brasileiros, são criados por lei, com denominação própria e vencimento pago pelos cofres públicos, para provimento em caráter efetivo ou em comissão.\";" },
+        { "letter": "C", "text": "\"A gratificação natalina não será considerada para cálculo de qualquer vantagem pecuniária.\";" },
+        { "letter": "D", "text": "\"O servidor estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou de processo administrativo disciplinar no qual lhe seja assegurada ampla defesa.\";" },
+        { "letter": "E", "text": "\"O servidor terá direito a licença, sem remuneração, durante o período que mediar entre a sua escolha em convenção partidária, como candidato a cargo eletivo, e a véspera do registro de sua candidatura perante a Justiça Eleitoral.\"." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "sourcePage": 4,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "A qualificação profissional continuada é, crescentemente, um fator imprescindível de atualização e aperfeiçoamento das estruturas e processos da gestão pública. Em sua Seção IV, o RJU trata do Afastamento para participação em programa de pós-graduação stricto sensu no país, nos termos de seu Artigo 96-A. Dentre as alternativas abaixo, assinale aquela que define corretamente essa norma de afastamento. O servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "só poderá afastar-se do exercício do cargo efetivo, com a respectiva remuneração, para participar em programa de pós-graduação stricto sensu em instituição de ensino superior no País, caso tal instituição seja pública." },
+        { "letter": "B", "text": "poderá, independentemente do interesse da Administração, e sempre sem a obrigatoriedade de compensação de horário, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, para participar em programa de pós-graduação stricto sensu em instituição de ensino superior no País." },
+        { "letter": "C", "text": "poderá, em qualquer tempo, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, para participar em programa de pós-graduação stricto sensu em instituição de ensino superior no País, desde que apresente comprovante de matrícula no respectivo programa." },
+        { "letter": "D", "text": "poderá, no interesse da Administração, afastar-se do exercício do cargo efetivo, para participar em programa de pós-graduação stricto sensu em instituição de ensino superior no País, desde que sem a respectiva remuneração." },
+        { "letter": "E", "text": "poderá, no interesse da Administração, e desde que a participação não possa ocorrer simultaneamente com o exercício do cargo ou mediante compensação de horário, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, para participar em programa de pós-graduação stricto sensu em instituição de ensino superior no País." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "No Artigo 16 do RJU estão dispostos os deveres do servidor. Esse conjunto constitui um padrão de conduta essencial ao cumprimento das finalidades dos serviços prestados pela administração pública, entendidos esses como um direito do cidadão e um dever do Estado. Dentre as alternativas a seguir, assinale aquela que NÃO relaciona quaisquer desses deveres:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "exercer com zelo e dedicação as atribuições do cargo; zelar pela economia do material e a conservação do patrimônio público;" },
+        { "letter": "B", "text": "comunicar à imprensa qualquer indício de irregularidade de que tiver conhecimento; priorizar o atendimento das demandas corporativas;" },
+        { "letter": "C", "text": "ser leal às instituições a que servir; levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência em razão do cargo;" },
+        { "letter": "D", "text": "manter conduta compatível com a moralidade administrativa; guardar sigilo sobre assunto da repartição;" },
+        { "letter": "E", "text": "tratar com urbanidade as pessoas; atender com presteza ao público em geral, prestando as informações requeridas, ressalvadas as protegidas por sigilo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Quanto às proibições a que estão submetidos os servidores públicos, os incisos do Art. 117 do RJU possuem objetivos que estão relacionados em ampla legislação correlata e vão desde a simplificação do atendimento público prestado ao cidadão a tipificações de condutas irregulares praticadas por servidores. Dentre as alternativas a seguir, assinale aquela que NÃO relaciona quaisquer dessas proibições:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "recusar fé a documentos públicos; manter sob sua chefia imediata, em cargo ou função de confiança, cônjuge, companheiro ou parente até o segundo grau civil;" },
+        { "letter": "B", "text": "cometer a pessoa estranha à repartição, fora dos casos previstos em lei, o desempenho de atribuição que seja de sua responsabilidade ou de seu subordinado;" },
+        { "letter": "C", "text": "opor resistência injustificada ao andamento de documento e processo ou execução de serviço; aceitar comissão, emprego ou pensão de estado estrangeiro;" },
+        { "letter": "D", "text": "participar de reuniões de caráter associativo, sindical ou partidário; representar contra ilegalidade, omissão ou abuso de poder;" },
+        { "letter": "E", "text": "ausentar-se do serviço durante o expediente, sem prévia autorização do chefe imediato; valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O texto a seguir é um trecho do discurso proferido, em 2004, pelo então Ministro do Controle e da Transparência, Waldir Pires, que ressalta a importância da relação entre a ética pública e a organização democrática da sociedade e do Estado:\n\n\"A democracia é incompatível com a corrupção. Como é incompatível com a exclusão. Sua legitimidade decorre da representação popular, que vem da vontade dos cidadãos, para assegurar as liberdades, inclusive aquela que foi declarada um dia na Carta do Atlântico, como o grande documento do Ocidente, de convocação para a luta contra o nazismo e o fascismo: a liberdade de não ter medo de morrer de fome. A exclusão é o decreto de condenação à pobreza extrema e à fome. A democracia é a cidadania, não é um regime com párias.\"\n\nConsiderando esse contexto e o que está estabelecido no artigo 116 do RJU, marque a alternativa que relaciona corretamente apenas deveres do servidor que alcançam imediatamente o cidadão usuário dos serviços públicos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "cumprir as ordens superiores, exceto quando manifestamente ilegais; guardar sigilo sobre assunto da repartição; cumprir as ordens superiores, exceto quando manifestamente ilegais; ser assíduo e pontual ao serviço;" },
+        { "letter": "B", "text": "ser leal às instituições a que servir; levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência em razão do cargo; zelar pela economia do material e a conservação do patrimônio público;" },
+        { "letter": "C", "text": "guardar sigilo sobre assunto da repartição; representar contra ilegalidade, omissão ou abuso de poder; observar as normas legais e regulamentares;" },
+        { "letter": "D", "text": "atender com presteza às requisições para a defesa da Fazenda Pública; zelar pela economia do material e a conservação do patrimônio público; ser leal às instituições a que servir;" },
+        { "letter": "E", "text": "atender com presteza ao público em geral, prestando as informações requeridas, ressalvadas as protegidas por sigilo; tratar com urbanidade as pessoas; manter conduta compatível com a moralidade administrativa." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "sourcePage": 5,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O Regime Disciplinar dos servidores deve ser entendido, também, como um instrumento democrático de controle social sobre a administração pública, coerente com a essência do texto constitucional. Assim, ao mesmo tempo em que fornece os meios para o acompanhamento social das ações dos gestores públicos, por intermédio dos chamados órgãos do controle externo (Tribunal de Contas da União, TCU; Controladoria Geral da União, CGU; Advocacia Geral da União, AGU; Ministério Público Federal, MPF; Polícia Federal, PF), o RJU estabelece também os direitos próprios do Estado Democrático de direito. Considerando essa análise, marque a alternativa que apresenta de forma correta dispositivo do RJU que se refere diretamente às garantias próprias do regime democrático, relativamente aos processos de apuração de irregularidades e responsabilização de servidores e/ou gestores públicos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o inquérito administrativo obedecerá ao princípio do contraditório, assegurada ao acusado ampla defesa, com a utilização dos meios e recursos admitidos em direito;" },
+        { "letter": "B", "text": "a Comissão (encarregada da apuração) terá como secretário servidor designado pelo seu presidente, podendo a indicação recair em um de seus membros;" },
+        { "letter": "C", "text": "sempre que necessário, a comissão dedicará tempo integral aos seus trabalhos, ficando seus membros dispensados do ponto, até a entrega do relatório final;" },
+        { "letter": "D", "text": "concluída a inquirição das testemunhas, a comissão promoverá o interrogatório do acusado, observados os procedimentos previstos nos artigos 157 e 158;" },
+        { "letter": "E", "text": "tipificada a infração disciplinar, será formulada a indiciação do servidor, com a especificação dos fatos a ele imputados e das respectivas provas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O parágrafo 3º do artigo 5º do RJU, que estabelece os requisitos básicos para investidura em cargo público, ressalva que \"as universidades e instituições de pesquisa científica e tecnológica federais poderão prover seus cargos com professores, técnicos e cientistas estrangeiros, de acordo com as normas e os procedimentos desta Lei.\". Esse dispositivo foi incluído pela Lei nº 9.515, de 20.11.97. Analise essa ressalva e assinale, adiante, a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "em razão da condição periférica do Brasil no quadro complexo da ordem mundial, precisamos mostrar que estamos abertos à cooperação internacional, para nos afirmarmos como Nação desenvolvida;" },
+        { "letter": "B", "text": "as universidades e demais instituições de ensino e pesquisa mantidas pela União devem ter privilégios em relação a outros órgãos públicos, já que formam as elites dirigentes do país;" },
+        { "letter": "C", "text": "as universidades e demais instituições de ensino e pesquisa mantidas pela União dependem de quadros estrangeiros para promover o progresso científico e tecnológico do país;" },
+        { "letter": "D", "text": "as universidades e demais instituições de ensino e pesquisa mantidas pela União se distinguem de quaisquer outros órgãos e estruturas do Estado, em razão das especificidades de sua missão social e da natureza especialíssima das atividades que desenvolvem;" },
+        { "letter": "E", "text": "o Brasil é uma Nação aberta aos povos, desprovida da xenofobia que levou o mundo à catástrofe na segunda guerra mundial e que, ainda hoje, ronda a Europa, como um espectro." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O parágrafo 2º do artigo 5º do RJU determina que \"Às pessoas portadoras de deficiência é assegurado o direito de se inscrever em concurso público para provimento de cargo cujas atribuições sejam compatíveis com a deficiência de que são portadoras; para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso.\". Nesse contexto, assinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "a reserva de até 20% (vinte por cento) das vagas oferecidas em concursos públicos baseia-se em estudos científicos que comprovam a maior aptidão de deficientes para o exercício de determinadas atividades laborais;" },
+        { "letter": "B", "text": "trata-se de uma concessão fundada na religiosidade do povo brasileiro;" },
+        { "letter": "C", "text": "o dispositivo é um indicador importante da democratização do acesso aos cargos públicos regulamentada no RJU, que ajuda a promover e consolidar os direitos de cidadania consagrados na Constituição;" },
+        { "letter": "D", "text": "o dispositivo é o resultado de um lóbi dos setores que, na sociedade, organizam e representam os portadores de deficiência, mesmo sem base constitucional;" },
+        { "letter": "E", "text": "a cota estabelecida foi proposta pela bancada parlamentar que representa diversos setores religiosos da sociedade com a finalidade de \"humanizar\" a administração pública no Brasil." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "Em seu artigo 20, o RJU estabelece que \"Ao entrar em exercício, o servidor nomeado para cargo de provimento efetivo ficará sujeito a estágio probatório por período de 24 (vinte e quatro) meses, durante o qual a sua aptidão e capacidade serão objeto de avaliação para o desempenho do cargo, observados os seguintes fatores: (...)\". Assinale, adiante, a alternativa que relaciona corretamente os fatores observados durante o estágio probatório:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "assiduidade, defesa e valorização da cultura burocrática; obediência hierárquica; capacidade de relacionamento social no ambiente de trabalho; produtividade;" },
+        { "letter": "B", "text": "assiduidade, filiação partidária, pontualidade, capacidade de relacionamento social no ambiente de trabalho, versatilidade;" },
+        { "letter": "C", "text": "capacidade de trabalho em equipe, obediência à hierarquia, assiduidade, pontualidade, desídia no exercício da função;" },
+        { "letter": "D", "text": "assiduidade, disciplina, capacidade de iniciativa, vocação para a militância sindical, participação em seitas, cultos e instituições religiosas;" },
+        { "letter": "E", "text": "assiduidade, disciplina, capacidade de iniciativa, produtividade, responsabilidade." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-30",
+      "number": 30,
+      "sourcePage": 6,
+      "validationStatus": "validated",
+      "subjectId": "regime-juridico",
+      "subjectName": "Lei nº 8.112/1990 (RJU)",
+      "statement": "O instituto da Estabilidade, assegurada aos servidores públicos, é uma questão controversa. Especialmente num país como o Brasil, em que uma \"tradição\" autoritária atravessa a sociedade e exerce influência sobre vários aspectos das relações entre cidadãos e Estado, que vão desde o mundo do trabalho até a \"cultura\" das instituições. Assim, ao mesmo tempo em que se tornou um objeto do desejo profissional de muitos cidadãos, a Estabilidade é apontada por alguns críticos da esfera pública como um fator determinante das mazelas e de uma alegada ineficiência da administração e dos serviços públicos. Considerando o RJU, assinale a opção correta sobre a Estabilidade. O servidor:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "habilitado em concurso público e empossado em cargo de provimento efetivo adquirirá estabilidade no serviço público ao completar 3 (três) anos de efetivo exercício;" },
+        { "letter": "B", "text": "estável só perderá o cargo em virtude de decisão do Presidente da República ou de Ministro de Estado, depois de processo administrativo disciplinar no qual lhe seja assegurada defesa restrita;" },
+        { "letter": "C", "text": "estável só perderá o cargo em virtude de falta grave revelada por denúncia, identificada ou anônima, mediante apuração em processo administrativo disciplinar sumário;" },
+        { "letter": "D", "text": "habilitado em concurso público e empossado em cargo de provimento efetivo adquirirá estabilidade no serviço público ao completar 3 (três) anos de efetivo exercício, sem filiação partidária e sem militância sindical;" },
+        { "letter": "E", "text": "habilitado em concurso público e empossado em cargo de provimento efetivo adquirirá estabilidade no serviço público ao completar 3 (três) anos de efetivo exercício, desde que comprovada sua integração ao status quo corporativista do órgão ou instituição." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-31",
+      "number": 31,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Ao utilizarmos o Windows XP podemos usar uma função conhecida como \"Mapear Disco de Rede\". Essa função executa a ação de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "procurar, na internet, todos os recursos que possam ser associados ao computador local e, através do Internet Explorer, oferecer estes recursos ao usuário local;" },
+        { "letter": "B", "text": "listar todos os discos locais do computador que podem ser utilizados por usuários remotos, além das permissões de cada um;" },
+        { "letter": "C", "text": "procurar, somente na rede local, todos os drives de todas as máquinas que tenham algum recurso compartilhado e listar para o usuário local;" },
+        { "letter": "D", "text": "conectar a uma pasta de rede compartilhada e associar uma letra de disco à conexão, de forma que se possa ter acesso à pasta através do \"Meu Computador\";" },
+        { "letter": "E", "text": "mostrar o mapa de alocação de arquivos nos discos e sugerir uma possível desfragmentação, caso os arquivos e pastas estejam muito fragmentados." }
+      ],
+      "correctOption": null,
+      "isAnnulled": true,
+      "isRectified": false
+    },
+    {
+      "id": "q-32",
+      "number": 32,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Um dos recursos de segurança disponíveis no Windows XP é o uso do Firewall. Considere as assertivas abaixo acerca das funções desse Firewall em seu computador:\n\nI - um Firewall ajuda a proteger seu computador, impedindo que usuários não autorizados obtenham acesso ao computador através de uma rede de computadores ou da Internet;\nII - os vírus de computador são eliminados ou colocados em quarentena quando o Firewall é ativado num determinado computador;\nIII - é possível liberar o acesso ao computador a determinados programas abrindo portas de protocolos específicos usados por esses programas;\n\nEstá(ão) correta(s):",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "I e III, apenas;" },
+        { "letter": "B", "text": "II e III, apenas;" },
+        { "letter": "C", "text": "I e II, apenas;" },
+        { "letter": "D", "text": "II, apenas;" },
+        { "letter": "E", "text": "I, II e III." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-33",
+      "number": 33,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Com relação à utilização do Microsoft Office Word, assinale a alternativa INCORRETA.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Para utilizar a função de mala direta, podemos fazer referência a dados que estão fora do Word, por exemplo, numa planilha Excel;" },
+        { "letter": "B", "text": "Uma macro tem por finalidade principal aumentar simultaneamente o tamanho de todas as fontes do texto;" },
+        { "letter": "C", "text": "É possível aplicar a uma mesma palavra as formatações de Negrito, Itálico e Sublinhado;" },
+        { "letter": "D", "text": "É possível inserir em um documento um link para um site na Internet;" },
+        { "letter": "E", "text": "Podemos realizar a função de impressão de um documento mesmo que uma impressora não esteja fisicamente conectada ao computador local." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-34",
+      "number": 34,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Considere o texto abaixo, editado no Microsoft Office Word:\n\nConsiderando a formatação do texto e a aparência da palavra \"derrota\", podemos afirmar que as funções utilizadas nesse texto foram:",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-21-2012-tecnico-ti-desenvolvimento/assets/q34-texto-formatado.png",
+          "alt": "Texto centralizado editado no Microsoft Word com a palavra derrota em formato sobrescrito."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "centralizado e tachado;" },
+        { "letter": "B", "text": "justificado e sobrescrito;" },
+        { "letter": "C", "text": "alinhado à esquerda e tachado;" },
+        { "letter": "D", "text": "alinhado à direita e subscrito;" },
+        { "letter": "E", "text": "centralizado e sobrescrito." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-35",
+      "number": 35,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O protocolo da Internet utilizado principalmente para transferência de arquivos entre dois computadores é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "FTP;" },
+        { "letter": "B", "text": "DHCP;" },
+        { "letter": "C", "text": "NTP;" },
+        { "letter": "D", "text": "DNS;" },
+        { "letter": "E", "text": "WINS." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-36",
+      "number": 36,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "A planilha a seguir foi criada utilizando-se o programa Microsoft Excel:\n\nO conteúdo da célula B9 é uma função. Considerando-se o valor exibido nessa célula, dentre as opções abaixo, podemos afirmar que a função digitada em B9 foi:",
+      "images": [
+        {
+          "src": "/data/exams/pr4-ufrj-21-2012-tecnico-ti-desenvolvimento/assets/q36-planilha.png",
+          "alt": "Planilha do Microsoft Excel com colunas Código (A1) e Quantidade (B1), valores 9, 2, 7, 1, 6, 3, 4 em B2:B8 e resultado 7 na célula B9."
+        }
+      ],
+      "options": [
+        { "letter": "A", "text": "=MÁXIMO(B2:B8);" },
+        { "letter": "B", "text": "=MÍNIMO(B2:B8);" },
+        { "letter": "C", "text": "=SOMA(B2:B8);" },
+        { "letter": "D", "text": "=CONT.NÚM(B2:B8);" },
+        { "letter": "E", "text": "=MÉDIA(B2:B8)." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-37",
+      "number": 37,
+      "sourcePage": 7,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O modo de Navegação InPrivate (InPrivate Browsing) do Internet Explorer implica que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente sites localizados na intranet poderão ser mostrados. Todos os sites da Internet serão bloqueados;" },
+        { "letter": "B", "text": "somente um usuário, previamente definido, poderá utilizar o navegador nesse computador;" },
+        { "letter": "C", "text": "o navegador não vai armazenar cookies, histórico e arquivos temporários da navegação ao fim da sua sessão;" },
+        { "letter": "D", "text": "o navegador exigirá a aposição de senha para navegar em qualquer site, aumentando a segurança;" },
+        { "letter": "E", "text": "somente sites seguros, com certificados válidos, poderão ser abertos." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-38",
+      "number": 38,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "O Windows XP, ao ser instalado em sua configuração padrão, coloca disponível para o usuário diversos utilitários de configuração e informação que podem ser usados para resolução de problemas. Um desses utilitários serve para informar ao usuário o endereço IP do computador local, além do endereço de gateway padrão e máscara de sub-rede. Esse utilitário é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "vol;" },
+        { "letter": "B", "text": "nslookup;" },
+        { "letter": "C", "text": "iptables;" },
+        { "letter": "D", "text": "ipconfig;" },
+        { "letter": "E", "text": "ipxroute." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-39",
+      "number": 39,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "Considere as seguintes assertivas acerca do navegador Mozilla Firefox:\n\nI - esse navegador tem por característica aceitar somente sites que utilizem o protocolo HTTPS, aumentando, assim, o nível de segurança do computador;\nII - ao realizarmos a instalação padrão do Windows XP este navegador é automaticamente instalado;\nIII - nesse navegador é possível bloquear a gravação de cookies no computador do usuário, se ele assim optar.\n\nAssinale:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "Se apenas as assertivas I e II estiverem corretas;" },
+        { "letter": "B", "text": "Se nenhuma assertiva estiver correta;" },
+        { "letter": "C", "text": "Se apenas a assertiva I estiver correta;" },
+        { "letter": "D", "text": "Se apenas a assertiva II estiver correta;" },
+        { "letter": "E", "text": "Se apenas a assertiva III estiver correta." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-40",
+      "number": 40,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "informatica",
+      "subjectName": "Informática",
+      "statement": "As assertivas a seguir se referem ao uso de clientes de correio eletrônico, tais como o Microsoft Outlook Express ou o Mozilla Thunderbird:\n\nI - o campo \"Assunto\" é de preenchimento obrigatório ao se enviar uma mensagem eletrônica;\nII - o protocolo utilizado para se enviar uma mensagem num cliente de Correio Eletrônico POP/IMAP é o SMTP;\nIII - ao se enviar uma mensagem que contém destinatários nos campos \"Para:\" (\"To\") e \"cc:\", verificamos que os destinatários contidos no campo \"cc:\" não conseguem ver quais destinatários foram especificados no campo \"Para:\".\n\nAssinale:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "se apenas a assertiva II estiver correta;" },
+        { "letter": "B", "text": "se apenas as assertivas I e III estiverem corretas;" },
+        { "letter": "C", "text": "se apenas as assertivas I e II estiverem corretas;" },
+        { "letter": "D", "text": "se apenas a assertiva III estiver correta;" },
+        { "letter": "E", "text": "se todas as assertivas estiverem corretas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-41",
+      "number": 41,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Quanto à alternativa sobre orientação a objetos, é correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "construtores são variáveis utilizadas para inicializar objetos de uma classe;" },
+        { "letter": "B", "text": "encapsulamento diz respeito a esconder os detalhes da implementação de um objeto;" },
+        { "letter": "C", "text": "herança múltipla é quando uma classe herda métodos e ainda atributos de outra classe;" },
+        { "letter": "D", "text": "uma classe abstrata é aquela que não pode ter métodos concretos;" },
+        { "letter": "E", "text": "sobrecarga é quando um objeto recebe um valor maior do que o permitido para o seu tipo." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-42",
+      "number": 42,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O RUP é um processo de análise composto por fases e disciplinas. As fases mostram os aspectos do ciclo de vida do processo à medida que se desenvolve, enquanto que as disciplinas agrupam as atividades de maneira lógica, por natureza. Sobre as fases e disciplinas do RUP, analise as afirmativas abaixo:\n\nI - A disciplina de modelagem de negócio está presente em todas as fases, assim como a disciplina de gerenciamento de projeto.\nII - A disciplina de implementação ocorre de forma mais acentuada na fase de elaboração.\nIII - Um dos objetivos da fase de elaboração é tratar os riscos significativos do ponto de vista da arquitetura do projeto.\nIV - A fase de manutenção tem como objetivo tratar possíveis erros de implementação observados pelos usuários, ou eventuais mudanças solicitadas por estes, após a entrega de um ciclo do projeto.\n\nPodemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e III são corretas;" },
+        { "letter": "B", "text": "somente as afirmativas I e II são corretas;" },
+        { "letter": "C", "text": "somente a afirmativa II é correta;" },
+        { "letter": "D", "text": "somente as afirmativas I, II e III são corretas;" },
+        { "letter": "E", "text": "somente as afirmativas I, II e IV são corretas." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-43",
+      "number": 43,
+      "sourcePage": 8,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Considere o desenvolvimento de aplicações web com Ajax (Asynchronous Javascript and XML).\n\nI - O objeto XMLHttpRequest desempenha importante papel, estando relacionado à comunicação assíncrona com o servidor web.\nII - Para utilizar Ajax é preciso antes instalar e configurar um servidor Ajax, o qual interage com o servidor web.\nIII - Uma das características de Ajax é a exibição dinâmica de dados e uso do modelo de objetos DOM (Document Object Model).\n\nPodemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "B", "text": "somente a afirmativa I está correta;" },
+        { "letter": "C", "text": "somente a afirmativa II está correta;" },
+        { "letter": "D", "text": "somente as afirmativas I e III estão corretas;" },
+        { "letter": "E", "text": "somente as afirmativas II e III estão corretas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-44",
+      "number": 44,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise os dois trechos de documentos XML abaixo.\n\nTrecho do documento 1:\n```xml\n<meuDocumento xmlns=\"http://www.w3.org/TR/html4/\">\n  <mensagem dataDeEnvio=12/11/2007>\n    <de>Jonas</de>\n    <para>Maria</para>\n    <texto>minha altura era &lt; 1 metro quando eu tinha 5 anos </texto>\n  </mensagem>\n</meuDocumento>\n```\n\nTrecho do documento 2:\n```xml\n<meuDocumento default_xmlns=\"http://www.w3.org/TR/html4/\">\n  <mensagem dataDeEnvio=\"12/11/2007\">\n    <de>Jonas</de>\n    <para>Maria</para>\n    <texto>minha altura era < 1 metro quando eu tinha 5 anos </texto>\n  </mensagem>\n</meuDocumento>\n```\n\nSobre esses trechos, podemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "o conteúdo do elemento texto no trecho do documento 2 é uma forma alternativa e correta do conteúdo do elemento texto do documento 1;" },
+        { "letter": "B", "text": "no trecho do documento 1, o atributo dataDeEnvio é do tipo Data, enquanto que, no trecho do documento 2, esse atributo é do tipo String;" },
+        { "letter": "C", "text": "no trecho do documento 1, o conteúdo do atributo dataDeEnvio deveria estar entre aspas, do contrário ocasionará erro;" },
+        { "letter": "D", "text": "no trecho do documento 1, xmlns=\"http://www.w3.org/TR/html4/\" se refere ao namespace padrão (default), que indica para o parser XML onde está armazenado o documento em questão;" },
+        { "letter": "E", "text": "no trecho do documento 2, default_xmlns=\"http://www.w3.org/TR/html4/\" se refere ao namespace padrão (default) do XML que serve para dispensar o uso de prefixos nos elementos subordinados." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-45",
+      "number": 45,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o trecho de código PHP abaixo:\n\n```php\n$xxx = 5;\n$yyy = 4;\n$zzz = $xxx % $yyy;\n```\n\nA alternativa que contém o valor de $zzz é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "1" },
+        { "letter": "B", "text": "0" },
+        { "letter": "C", "text": "1.25" },
+        { "letter": "D", "text": "9" },
+        { "letter": "E", "text": "20" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-46",
+      "number": 46,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o seguinte código PHP abaixo.\n\n```php\n<?php\nclass A {\n  public $foo = 'laranja';\n}\nclass B {\n  public $foo = 'banana';\n  public $ola = 'aloalo';\n}\nfunction normalAtrib($obj) {\n  $obj->foo = 'trocado';\n  $obj = new B;\n  $obj->foo = 'mudeidenovo';\n}\nfunction referenceAtrib(&$obj) {\n  $obj->foo = 'mudado';\n  $obj = new B;\n}\n$a = new A;\nnormalAtrib($A);\nreferenceAtrib($A);\necho \"{$a->foo}\";\n?>\n```\n\nAssinale a alternativa que contém o valor de $a->foo a ser exibido pelo comando echo contido no final do código PHP acima.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "banana" },
+        { "letter": "B", "text": "trocado" },
+        { "letter": "C", "text": "laranja" },
+        { "letter": "D", "text": "mudeidenovo" },
+        { "letter": "E", "text": "mudado" }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-47",
+      "number": 47,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A programação com Javascript pode ser utilizada para gerar conteúdo HTML dinamicamente. Em relação a Javascript, assinale a alternativa correta:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "getElementById( ) and getElementsByTagName( ) são ambos métodos do objeto getElement e aceitam ambos um parâmetro;" },
+        { "letter": "B", "text": "document.getElementsByID(\"table\") retorna uma lista com os IDs usados para as tabelas de uma página HTML;" },
+        { "letter": "C", "text": "document.getElementsByTagName(\"textarea\") retorna o conteúdo da primeira tag \"textarea\" encontrada;" },
+        { "letter": "D", "text": "document.getElementsByTagName(\"table\") retorna uma lista com todas as tabelas usadas em uma página HTML;" },
+        { "letter": "E", "text": "getElementById( ) and getElementsByTagName( ) são funções implementadas apenas no Ajax e não pertencem ao Javascript." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-48",
+      "number": 48,
+      "sourcePage": 9,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O nome do serviço de autenticação que utiliza técnicas de criptografia de chaves simétricas, central de distribuição de chaves, suporte para vários servidores de autenticação, delegação de direitos e bilhetes renováveis é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "E-Mail seguro;" },
+        { "letter": "B", "text": "firewall;" },
+        { "letter": "C", "text": "proxy;" },
+        { "letter": "D", "text": "TLS;" },
+        { "letter": "E", "text": "kerberos." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-49",
+      "number": 49,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Sejam as tabelas abaixo, de Pessoal e Local, em um banco MySQL:\n\nTabela Pessoal:\n| Departamento | Nome |\n| --- | --- |\n| Vendas | Joao |\n| Vendas | Marcos |\n| Compras | Carolina |\n| Financeiro | Alberto |\n| Compras | Aline |\n| Financeiro | Alfredo |\n| Compras | Carolina |\n\nTabela Local:\n| Departamento | Cidade |\n| --- | --- |\n| Vendas | Recife |\n| Compras | Rio |\n| Financeiro | Rio |\n\nConsiderando que, conforme ilustrado acima, a tabela Pessoal contém as colunas Departamento e Nome com 7 linhas, e que a Tabela Local contém as colunas Departamento e Cidade com 3 linhas, quantas COLUNAS e quantas LINHAS, respectivamente, são retornadas pela query abaixo?\n\n```sql\nSelect * from Pessoal P INNER JOIN Local L\nON P.Departamento = L.Departamento\n```",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "4 e 7" },
+        { "letter": "B", "text": "3 e 3" },
+        { "letter": "C", "text": "3 e 7" },
+        { "letter": "D", "text": "4 e 3" },
+        { "letter": "E", "text": "1 e 6" }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-50",
+      "number": 50,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Seja a sentença SQL abaixo, que expressa um comando Select sobre uma tabela Aluno, a qual possui as colunas nome, turma e nota, sendo as duas primeiras colunas do tipo VARCHAR e a última coluna do tipo INT:\n\n```sql\nSelect nome, turma, avg(nota), min(nota) from Aluno\ngroup by turma\n```\n\nÉ correto afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "é necessária a cláusula having depois de group by;" },
+        { "letter": "B", "text": "não há erro de sintaxe na sentença SQL acima;" },
+        { "letter": "C", "text": "não é possível usar avg ou min com uma cláusula group by;" },
+        { "letter": "D", "text": "a cláusula group by deve vir antes da cláusula from;" },
+        { "letter": "E", "text": "a coluna nome tem de estar na cláusula group by." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-51",
+      "number": 51,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Uma injeção de SQL é um tipo de ataque de segurança, sobre o qual são feitas as afirmativas abaixo.\n\nI - Diz respeito a inserir dados arbitrários, geralmente formando uma query SQL em uma string a ser enviada para ser executada pelo banco de dados.\nII - O tratamento de plics ('), ou aspas simples, resolve o problema da injeção de sql pois evita a presença de caracteres especiais injetados em queries.\nIII - O problema não ocorre em Stored procedures, pois as queries contidas nas Stored procedures são pré-compiladas.\n\nPodemos afirmar que:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "B", "text": "somente a afirmativa II está correta;" },
+        { "letter": "C", "text": "somente a afirmativa I está correta;" },
+        { "letter": "D", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "E", "text": "somente as afirmativas I e III estão corretas." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-52",
+      "number": 52,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Em relação ao tema \"estruturas de dados\", analise as afirmativas a seguir e marque a opção correta:\n\nI - Nas árvores B todas as folhas sempre estarão no mesmo nível.\nII - Nas listas duplamente encadeadas, todos os nós apontam para os nós sucessores e antecessores.\nIII - Nas árvores binárias cada nó pode ter no máximo duas subárvores.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "B", "text": "somente as afirmativas I e III estão corretas;" },
+        { "letter": "C", "text": "somente as afirmativas II e III estão corretas;" },
+        { "letter": "D", "text": "somente a afirmativa I está correta;" },
+        { "letter": "E", "text": "somente a afirmativa II está correta." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-53",
+      "number": 53,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Dentre os bancos de dados do tipo System Database do SQL Server, aquele que NÃO pode sofrer operações de backup é o:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "roledb;" },
+        { "letter": "B", "text": "tempdb;" },
+        { "letter": "C", "text": "swapdb;" },
+        { "letter": "D", "text": "modeldb;" },
+        { "letter": "E", "text": "systemdb." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-54",
+      "number": 54,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "O nome de um protocolo que foi projetado para fornecer criptografia de dados e autenticação na transmissão de dados sensíveis entre um cliente e um servidor Web, sabendo-se que esse protocolo opera em duas fases, a saber: começa com uma fase de apresentação mútua em que se negociam e autenticam as chaves e o algoritmo de criptografia, e segue com a transmissão de dados criptografados, é:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "WEP;" },
+        { "letter": "B", "text": "WAP;" },
+        { "letter": "C", "text": "TCP Seguro;" },
+        { "letter": "D", "text": "PGP;" },
+        { "letter": "E", "text": "SSL." }
+      ],
+      "correctOption": "E",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-55",
+      "number": 55,
+      "sourcePage": 10,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A UML é uma linguagem originada na engenharia de software amplamente utilizada na modelagem de sistemas. O nome do tipo de diagrama estruturante que representa estruturas estáticas, exibindo classes, interfaces, associações e outros relacionamentos é o diagrama de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "objetos;" },
+        { "letter": "B", "text": "pacotes;" },
+        { "letter": "C", "text": "classes;" },
+        { "letter": "D", "text": "componentes;" },
+        { "letter": "E", "text": "casos de uso." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-56",
+      "number": 56,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Analise o código descrito em T-SQL. Ele foi executado em um SQL Server por um desenvolvedor que possui conta local com privilégios de OWNER.\n\n```sql\nUSE [MyBD];\nGO\nCREATE TABLE MyTable (ColA INT PRIMARY KEY,\nColB CHAR(3));\nGO\nINSERT INTO MyTable VALUES (1, 'PeV');\nINSERT INTO MyTable VALUES (2, 'NeV');\nINSERT INTO MyTable VALUSE (3, 'FeB');\nGO\nSELECT * FROM MyTable;\nGO\n```\n\nAo término da execução do código teremos:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma tabela de nome MyTable sem nenhum registro;" },
+        { "letter": "B", "text": "uma tabela de nome MyTable com um registro;" },
+        { "letter": "C", "text": "uma tabela de nome MyTable com dois registros;" },
+        { "letter": "D", "text": "uma tabela de nome MyTable com três registros;" },
+        { "letter": "E", "text": "uma tabela de nome MyDB com três registros." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-57",
+      "number": 57,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao tema \"arquitetura de computadores\", a opção correta em relação às afirmativas a seguir é:\n\nI - A Unidade de Lógica e Aritmética é quem executa as operações matemáticas com os dados. Dentre as operações executadas destacam-se: soma, subtração e deslocamentos à esquerda e à direita.\nII - O relógio do sistema é um dispositivo gerador de pulsos. A quantidade de pulsos por segundo se denomina período. Essa quantidade de pulsos é utilizada para definir a velocidade da Unidade Central de Processamento.\nIII - O barramento de um sistema de computação é o elemento que permite a interligação dos demais componentes do computador. Ele conduz dados, endereços e sinais de controle de modo assíncrono.",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "somente as afirmativas I e II estão corretas;" },
+        { "letter": "B", "text": "somente a afirmativa II está correta;" },
+        { "letter": "C", "text": "somente a afirmativa III está correta;" },
+        { "letter": "D", "text": "somente a afirmativa I está correta;" },
+        { "letter": "E", "text": "somente as afirmativas II e III estão corretas." }
+      ],
+      "correctOption": "D",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-58",
+      "number": 58,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Affordance é um conceito básico ligado ao estudo das interações humano-computador e suas interfaces. Affordance é um conceito originado na:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "sociologia e diz respeito à baixa qualidade exibida pelos atuais sistemas baseados em código aberto cuja interfaces e interações não são fáceis de manejar e executar mesmo pelos usuários especialistas;" },
+        { "letter": "B", "text": "psicologia e diz respeito ao conjunto de características dos objetos de interface que determinam ou sugerem ao usuário de um sistema quais tipos de ações/usos se podem fazer com os objetos;" },
+        { "letter": "C", "text": "área de engenharia de software e apregoa que sua adoção por parte dos usuários é fundamental para definir a aceitabilidade, usabilidade e corretude de um sistema rico em interfaces gráficas;" },
+        { "letter": "D", "text": "área de engenharia semiótica e descreve como o desenvolvedor deverá projetar interfaces gráficas fáceis de utilizar mesmo dentre os usuários portadores de necessidades especiais;" },
+        { "letter": "E", "text": "área de engenharia de software e lista o conjunto das melhores práticas para o projeto e desenvolvimento de interfaces gráficas de sistemas que irão executar em dispositivos móveis ubíquos." }
+      ],
+      "correctOption": "B",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-59",
+      "number": 59,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "Com relação ao REPLACE do MySQL, é possível afirmar que ele é um comando de:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "definição de dados que funciona de modo análogo ao UPDATE, exceto se existir um registro com os mesmos valores de chave primária do novo registro que está sendo inserido. O registro antigo será mesclado com o novo;" },
+        { "letter": "B", "text": "definição de dados que funciona de modo análogo ao INSERT. Se existir um registro com os mesmos valores de chave primária do novo registro nada será inserido;" },
+        { "letter": "C", "text": "manipulação de dados que funciona de modo análogo ao INSERT, exceto se existir um registro com os mesmos valores de chave primária no novo registro que está sendo inserido. O registro antigo será apagado e substituído pelo novo;" },
+        { "letter": "D", "text": "estratificação de dados que funciona de modo análogo ao UPDATE. Se existir um registro com os mesmos valores de chave primária do novo registro que está sendo inserido, o registro antigo será apagado e substituído pelo novo;" },
+        { "letter": "E", "text": "manipulação de dados que funciona de modo análogo ao UPDATE, exceto se existir um registro com os mesmos valores de chave primária do novo registro que está sendo inserido. O registro antigo será atualizado." }
+      ],
+      "correctOption": "C",
+      "isAnnulled": false,
+      "isRectified": false
+    },
+    {
+      "id": "q-60",
+      "number": 60,
+      "sourcePage": 11,
+      "validationStatus": "validated",
+      "subjectId": "especificos",
+      "subjectName": "Conhecimentos Específicos",
+      "statement": "A estrutura básica de uma mensagem SOAP utilizada por serviços Web é um documento XML bem-formado. Essas mensagens SOAP podem ser compostas por:",
+      "images": [],
+      "options": [
+        { "letter": "A", "text": "uma tag obrigatória que representa o envelope SOAP, uma tag opcional que representa o header SOAP e uma tag body obrigatória que representa o conteúdo da mensagem SOAP;" },
+        { "letter": "B", "text": "uma tag opcional que representa o envelope SOAP, uma tag opcional que representa o header SOAP e uma tag body opcional que representa o conteúdo da mensagem SOAP;" },
+        { "letter": "C", "text": "uma tag obrigatória que representa o envelope SOAP, uma tag opcional que representa o header SOAP e uma tag body opcional que representa o conteúdo da mensagem SOAP;" },
+        { "letter": "D", "text": "uma tag obrigatória que representa o envelope SOAP, uma tag obrigatória que representa o header SOAP e uma tag body obrigatória que representa o conteúdo da mensagem SOAP;" },
+        { "letter": "E", "text": "uma tag opcional que representa o envelope SOAP, uma tag obrigatória que representa o header SOAP e uma tag body opcional que representa o conteúdo da mensagem SOAP." }
+      ],
+      "correctOption": "A",
+      "isAnnulled": false,
+      "isRectified": false
+    }
+  ]
+}

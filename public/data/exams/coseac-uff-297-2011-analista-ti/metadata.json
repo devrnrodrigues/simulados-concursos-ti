@@ -1,0 +1,90 @@
+{
+  "id": "coseac-uff-297-2011-analista-ti",
+  "title": "UFF - Analista de Tecnologia da Informação",
+  "institution": "Universidade Federal Fluminense (UFF)",
+  "institutionAcronym": "UFF",
+  "board": "COSEAC/UFF",
+  "boardAcronym": "COSEAC",
+  "role": "Analista de Tecnologia da Informação",
+  "roleCode": "103",
+  "careerClass": "Classe E",
+  "educationLevel": "Nível Superior",
+  "initialSalary": "R$ 2.989,33",
+  "totalVacancies": 3,
+  "vacanciesSource": "Edital UFF nº 297/2011 (Quadro de Vagas, Anexo I)",
+  "vacanciesByLocation": [
+    {
+      "location": "Unidades do Estado do Rio de Janeiro",
+      "vacancies": 3,
+      "details": "Edital nº 297/2011",
+      "modalities": {
+        "broadCompetition": 3,
+        "ppp": 0,
+        "pcdAndOthers": 0
+      }
+    }
+  ],
+  "notice": "297/2011",
+  "noticeYear": 2011,
+  "examYear": 2012,
+  "noticePublishedAt": "2011-11-23",
+  "examAppliedAt": "2012-01-15",
+  "durationMinutes": 240,
+  "objectiveCount": 60,
+  "discursiveCount": 0,
+  "annulledQuestions": [],
+  "answerKeyStatus": "final",
+  "files": {
+    "objective": "objective-questions.json"
+  },
+  "subjects": [
+    {
+      "id": "lingua-portuguesa",
+      "name": "Língua Portuguesa",
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionCount": 20,
+      "weight": 1,
+      "pointsPerQuestion": 1,
+      "minimumScore": 8,
+      "minimumPercentage": 40
+    },
+    {
+      "id": "conhecimentos-especificos",
+      "name": "Conhecimentos Específicos",
+      "startQuestion": 21,
+      "endQuestion": 60,
+      "questionCount": 40,
+      "weight": 2,
+      "pointsPerQuestion": 2,
+      "minimumScore": 36,
+      "minimumPercentage": 45
+    }
+  ],
+  "sharedContexts": [
+    {
+      "id": "texto-lp-1",
+      "title": "Texto de Língua Portuguesa (Caminho Sem Recuo)",
+      "text": "Consulte o texto integral na página 3 do caderno oficial anexo (coseac-2012-uff-analista-ti-prova.pdf). Fonte: Editorial, O Globo, 03/11/2011, p. 6.",
+      "questionNumbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    }
+  ],
+  "sources": {
+    "examFile": "coseac-2012-uff-analista-ti-prova.pdf",
+    "answerKeyFile": "coseac-2012-uff-analista-ti-gabarito.pdf",
+    "noticeFile": "coseac-uff-edital-297-2011-completo.pdf",
+    "answerKeyRoleIdentifier": "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO",
+    "answerKeyPage": 1
+  },
+  "scoring": {
+    "type": "weighted",
+    "correctAnswerScore": 1,
+    "wrongAnswerPenalty": 0,
+    "blankScore": 0,
+    "annulledPolicy": "award_all",
+    "objectiveMaxScore": 100,
+    "passingScore": 50,
+    "passingPercentage": 50,
+    "notes": "Pontuação ponderada conforme Edital nº 297/2011: Língua Portuguesa (20 questões, peso 1, mínimo 8 pts) e Conhecimentos Específicos (40 questões, peso 2, mínimo 36 pts). Conferido arquivo oficial de Recursos Deferidos (46 págs.) sem alterações para o cargo."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "examId": "pr4-ufrj-255-2019-tecnico-ti-desenvolvimento",
+  "roleCode": "A-118",
+  "notice": "255/2019",
+  "syllabus": [
+    {
+      "id": "lingua-portuguesa",
+      "discipline": "Língua Portuguesa",
+      "sourceReference": "Edital nº 255/2019, Anexo IV",
+      "groups": [
+        {
+          "id": "lp-geral",
+          "title": "Conteúdo da prova",
+          "items": [
+            { "id": "lp-1", "title": "Compreensão e interpretação de textos literários (narrativa e poema)." },
+            { "id": "lp-2", "title": "Figuras de linguagem, semântica e recursos expressivos." },
+            { "id": "lp-3", "title": "Morfossintaxe, regência verbal e nominal, colocação pronominal e pronomes." },
+            { "id": "lp-4", "title": "Crase, acentuação gráfica, pontuação e reescrita de frases." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legislacao",
+      "discipline": "Legislação",
+      "sourceReference": "Edital nº 255/2019, Anexo IV",
+      "groups": [
+        {
+          "id": "leg-geral",
+          "title": "Normativos cobrados",
+          "items": [
+            { "id": "leg-1", "title": "Constituição Federal de 1988 (Administração Pública e Estabilidade)." },
+            { "id": "leg-2", "title": "Lei Federal nº 8.112/1990 (estágio probatório, licenças, direitos e vantagens)." },
+            { "id": "leg-3", "title": "Lei Federal nº 12.527/2011 (Lei de Acesso à Informação)." },
+            { "id": "leg-4", "title": "Decreto nº 1.171/1994 (Código de Ética do Servidor Público)." },
+            { "id": "leg-5", "title": "Lei Federal nº 8.666/1993 (licitações e contratos administrativos)." },
+            { "id": "leg-6", "title": "Lei Federal nº 9.784/1999 (processo administrativo, impedimento e suspeição)." },
+            { "id": "leg-7", "title": "Lei Federal nº 13.460/2017 (direitos do usuário dos serviços públicos)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especificos",
+      "discipline": "Conhecimentos Específicos (Desenvolvimento)",
+      "sourceReference": "Edital nº 255/2019, Anexo IV (A-118)",
+      "groups": [
+        {
+          "id": "esp-oo-padroes",
+          "title": "Orientação a Objetos, UML e Padrões de Projeto",
+          "items": [
+            { "id": "esp-oo-1", "title": "Paradigma de orientação a objetos: polimorfismo, herança, encapsulamento e sobrecarga." },
+            { "id": "esp-oo-2", "title": "Padrões de projeto GoF e corporativos: Abstract Factory, Singleton, Facade, Gateway." },
+            { "id": "esp-oo-3", "title": "Diagrama de classes UML e relacionamentos (agregação, associação, herança)." }
+          ]
+        },
+        {
+          "id": "esp-bd-sql",
+          "title": "Banco de Dados e SQL",
+          "items": [
+            { "id": "esp-bd-1", "title": "Modelagem de dados relacional e diagramas entidade-relacionamento." },
+            { "id": "esp-bd-2", "title": "Consultas SQL: INNER JOIN, WHERE, GROUP BY, ORDER BY, LIMIT e funções de agregação." }
+          ]
+        },
+        {
+          "id": "esp-linguagens-web",
+          "title": "Linguagens de Programação, Frameworks e Web",
+          "items": [
+            { "id": "esp-lw-1", "title": "Java: Threads, expressões lambda, method references, operador ternário e interfaces funcionais." },
+            { "id": "esp-lw-2", "title": "PHP: orientação a objetos, arrays (pilha/fila), unset e Laravel (Resource Controllers)." },
+            { "id": "esp-lw-3", "title": "PHPUnit: provedores de dados (Data Providers) e dependências entre testes (@depends)." },
+            { "id": "esp-lw-4", "title": "CSS, arquitetura cliente-servidor e boas práticas de codificação segura OWASP." }
+          ]
+        },
+        {
+          "id": "esp-eng",
+          "title": "Engenharia de Software, Agilidade, Git e IHC",
+          "items": [
+            { "id": "esp-eng-1", "title": "Scrum: Product Backlog, Sprint Planning e duração de Sprints." },
+            { "id": "esp-eng-2", "title": "Controle de versão com Git (submodules)." },
+            { "id": "esp-eng-3", "title": "Interface Homem-Máquina (IHC): affordance e heurísticas de usabilidade de Nielsen." }
+          ]
+        }
+      ]
+    }
+  ]
+}
