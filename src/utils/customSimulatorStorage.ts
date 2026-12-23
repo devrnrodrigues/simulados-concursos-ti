@@ -121,6 +121,50 @@ export function renameCustomSimulator(
   }
 }
 
+export function removeQuestionFromCustomSimulator(
+  customId: string,
+  examId: string,
+  questionId: string
+): CustomSimulatorConfig | null {
+  try {
+    const simulators = readCustomSimulators();
+    let updatedConfig: CustomSimulatorConfig | null = null;
+
+    const updatedSimulators = simulators.map((item) => {
+      if (item.id !== customId) {
+        return item;
+      }
+
+      const nextRefs = item.questionRefs.filter(
+        (ref) => !(ref.examId === examId && ref.questionId === questionId)
+      );
+
+      if (nextRefs.length === 0) {
+        updatedConfig = item;
+        return item;
+      }
+
+      updatedConfig = {
+        ...item,
+        questionRefs: nextRefs,
+        requestedCount: nextRefs.length,
+      };
+      return updatedConfig;
+    });
+
+    if (updatedConfig) {
+      window.localStorage.setItem(
+        CUSTOM_SIMULATORS_KEY,
+        JSON.stringify(updatedSimulators)
+      );
+    }
+
+    return updatedConfig;
+  } catch {
+    return null;
+  }
+}
+
 export function readCompletedCustomResults(): CompletedCustomResultRecord[] {
   try {
     const raw = window.localStorage.getItem(COMPLETED_CUSTOM_RESULTS_KEY);

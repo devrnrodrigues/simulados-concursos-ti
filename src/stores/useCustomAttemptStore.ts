@@ -22,6 +22,7 @@ interface CustomAttemptState extends Omit<PersistedCustomAttempt, 'customId'> {
   selectObjectiveAnswer: (questionKey: string, option: OptionKey) => void;
   clearObjectiveAnswer: (questionKey: string) => void;
   toggleReviewMark: (questionKey: string) => void;
+  removeQuestionData: (questionKey: string, nextTotalCount: number) => void;
   pauseAttempt: () => void;
   markTimeUp: () => void;
   completeAttempt: () => void;
@@ -316,6 +317,28 @@ export const useCustomAttemptStore = create<CustomAttemptState>((set, get) => ({
         markedForReview,
       });
       return { markedForReview };
+    }),
+  removeQuestionData: (questionKey, nextTotalCount) =>
+    set((state) => {
+      if (!state.customId || state.isTimeUp || state.isCompleted) {
+        return state;
+      }
+      const objectiveAnswers = { ...state.objectiveAnswers };
+      const markedForReview = { ...state.markedForReview };
+      delete objectiveAnswers[questionKey];
+      delete markedForReview[questionKey];
+
+      const maxIndex = Math.max(0, nextTotalCount - 1);
+      const currentIndex = Math.min(state.currentIndex, maxIndex);
+
+      savePersistedCustomAttempt({
+        ...extractFields(state),
+        objectiveAnswers,
+        markedForReview,
+        currentIndex,
+      });
+
+      return { objectiveAnswers, markedForReview, currentIndex };
     }),
   pauseAttempt: () =>
     set((state) => {
