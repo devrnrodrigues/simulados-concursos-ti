@@ -4,14 +4,17 @@ import {
   ArrowLeft,
   CheckCircle2,
   Loader2,
+  X,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { ConfirmDialog } from '../components/simulator/ConfirmDialog';
 import { ObjectiveQuestionView } from '../components/simulator/ObjectiveQuestionView';
 import type { SimulatorNavItem } from '../components/simulator/QuestionNavigationPanel';
 import { SimulatorHeader } from '../components/simulator/SimulatorHeader';
 import { SimulatorQuestionCard } from '../components/simulator/SimulatorQuestionCard';
 import { SimulatorWorkspaceLayout } from '../components/simulator/SimulatorWorkspaceLayout';
+import { PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES } from '../data/pcctaeLevelESystemsPlan';
 import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useSimulatorSession } from '../hooks/useSimulatorSession';
 import { resolveCustomSimulatorQuestions } from '../services/questionBankService';
@@ -21,10 +24,15 @@ import { useSectionPersistenceStore } from '../stores/useSectionPersistenceStore
 import type { BankObjectiveQuestion } from '../types/customSimulator';
 import {
   getCustomSimulatorById,
+  removeQuestionFromCustomSimulator,
   saveCompletedCustomResult,
 } from '../utils/customSimulatorStorage';
 import { gradeCustomObjectiveQuestions } from '../utils/examGrading';
 import { formatQuestionOriginLabel } from '../utils/questionOrigin';
+import {
+  buildWrongTopicQuestionRecord,
+  saveWrongTopicQuestion,
+} from '../utils/wrongTopicQuestionsStorage';
 
 function getQuestionKey(item: BankObjectiveQuestion): string {
   return `${item.examId}::${item.question.id}`;
@@ -52,6 +60,23 @@ export function CustomSimulatorPage() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [isConfirmModalOpen, setIsConfirmModalOpen] = useState(false);
   const [isPauseModalOpen, setIsPauseModalOpen] = useState(false);
+  const [questionToRemove, setQuestionToRemove] =
+    useState<BankObjectiveQuestion | null>(null);
+  const [shouldLogWrongTopic, setShouldLogWrongTopic] = useState(true);
+  const [suggestedTopicKey, setSuggestedTopicKey] = useState('');
+  const [removedFeedback, setRemovedFeedback] = useState<string | null>(null);
+  const [isOriginVisible, setIsOriginVisible] = useState(false);
+
+  const topicTitleByKey = useMemo(() => {
+    const map = new Map<string, string>();
+    PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.forEach((discipline) => {
+      discipline.topics.forEach((topic) => {
+        map.set(topic.key, topic.title);
+      });
+    });
+    return map;
+  }, []);
+  const [configVersion, setConfigVersion] = useState(0);
 
   usePersistedScroll(!isLoading);
 
@@ -71,12 +96,16 @@ export function CustomSimulatorPage() {
     selectObjectiveAnswer,
     clearObjectiveAnswer,
     toggleReviewMark,
+    removeQuestionData,
     pauseAttempt,
     markTimeUp,
     completeAttempt,
   } = useCustomAttemptStore();
 
-  const config = customId ? getCustomSimulatorById(customId) : null;
+  const config = useMemo(
+    () => (customId ? getCustomSimulatorById(customId) : null),
+    [customId, configVersion]
+  );
 
   useEffect(() => {
     if (!hasLoadedCatalog) {
@@ -221,6 +250,52 @@ export function CustomSimulatorPage() {
     navigate('/simulado');
   };
 
+  const handleConfirmRemoveQuestion = () => {
+    if (!customId || !config || !questionToRemove || resolvedQuestions.length <= 1) {
+      setQuestionToRemove(null);
+      return;
+    }
+
+    if (shouldLogWrongTopic) {
+      const record = buildWrongTopicQuestionRecord(questionToRemove, config, {
+        suggestedTopicKey: suggestedTopicKey || undefined,
+        suggestedTopicTitle: suggestedTopicKey
+          ? topicTitleByKey.get(suggestedTopicKey)
+          : undefined,
+      });
+      saveWrongTopicQuestion(record);
+    }
+
+    const updatedConfig = removeQuestionFromCustomSimulator(
+      customId,
+      questionToRemove.examId,
+      questionToRemove.question.id
+    );
+
+    if (!updatedConfig) {
+      setQuestionToRemove(null);
+      return;
+    }
+
+    const removedKey = getQuestionKey(questionToRemove);
+    const removedOrigin = formatQuestionOriginLabel(questionToRemove);
+    const nextQuestions = resolvedQuestions.filter(
+      (item) => getQuestionKey(item) !== removedKey
+    );
+
+    removeQuestionData(removedKey, nextQuestions.length);
+    setResolvedQuestions(nextQuestions);
+    setConfigVersion((prev) => prev + 1);
+    setRemovedFeedback(
+      shouldLogWrongTopic
+        ? `Questão removida e registrada para revisão de tópico (${removedOrigin}).`
+        : `Questão removida do simulado (${removedOrigin}).`
+    );
+    setQuestionToRemove(null);
+    setSuggestedTopicKey('');
+    setShouldLogWrongTopic(true);
+  };
+
   const timerEndAt =
     lastResumedAt !== null && remainingMs !== null
       ? lastResumedAt + remainingMs
@@ -321,12 +396,17 @@ export function CustomSimulatorPage() {
         questionBadgeLabel={`Questão ${index + 1}`}
         subjectName={item.question.subjectName}
         originLabel={formatQuestionOriginLabel(item)}
+        isOriginVisible={isOriginVisible}
+        onToggleOriginVisibility={() => setIsOriginVisible((prev) => !prev)}
         pdfUrl={getQuestionPdfUrl(item)}
+        pdfLabel={`Ver no PDF da prova (Q${item.question.number})`}
         isMarkedForReview={isMarked}
         isLocked={isLocked}
         isActive={isActive}
         viewMode={viewMode}
         onToggleReviewMark={() => toggleReviewMark(key)}
+        onRemoveQuestion={() => setQuestionToRemove(item)}
+        canRemoveQuestion={resolvedQuestions.length > 1}
         onFocusQuestion={focusQuestion}
         onPrevious={() => setCurrentIndex(safeIndex - 1)}
         onNext={() => setCurrentIndex(safeIndex + 1)}
@@ -413,6 +493,23 @@ export function CustomSimulatorPage() {
           >
             Ver resultado e gabarito
           </Link>
+        </div>
+      )}
+
+      {removedFeedback && (
+        <div
+          className="flex items-center justify-between gap-3 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-sm text-indigo-900"
+          role="status"
+        >
+          <p>{removedFeedback}</p>
+          <button
+            type="button"
+            onClick={() => setRemovedFeedback(null)}
+            className="rounded-lg p-1 text-indigo-700 transition-colors hover:bg-indigo-100"
+            aria-label="Fechar aviso"
+          >
+            <X className="h-4 w-4" />
+          </button>
         </div>
       )}
 
@@ -523,6 +620,62 @@ export function CustomSimulatorPage() {
           </div>
         </div>
       )}
+
+      <ConfirmDialog
+        isOpen={questionToRemove !== null}
+        title="Remover questão do simulado?"
+        cancelLabel="Cancelar"
+        confirmLabel="Remover questão"
+        confirmVariant="danger"
+        onCancel={() => {
+          setQuestionToRemove(null);
+          setSuggestedTopicKey('');
+          setShouldLogWrongTopic(true);
+        }}
+        onConfirm={handleConfirmRemoveQuestion}
+      >
+        <div className="mt-4 space-y-3 rounded-lg border border-slate-200 bg-slate-50 p-3.5">
+          <label className="flex cursor-pointer items-start gap-2.5 text-sm text-slate-700">
+            <input
+              type="checkbox"
+              checked={shouldLogWrongTopic}
+              onChange={(event) => setShouldLogWrongTopic(event.target.checked)}
+              className="mt-0.5 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+            />
+            <span>
+              Registrar no JSON de questões com tópico incorreto (com enunciado e alternativas)
+            </span>
+          </label>
+
+          {shouldLogWrongTopic && (
+            <div className="space-y-1">
+              <label
+                htmlFor="wrong-topic-suggested"
+                className="block text-xs font-medium text-slate-600"
+              >
+                Tópico correto sugerido (opcional)
+              </label>
+              <select
+                id="wrong-topic-suggested"
+                value={suggestedTopicKey}
+                onChange={(event) => setSuggestedTopicKey(event.target.value)}
+                className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+              >
+                <option value="">Não informado / Outro</option>
+                {PCCTAE_LEVEL_E_SYSTEMS_DISCIPLINES.map((discipline) => (
+                  <optgroup key={discipline.id} label={discipline.title}>
+                    {discipline.topics.map((topic) => (
+                      <option key={topic.key} value={topic.key}>
+                        {topic.title}
+                      </option>
+                    ))}
+                  </optgroup>
+                ))}
+              </select>
+            </div>
+          )}
+        </div>
+      </ConfirmDialog>
     </div>
   );
 }

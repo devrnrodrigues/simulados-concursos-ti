@@ -19,9 +19,6 @@ export function formatQuestionOriginLabel(item: BankObjectiveQuestion): string {
   const board = item.metadata.boardAcronym ?? item.board;
   const notice = formatNoticeLabel(item);
   const parts = [board, item.examTitle, notice].filter(Boolean);
-  const questionCode = `(Q${item.question.number})`;
 
-  return parts.length > 0
-    ? `Origem: ${parts.join(' · ')} ${questionCode}`
-    : `Origem: ${questionCode}`;
+  return parts.length > 0 ? `Origem: ${parts.join(' · ')}` : 'Origem não informada';
 }

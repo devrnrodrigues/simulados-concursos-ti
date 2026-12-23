@@ -3,8 +3,11 @@ import {
   ChevronLeft,
   ChevronRight,
   ExternalLink,
+  Eye,
+  EyeOff,
+  Trash2,
 } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { SimulatorViewMode } from '../../hooks/useSimulatorSession';
 import type { SharedContext } from '../../types/exam';
 import { RichStatement } from './RichContent';
@@ -15,12 +18,18 @@ interface SimulatorQuestionCardProps {
   questionBadgeLabel: string;
   subjectName?: string;
   originLabel?: string;
+  isOriginVisible?: boolean;
+  onToggleOriginVisibility?: () => void;
   pdfUrl?: string | null;
+  pdfLabel?: string;
   isMarkedForReview: boolean;
   isLocked: boolean;
   isActive: boolean;
   viewMode: SimulatorViewMode;
   onToggleReviewMark: () => void;
+  onRemoveQuestion?: () => void;
+  canRemoveQuestion?: boolean;
+  removeQuestionTitle?: string;
   onFocusQuestion?: () => void;
   onPrevious: () => void;
   onNext: () => void;
@@ -34,18 +43,29 @@ export function SimulatorQuestionCard({
   questionBadgeLabel,
   subjectName,
   originLabel,
+  isOriginVisible,
+  onToggleOriginVisibility,
   pdfUrl,
+  pdfLabel = 'Ver no PDF da prova',
   isMarkedForReview,
   isLocked,
   isActive,
   viewMode,
   onToggleReviewMark,
+  onRemoveQuestion,
+  canRemoveQuestion = true,
+  removeQuestionTitle,
   onFocusQuestion,
   onPrevious,
   onNext,
   sharedContext,
   children,
 }: SimulatorQuestionCardProps) {
+  const [localOriginVisible, setLocalOriginVisible] = useState(false);
+  const showOrigin = isOriginVisible ?? localOriginVisible;
+  const handleToggleOrigin =
+    onToggleOriginVisibility ?? (() => setLocalOriginVisible((prev) => !prev));
+
   return (
     <article
       id={`question-card-${index}`}
@@ -66,8 +86,29 @@ export function SimulatorQuestionCard({
           )}
 
           {originLabel && (
-            <span className="rounded-md bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700">
-              {originLabel}
+            <span className="inline-flex items-center gap-1.5 rounded-md bg-indigo-50 px-3 py-1 text-sm font-medium text-indigo-700">
+              <span>{showOrigin ? originLabel : 'Origem oculta'}</span>
+              <button
+                type="button"
+                onClick={handleToggleOrigin}
+                aria-label={
+                  showOrigin
+                    ? 'Ocultar origem da questão'
+                    : 'Mostrar origem da questão'
+                }
+                title={
+                  showOrigin
+                    ? 'Ocultar origem da questão'
+                    : 'Mostrar origem da questão'
+                }
+                className="rounded p-0.5 text-indigo-600 transition-colors hover:bg-indigo-100 hover:text-indigo-800"
+              >
+                {showOrigin ? (
+                  <EyeOff className="h-3.5 w-3.5" />
+                ) : (
+                  <Eye className="h-3.5 w-3.5" />
+                )}
+              </button>
             </span>
           )}
         </div>
@@ -81,7 +122,7 @@ export function SimulatorQuestionCard({
               className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-50 hover:text-slate-900"
             >
               <ExternalLink className="h-3.5 w-3.5" />
-              Ver no PDF da prova
+              {pdfLabel}
             </a>
           ) : null}
 
@@ -103,6 +144,27 @@ export function SimulatorQuestionCard({
             />
             {isMarkedForReview ? 'Marcada para revisão' : 'Marcar para revisão'}
           </button>
+
+          {onRemoveQuestion ? (
+            <button
+              type="button"
+              disabled={isLocked || !canRemoveQuestion}
+              title={
+                removeQuestionTitle ??
+                (!canRemoveQuestion
+                  ? 'O simulado precisa manter pelo menos uma questão'
+                  : 'Remover esta questão do simulado')
+              }
+              onClick={() => {
+                onFocusQuestion?.();
+                onRemoveQuestion();
+              }}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200 bg-white px-3 py-1.5 text-xs font-medium text-rose-700 transition-colors hover:bg-rose-50 disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              <Trash2 className="h-3.5 w-3.5" />
+              Remover questão
+            </button>
+          ) : null}
         </div>
       </div>
 
