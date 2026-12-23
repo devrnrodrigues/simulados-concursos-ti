@@ -1,0 +1,474 @@
+{
+  "title": "Estrutura de Dados — Tema 2 e Tema 3 (até pág. 37)",
+  "description": "30 questões de múltipla escolha em nível de concurso público cobrindo o Tema 2 completo (Conceitos, Lineares vs. Não Lineares, Structs, Ponteiros, Alocação Dinâmica, Callbacks, Modularização, Escopo e Passagem de Parâmetros) e o Tema 3 até a página 37 (Listas Estáticas e Dinâmicas, Listas Encadeadas, Operações, Busca Linear e Busca Binária).",
+  "questions": [
+    {
+      "id": "ed-01",
+      "topic": "Estruturas Lineares e Não Lineares",
+      "difficulty": "facil",
+      "statement": "Em relação à classificação das estruturas de dados quanto à organização lógica dos seus elementos, assinale a alternativa que apresenta, respectivamente, um exemplo de estrutura linear e um exemplo de estrutura não linear.",
+      "options": [
+        { "key": "A", "text": "Árvore e pilha." },
+        { "key": "B", "text": "Grafo e fila." },
+        { "key": "C", "text": "Fila e árvore." },
+        { "key": "D", "text": "Vetor e lista encadeada." },
+        { "key": "E", "text": "Árvore e grafo." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Filas, pilhas, vetores e listas encadeadas são estruturas lineares (cada elemento, exceto o primeiro e o último, tem exatamente um antecessor e um sucessor). Árvores e grafos são estruturas não lineares (relações hierárquicas ou em rede com múltiplas conexões)."
+    },
+    {
+      "id": "ed-02",
+      "topic": "Estruturas Lineares e Não Lineares",
+      "difficulty": "facil",
+      "statement": "Sobre as políticas de acesso LIFO (Last In, First Out) e FIFO (First In, First Out), é correto afirmar que:",
+      "options": [
+        { "key": "A", "text": "O mecanismo de desfazer/refazer (undo/redo) em editores de texto é tipicamente modelado com FIFO, utilizando filas." },
+        { "key": "B", "text": "Um spooler de impressão de documentos segue a política LIFO, garantindo que o primeiro documento enviado seja o último a ser impresso." },
+        { "key": "C", "text": "O controle de chamadas de funções (pilha de execução) segue a política FIFO, atendendo sempre a chamada mais antiga antes da mais recente." },
+        { "key": "D", "text": "Pilhas seguem a política LIFO (o último a entrar é o primeiro a sair), enquanto filas seguem a política FIFO (o primeiro a entrar é o primeiro a sair)." },
+        { "key": "E", "text": "Tanto pilhas quanto filas são classificadas como estruturas de dados não lineares por permitirem inserções em ambas as extremidades." }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Pilhas (stacks) operam segundo LIFO (ex.: desfazer/refazer e chamadas de função) e filas (queues) operam segundo FIFO (ex.: atendimento em ordem de chegada e spooler de impressão). Ambas são estruturas lineares."
+    },
+    {
+      "id": "ed-03",
+      "topic": "Estruturas Lineares e Não Lineares",
+      "difficulty": "media",
+      "statement": "Um sistema precisa modelar a rede de estações de metrô de uma metrópole, na qual uma estação pode estar conectada diretamente a várias outras, formando múltiplos caminhos e ciclos. A estrutura de dados mais adequada para representar essa relação é:",
+      "options": [
+        { "key": "A", "text": "Grafo, pois permite múltiplas conexões entre nós sem impor hierarquia única." },
+        { "key": "B", "text": "Pilha, pois armazena as conexões em ordem LIFO." },
+        { "key": "C", "text": "Árvore, pois cada estação pode ter no máximo um único caminho até qualquer outra." },
+        { "key": "D", "text": "Fila, pois os passageiros percorrem sempre uma sequência única e linear." },
+        { "key": "E", "text": "Vetor unidimensional estático, pois todas as estações possuem exatamente um antecessor e um sucessor." }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Grafos são estruturas não lineares ideais para representar redes complexas (mapas, estradas, estações de metrô, redes sociais), nas quais cada nó pode se conectar a vários outros, inclusive formando ciclos. Em uma árvore, cada nó filho possui apenas um pai."
+    },
+    {
+      "id": "ed-04",
+      "topic": "Structs e Typedef",
+      "difficulty": "facil",
+      "statement": "Na linguagem C, qual é a finalidade principal da utilização de typedef na definição de uma struct?",
+      "options": [
+        { "key": "A", "text": "Alocar automaticamente memória dinâmica no heap para todos os campos da estrutura." },
+        { "key": "B", "text": "Impedir que qualquer função externa modifique os campos da estrutura." },
+        { "key": "C", "text": "Criar um apelido (alias) para o tipo da estrutura, evitando repetir a palavra-chave struct em cada declaração de variável." },
+        { "key": "D", "text": "Converter automaticamente uma lista estática em uma lista duplamente encadeada." },
+        { "key": "E", "text": "Permitir que todos os campos da estrutura compartilhem o mesmo endereço de memória." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "O typedef cria um alias (apelido) para o tipo definido. Assim, em vez de escrever 'struct Aluno a1;', pode-se declarar apenas 'Aluno a1;'."
+    },
+    {
+      "id": "ed-05",
+      "topic": "Structs e Typedef",
+      "difficulty": "media",
+      "statement": "Considere a declaração abaixo em linguagem C. Assinale a alternativa que apresenta uma forma sintaticamente correta de acessar e alterar o campo idade da estrutura p:",
+      "codeLanguage": "c",
+      "code": "typedef struct {\n    char nome[50];\n    int idade;\n} Pessoa;\n\nPessoa *p = (Pessoa*) malloc(sizeof(Pessoa));",
+      "options": [
+        { "key": "A", "text": "p.idade = 30;" },
+        { "key": "B", "text": "p->idade = 30;" },
+        { "key": "C", "text": "&p.idade = 30;" },
+        { "key": "D", "text": "*p->idade = 30;" },
+        { "key": "E", "text": "Pessoa->idade = 30;" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Quando se tem um ponteiro para uma struct em C, utiliza-se o operador seta (->) para acessar seus campos (ex.: p->idade = 30;), que equivale a (*p).idade = 30;."
+    },
+    {
+      "id": "ed-06",
+      "topic": "Ponteiros em C",
+      "difficulty": "facil",
+      "statement": "No contexto da linguagem C, os operadores & e * aplicados a variáveis e ponteiros têm, respectivamente, as seguintes funções:",
+      "options": [
+        { "key": "A", "text": "Acessar o conteúdo apontado e obter o tamanho em bytes da variável." },
+        { "key": "B", "text": "Liberar memória alocada e declarar uma variável global." },
+        { "key": "C", "text": "Obter o endereço de memória de uma variável e acessar (desreferenciar) o conteúdo armazenado no endereço apontado." },
+        { "key": "D", "text": "Realizar comparação lógica AND e multiplicação aritmética entre endereços." },
+        { "key": "E", "text": "Alocar memória no heap e inicializar o valor apontado com zero." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "O operador & retorna o endereço de memória de uma variável. O operador * (na expressão) desreferencia o ponteiro, permitindo ler ou alterar o valor guardado naquele endereço."
+    },
+    {
+      "id": "ed-07",
+      "topic": "Ponteiros em C",
+      "difficulty": "media",
+      "statement": "Analise o trecho de código em C a seguir. Qual será a saída produzida no terminal?",
+      "codeLanguage": "c",
+      "code": "#include <stdio.h>\n\nint main() {\n    int x = 12;\n    int *p = &x;\n    *p = *p + 8;\n    printf(\"%d\", x);\n    return 0;\n}",
+      "options": [
+        { "key": "A", "text": "12" },
+        { "key": "B", "text": "8" },
+        { "key": "C", "text": "20" },
+        { "key": "D", "text": "O endereço hexadecimal de x." },
+        { "key": "E", "text": "Erro em tempo de execução por ponteiro não inicializado." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Como p recebe o endereço de x (&x), *p referencia o próprio conteúdo de x. A expressão *p = *p + 8 soma 8 a 12, alterando x diretamente para 20."
+    },
+    {
+      "id": "ed-08",
+      "topic": "Alocação Dinâmica de Memória",
+      "difficulty": "facil",
+      "statement": "Sobre as funções malloc() e calloc() da biblioteca padrão <stdlib.h> em C, assinale a alternativa correta:",
+      "options": [
+        { "key": "A", "text": "Ambas inicializam automaticamente todos os bytes alocados com o valor 1." },
+        { "key": "B", "text": "malloc() recebe dois argumentos (quantidade e tamanho) e inicializa os bytes com zero, enquanto calloc() recebe apenas o total em bytes." },
+        { "key": "C", "text": "malloc() aloca um bloco de memória de tamanho em bytes sem inicializá-lo; calloc() recebe quantidade de elementos e tamanho de cada um, inicializando todos os bytes com zero." },
+        { "key": "D", "text": "calloc() dispensa o uso posterior da função free(), pois sua memória é automaticamente desalocada ao sair do laço." },
+        { "key": "E", "text": "malloc() só pode ser utilizada para tipos primitivos, enquanto calloc() é exclusiva para structs." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "malloc(totalBytes) reserva memória sem limpar o conteúdo anterior (lixo de memória). calloc(quantidade, tamanhoElemento) reserva e inicializa todos os bytes com zero. Em ambos os casos, deve-se liberar a memória com free()."
+    },
+    {
+      "id": "ed-09",
+      "topic": "Alocação Dinâmica de Memória",
+      "difficulty": "dificil",
+      "statement": "Analise atentamente o trecho de código em C abaixo:",
+      "codeLanguage": "c",
+      "code": "int *a, b;\nb = 10;\na = (int*) malloc(sizeof(int));\n*a = 20;\na = &b;\nfree(a);",
+      "options": [
+        { "key": "A", "text": "O código está correto e libera adequadamente o bloco alocado pelo malloc()." },
+        { "key": "B", "text": "Ao executar a = &b;, perde-se a única referência ao bloco alocado dinamicamente (vazamento de memória) e, em seguida, free(a) tenta liberar indevidamente o endereço estático de b." },
+        { "key": "C", "text": "A linha *a = 20; altera o valor de b para 20 antes da chamada a free(a)." },
+        { "key": "D", "text": "A chamada free(a) redefine automaticamente o valor de b para zero sem erro." },
+        { "key": "E", "text": "O erro ocorre apenas porque não foi utilizado calloc() no lugar de malloc()." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Antes de apontar a para &b, era obrigatório chamar free(a) para liberar o bloco alocado dinamicamente. Da forma como está escrito, ocorre vazamento de memória (memory leak) do bloco contendo 20 e chamada inválida de free() em endereço de variável automática (b)."
+    },
+    {
+      "id": "ed-10",
+      "topic": "Alocação Dinâmica de Memória",
+      "difficulty": "media",
+      "statement": "Ao utilizar malloc() para alocar memória dinamicamente em C, duas boas práticas essenciais para evitar falhas de acesso inválido e desperdício de recursos são, respectivamente:",
+      "options": [
+        { "key": "A", "text": "Usar apenas variáveis globais e evitar o operador sizeof()." },
+        { "key": "B", "text": "Verificar se o ponteiro retornado é NULL antes de utilizá-lo e liberar a memória com free() quando não for mais necessária." },
+        { "key": "C", "text": "Chamar free() antes de malloc() e omitir a verificação de retorno." },
+        { "key": "D", "text": "Substituir todo free() por realloc() com tamanho negativo." },
+        { "key": "E", "text": "Converter sempre o retorno de malloc() para int e ignorar a biblioteca <stdlib.h>." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Se não houver memória disponível, malloc() retorna NULL; verificar isso evita desreferenciar ponteiro nulo. Liberar com free() evita vazamentos de memória."
+    },
+    {
+      "id": "ed-11",
+      "topic": "Ponteiros para Funções e Callbacks",
+      "difficulty": "media",
+      "statement": "Assinale a alternativa que apresenta a declaração correta, em linguagem C, de um ponteiro chamado func_ptr capaz de apontar para uma função que recebe dois parâmetros do tipo int e retorna um float.",
+      "options": [
+        { "key": "A", "text": "float *func_ptr(int, int);" },
+        { "key": "B", "text": "float (*func_ptr)(int, int);" },
+        { "key": "C", "text": "int (*func_ptr)(float, float);" },
+        { "key": "D", "text": "(*float) func_ptr(int, int);" },
+        { "key": "E", "text": "func_ptr float*(int, int);" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Os parênteses em (*func_ptr) são obrigatórios para indicar que func_ptr é um ponteiro para função. Sem eles, 'float *func_ptr(int, int);' declararia uma função que retorna um ponteiro para float."
+    },
+    {
+      "id": "ed-12",
+      "topic": "Ponteiros para Funções e Callbacks",
+      "difficulty": "media",
+      "statement": "No desenvolvimento em linguagem C, o conceito de callback está diretamente associado ao uso de:",
+      "options": [
+        { "key": "A", "text": "Vetores estáticos de tamanho fixo para impedir realocações." },
+        { "key": "B", "text": "Arquivos de cabeçalho da biblioteca padrão como <limits.h>." },
+        { "key": "C", "text": "Um ponteiro para função passado como argumento a outra função, permitindo definir o comportamento executado em tempo de execução." },
+        { "key": "D", "text": "Variáveis locais declaradas sem tipo de retorno." },
+        { "key": "E", "text": "Cópia integral de uma struct na passagem de parâmetros por valor." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Um callback em C é implementado passando um ponteiro para função a outra função ou biblioteca, permitindo chamadas indiretas e comportamento flexível em tempo de execução."
+    },
+    {
+      "id": "ed-13",
+      "topic": "Modularização e Escopo",
+      "difficulty": "facil",
+      "statement": "Na linguagem C, sobre arquivos de cabeçalho (.h) da biblioteca padrão, assinale a associação INCORRETA:",
+      "options": [
+        { "key": "A", "text": "<stdio.h> — funções de entrada e saída padrão, como printf e scanf." },
+        { "key": "B", "text": "<stdlib.h> — funções utilitárias e alocação dinâmica, como malloc e free." },
+        { "key": "C", "text": "<string.h> — manipulação de strings, como strlen, strcpy e strcmp." },
+        { "key": "D", "text": "<time.h> — controle de tempo e data, como time e clock." },
+        { "key": "E", "text": "<stdbool.h> — definição exclusiva de limites máximos de ponto flutuante (FLT_MAX)." }
+      ],
+      "correctAnswer": "E",
+      "explanation": "<stdbool.h> permite usar o tipo bool com true e false. Os limites de ponto flutuante (como FLT_MAX) ficam em <float.h>."
+    },
+    {
+      "id": "ed-14",
+      "topic": "Modularização e Escopo",
+      "difficulty": "facil",
+      "statement": "Em relação ao escopo de variáveis na linguagem C, é correto afirmar que:",
+      "options": [
+        { "key": "A", "text": "Uma variável declarada dentro de uma função possui escopo local e fica visível apenas naquela região." },
+        { "key": "B", "text": "Variáveis globais devem ser priorizadas em qualquer programa por aumentarem o encapsulamento." },
+        { "key": "C", "text": "Uma variável declarada fora de todas as funções só pode ser acessada dentro da função main()." },
+        { "key": "D", "text": "O escopo local aumenta o risco de conflitos e alterações indevidas por outras funções." },
+        { "key": "E", "text": "A modularização exige que todas as variáveis do sistema sejam declaradas no escopo global." }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Variáveis locais existem apenas dentro da função onde foram declaradas, favorecendo o encapsulamento e evitando alterações acidentais por outros trechos do código. Variáveis globais são visíveis em todo o programa e devem ser usadas com cautela."
+    },
+    {
+      "id": "ed-15",
+      "topic": "Passagem de Parâmetros",
+      "difficulty": "media",
+      "statement": "Analise o programa em C a seguir e assinale o que será exibido na saída padrão:",
+      "codeLanguage": "c",
+      "code": "#include <stdio.h>\n\nvoid dobrar(int x) {\n    x = x * 2;\n}\n\nint main() {\n    int numero = 5;\n    dobrar(numero);\n    printf(\"%d\", numero);\n    return 0;\n}",
+      "options": [
+        { "key": "A", "text": "10" },
+        { "key": "B", "text": "5" },
+        { "key": "C", "text": "25" },
+        { "key": "D", "text": "0" },
+        { "key": "E", "text": "Valor indeterminado (lixo de memória)." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Na passagem por valor (padrão em C), a função dobrar recebe uma cópia de numero. Alterar x dentro da função não modifica a variável original numero em main(), que permanece com o valor 5."
+    },
+    {
+      "id": "ed-16",
+      "topic": "Passagem de Parâmetros",
+      "difficulty": "media",
+      "statement": "Considere agora a versão modificada da função dobrar utilizando passagem por referência em C:",
+      "codeLanguage": "c",
+      "code": "#include <stdio.h>\n\nvoid dobrar(int *x) {\n    *x = (*x) * 2;\n}\n\nint main() {\n    int numero = 7;\n    dobrar(&numero);\n    printf(\"%d\", numero);\n    return 0;\n}",
+      "options": [
+        { "key": "A", "text": "7, pois ponteiros em C sempre criam uma cópia independente da variável original." },
+        { "key": "B", "text": "14, pois a função recebe o endereço de numero e altera diretamente o conteúdo original." },
+        { "key": "C", "text": "O endereço de memória de numero em formato decimal." },
+        { "key": "D", "text": "Erro de compilação, pois *x não pode aparecer dos dois lados da atribuição." },
+        { "key": "E", "text": "0, pois a variável local x é destruída ao término da função." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Como &numero passa o endereço da variável e *x modifica o conteúdo nesse endereço, a alteração persiste fora da função e imprime 14."
+    },
+    {
+      "id": "ed-17",
+      "topic": "Listas Lineares Estáticas e Dinâmicas",
+      "difficulty": "media",
+      "statement": "Em uma lista linear estática (vetor) alocada em posições contíguas de memória, considere que o primeiro nó está no endereço L e cada nó ocupa exatamente C posições de memória. Qual será o endereço inicial do quarto nó (índice 3)?",
+      "options": [
+        { "key": "A", "text": "L + C" },
+        { "key": "B", "text": "L + 2C" },
+        { "key": "C", "text": "L + 3C" },
+        { "key": "D", "text": "L + 4C" },
+        { "key": "E", "text": "Não é possível determinar, pois listas estáticas são fragmentadas na memória." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Como a alocação é contígua e baseada em índice zero: Nó 1 (índice 0) em L, Nó 2 (índice 1) em L + C, Nó 3 (índice 2) em L + 2C e Nó 4 (índice 3) em L + 3C."
+    },
+    {
+      "id": "ed-18",
+      "topic": "Listas Lineares Estáticas e Dinâmicas",
+      "difficulty": "media",
+      "statement": "Considere o trecho em C que cria uma lista linear dinâmica com 3 inteiros e, posteriormente, expande sua capacidade para 5 inteiros:",
+      "codeLanguage": "c",
+      "code": "int *numeros = (int*) malloc(3 * sizeof(int));\nnumeros[0] = 10;\nnumeros[1] = 20;\nnumeros[2] = 30;\nnumeros = (int*) realloc(numeros, 5 * sizeof(int));",
+      "options": [
+        { "key": "A", "text": "realloc() apaga automaticamente os valores 10, 20 e 30 e zera todas as 5 posições." },
+        { "key": "B", "text": "realloc() redimensiona o bloco preservando o conteúdo existente até o menor dos tamanhos e pode retornar um novo endereço de memória." },
+        { "key": "C", "text": "realloc() exige que o novo bloco fique obrigatoriamente no mesmo endereço físico do bloco original." },
+        { "key": "D", "text": "realloc() só pode diminuir o tamanho de um vetor dinâmico, nunca aumentá-lo." },
+        { "key": "E", "text": "Após o realloc(), é proibido atribuir valores a numeros[3] e numeros[4]." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A função realloc() redimensiona o bloco alocado, preservando os dados anteriores (até o menor entre o tamanho antigo e o novo) e podendo mover o bloco para outro endereço caso não haja espaço contíguo suficiente."
+    },
+    {
+      "id": "ed-19",
+      "topic": "Listas Encadeadas",
+      "difficulty": "facil",
+      "statement": "Diferentemente de um vetor (lista estática), em uma lista encadeada simples:",
+      "options": [
+        { "key": "A", "text": "Os nós precisam ser armazenados obrigatoriamente em endereços contíguos da memória." },
+        { "key": "B", "text": "O tamanho máximo da lista deve ser fixado em tempo de compilação." },
+        { "key": "C", "text": "Cada nó armazena o dado e um ponteiro para o próximo nó, não sendo necessária contiguidade na memória." },
+        { "key": "D", "text": "O último nó aponta sempre para o endereço do segundo nó da lista." },
+        { "key": "E", "text": "O acesso direto a um elemento pelo seu índice é mais rápido do que em um vetor." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Listas encadeadas usam nós ligados por ponteiros e podem ficar espalhados (fragmentados) na memória. Em uma lista simples, o último nó aponta para NULL."
+    },
+    {
+      "id": "ed-20",
+      "topic": "Listas Encadeadas",
+      "difficulty": "facil",
+      "statement": "Em relação às variações de listas encadeadas, assinale a alternativa correta:",
+      "options": [
+        { "key": "A", "text": "Na lista duplamente encadeada, cada nó possui apenas um campo de dados e um ponteiro para o próximo nó." },
+        { "key": "B", "text": "Na lista circular simples, o último nó aponta para NULL, indicando o término da estrutura." },
+        { "key": "C", "text": "Na lista circular duplamente encadeada, o último nó aponta para o primeiro e o primeiro aponta para o último, permitindo navegação cíclica nos dois sentidos." },
+        { "key": "D", "text": "Na lista encadeada simples, é possível navegar diretamente do último nó para o penúltimo sem percorrer a lista desde o início." },
+        { "key": "E", "text": "Listas circulares não podem conter ponteiros para o nó anterior." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "A lista duplamente encadeada tem ponteiros para anterior e próximo. Na circular simples, o último nó aponta de volta para o primeiro (sem NULL). Na circular duplamente encadeada, o ciclo fechado ocorre nas duas direções."
+    },
+    {
+      "id": "ed-21",
+      "topic": "Operações em Listas",
+      "difficulty": "media",
+      "statement": "Analise a função em C abaixo para inserção no início de uma lista encadeada simples:",
+      "codeLanguage": "c",
+      "code": "void inserirNoInicio(struct No** inicio, int valor) {\n    struct No* novo = (struct No*) malloc(sizeof(struct No));\n    novo->dado = valor;\n    novo->proximo = *inicio;\n    *inicio = novo;\n}",
+      "options": [
+        { "key": "A", "text": "É necessário usar ponteiro duplo (struct No** inicio) para poder atualizar o ponteiro de início da lista fora da função." },
+        { "key": "B", "text": "A ordem das linhas 'novo->proximo = *inicio;' e '*inicio = novo;' pode ser invertida sem nenhum prejuízo." },
+        { "key": "C", "text": "A função precisa percorrer todos os nós da lista até encontrar NULL antes de inserir." },
+        { "key": "D", "text": "Essa operação exige deslocar todos os elementos existentes uma posição à frente na memória." },
+        { "key": "E", "text": "O novo nó sempre será inserido no final da lista." }
+      ],
+      "correctAnswer": "A",
+      "explanation": "O ponteiro duplo permite alterar o próprio ponteiro 'inicio' no escopo chamador. Além disso, NÃO se pode inverter as duas últimas linhas, pois isso faria novo->proximo apontar para si mesmo e perderia a referência ao restante da lista."
+    },
+    {
+      "id": "ed-22",
+      "topic": "Operações em Listas",
+      "difficulty": "media",
+      "statement": "Considere a função removerDoInicio para uma lista encadeada simples:",
+      "codeLanguage": "c",
+      "code": "void removerDoInicio(struct No** inicio) {\n    if (*inicio != NULL) {\n        struct No* temp = *inicio;\n        *inicio = (*inicio)->proximo;\n        free(temp);\n    }\n}",
+      "options": [
+        { "key": "A", "text": "A variável temp é dispensável, pois free(*inicio) antes de atualizar *inicio produz o mesmo resultado seguro." },
+        { "key": "B", "text": "Guardar o endereço antigo em temp permite atualizar *inicio para o segundo nó e, em seguida, liberar corretamente a memória do nó removido." },
+        { "key": "C", "text": "A verificação if (*inicio != NULL) impede apenas a remoção do último nó." },
+        { "key": "D", "text": "A função remove todos os nós da lista de uma única vez." },
+        { "key": "E", "text": "A função falha se a lista possuir exatamente um elemento." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Armazenar o primeiro nó em temp garante que possamos avançar *inicio para o próximo nó e depois liberar o antigo primeiro nó com free(temp), sem vazamento de memória nem acesso após liberação."
+    },
+    {
+      "id": "ed-23",
+      "topic": "Operações em Listas",
+      "difficulty": "facil",
+      "statement": "Sobre o percorrimento (listagem) de uma lista encadeada simples em C com o ponteiro atual inicializado em inicio, a condição típica do laço de repetição para visitar todos os nós até o fim da lista é:",
+      "options": [
+        { "key": "A", "text": "while (atual == NULL)" },
+        { "key": "B", "text": "while (atual != NULL)" },
+        { "key": "C", "text": "while (inicio != inicio->proximo)" },
+        { "key": "D", "text": "for (int i = 0; i < sizeof(inicio); i++)" },
+        { "key": "E", "text": "while (atual->dado != 0)" }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Enquanto atual != NULL, acessa-se atual->dado e avança-se com atual = atual->proximo. Quando atual se torna NULL, o fim da lista foi atingido."
+    },
+    {
+      "id": "ed-24",
+      "topic": "Vetores vs. Listas Encadeadas",
+      "difficulty": "facil",
+      "statement": "Comparando estruturas sequenciais (vetores) e estruturas encadeadas (listas ligadas), assinale a alternativa correta:",
+      "options": [
+        { "key": "A", "text": "Vetores permitem crescimento ilimitado em tempo de execução sem realocação, enquanto listas encadeadas possuem tamanho fixo." },
+        { "key": "B", "text": "Listas encadeadas têm acesso por posição mais rápido que vetores, pois basta somar o deslocamento ao endereço inicial." },
+        { "key": "C", "text": "Vetores oferecem acesso direto rápido por índice, mas inserção e remoção no meio exigem deslocamento de dados; listas encadeadas oferecem crescimento flexível e inserção/remoção ajustando ponteiros." },
+        { "key": "D", "text": "Listas encadeadas usam memória contígua e previsível, enquanto vetores usam memória fragmentada e dinâmica." },
+        { "key": "E", "text": "Não há diferença de desempenho entre vetores e listas encadeadas em operações de inserção no meio." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Vetores brilham no acesso direto por posição e no uso contíguo de memória, mas exigem deslocar elementos ao inserir/remover no meio. Listas encadeadas crescem dinamicamente e ajustam apenas ponteiros para inserir/remover."
+    },
+    {
+      "id": "ed-25",
+      "topic": "Busca Linear",
+      "difficulty": "facil",
+      "statement": "Em uma busca linear (ou sequencial) realizada sobre uma lista não ordenada com n elementos, qual é a situação de pior caso e o número de comparações necessárias?",
+      "options": [
+        { "key": "A", "text": "O elemento está no início da lista; exige n comparações." },
+        { "key": "B", "text": "O elemento está no meio da lista; exige log2(n) comparações." },
+        { "key": "C", "text": "O elemento está na última posição ou não está presente na lista; exige n comparações." },
+        { "key": "D", "text": "O elemento não está presente; exige apenas 1 comparação." },
+        { "key": "E", "text": "A busca linear não funciona se a lista não estiver previamente ordenada." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "No pior caso da busca linear (elemento no final ou ausente), todos os n elementos precisam ser verificados. Quando está no início, ocorre 1 comparação; no meio, cerca de n/2 comparações."
+    },
+    {
+      "id": "ed-26",
+      "topic": "Busca Linear",
+      "difficulty": "media",
+      "statement": "Considere a função de busca linear em uma lista encadeada abaixo. O que ela retorna caso o valor procurado não exista na lista?",
+      "codeLanguage": "c",
+      "code": "int buscaLinearLista(struct No* inicio, int valor) {\n    int pos = 0;\n    struct No* atual = inicio;\n    while (atual != NULL) {\n        if (atual->dado == valor) {\n            return pos;\n        }\n        atual = atual->proximo;\n        pos++;\n    }\n    return -1;\n}",
+      "options": [
+        { "key": "A", "text": "0" },
+        { "key": "B", "text": "NULL" },
+        { "key": "C", "text": "A quantidade total de nós da lista." },
+        { "key": "D", "text": "-1" },
+        { "key": "E", "text": "O valor do último nó percorrido." }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Ao encerrar o laço while (atual != NULL) sem encontrar atual->dado == valor, a função retorna -1 por convenção para indicar ausência do elemento."
+    },
+    {
+      "id": "ed-27",
+      "topic": "Busca Binária",
+      "difficulty": "facil",
+      "statement": "A busca binária é um algoritmo clássico baseado no paradigma de divisão e conquista com complexidade O(log n). Qual é o pré-requisito obrigatório para que ela funcione corretamente?",
+      "options": [
+        { "key": "A", "text": "A estrutura deve ser obrigatoriamente uma lista circular simples." },
+        { "key": "B", "text": "Os dados devem estar previamente ordenados (em ordem crescente ou decrescente, conforme a lógica adotada)." },
+        { "key": "C", "text": "O número de elementos deve ser sempre uma potência de 10." },
+        { "key": "D", "text": "Os elementos devem ser apenas strings, não funcionando com números inteiros." },
+        { "key": "E", "text": "O algoritmo deve ser obrigatoriamente implementado de forma recursiva." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A busca binária descarta metade do espaço de busca a cada comparação com o elemento central. Se os dados não estiverem ordenados, o algoritmo produzirá resultados incorretos."
+    },
+    {
+      "id": "ed-28",
+      "topic": "Busca Binária",
+      "difficulty": "media",
+      "statement": "Em um vetor ordenado contendo 1.000 elementos, qual é aproximadamente o número máximo de comparações exigido pela busca binária no pior caso, considerando que 2^10 = 1024?",
+      "options": [
+        { "key": "A", "text": "5 comparações." },
+        { "key": "B", "text": "10 comparações." },
+        { "key": "C", "text": "100 comparações." },
+        { "key": "D", "text": "500 comparações." },
+        { "key": "E", "text": "1.000 comparações." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Como a busca binária divide o intervalo pela metade a cada passo, para 1.000 elementos são necessárias no máximo 10 comparações (pois 2^10 = 1024), contra até 1.000 na busca linear."
+    },
+    {
+      "id": "ed-29",
+      "topic": "Busca Binária",
+      "difficulty": "media",
+      "statement": "Sobre a comparação entre as implementações iterativa e recursiva da busca binária em C, assinale a alternativa correta:",
+      "options": [
+        { "key": "A", "text": "A versão iterativa tende a consumir mais memória devido ao empilhamento de chamadas de função." },
+        { "key": "B", "text": "A versão recursiva nunca apresenta risco de estouro de pilha (stack overflow)." },
+        { "key": "C", "text": "Na versão recursiva, a condição de parada que indica elemento não encontrado ocorre quando inicio > fim." },
+        { "key": "D", "text": "A versão iterativa não utiliza as variáveis inicio, fim e meio." },
+        { "key": "E", "text": "Apenas a versão recursiva funciona em vetores ordenados em ordem crescente." }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Na busca binária recursiva, quando inicio ultrapassa fim (inicio > fim), o intervalo se tornou inválido e retorna-se -1. A versão iterativa evita o empilhamento de chamadas e costuma ser mais eficiente em memória."
+    },
+    {
+      "id": "ed-30",
+      "topic": "Busca Sequencial vs. Busca Binária",
+      "difficulty": "dificil",
+      "statement": "Com base no comparativo entre busca sequencial e busca binária, por que a busca binária NÃO é considerada ideal para listas encadeadas?",
+      "options": [
+        { "key": "A", "text": "Porque listas encadeadas não conseguem armazenar números inteiros em ordem crescente." },
+        { "key": "B", "text": "Porque listas encadeadas não permitem acesso direto por índice ao elemento do meio, exigindo percorrimento sequencial." },
+        { "key": "C", "text": "Porque a busca binária exige que a memória seja liberada com free() a cada iteração." },
+        { "key": "D", "text": "Porque a busca sequencial tem complexidade O(log n) em listas encadeadas." },
+        { "key": "E", "text": "Porque listas encadeadas só aceitam a função realloc()." }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Para aplicar a busca binária de forma eficiente é necessário acessar rapidamente o elemento central (meio) por índice — algo natural em vetores contíguos, mas custoso em listas encadeadas, onde é preciso caminhar nó a nó."
+    }
+  ]
+}
