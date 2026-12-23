@@ -3,6 +3,7 @@ import {
   BarChart3,
   BookOpen,
   ClipboardCheck,
+  FilePlus2,
   FileText,
   Home,
   Layers,
@@ -45,6 +46,13 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
     path: '/simulado',
     icon: ClipboardCheck,
     title: 'Simulador',
+  },
+  {
+    id: 'custom-exercises',
+    label: 'Personalizar exercícios',
+    path: '/personalizar-exercicios',
+    icon: FilePlus2,
+    title: 'Personalizar exercícios',
   },
   {
     id: 'performance',

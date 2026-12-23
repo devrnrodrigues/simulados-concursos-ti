@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { AppLayout } from './components/layout/AppLayout';
+import { CustomExercisesPage } from './pages/CustomExercisesPage';
 import { CustomResultPage } from './pages/CustomResultPage';
 import { CustomSimulatorPage } from './pages/CustomSimulatorPage';
 import { ExamDetailsPage } from './pages/ExamDetailsPage';
@@ -49,6 +50,10 @@ export function App() {
           <Route path="provas/:examId" element={<ExamDetailsPage />} />
           <Route path="conteudos" element={<StudyContentsPage />} />
           <Route path="simulado" element={<SimulatorPage />} />
+          <Route
+            path="personalizar-exercicios"
+            element={<CustomExercisesPage />}
+          />
           <Route
             path="simulado/personalizado/:customId"
             element={<CustomSimulatorPage />}
