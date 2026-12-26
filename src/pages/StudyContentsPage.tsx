@@ -458,7 +458,7 @@ export function StudyContentsPage() {
               }`}
             >
               <Target className="h-3.5 w-3.5" />
-              PCCTAE Nível E · Sistemas
+              PCCTAE Nível E · Governança e TI
             </button>
             <button
               type="button"
