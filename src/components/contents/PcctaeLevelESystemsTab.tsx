@@ -198,21 +198,22 @@ export function PcctaeLevelESystemsTab({
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
         <div className="flex items-center gap-2">
           <h2 className="text-base font-semibold text-slate-900">
-            PCCTAE Nível E · Desenvolvimento de Sistemas
+            PCCTAE Nível E · Governança de Dados e TI
           </h2>
           <InfoPopoverButton
             title="Como o roteiro foi montado"
-            badge="39 provas · 18 Classe E · 6 Sistemas"
+            badge="Decreto nº 13.141/2026 · Versão 3 enxuta"
             items={[
-              'Organizado pelas disciplinas principais mais cobradas para Analista de TI Nível E (foco em Desenvolvimento de Sistemas), com base na recorrência das 39 provas do sistema.',
-              'Use os ícones (i) em cada disciplina, tópico ou subtópico para consultar percentuais de recorrência e dicas de estudo.',
+              'Aderente ao novo cargo Analista em Educação: Governança de Dados e Tecnologia da Informação (substitui Analista de TI, CBO 2124-05).',
+              'Alvo principal: UFF (COSEAC) e secundário: IFRJ. Foco no núcleo de alto retorno com blocos de 1h ou 1h30.',
+              'Use os ícones (i) em cada disciplina, tópico ou subtópico para consultar recorrência e dicas de estudo.',
               'Clique no status à esquerda de cada tópico para alternar entre Não iniciado, Estudando e Concluído.',
             ]}
-            ariaLabel="Como funciona a preparação pré-edital PCCTAE Nível E"
+            ariaLabel="Como funciona a preparação pré-edital PCCTAE Nível E Governança de Dados e TI"
             action={{
               label: 'Baixar PDF do plano de estudos',
-              href: '/materiais-de-estudo/pre-edital-pcctae-nivel-e-sistemas.pdf',
-              download: 'pre-edital-pcctae-nivel-e-sistemas.pdf',
+              href: '/materiais-de-estudo/pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
+              download: 'pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
             }}
           />
         </div>
