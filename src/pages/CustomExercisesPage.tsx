@@ -157,6 +157,9 @@ export function CustomExercisesPage() {
 
   const [resultFilter, setResultFilter] = useState<ResultFilter>('all');
   const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>({});
+  const [revealedDifficultyIds, setRevealedDifficultyIds] = useState<
+    Record<string, boolean>
+  >({});
 
   const selectedSet = useMemo<CustomExerciseSet | null>(
     () => sets.find((item) => item.id === selectedSetId) ?? null,
@@ -281,6 +284,7 @@ export function CustomExercisesPage() {
     if (session) {
       setIsPaused(false);
       setNavFilter('all');
+      setRevealedDifficultyIds({});
       setView('exam');
     }
   }
@@ -291,6 +295,7 @@ export function CustomExercisesPage() {
     }
     setIsPaused(false);
     setNavFilter('all');
+    setRevealedDifficultyIds({});
     setView('exam');
   }
 
@@ -299,6 +304,7 @@ export function CustomExercisesPage() {
     setConfirmModal(null);
     setIsPaused(false);
     setRevealedIds({});
+    setRevealedDifficultyIds({});
     setResultFilter('all');
     setView('result');
   }
@@ -313,6 +319,7 @@ export function CustomExercisesPage() {
     discardActiveSession();
     setConfirmModal(null);
     setIsPaused(false);
+    setRevealedDifficultyIds({});
     setView('library');
   }
 
@@ -605,6 +612,9 @@ export function CustomExercisesPage() {
     const currentQuestion = questions[currentIndex];
     const selectedAnswer = activeSession.answers[currentQuestion.id];
     const isFlagged = activeSession.flaggedIds.includes(currentQuestion.id);
+    const isDifficultyRevealed = Boolean(
+      revealedDifficultyIds[currentQuestion.id]
+    );
 
     const answeredCount = questions.filter(
       (item) => Boolean(activeSession.answers[item.id])
@@ -734,13 +744,44 @@ export function CustomExercisesPage() {
                       </span>
                     )}
                     {currentQuestion.difficulty && (
-                      <span
-                        className={`rounded-md border px-2 py-0.5 text-xs font-medium ${getDifficultyClasses(
-                          currentQuestion.difficulty
-                        )}`}
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setRevealedDifficultyIds((prev) => ({
+                            ...prev,
+                            [currentQuestion.id]: !prev[currentQuestion.id],
+                          }))
+                        }
+                        title={
+                          isDifficultyRevealed
+                            ? 'Ocultar dificuldade'
+                            : 'Mostrar dificuldade'
+                        }
+                        aria-label={
+                          isDifficultyRevealed
+                            ? 'Ocultar dificuldade'
+                            : 'Mostrar dificuldade'
+                        }
+                        className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-xs font-medium transition-colors ${
+                          isDifficultyRevealed
+                            ? getDifficultyClasses(currentQuestion.difficulty)
+                            : 'border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100'
+                        }`}
                       >
-                        {getDifficultyLabel(currentQuestion.difficulty)}
-                      </span>
+                        {isDifficultyRevealed ? (
+                          <>
+                            <span>
+                              {getDifficultyLabel(currentQuestion.difficulty)}
+                            </span>
+                            <EyeOff className="h-3.5 w-3.5" />
+                          </>
+                        ) : (
+                          <>
+                            <Eye className="h-3.5 w-3.5" />
+                            <span>Dificuldade</span>
+                          </>
+                        )}
+                      </button>
                     )}
                   </div>
 
