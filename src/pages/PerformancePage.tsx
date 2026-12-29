@@ -9,7 +9,9 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { usePersistedScroll } from '../hooks/usePersistedScroll';
 import { useCustomAttemptStore } from '../stores/useCustomAttemptStore';
+import { useCustomExerciseStore } from '../stores/useCustomExerciseStore';
 import { useExamAttemptStore } from '../stores/useExamAttemptStore';
+import type { CustomExerciseAttemptSummary } from '../types/customExercise';
 import {
   deleteCompletedCustomResult,
   readCompletedCustomResults,
@@ -23,7 +25,8 @@ import {
 
 type ResultDeleteTarget =
   | { kind: 'exam'; record: CompletedExamResultRecord }
-  | { kind: 'custom'; record: CompletedCustomResultRecord };
+  | { kind: 'custom'; record: CompletedCustomResultRecord }
+  | { kind: 'exercise'; record: CustomExerciseAttemptSummary };
 
 export function PerformancePage() {
   usePersistedScroll(true);
@@ -42,8 +45,14 @@ export function PerformancePage() {
     useExamAttemptStore();
   const { clearAttemptIfMatches: clearCustomAttemptIfMatches } =
     useCustomAttemptStore();
+  const {
+    history: exerciseResults,
+    activeSession: activeExerciseSession,
+    deleteHistoryItem: deleteExerciseHistoryItem,
+  } = useCustomExerciseStore();
 
-  const totalCount = examResults.length + customResults.length;
+  const totalCount =
+    examResults.length + customResults.length + exerciseResults.length;
 
   const handleConfirmDelete = () => {
     if (!deleteTarget) {
@@ -57,13 +66,15 @@ export function PerformancePage() {
         deleteTarget.record.attemptId
       );
       setExamResults(readCompletedExamResults());
-    } else {
+    } else if (deleteTarget.kind === 'custom') {
       deleteCompletedCustomResult(deleteTarget.record.attemptId);
       clearCustomAttemptIfMatches(
         deleteTarget.record.customId,
         deleteTarget.record.attemptId
       );
       setCustomResults(readCompletedCustomResults());
+    } else {
+      deleteExerciseHistoryItem(deleteTarget.record.id);
     }
 
     setDeleteTarget(null);
@@ -233,6 +244,77 @@ export function PerformancePage() {
         </section>
       )}
 
+      {exerciseResults.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-base font-semibold text-slate-900">
+            Exercícios Personalizados Concluídos ({exerciseResults.length})
+          </h2>
+
+          <div className="space-y-3">
+            {exerciseResults.map((record) => {
+              const canOpenDetail =
+                activeExerciseSession?.status === 'completed' &&
+                activeExerciseSession.id === record.id;
+
+              return (
+                <article
+                  key={record.id}
+                  className="flex flex-col justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xs sm:flex-row sm:items-center"
+                >
+                  <div className="space-y-1.5">
+                    <h3 className="text-base font-semibold text-slate-900">
+                      {record.setTitle}
+                    </h3>
+
+                    <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500">
+                      <span className="inline-flex items-center gap-1">
+                        <Calendar className="h-3.5 w-3.5" />
+                        {new Date(record.completedAt).toLocaleString('pt-BR')}
+                      </span>
+                      <span>
+                        {record.totalQuestions}{' '}
+                        {record.totalQuestions === 1 ? 'questão' : 'questões'}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-emerald-700">
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        {record.correctCount} acertos · {record.wrongCount}{' '}
+                        erros · {record.blankCount} em branco
+                      </span>
+                      <span className="font-semibold text-indigo-700">
+                        {record.percentage}% de acertos
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex shrink-0 items-center gap-2">
+                    {canOpenDetail && (
+                      <Link
+                        to="/personalizar-exercicios"
+                        state={{ openResult: true }}
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-indigo-700"
+                      >
+                        Ver resultado
+                        <ArrowRight className="h-4 w-4" />
+                      </Link>
+                    )}
+
+                    <button
+                      type="button"
+                      onClick={() => setDeleteTarget({ kind: 'exercise', record })}
+                      aria-label={`Excluir resultado de ${record.setTitle}`}
+                      title="Excluir resultado"
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 transition-colors hover:text-rose-600"
+                    >
+                      <Trash2 className="h-4 w-4" />
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {deleteTarget && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-xs"
@@ -252,7 +334,9 @@ export function PerformancePage() {
               <span className="font-semibold text-slate-900">
                 {deleteTarget.kind === 'exam'
                   ? deleteTarget.record.examTitle
-                  : deleteTarget.record.title}
+                  : deleteTarget.kind === 'custom'
+                    ? deleteTarget.record.title
+                    : deleteTarget.record.setTitle}
               </span>{' '}
               e os dados dessa tentativa serão removidos permanentemente. Outras tentativas, questões e arquivos originais não serão afetados.
             </p>
