@@ -426,7 +426,7 @@ export function CustomResultPage() {
                 {graded.accuracyPercentage}%
               </p>
               <p className="mt-1 text-xs text-slate-500">
-                Sobre {graded.evaluatedCount} válidas
+                Sobre {graded.evaluatedCount} respondidas
               </p>
             </>
           ) : (

@@ -234,7 +234,7 @@ export function gradeObjectiveExam(
     }
   );
 
-  const evaluatedCount = correctCount + incorrectCount + blankCount;
+  const evaluatedCount = correctCount + incorrectCount;
 
   let score: number | null = null;
   let maxScore: number | null = null;
@@ -325,22 +325,18 @@ export function gradeCustomObjectiveQuestions(
     };
   });
 
-  const evaluatedCount = correctCount + incorrectCount + blankCount;
+  const evaluatedCount = correctCount + incorrectCount;
 
   let score: number | null = null;
   let maxScore: number | null = null;
-  let accuracyPercentage: number | null = null;
+  const accuracyPercentage: number | null =
+    evaluatedCount > 0
+      ? Number(((correctCount / evaluatedCount) * 100).toFixed(1))
+      : null;
 
   if (allHaveScoring && withoutKeyCount < items.length) {
     score = Number(computedScore.toFixed(2));
     maxScore = Number(computedMaxScore.toFixed(2));
-    if (maxScore > 0) {
-      accuracyPercentage = Number(((score / maxScore) * 100).toFixed(1));
-    }
-  } else if (evaluatedCount > 0) {
-    accuracyPercentage = Number(
-      ((correctCount / evaluatedCount) * 100).toFixed(1)
-    );
   }
 
   return {
@@ -462,10 +458,8 @@ export function evaluateExamByNoticeRules(
         bucket.evaluatedCount += 1;
       }
     } else if (result.status === 'blank') {
-      totalEvaluatedNonAnnulled += 1;
       if (bucket) {
         bucket.blankCount += 1;
-        bucket.evaluatedCount += 1;
       }
     } else if (result.status === 'annulled') {
       totalAnnulled += 1;
