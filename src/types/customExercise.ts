@@ -3,7 +3,11 @@ export interface CustomExerciseOption {
   text: string;
 }
 
-export type CustomExerciseDifficulty = 'facil' | 'media' | 'dificil';
+export type CustomExerciseDifficulty =
+  | 'facil'
+  | 'media'
+  | 'dificil'
+  | 'muito_dificil';
 
 export interface CustomExerciseQuestion {
   id: string;

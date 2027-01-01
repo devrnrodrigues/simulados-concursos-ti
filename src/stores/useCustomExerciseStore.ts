@@ -224,8 +224,11 @@ export const useCustomExerciseStore = create<CustomExerciseStore>((set, get) => 
     }
 
     const totalQuestions = current.questions.length;
+    const answeredQuestions = correctCount + wrongCount;
     const percentage =
-      totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+      answeredQuestions > 0
+        ? Math.round((correctCount / answeredQuestions) * 100)
+        : 0;
     const completedAt = new Date().toISOString();
 
     const completedSession: CustomExerciseSession = {

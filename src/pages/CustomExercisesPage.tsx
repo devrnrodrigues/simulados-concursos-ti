@@ -70,6 +70,9 @@ function getDifficultyLabel(difficulty: CustomExerciseDifficulty): string {
   if (difficulty === 'dificil') {
     return 'Difícil';
   }
+  if (difficulty === 'muito_dificil') {
+    return 'Muito difícil';
+  }
   return 'Média';
 }
 
@@ -79,6 +82,9 @@ function getDifficultyClasses(difficulty: CustomExerciseDifficulty): string {
   }
   if (difficulty === 'dificil') {
     return 'bg-rose-50 text-rose-700 border-rose-200';
+  }
+  if (difficulty === 'muito_dificil') {
+    return 'bg-purple-50 text-purple-700 border-purple-200';
   }
   return 'bg-amber-50 text-amber-800 border-amber-200';
 }
@@ -161,6 +167,7 @@ export function CustomExercisesPage() {
   const [revealedDifficultyIds, setRevealedDifficultyIds] = useState<
     Record<string, boolean>
   >({});
+  const [isTimerVisible, setIsTimerVisible] = useState(false);
 
   const selectedSet = useMemo<CustomExerciseSet | null>(
     () => sets.find((item) => item.id === selectedSetId) ?? null,
@@ -284,6 +291,7 @@ export function CustomExercisesPage() {
 
     if (session) {
       setIsPaused(false);
+      setIsTimerVisible(false);
       setNavFilter('all');
       setRevealedDifficultyIds({});
       setView('exam');
@@ -295,6 +303,7 @@ export function CustomExercisesPage() {
       return;
     }
     setIsPaused(false);
+    setIsTimerVisible(false);
     setNavFilter('all');
     setRevealedDifficultyIds({});
     setView('exam');
@@ -668,11 +677,45 @@ export function CustomExercisesPage() {
                     ? 'border-rose-200 bg-rose-50 text-rose-700'
                     : 'border-slate-200 bg-slate-50 text-slate-700'
                 }`}
+                aria-label={
+                  isTimerVisible
+                    ? remainingSeconds !== null
+                      ? 'Tempo restante'
+                      : 'Tempo decorrido'
+                    : remainingSeconds !== null
+                      ? 'Tempo restante oculto'
+                      : 'Tempo decorrido oculto'
+                }
               >
-                <Clock className="h-4 w-4" />
-                {remainingSeconds !== null
-                  ? formatSeconds(remainingSeconds)
-                  : formatSeconds(activeSession.elapsedSeconds)}
+                <Clock className="h-4 w-4 shrink-0" />
+                <span className="min-w-14 text-center">
+                  {isTimerVisible
+                    ? remainingSeconds !== null
+                      ? formatSeconds(remainingSeconds)
+                      : formatSeconds(activeSession.elapsedSeconds)
+                    : '••:••:••'}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setIsTimerVisible((prev) => !prev)}
+                  className="-mr-1 rounded p-0.5 opacity-70 transition-opacity hover:opacity-100"
+                  aria-label={
+                    isTimerVisible
+                      ? 'Ocultar temporizador'
+                      : 'Mostrar temporizador'
+                  }
+                  title={
+                    isTimerVisible
+                      ? 'Ocultar temporizador'
+                      : 'Mostrar temporizador'
+                  }
+                >
+                  {isTimerVisible ? (
+                    <Eye className="h-3.5 w-3.5" />
+                  ) : (
+                    <EyeOff className="h-3.5 w-3.5" />
+                  )}
+                </button>
               </span>
 
               <button
@@ -1014,21 +1057,24 @@ export function CustomExercisesPage() {
       const chosen = activeSession.answers[question.id];
       const topicName = question.topic ?? 'Geral';
       const entry = topicStatsMap.get(topicName) ?? { total: 0, correct: 0 };
-      entry.total += 1;
 
       if (!chosen) {
         blankCount += 1;
       } else if (chosen === question.correctAnswer) {
         correctCount += 1;
+        entry.total += 1;
         entry.correct += 1;
       } else {
         wrongCount += 1;
+        entry.total += 1;
       }
       topicStatsMap.set(topicName, entry);
     }
 
     const total = questions.length;
-    const percentage = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+    const answeredTotal = correctCount + wrongCount;
+    const percentage =
+      answeredTotal > 0 ? Math.round((correctCount / answeredTotal) * 100) : 0;
     const topicStats = Array.from(topicStatsMap.entries()).sort((a, b) =>
       a[0].localeCompare(b[0], 'pt-BR')
     );
@@ -1138,7 +1184,10 @@ export function CustomExercisesPage() {
               </h3>
               <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                 {topicStats.map(([topic, stat]) => {
-                  const pct = Math.round((stat.correct / stat.total) * 100);
+                  const pct =
+                    stat.total > 0
+                      ? Math.round((stat.correct / stat.total) * 100)
+                      : 0;
                   return (
                     <div
                       key={topic}

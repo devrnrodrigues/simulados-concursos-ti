@@ -32,6 +32,20 @@ function normalizeDifficulty(value: unknown): CustomExerciseDifficulty | undefin
   if (normalized === 'dificil' || normalized === 'hard') {
     return 'dificil';
   }
+  if (
+    normalized === 'muito dificil' ||
+    normalized === 'muito_dificil' ||
+    normalized === 'muito-dificil' ||
+    normalized === 'very hard' ||
+    normalized === 'very_hard' ||
+    normalized === 'very-hard' ||
+    normalized === 'extremo' ||
+    normalized === 'extreme' ||
+    normalized === 'super dificil' ||
+    normalized === 'expert'
+  ) {
+    return 'muito_dificil';
+  }
   return undefined;
 }
 
