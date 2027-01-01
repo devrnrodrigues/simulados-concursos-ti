@@ -210,11 +210,18 @@ export function PcctaeLevelESystemsTab({
               'Clique no status à esquerda de cada tópico para alternar entre Não iniciado, Estudando e Concluído.',
             ]}
             ariaLabel="Como funciona a preparação pré-edital PCCTAE Nível E Governança de Dados e TI"
-            action={{
-              label: 'Baixar PDF do plano de estudos',
-              href: '/materiais-de-estudo/pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
-              download: 'pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
-            }}
+            actions={[
+              {
+                label: 'Baixar PDF do plano de estudos',
+                href: '/materiais-de-estudo/pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
+                download: 'pre-edital-pcctae-nivel-e-governanca-dados-ti.pdf',
+              },
+              {
+                label: 'Baixar PDF de resumo concursos TI',
+                href: '/materiais-de-estudo/resumo-concursos-ti-rj.pdf',
+                download: 'resumo-concursos-ti-rj.pdf',
+              },
+            ]}
           />
         </div>
 
