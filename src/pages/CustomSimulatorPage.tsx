@@ -436,6 +436,7 @@ export function CustomSimulatorPage() {
         timerEndAt={timerEndAt}
         isTimeUp={isTimeUp}
         onTimeUp={markTimeUp}
+        alwaysStartTimerHidden
         viewMode={viewMode}
         onToggleViewMode={handleToggleViewMode}
         isCompleted={isCompleted}

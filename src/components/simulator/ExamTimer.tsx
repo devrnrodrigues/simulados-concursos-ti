@@ -7,6 +7,7 @@ interface ExamTimerProps {
   endAt?: number | null;
   isTimeUp: boolean;
   onTimeUp: () => void;
+  alwaysStartHidden?: boolean;
 }
 
 const TIMER_HIDDEN_STORAGE_KEY = 'exam-timer-hidden';
@@ -49,6 +50,7 @@ export function ExamTimer({
   endAt,
   isTimeUp,
   onTimeUp,
+  alwaysStartHidden = false,
 }: ExamTimerProps) {
   const hasDuration =
     (endAt !== null && endAt !== undefined) ||
@@ -60,14 +62,18 @@ export function ExamTimer({
   const [remainingSeconds, setRemainingSeconds] = useState<number>(() =>
     calculateRemainingSeconds(startedAt, durationMinutes, endAt)
   );
-  const [isHidden, setIsHidden] = useState<boolean>(
-    () => window.localStorage.getItem(TIMER_HIDDEN_STORAGE_KEY) === 'true'
+  const [isHidden, setIsHidden] = useState<boolean>(() =>
+    alwaysStartHidden
+      ? true
+      : window.localStorage.getItem(TIMER_HIDDEN_STORAGE_KEY) === 'true'
   );
 
   const handleToggleHidden = () => {
     setIsHidden((current) => {
       const next = !current;
-      window.localStorage.setItem(TIMER_HIDDEN_STORAGE_KEY, String(next));
+      if (!alwaysStartHidden) {
+        window.localStorage.setItem(TIMER_HIDDEN_STORAGE_KEY, String(next));
+      }
       return next;
     });
   };

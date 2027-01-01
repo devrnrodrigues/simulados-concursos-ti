@@ -17,6 +17,7 @@ interface SimulatorHeaderProps {
   timerEndAt: number | null;
   isTimeUp: boolean;
   onTimeUp: () => void;
+  alwaysStartTimerHidden?: boolean;
   examPdfUrl?: string | null;
   viewMode: SimulatorViewMode;
   onToggleViewMode: () => void;
@@ -35,6 +36,7 @@ export function SimulatorHeader({
   timerEndAt,
   isTimeUp,
   onTimeUp,
+  alwaysStartTimerHidden = false,
   examPdfUrl,
   viewMode,
   onToggleViewMode,
@@ -60,6 +62,7 @@ export function SimulatorHeader({
           endAt={timerEndAt}
           isTimeUp={isTimeUp}
           onTimeUp={onTimeUp}
+          alwaysStartHidden={alwaysStartTimerHidden}
         />
 
         {examPdfUrl ? (
