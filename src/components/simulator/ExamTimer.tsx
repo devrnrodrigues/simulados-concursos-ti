@@ -34,7 +34,15 @@ function calculateRemainingSeconds(
   return Math.max(0, Math.ceil((targetEndAt - Date.now()) / 1000));
 }
 
-function formatRemainingTime(totalSeconds: number): string {
+function calculateElapsedSeconds(startedAt: number | null): number {
+  if (startedAt === null) {
+    return 0;
+  }
+
+  return Math.max(0, Math.floor((Date.now() - startedAt) / 1000));
+}
+
+function formatTime(totalSeconds: number): string {
   const hours = Math.floor(totalSeconds / 3600);
   const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = totalSeconds % 60;
@@ -59,8 +67,12 @@ export function ExamTimer({
       durationMinutes > 0 &&
       startedAt !== null);
 
+  const hasElapsedMode = !hasDuration && startedAt !== null;
+
   const [remainingSeconds, setRemainingSeconds] = useState<number>(() =>
-    calculateRemainingSeconds(startedAt, durationMinutes, endAt)
+    hasDuration
+      ? calculateRemainingSeconds(startedAt, durationMinutes, endAt)
+      : calculateElapsedSeconds(startedAt)
   );
   const [isHidden, setIsHidden] = useState<boolean>(() =>
     alwaysStartHidden
@@ -79,34 +91,51 @@ export function ExamTimer({
   };
 
   useEffect(() => {
-    if (!hasDuration) {
+    if (!hasDuration && !hasElapsedMode) {
       return;
     }
 
-    const syncRemaining = () => {
-      const next = calculateRemainingSeconds(startedAt, durationMinutes, endAt);
-      setRemainingSeconds(next);
-      if (next <= 0 && !isTimeUp) {
-        onTimeUp();
+    const syncTimer = () => {
+      if (hasDuration) {
+        const next = calculateRemainingSeconds(
+          startedAt,
+          durationMinutes,
+          endAt
+        );
+        setRemainingSeconds(next);
+        if (next <= 0 && !isTimeUp) {
+          onTimeUp();
+        }
+        return;
       }
+
+      setRemainingSeconds(calculateElapsedSeconds(startedAt));
     };
 
-    syncRemaining();
+    syncTimer();
 
     if (isTimeUp) {
       return;
     }
 
-    const intervalId = window.setInterval(syncRemaining, 1000);
+    const intervalId = window.setInterval(syncTimer, 1000);
     return () => window.clearInterval(intervalId);
-  }, [hasDuration, startedAt, durationMinutes, endAt, isTimeUp, onTimeUp]);
+  }, [
+    hasDuration,
+    hasElapsedMode,
+    startedAt,
+    durationMinutes,
+    endAt,
+    isTimeUp,
+    onTimeUp,
+  ]);
 
-  if (!hasDuration) {
+  if (!hasDuration && !hasElapsedMode) {
     return null;
   }
 
-  const expired = isTimeUp || remainingSeconds <= 0;
-  const isWarning = !expired && remainingSeconds <= 15 * 60;
+  const expired = hasDuration && (isTimeUp || remainingSeconds <= 0);
+  const isWarning = hasDuration && !expired && remainingSeconds <= 15 * 60;
 
   if (expired) {
     return (
@@ -127,11 +156,19 @@ export function ExamTimer({
           ? 'border-amber-300 bg-amber-50 text-amber-800'
           : 'border-slate-200 bg-slate-100 text-slate-800'
       }`}
-      aria-label={isHidden ? 'Tempo restante oculto' : 'Tempo restante'}
+      aria-label={
+        isHidden
+          ? hasDuration
+            ? 'Tempo restante oculto'
+            : 'Tempo decorrido oculto'
+          : hasDuration
+            ? 'Tempo restante'
+            : 'Tempo decorrido'
+      }
     >
       <Clock className="h-3.5 w-3.5 shrink-0" />
       <span className="min-w-16 text-center">
-        {isHidden ? '••:••:••' : formatRemainingTime(remainingSeconds)}
+        {isHidden ? '••:••:••' : formatTime(remainingSeconds)}
       </span>
       <button
         type="button"
