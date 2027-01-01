@@ -20,13 +20,6 @@ export interface NavigationItem {
 
 export const NAVIGATION_ITEMS: NavigationItem[] = [
   {
-    id: 'contents',
-    label: 'Conteúdos',
-    path: '/conteudos',
-    icon: Layers,
-    title: 'Conteúdos',
-  },
-  {
     id: 'home',
     label: 'Início',
     path: '/inicio',
@@ -39,6 +32,13 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
     path: '/provas',
     icon: BookOpen,
     title: 'Catálogo de Provas',
+  },
+  {
+    id: 'contents',
+    label: 'Conteúdos',
+    path: '/conteudos',
+    icon: Layers,
+    title: 'Conteúdos',
   },
   {
     id: 'simulator',
