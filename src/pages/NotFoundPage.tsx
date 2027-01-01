@@ -17,7 +17,7 @@ export function NotFoundPage() {
         to="/"
         className="mt-5 inline-flex items-center rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-indigo-700"
       >
-        Voltar para o início
+        Voltar para conteúdos
       </Link>
     </section>
   );

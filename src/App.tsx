@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AppLayout } from './components/layout/AppLayout';
 import { CustomExercisesPage } from './pages/CustomExercisesPage';
 import { CustomResultPage } from './pages/CustomResultPage';
@@ -45,7 +45,8 @@ export function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<AppLayout />}>
-          <Route index element={<HomePage />} />
+          <Route index element={<Navigate to="/conteudos" replace />} />
+          <Route path="inicio" element={<HomePage />} />
           <Route path="provas" element={<ExamsPage />} />
           <Route path="provas/:examId" element={<ExamDetailsPage />} />
           <Route path="conteudos" element={<StudyContentsPage />} />
