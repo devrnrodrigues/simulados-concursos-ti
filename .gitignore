@@ -5,3 +5,6 @@ dist/
 -w
 .DS_Store
 *.local
+/arquivos-de-provas/
+/materiais-de-estudo/
+/exercicios-estrutura-de-dados-tema2-tema3-ate-p37.json
